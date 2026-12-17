@@ -203,8 +203,11 @@ Decided by the user:
 ## Open questions for the user
 
 - Is this a personal project, a nonprofit or a product, and who maintains it?
-- Will the user register the LIS API key and ask LIS about pre-2025 access?
-- Will the user ask VPAP about sharing cleaned donor data?
+
+Decided by the user after Phase 0:
+- **LIS: use the bulk data files, not the API.** The files are approved for a public database and need no key. The API's terms say "only personal use is authorized"; ask LIS only if something is needed that the files lack.
+- **A production news pipeline is acceptable.** Keep to short quotes, attribute every claim to its outlet and link the article.
+- **Do not go through VPAP.** Donor de-duplication and industry tagging are ours to build, and lobbying data comes from the Ethics Council or not at all. The rule against scraping vpap.org stands.
 
 ## Reference
 
