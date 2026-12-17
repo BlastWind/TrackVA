@@ -202,7 +202,7 @@ Decided by the user:
 
 ## Open questions for the user
 
-- Is this a personal project, a nonprofit or a product, and who maintains it?
+- Decided for now: this is the user's personal project, maintained by the user. Revisit if it becomes a nonprofit or a product, since source terms differ by use.
 
 Decided by the user after Phase 0:
 - **LIS: use the bulk data files, not the API.** The files are approved for a public database and need no key. The API's terms say "only personal use is authorized"; ask LIS only if something is needed that the files lack.
