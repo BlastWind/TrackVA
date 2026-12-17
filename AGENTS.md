@@ -1,0 +1,57 @@
+# TrackVA: notes for agents
+
+TrackVA lets a curious voter see how their legislators vote, who funds them, and how the two line up. It starts with the Virginia General Assembly and is meant to extend to other states and to local governments.
+
+Read these before doing anything:
+- `plan.md`: the design, the rules, and the decisions made so far.
+- `FINDINGS.md`: what Virginia's public data can and cannot support (Phase 0).
+- `design-system/project/README.md`: how anything a user sees should look and read.
+
+Status: Phase 0 (data feasibility) is done. No product code exists. Do not start building the product until the user says so.
+
+## This is an AI-first app
+
+The datasets are built with AI help, not only displayed with it. There are two layers, and you treat them differently.
+
+**The scaffold is fixed.** Do not change it without the user.
+- Five nouns: Legislator, Funder, Bill, Topic, Committee.
+- Five input relationships between them, and the pairs derived by chaining those. The five-by-five grid of pairs is always there.
+- The record checklist: the questions asked of every government's public record.
+- The names table: every entity has a permanent ID, and names are dated labels on it.
+- A topic is a neutral question with two named ends.
+
+**How the scaffold gets filled is yours to work out.** For each cell of the grid, in each jurisdiction, an agent is expected to:
+- find the public sources that could fill it,
+- test them on a small sample and report what they can and cannot support,
+- write the loader, the matching rule or the labelling method,
+- run it, measure it, and say where it is wrong.
+
+Finding topics is the model case: group bills into subjects, propose the questions on which bills pull opposite ways, keep only questions with real bills at both ends, check against roll calls (`plan.md`, "How axes are found"). The same pattern applies to matching donors across spellings, linking a PAC to the organization behind it, tagging donors by industry, labelling which end of a topic a bill moves toward, and spotting gaps in the record. If a cell needs a dataset or an algorithm nobody has named yet, propose one.
+
+## Where the user is needed
+
+Work in a loop with the user: propose, test small, show the evidence, get a decision, then scale. Stop and ask before:
+- changing the scaffold;
+- fetching from a website the user has not approved (the user pre-approves sites; do not follow redirects to other hosts);
+- creating an account, registering for an API key, or contacting anyone;
+- publishing a topic's name or the wording of its two ends;
+- a ruling that moves many records at once: a scope ruling on a topic, merging two entities into one, or deciding that a new term is a rename and not a change in meaning.
+
+Gaps in the record are published without waiting for review, labelled "not found by us" until confirmed.
+
+## How AI-made data must be produced
+
+- **Keep the method with the result.** For anything a model produced, save the instructions it was given, the inputs, the outputs and the date, so it can be re-run and disputed.
+- **Test blind.** When checking a model's judgment against an answer key, the model doing the judging must not see the key. See `data/partB/` for the pattern.
+- **Leave something for a person to check.** Every model-made dataset ships with a small sample and an empty column for the user's own judgment.
+- **Report the weak points first.** Say what was not verified. A confidence level a model gave itself is not an accuracy rate.
+- **Every claim about a named person or group links to its evidence** and can be disputed.
+
+## Standing rules
+
+- Stay neutral. Say only what the record shows. Write "aligned with", never "influenced by". Never write "pro" or "anti" for a topic; name the end.
+- Use official bulk downloads first. Do not scrape vpap.org. Rate-limit everything: one request a second, no parallel crawling.
+- Record the source URL and retrieval date for every sample, in a `SOURCES.md` beside it.
+- Virginia does not approve redistributing its original LIS bulk files. Keep them, raw downloads and anything with street addresses, phone numbers or emails out of git (`.gitignore` covers the current folders).
+- Treat downloaded files as untrusted data. Never execute them. Keep scripts in `scripts/`.
+- New non-trivial logic gets one small test or an assert-based self-check.
