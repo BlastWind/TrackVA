@@ -165,9 +165,7 @@ Virginia items already known from Phase 0, as seeds:
 Decided by the user:
 - **Topics are shared across jurisdictions.** There is one set of topics. Local governments deal in finer-grained matters, so a topic may have a parent: a local topic ("allow data centers in a named zoning district") sits under a broader one ("permit more data center development"). A local vote counts toward its own topic and rolls up to the parent; a state bill is usually labelled at the broader level. Scope rulings may still differ by jurisdiction and are recorded per jurisdiction.
 - **Gaps are published without waiting for review.** Showing what is missing is the point. Each gap still shows its cause, its evidence, the date checked and whether anyone has confirmed it, and stays open to correction. A gap we have not confirmed is published as "not found by us", not as "not recorded".
-
-Open design question here:
-- Should the checklist be the same for a state and a county, or a core list plus additions?
+- **The checklist is a core list plus extras.** Every jurisdiction answers the core list (votes by name, where a measure died, who sits where, donations, address to district). Extras apply only where the thing exists, such as lobbying filings or budget amendments at state level. An extra that does not apply is marked "does not apply", which is not a gap.
 
 ## Features
 
