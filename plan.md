@@ -108,7 +108,7 @@ Treat this as the working design. Phase 0 may show parts of it are not feasible;
 
 **Design rules to keep.**
 - Say "aligned with", not "influenced by". Donors mostly fund people who already agree with them, so correlation is not influence.
-- Every topic is a proposition with a direction. Each scorecard item records the bill, which vote stage counts, the direction and a weight.
+- Every topic is a neutral question with two named ends (see "Topics: questions, ends and the tree"). Each scorecard item records the bill, which vote stage counts, which end it moves toward and a weight.
 - Topics get stable IDs with split and merge history, and scorecards are versioned, so re-clustering never silently changes past scores.
 - Every claim about a named person or group links to its evidence. Users can dispute a label.
 
@@ -159,6 +159,22 @@ Virginia items already known from Phase 0, as seeds:
 - People, funders and topics are not owned by a jurisdiction. A donor gives at state and county level; a supervisor becomes a delegate. The names table below handles this.
 - Record each source's terms of use in the checklist. Virginia forbids redistributing its bulk files; others will differ.
 - Look at existing work before writing loaders: Open States covers state legislatures in one schema, and many local governments publish through Legistar. Both unverified; Phase 0 could not read the Open States docs.
+
+**Topics: questions, ends and the tree.** Decided by the user after the labelling test, where "pro" on a topic named "reproductive health" meant limiting access and read as the opposite.
+- A topic is a neutral question with two named ends, for example "Access to abortion and contraception", with ends "expands or protects access" and "limits access". Neither end is the default.
+- A bill label stores which end the bill moves toward, or "mixed", or "no direction", plus the two-sentence reason. Never store or show "pro" or "anti".
+- The readable line is assembled from the topic's own wording ("HB 1234: limits access to abortion and contraception"), not written per bill.
+- Word the ends as the legal change (expands, limits, requires, prohibits, raises, lowers), never as a goal.
+- A topic must have one axis. A subject with several ("data centers": how many, who pays for the grid, what review is required) is a parent with one child topic per axis. Local, finer-grained topics sit below those.
+- The Part B labels convert directly: for each test topic, "pro" is the end its proposition named and "anti" is the other. The design system's `pro` and `anti` colors become the two ends' colors and need renaming.
+
+How axes are found. Nothing here is tested; the original plan asked for automatic clustering and said no more. Proposed method, to be tried on one subject before it is built:
+1. Subjects: group bills by text similarity, seeded by the LIS subject index and Code titles where they exist. (The 2026 subject index has only 110 rows, so it cannot be the only seed.)
+2. Axes: for each subject, a model reads the bills and proposes the questions on which bills pull in opposite directions, with both ends worded.
+3. Keep an axis only if real bills sit at both ends, or it has contested votes. An axis with bills at one end only is a subject, not a question.
+4. Use roll calls as a check, not as the source. If bills on one end of an axis draw unrelated voting coalitions, the axis is probably two axes. Do not derive axes from vote splits alone: that would define topics by party.
+5. A person approves each topic's name and end wording before it is shown. It is an editorial claim.
+6. Each session, assign new bills to existing topics first; cluster what is left over to propose new topics. Splits and merges keep the old IDs in history.
 
 **Names and IDs.** Every Legislator, Funder, Bill, Topic, Committee and district has a permanent ID. Names are labels in one table: ID, kind, name, in use from, in use to, jurisdiction, source. A rename adds a row and changes nothing else. This covers PAC versus sponsoring organization (the Funder is the organization), donor spellings, members who change chamber, renumbered committees and districts, and topic vocabulary that shifts ("data center", "high-load facility"). Deciding whether a new term is a rename or a change in meaning is a recorded, disputable ruling, not an automatic step.
 
