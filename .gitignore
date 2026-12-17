@@ -13,3 +13,5 @@ data/samples/03_committee_votes/2024_committee_and_subcommittee_roll_calls.csv
 data/axes/**/20[0-9][0-9]_csv/
 # Working pieces from axis tests: batch copies of LIS summaries and made-up labels.
 data/axes/**/work/
+# Built by app/build_db.py from the LIS bulk files.
+app/trackva.db

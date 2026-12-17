@@ -15,9 +15,9 @@ PAIRS = [
     ("ink", "ground", 4.5), ("ink", "surface", 4.5), ("ink", "surface-sunk", 4.5),
     ("ink-muted", "ground", 4.5), ("ink-muted", "surface", 4.5), ("ink-muted", "surface-sunk", 4.5),
     ("accent", "ground", 4.5), ("accent", "surface", 4.5), ("on-accent", "accent", 4.5),
-    ("pro", "ground", 4.5), ("pro", "surface", 4.5), ("on-pro", "pro", 4.5),
-    ("anti-text", "ground", 4.5), ("anti-text", "surface", 4.5), ("on-anti", "anti", 4.5),
-    ("pro", "anti", 3.0),  # told apart by lightness, not hue alone
+    ("end-a", "ground", 4.5), ("end-a", "surface", 4.5), ("on-end-a", "end-a", 4.5),
+    ("end-b-text", "ground", 4.5), ("end-b-text", "surface", 4.5), ("on-end-b", "end-b", 4.5),
+    ("end-a", "end-b", 3.0),  # told apart by lightness, not hue alone
     ("border-control", "ground", 3.0), ("border-control", "surface", 3.0),
 ]
 

@@ -7,7 +7,7 @@ Read these before doing anything:
 - `FINDINGS.md`: what Virginia's public data can and cannot support (Phase 0).
 - `design-system/project/README.md`: how anything a user sees should look and read.
 
-Status: Phase 0 (data feasibility) is done. No product code exists. Do not start building the product until the user says so.
+Status: Phase 0 (data feasibility) is done. A first slice exists in `app/` (2026 session, energy topics, floor votes on final passage); see `app/README.md` to build and run it. Do not extend the product beyond what the user has asked for.
 
 ## This is an AI-first app
 

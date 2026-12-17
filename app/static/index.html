@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrackVA: how the Virginia General Assembly voted, by topic</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="stack">
+  <a class="site-name" href="#/">TrackVA</a>
+  <nav aria-label="Main"><a href="#/">Topics</a><a href="#/members">Members</a></nav>
+  <form id="find">
+    <div>
+      <label for="address">Find my legislator: Virginia street address, city and ZIP code</label>
+      <input type="text" id="address" name="address" maxlength="200" autocomplete="street-address" required>
+    </div>
+    <button class="primary" type="submit">Find</button>
+  </form>
+  <p class="small">The address is sent to the U.S. Census geocoder and its coordinates to Virginia's Who's My Legislator service. It is not saved.</p>
+  <p id="pin" role="status"></p>
+  <p id="draft" class="draft"></p>
+</header>
+<main id="app" class="sections"></main>
+<footer id="footer"></footer>
+<script src="/app.js"></script>
+</body>
+</html>

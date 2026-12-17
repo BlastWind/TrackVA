@@ -1,0 +1,210 @@
+"""Build app/trackva.db and the token block of app/static/style.css.
+
+Run: python3 -I app/build_db.py
+Reads the LIS 2026 bulk CSVs, the topic files in data/axes/energy/final/ and two months of campaign
+finance report headers, as data only. Everything it writes stays inside app/.
+"""
+import csv, json, re, sqlite3, sys
+from pathlib import Path
+
+W = Path(__file__).resolve().parent.parent
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(W / "scripts"))
+from build_axes_energy import floor_votes  # noqa: E402  (floor and final passage logic lives there)
+from build_partB import clean, norm, read_csv  # noqa: E402
+
+LIS = W / "data/samples/06_bill_text/2026_csv"
+ROSTER = W / "data/samples/08_rosters/2026_csv/Members.csv"
+AXES = W / "data/axes/energy/final"
+REPORTS = [W / "data/samples/01_contributions/raw" / m / "Report.csv" for m in ("2025_07", "2025_10")]
+TOKENS = W / "design-system/project/tokens.json"
+CSS = W / "app/static/style.css"
+DB = W / "app/trackva.db"
+
+JUR = "va"
+SESSION_CODE, SESSION_NAME = "20261", "2026 regular session"
+SESSION_START = "2026-01-14"  # first day of the session: the earliest date these files attest a name
+RETRIEVED = "2026-12-17"
+LIS_FILES = "https://lis.blob.core.windows.net/lisfiles/20261/"
+BODY = {"H": "House", "S": "Senate"}
+TALLY = re.compile(r"\((\d+)-Y (\d+)-N")
+
+SCHEMA = """
+CREATE TABLE names (id TEXT, kind TEXT, name TEXT, valid_from TEXT, valid_to TEXT, jurisdiction TEXT, source TEXT);
+CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT);
+CREATE TABLE member (id TEXT PRIMARY KEY, jurisdiction TEXT, body TEXT, lis_id TEXT UNIQUE, name_raw TEXT,
+                     party TEXT, district TEXT, party_source_raw TEXT);
+CREATE TABLE bill (id TEXT PRIMARY KEY, jurisdiction TEXT, body TEXT, session TEXT, number TEXT, title_raw TEXT,
+                   lis_url TEXT);
+CREATE TABLE topic (id TEXT PRIMARY KEY, jurisdiction TEXT, body TEXT, question TEXT, end_a TEXT, end_b TEXT,
+                    status TEXT);
+CREATE TABLE assignment (bill_id TEXT, topic_id TEXT, jurisdiction TEXT, body TEXT, end TEXT, reason TEXT,
+                         basis TEXT);
+CREATE TABLE roll_call (id TEXT, bill_id TEXT, jurisdiction TEXT, body TEXT, stage TEXT, history_raw TEXT,
+                        date_raw TEXT, yeas INTEGER, nays INTEGER, printed_yeas INTEGER, printed_nays INTEGER,
+                        lis_url TEXT, PRIMARY KEY (id, bill_id));
+CREATE TABLE member_vote (roll_call_id TEXT, member_id TEXT, jurisdiction TEXT, body TEXT, vote TEXT,
+                          PRIMARY KEY (roll_call_id, member_id));
+"""
+
+
+def person_key(name):
+    """(last name, set of given names) for matching one person across two spellings. Initials, titles and
+    suffixes are dropped; a quoted nickname counts as a given name."""
+    toks = re.findall(r"[a-z][a-z'\-]*", name.lower().replace(".", ""))
+    toks = [t for t in toks if t not in {"jr", "sr", "ii", "iii", "iv", "mr", "mrs", "ms", "dr", "hon", "miss"}]
+    return (toks[-1], {t for t in toks[:-1] if len(t) > 1}) if toks else ("", set())
+
+
+def match_parties(members, reports):
+    """members: [(lis_id, name)]. Returns {lis_id: (party letter, district, raw text of the matched rows)}.
+    A match needs the same last name and one shared given name on a House or Senate candidate committee,
+    and every matched row must name the same party. District is taken only from rows for the member's
+    own chamber, and only if they all agree. No match, or any disagreement, leaves the field blank."""
+    cands = []
+    for r in reports:
+        office = r["OfficeSought"].lower()
+        ch = "H" if "house" in office else "S" if "senate" in office else ""  # these files hold no federal offices
+        if ch and r["CandidateName"].strip():
+            cands.append((person_key(r["CandidateName"]), ch, r))
+    out = {}
+    for lis_id, name in members:
+        last, given = person_key(name)
+        rows = [(ch, r) for (cl, cg), ch, r in cands if cl == last and cg & given]
+        parties = {r["Party"].strip() for _, r in rows}
+        if len(parties) != 1:
+            continue
+        letter = {"Democratic": "D", "Republican": "R", "Independent": "I"}.get(parties.pop(), "")
+        dists = {str(int(m.group(1))) for ch, r in rows if ch == lis_id[0] for m in [re.search(r"(\d+)", r["District"])] if m}
+        raw = sorted({f"{r['CandidateName'].strip()} | {r['Party']} | {r['OfficeSought']} | {r['District']}" for _, r in rows})
+        if letter:
+            out[lis_id] = (letter, dists.pop() if len(dists) == 1 else "", "; ".join(raw))
+    return out
+
+
+def tokens_css(path=TOKENS):
+    """The design tokens as CSS variables, light theme first, dark under prefers-color-scheme."""
+    t = json.loads(path.read_text())
+    colors = t["color"]["tokens"]
+    fam = t["type"]["families"]
+    rest = [f"--font-{k}: {v};" for k, v in fam.items()]
+    for g in t["type"]["groups"]:
+        for s in g["styles"]:
+            rest.append(f"--type-{s['name']}: {s['fontWeight']} {s['fontSize']}/{s['lineHeight']} {fam[g['family']]};")
+            if "letterSpacing" in s:
+                rest.append(f"--type-{s['name']}-spacing: {s['letterSpacing']};")
+    rest += [f"--{x['name']}: {x['value']};" for x in t["spacing"]["tokens"] + t["radius"]["tokens"]]
+    light = [f"--{c['name']}: {c['value']['light']};" for c in colors]
+    dark = [f"--{c['name']}: {c['value']['dark']};" for c in colors]
+    return (":root {\n  color-scheme: light dark;\n  " + "\n  ".join(light + rest) + "\n}\n"
+            "@media (prefers-color-scheme: dark) {\n  :root {\n    " + "\n    ".join(dark) + "\n  }\n}\n")
+
+
+CSS_BLOCK = re.compile(r"(/\* tokens:start[^\n]*\*/\n).*?(/\* tokens:end \*/)", re.S)
+
+
+def write_tokens_css():
+    css, n = CSS_BLOCK.subn(lambda m: m.group(1) + tokens_css() + m.group(2), CSS.read_text())
+    assert n == 1, "style.css must hold one tokens:start ... tokens:end block"
+    CSS.write_text(css)
+
+
+def build():
+    topics = json.loads((AXES / "topics.json").read_text())["topics"]
+    with open(AXES / "assignments.csv", encoding="utf-8", newline="") as f:
+        assigns = list(csv.DictReader(f))
+    titles = {norm(r["Bill_id"]): r["Bill_description"] for r in read_csv(LIS / "Bills.csv")}
+    with open(ROSTER, encoding="utf-8-sig", newline="") as f:
+        roster = [(r["MBR_MBRNO"].strip(), r["MBR_NAME"]) for r in csv.DictReader(f)]
+    reports = []
+    for p in REPORTS:
+        with open(p, encoding="cp1252", newline="") as f:
+            reports += list(csv.DictReader(f))
+
+    numbers = sorted({norm(a["bill_number"]) for a in assigns})
+    missing = [b for b in numbers if b not in titles]
+    assert not missing, f"assigned bills not in Bills.csv: {missing}"
+    bad = sorted({a["end"] for a in assigns} - {"A", "B", "mixed"})
+    assert not bad, f"assignments.csv has ends other than A, B, mixed: {bad}"
+    unknown = sorted({a["topic_id"] for a in assigns} - {t["id"] for t in topics})
+    assert not unknown, f"assignments name topics not in topics.json: {unknown}"
+
+    DB.unlink(missing_ok=True)
+    con = sqlite3.connect(DB)
+    con.executescript(SCHEMA)
+    name = lambda id_, kind, text, source: con.execute(
+        "INSERT INTO names VALUES (?,?,?,?,NULL,?,?)", (id_, kind, text, SESSION_START, JUR, source))
+
+    # shortcut: a member who changes chamber gets a new LIS id and so two ids here (H0334 and S0135 are one
+    # person), upgrade when the user rules on merging people and the names table can carry both under one id.
+    parties = match_parties([(i, clean(n)) for i, n in roster], reports)
+    for lis_id, raw in roster:
+        party, district, source_raw = parties.get(lis_id, ("", "", ""))
+        mid = f"{JUR}-member-{lis_id}"
+        con.execute("INSERT INTO member VALUES (?,?,?,?,?,?,?,?)",
+                    (mid, JUR, BODY[lis_id[0]], lis_id, raw, party, district, source_raw))
+        name(mid, "legislator", clean(raw), LIS_FILES + "Members.csv")
+
+    # Topics are shared across jurisdictions (plan.md), so their id carries no jurisdiction; the row records
+    # the jurisdiction whose bills these drafts were made from, and no body.
+    for t in topics:
+        con.execute("INSERT INTO topic VALUES (?,?,?,?,?,?,?)",
+                    (t["id"], JUR, "", t["question"], t["end_a"], t["end_b"], t["status"]))
+        name(t["id"], "topic", t["question"], "data/axes/energy/final/topics.json")
+
+    bill_id = {b: f"{JUR}-{SESSION_CODE}-{b}" for b in numbers}
+    for b in numbers:
+        prefix, digits = re.match(r"([A-Z]+)(\d+)", b).groups()
+        con.execute("INSERT INTO bill VALUES (?,?,?,?,?,?,?)",
+                    (bill_id[b], JUR, BODY[b[0]], SESSION_NAME, b, titles[b],
+                     f"https://lis.virginia.gov/bill-details/{SESSION_CODE}/{b}"))
+        name(bill_id[b], "bill", f"{prefix} {digits}", LIS_FILES + "BILLS.CSV")
+    for a in assigns:
+        b = bill_id[norm(a["bill_number"])]
+        con.execute("INSERT INTO assignment VALUES (?,?,?,?,?,?,?)",
+                    (b, a["topic_id"], JUR, BODY[b.split("-")[-1][0]], a["end"].strip(), a["reason"], a["basis"]))
+
+    # shortcut: final passage floor votes only (the last "passed" or "defeated by" line in each chamber, as
+    # scripts/build_axes_energy.py finds it), add committee, subcommittee and other floor votes when a view
+    # needs them.
+    votes, _ = floor_votes({b: i for i, b in enumerate(numbers)}, LIS)
+    calls, seen = {}, set()
+    for v in votes:
+        if v["final_passage"] != "yes":
+            continue
+        rc = f"{JUR}-{SESSION_CODE}-vote-{v['vote_id']}"
+        calls.setdefault((rc, v["bill_number"]), (v, []))[1].append(v["vote"])
+        if (rc, v["member_id"]) not in seen:  # a block vote is one roll call attached to several bills
+            seen.add((rc, v["member_id"]))
+            con.execute("INSERT INTO member_vote VALUES (?,?,?,?,?)",
+                        (rc, f"{JUR}-member-{v['member_id']}", JUR, BODY[v["chamber"]], v["vote"]))
+    for (rc, b), (v, cast) in calls.items():
+        printed = TALLY.search(v["history_line"])
+        con.execute("INSERT INTO roll_call VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+                    (rc, bill_id[b], JUR, BODY[v["chamber"]], "final passage", v["history_line"], v["history_date"],
+                     cast.count("Y"), cast.count("N"), *(map(int, printed.groups()) if printed else (None, None)),
+                     # shortcut: the roll call link assumes History_refid is the id LIS uses in its vote-details
+                     # address (route confirmed, id not confirmed), drop to the bill page if a link fails.
+                     f"https://lis.virginia.gov/vote-details/{b}/{SESSION_CODE}/{v['vote_id']}"))
+
+    con.executemany("INSERT INTO meta VALUES (?,?)", [
+        ("session", SESSION_NAME), ("retrieved", RETRIEVED), ("source_name", "Virginia Legislative Information System (LIS)"),
+        ("source_url", "https://lis.virginia.gov/")])
+    con.commit()
+
+    for table in ("names", "member", "bill", "topic", "assignment", "roll_call", "member_vote"):
+        print(f"{table}: {con.execute(f'SELECT COUNT(*) FROM {table}').fetchone()[0]} rows")  # table names are constants
+    for body in BODY.values():
+        n, = con.execute("SELECT COUNT(DISTINCT a.topic_id) FROM assignment a JOIN roll_call r ON r.bill_id = a.bill_id "
+                         "WHERE r.body = ?", (body,)).fetchone()
+        print(f"topics with a final passage vote in the {body}: {n} of {len(topics)}")
+    for body in BODY.values():
+        got, with_d, total = con.execute("SELECT SUM(party != ''), SUM(district != ''), COUNT(*) FROM member WHERE body = ?",
+                                         (body,)).fetchone()
+        print(f"party matched, {body}: {got} of {total} (district: {with_d})")
+    con.close()
+
+
+if __name__ == "__main__":
+    write_tokens_css()
+    build()

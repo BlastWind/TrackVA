@@ -1,0 +1,112 @@
+/* tokens:start (written by app/build_db.py from design-system/project/tokens.json; do not edit by hand) */
+:root {
+  color-scheme: light dark;
+  --ground: #f4f6f5;
+  --surface: #ffffff;
+  --surface-sunk: #e8ecea;
+  --ink: #171c20;
+  --ink-muted: #515b63;
+  --hairline: #c9cfd0;
+  --border-control: #717b83;
+  --accent: #0b6466;
+  --on-accent: #ffffff;
+  --end-a: #4f2f96;
+  --on-end-a: #ffffff;
+  --end-b: #f0a640;
+  --on-end-b: #171c20;
+  --end-b-text: #8a4700;
+  --font-display: "Zilla Slab", Rockwell, Georgia, serif;
+  --font-sans: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  --type-display: 600 40px/44px "Zilla Slab", Rockwell, Georgia, serif;
+  --type-heading: 600 24px/30px "Zilla Slab", Rockwell, Georgia, serif;
+  --type-subheading: 600 17px/24px "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --type-body: 400 16px/24px "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --type-small: 400 13px/18px "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --type-label: 600 12px/16px "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --type-label-spacing: 0.04em;
+  --type-data: 500 14px/20px "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-4: 16px;
+  --space-8: 32px;
+  --radius-sm: 2px;
+  --radius-md: 6px;
+  --radius-lg: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #14171a;
+    --surface: #1d2125;
+    --surface-sunk: #0e1012;
+    --ink: #eef0f1;
+    --ink-muted: #a3adb5;
+    --hairline: #353c42;
+    --border-control: #7f8a93;
+    --accent: #5cc8c4;
+    --on-accent: #0e1012;
+    --end-a: #c4b0f5;
+    --on-end-a: #14171a;
+    --end-b: #8a4b00;
+    --on-end-b: #eef0f1;
+    --end-b-text: #f0a640;
+  }
+}
+/* tokens:end */
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: var(--type-body); }
+header, main, footer { max-width: 1100px; margin: 0 auto; padding: var(--space-4); }
+h1, h2, h3, p, ul, dl, dd { margin: 0; }
+h1, h2 { font: var(--type-heading); }
+h3 { font: var(--type-subheading); }
+h1:focus { outline: none; }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+p, li, dd { max-width: 65ch; }
+ul { padding: 0; list-style: none; }
+
+.site-name { font: var(--type-display); color: var(--ink); text-decoration: none; }
+nav { display: flex; gap: var(--space-4); margin: var(--space-2) 0 var(--space-4); }
+.small, footer, caption { font: var(--type-small); color: var(--ink-muted); }
+caption { text-align: left; padding-bottom: var(--space-2); }
+.data { font: var(--type-data); white-space: nowrap; }
+.stack > * + * { margin-top: var(--space-4); }
+.sections > * + * { margin-top: var(--space-8); }
+.draft { border: 1px solid var(--border-control); border-radius: var(--radius-md); padding: var(--space-2) var(--space-4); background: var(--surface); font: var(--type-small); }
+.card { background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--radius-md); padding: var(--space-4); }
+.card > * + * { margin-top: var(--space-2); }
+
+form { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: end; }
+label { font: var(--type-label); letter-spacing: var(--type-label-spacing); display: block; }
+input[type=text] { font: var(--type-body); color: var(--ink); background: var(--surface); border: 1px solid var(--border-control); border-radius: var(--radius-md); padding: var(--space-2); width: min(100%, 26rem); }
+input[type=checkbox] { accent-color: var(--accent); }
+button { font: var(--type-label); letter-spacing: var(--type-label-spacing); border-radius: var(--radius-md); padding: var(--space-2) var(--space-4); cursor: pointer; }
+button.primary { background: var(--accent); color: var(--on-accent); border: 1px solid var(--accent); }
+button.plain { background: var(--surface); color: var(--ink); border: 1px solid var(--border-control); }
+th button.plain { padding: var(--space-1) var(--space-2); }
+
+.chip { display: inline-block; font: var(--type-label); letter-spacing: var(--type-label-spacing); border-radius: var(--radius-sm); padding: 0 var(--space-2); margin-right: var(--space-1); }
+.end-a { background: var(--end-a); color: var(--on-end-a); }
+.end-b { background: var(--end-b); color: var(--on-end-b); }
+.none { background: var(--surface-sunk); color: var(--ink-muted); }
+.ends dt { float: left; clear: left; }
+.ends dd { margin-left: var(--space-8); }
+
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; background: var(--surface); }
+th, td { padding: var(--space-2); text-align: left; vertical-align: top; border-bottom: 1px solid var(--hairline); }
+thead th { background: var(--surface-sunk); font: var(--type-label); letter-spacing: var(--type-label-spacing); vertical-align: bottom; }
+tbody th { font: var(--type-body); }
+
+/* The matrix: cells are space-8 square with a space-1 gap. */
+table.matrix { border-collapse: separate; border-spacing: var(--space-1); }
+table.matrix th, table.matrix td { border-bottom: 0; }
+table.matrix thead th.bill { padding: var(--space-1) 0; width: var(--space-8); min-width: var(--space-8); text-align: center; }
+table.matrix thead th.bill a { writing-mode: vertical-rl; }
+table.matrix td.cell { width: var(--space-8); min-width: var(--space-8); height: var(--space-8); padding: 0; text-align: center; vertical-align: middle; border-radius: var(--radius-sm); font: var(--type-label); }
+table.matrix tbody th, table.matrix td.summary { white-space: nowrap; vertical-align: middle; padding: 0 var(--space-2); }
+tr.pinned > th, li.pinned { border-left: var(--space-1) solid var(--accent); padding-left: var(--space-2); }
+.members { columns: 18rem; }
+.members li { padding: var(--space-1) 0; break-inside: avoid; }
+footer { border-top: 1px solid var(--hairline); margin-top: var(--space-8); }

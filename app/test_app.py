@@ -1,0 +1,74 @@
+"""Checks for the first slice. Run after a build: python3 -I app/test_app.py"""
+import re, sqlite3, sys
+from pathlib import Path
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_db, server  # noqa: E402
+
+# The vote-orientation rule.
+assert server.orient("A", "Y") == "A" and server.orient("A", "N") == "B"
+assert server.orient("B", "Y") == "B" and server.orient("B", "N") == "A"
+assert all(server.orient(end, v) is None for end in "AB" for v in ("X", "A", ""))  # did not vote is never a position
+assert server.orient("mixed", "Y") is None and server.orient("mixed", "N") is None
+assert [server.cell("A", "N"), server.cell("mixed", "Y"), server.cell("B", "A"), server.cell("A", "X")] == ["B", "y", "-", "-"]
+
+# The contested rule: the smaller side is at least 10% of the sum.
+assert server.contested(90, 10) and server.contested(10, 90) and server.contested(21, 19)
+assert not server.contested(91, 9) and not server.contested(40, 0) and not server.contested(0, 0)
+
+# Address input and the member_key mapping, without touching the network.
+assert server.check_address("  1000 Bank St,  Richmond, VA 23219 ") == "1000 Bank St, Richmond, VA 23219"
+assert all(server.check_address(a) is None for a in (None, 5, "", "abc", "x" * 201, "1 Main St <script>", "1 Main St\x00"))
+assert server.lookup("<bad>", fetch=None)[0] == 400
+assert server.lis_id("H0212") == "H0212" and server.lis_id("S114") == "S0114" and server.lis_id("X1") == ""
+def refuse(url):
+    raise OSError("down")
+status, body = server.lookup("1000 Bank St, Richmond, VA 23219", fetch=refuse)
+assert status == 502 and "Census" in body["error"] and "Bank" not in body["error"]
+
+# Party matching never guesses.
+key = build_db.person_key
+assert key("R. Creigh Deeds") == ("deeds", {"creigh"}) and key("Mr. Thomas Cole Wright Jr") == ("wright", {"thomas", "cole"})
+row = lambda name, party, office="Member, House Of Delegates", d="House Of Delegates - 9th District": dict(
+    CandidateName=name, Party=party, OfficeSought=office, District=d)
+match = lambda rows: build_db.match_parties([("H0001", "Jane Q. Doe")], rows)
+assert match([row("Ms. Jane Doe", "Democratic")])["H0001"][:2] == ("D", "9")
+assert match([row("John Doe", "Democratic")]) == {}  # same last name only
+assert match([row("Jane Doe", "Democratic"), row("Jane Doe", "Republican")]) == {}  # disagreement
+assert match([row("Jane Doe", "Democratic", "Sheriff")]) == {}  # not a General Assembly office
+assert match([row("Jane Doe", "Republican", "Member, Senate Of Virginia", "Senate - 3rd District")])["H0001"][:2] == ("R", "")
+
+# The page: tokens are current, and the two words the design rules ban are nowhere in what a visitor is served.
+static = Path(__file__).resolve().parent / "static"
+assert build_db.tokens_css() in (static / "style.css").read_text(), "style.css tokens are stale: run build_db.py"
+for f in static.iterdir():
+    assert not re.search(r"\b(pro|anti)\b", f.read_text(), re.I), f
+assert "innerHTML" not in (static / "app.js").read_text().split("\n", 2)[2]
+
+# After a build.
+assert build_db.DB.exists(), "run app/build_db.py first"
+con = sqlite3.connect(build_db.DB)
+one = lambda sql: con.execute(sql).fetchone()[0]
+assert one("SELECT COUNT(*) FROM assignment") > 0 and one("SELECT COUNT(*) FROM roll_call") > 0
+assert one("SELECT COUNT(*) FROM assignment WHERE bill_id NOT IN (SELECT id FROM bill)") == 0
+assert one("SELECT COUNT(*) FROM assignment WHERE topic_id NOT IN (SELECT id FROM topic)") == 0
+for table in ("member", "bill", "topic"):  # every entity has exactly one current name
+    assert one(f"SELECT COUNT(*) FROM {table} t WHERE (SELECT COUNT(*) FROM names n WHERE n.id = t.id AND n.valid_to IS NULL) != 1") == 0
+printed = one("SELECT COUNT(*) FROM roll_call WHERE printed_yeas IS NOT NULL")
+wrong = con.execute(
+    "SELECT r.id, r.history_raw, SUM(v.vote = 'Y'), SUM(v.vote = 'N') FROM roll_call r JOIN member_vote v ON v.roll_call_id = r.id "
+    "WHERE r.printed_yeas IS NOT NULL GROUP BY r.id, r.bill_id "
+    "HAVING SUM(v.vote = 'Y') != r.printed_yeas OR SUM(v.vote = 'N') != r.printed_nays OR SUM(v.vote = 'Y') != r.yeas OR SUM(v.vote = 'N') != r.nays").fetchall()
+assert printed > 0 and not wrong, wrong
+# No member appears in both chambers' matrices: every vote sits in the voter's own chamber.
+assert one("SELECT COUNT(*) FROM member_vote v JOIN roll_call r ON r.id = v.roll_call_id JOIN member m ON m.id = v.member_id "
+           "WHERE r.body != m.body OR v.body != m.body") == 0
+assert one("SELECT COUNT(*) FROM member_vote WHERE member_id NOT IN (SELECT id FROM member)") == 0
+for name in ("T01", next(iter(con.execute("SELECT id FROM topic ORDER BY id DESC")))[0]):
+    t = server.api_topic(server.db(), {"id": name})
+    seen = [m["id"] for body in server.BODIES for m in t["chambers"][body]["members"]]
+    assert len(seen) == len(set(seen))
+    assert all(len(m["cells"]) == len(t["chambers"][b]["bills"]) for b in server.BODIES for m in t["chambers"][b]["members"])
+assert server.api_topic(server.db(), {"id": "nope' OR 1=1"}) is None
+print(f"all checks pass ({printed} roll calls with a printed tally compared)")
