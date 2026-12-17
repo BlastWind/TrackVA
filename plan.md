@@ -112,10 +112,66 @@ Treat this as the working design. Phase 0 may show parts of it are not feasible;
 - Topics get stable IDs with split and merge history, and scorecards are versioned, so re-clustering never silently changes past scores.
 - Every claim about a named person or group links to its evidence. Users can dispute a label.
 
+## Added after Phase 0: the record checklist, the gaps view, and other jurisdictions
+
+These three are one idea. Phase 0 asked ten questions of Virginia's public data. Keep those questions as a permanent checklist, answer it per jurisdiction, and it does three jobs: it is the data behind the gaps view, it is the to-do list for adding a jurisdiction, and it decides which features a jurisdiction gets.
+
+**The record checklist.** A fixed list of things the tool needs from a government's public record, each phrased as a question a clerk could answer (for example "Is each member's vote in subcommittee recorded?"). For each jurisdiction, body and span of years, each item has:
+- a status: published as data; published but must be scraped; recorded but not reachable by program; not retained; not recorded at all; or not yet checked by us
+- the office that holds the record
+- what the tool cannot show because of it, with a count where one exists
+- the evidence and the date checked
+- the ask: one specific change that would close it
+
+`FINDINGS.md` is the first filled-in copy, for Virginia. Start the checklist from its ten rows and split a row where chambers or years differ.
+
+**The gaps view.** Two places.
+- In context: wherever a view would be blank, show a gap marker that says why, in one sentence, and links to the checklist item. "No vote recorded: the Senate does not record subcommittee votes." A gap must look different from "absent", "abstained" and "unrelated".
+- One page per jurisdiction: the checklist as a report on the record itself. Lead with what a voter cannot find out, then the office, then the ask.
+
+Rules for it:
+- Separate three causes and never blur them: the government does not record it; the government records it but does not publish it usably; we have not reached it. The third is our gap, not theirs, and the page must say so.
+- Say what the record shows, not why. "Not recorded", never "hidden".
+- Where one body already does what another does not, say so. It is the strongest and fairest form of the ask. Example: the House records subcommittee votes by name; the Senate does not.
+- Every item links to evidence and can be corrected by the office concerned.
+- Do not build anything that contacts officials. The page states the ask; sending it is the reader's choice.
+
+Virginia items already known from Phase 0, as seeds:
+
+| Gap | Cause | Effect |
+|---|---|---|
+| Senate subcommittee votes | Not recorded | No names on Senate subcommittee action |
+| House bills left in committee with no vote | Not recorded | 78 of 441 such bills in 2026 have no named vote anywhere |
+| Lobbying filings | Recorded; behind a CAPTCHA, free-text subject, kept five years | Cannot link a funder to a bill |
+| Donor identity | No donor ID; employer uninformative for about half of individuals | Same donor under many spellings; industry unknown |
+| Committee to legislator | No ID shared between Elections and LIS | Hand-built crosswalk |
+| Code sections amended | File missing for 2025 and 2026 | Harder to trace a bill across years |
+| Budget amendments after the request stage | No member named | Cannot say whose request survived |
+| Candidate contributions before 2012 | Not in the bulk files | Money history starts in 2012 |
+| LIS API | Personal use only | Not usable for a public tool; ours to raise with LIS |
+
+**Other jurisdictions.** The tool will be extended to other states and to local governments. Do not build a second jurisdiction, or a framework for one, until Virginia works. Make these choices now so that adding one later is a new loader and a new checklist, not a rewrite:
+- Every record carries a jurisdiction and a body. Use Open Civic Data division identifiers for jurisdictions instead of inventing a scheme (unverified: check they cover Virginia localities).
+- One common schema for the five input relationships. Each jurisdiction gets a loader that writes into it. Virginia's quirks (action codes, vote ID shapes, file encodings) stay inside the Virginia loader. Everything derived reads only the common schema.
+- Keep the source's own text beside every normalized value. Outcomes and vote stages get a short common list ("died in committee", "floor vote") plus the original wording.
+- Read the five nouns broadly. A Legislator is any member of a voting body, including a county supervisor. A Bill is any measure voted on, including an ordinance. A Committee is any sub-body. Some bodies have no parties and no committees; nothing may assume either.
+- Features switch on per jurisdiction from the checklist. A locality with no structured votes still gets a page: mostly gap markers and asks. That page is the product for that locality.
+- People, funders and topics are not owned by a jurisdiction. A donor gives at state and county level; a supervisor becomes a delegate. The names table below handles this.
+- Record each source's terms of use in the checklist. Virginia forbids redistributing its bulk files; others will differ.
+- Look at existing work before writing loaders: Open States covers state legislatures in one schema, and many local governments publish through Legistar. Both unverified; Phase 0 could not read the Open States docs.
+
+**Names and IDs.** Every Legislator, Funder, Bill, Topic, Committee and district has a permanent ID. Names are labels in one table: ID, kind, name, in use from, in use to, jurisdiction, source. A rename adds a row and changes nothing else. This covers PAC versus sponsoring organization (the Funder is the organization), donor spellings, members who change chamber, renumbered committees and districts, and topic vocabulary that shifts ("data center", "high-load facility"). Deciding whether a new term is a rename or a change in meaning is a recorded, disputable ruling, not an automatic step.
+
+Open design questions here:
+- Is a topic shared across jurisdictions with a scope note per jurisdiction, or separate per jurisdiction? Shared allows comparison; separate is simpler.
+- Should the checklist be the same for a state and a county, or a core list plus additions?
+- Who reviews a gap before it is published, given that it makes a claim about a named office?
+
 ## Features
 
 | Feature | Status | Notes |
 |---|---|---|
+| Record gaps view | Planned, important | What the public record does not show, why, which office holds it, and the ask; see the section above |
 | Where bills die | Planned | Most bills die in committee or subcommittee; show where and, if recorded, who |
 | Contested votes only | Planned | Hide near-unanimous votes by default; cut-off not yet chosen |
 | Committee-donor overlap | Planned, important | Donors from industries regulated by a legislator's committees |
