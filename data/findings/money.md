@@ -393,3 +393,216 @@ Row 2 is not affected, except that an alias table will have more variants to abs
   2012+" rests on two years, two months each.
 - 2005 candidate committees were seen only through in-kind (B) and summary (H) files.
 - The line-for-line match with the XML covers amounts and six header fields on 124 reports, not every column.
+
+## Update: expenditures (Schedule D and others)
+
+Retrieved 2026-12-17. Host fetched: apps.elections.virginia.gov only (11 files, 24.5 MB). Scripts:
+`scripts/bulk_expenditures.py`, `scripts/bulk_schedule_peek.py` (both reuse `flatten_bulk_cf.py`; the first also
+reuses the donor-name normalizer in `analyze_contributions.py`). Samples:
+`bulk_expenditures_2015_house_senate_sample.csv` and `..._2025_...` in `data/samples/01_contributions/`. Same folders
+as the contributions check: 2015_07 + 2015_10, 2025_07 + 2025_10.
+
+**Verdicts**
+- **How campaign committees spend their money: feasible with caveats.** Every itemized payment has a payee, date,
+  amount and a filled-in purpose. The purpose is free text, so any category is our own labelling, and payees have no
+  shared ID.
+- **Trace money through intermediary committees: feasible with caveats.** A third of House/Senate candidate dollars
+  goes to other political committees, and 86 to 89% of the transfers that could be checked show up in the receiver's
+  Schedule A. But the receiving committee is recorded as a typed name only, never a committee code, so every link is
+  a name match.
+
+Weak points first:
+- No data dictionary exists. What each schedule and code means below is read off the column names and rows, not
+  from documentation. (The form instructions are on www.elections.virginia.gov, which was not on the approved list.)
+- Two months per year were sampled. Totals are for reports submitted in those months, not for a year or an election.
+- The category table and the "is this payee a political committee" test are keyword rules written for this check.
+  Nobody has hand-checked them against a sample. The sample files carry them in columns prefixed `our_`.
+- Only a committee that filed in the same sampled folders can be matched by name, so the matched share is a floor.
+
+### 1. What each schedule holds (2025_07, one month, all filers)
+
+| File | Rows | What it is (read from the columns) |
+|---|---|---|
+| ScheduleA | (see above) | Itemized cash contributions. |
+| ScheduleB | 833 | In-kind contributions received: donor, amount, `ValuationBasis` (actual cost / fair market value), `ProductOrService`. |
+| ScheduleC | 402 | Other receipts: bank interest, vendor refunds, rebates (`ReceiptType`, free text, 108 distinct values). |
+| **ScheduleD** | 19,871 | **Itemized expenditures.** Confirmed: see below. |
+| ScheduleE | 427 | Loans: lender and co-borrower, `TransactionType` R (226) or P (201), `LoanBalance`. Presumably R = received and P = payment; not documented. Loan repayments are money out and are here, not in D. |
+| ScheduleF | 2,952 | Debts still unpaid at the end of the period (`PurposeOfObligation`, blank on 95% of rows). The amounts ($91.3M) equal Schedule H's `TotalUnPaidDebts`, so this is a standing balance repeated on each report, not money paid out. Do not sum it across reports. |
+| ScheduleG | 2,902 | One row per report: totals of A, B, unitemized contributions, C, D and loans. |
+| ScheduleH | 2,902 | One row per report: the summary page (beginning balance, receipts, payments, ending balance, unpaid debts, cycle-to-date totals). |
+| ScheduleI | 8 | Surplus funds paid out, apparently when a committee closes: payee, amount, `TypeOfDisposition` (free text, for example "surplus to another committee"). Money out, to other committees among others; tiny ($50,544 in the month). |
+
+- Schedule D is complete for expenditures: for all 1,298 reports with expenditures in 2025_07, the D lines add up to
+  the report's own `ScheduleDTotal` in Schedule G to the cent ($27,234,572). There is no "unitemized expenditures"
+  column; every payment is a line.
+- Money out is therefore D (spending and transfers) + E type P (loan repayments; Schedule H `LoansPaidTotal` is
+  $586k for the month) + I (surplus, $51k). Contribution refunds are ordinary D lines whose purpose says "refund"
+  (30 lines in 2015, 100 in 2025, House/Senate).
+
+### 2. Schedule D for House/Senate candidate committees
+
+| | 2015 (2 folders) | 2025 (2 folders) |
+|---|---|---|
+| D rows read, all filers | 47,303 (plus 9 unparseable) | 57,453 (plus 3 unparseable) |
+| Rows kept, latest versions, all filers | 42,586 | 51,152 |
+| House/Senate candidate committees | 17,247 lines, 276 committees, $23.7M | 19,348 lines, 274 committees, $57.5M |
+
+**Columns (20):** ScheduleDId, ReportId, CommitteeContactId, FirstName, MiddleName, LastOrCompanyName, Prefix, Suffix,
+AddressLine1, AddressLine2, City, StateCode, ZipCode, IsIndividual, TransactionDate, Amount, AuthorizingName,
+ItemOrService, ScheduleId, ReportUID. Joins to `Report.csv` on ReportId (2 of 104,756 rows had no header).
+
+- Payee name, address, date, amount: present on 99.2 to 100% of lines in both years. No unparseable dates or amounts,
+  no negative amounts, every date inside its report period. 19% (2015) and 12% (2025) of payees are individuals.
+- `AuthorizingName` is the person who approved the payment (99.4% / 100% filled). `ScheduleId` is always blank.
+- **Purpose is `ItemOrService`: free text, not coded.** Filled on 100% of lines; 3,639 distinct values in 2015 and
+  3,384 in 2025 after case-folding, up to 213 characters. Uninformative (blank or a single generic word such as
+  "expense", "services", "fees", "reimbursement"): **1.9% of lines and 0.1% of dollars in 2015; 3.1% of lines and
+  0.7% of dollars in 2025.** Most common values: "contribution", "office supplies", "postage", "consulting",
+  "advertising", "processing fee", "payroll", "donation".
+- Informative is not the same as specific. "Media", "advertising" or "campaign services" paid to a firm says what
+  kind of spending it was, not where the firm then placed the money.
+
+**Payee ID: none that works across committees.** `CommitteeContactId` is filled on only 69% (2015) and 56% (2025) of
+lines, and no ID was used by more than one committee (0 of 6,249; 0 of 4,838). One large vendor's name group carries
+64 different IDs in 2025. Same limit as the donor side.
+
+**Payee spelling.** Same grouping key and normalizer as the donor measure: of payees appearing 2+ times, **13% (285
+of 2,120) in 2015 and 18% (324 of 1,779) in 2025** had two or more raw spellings. Lower than donors (41% and 22%),
+but the vendors shared by many committees vary most: 10 to 13 spellings of one voter-file vendor, 5 to 7 each of
+several card processors and web hosts.
+
+### 3. Transfers to other political committees
+
+- **There is no recipient committee code and no flag that a payee is a committee.** Only the typed name,
+  `IsIndividual` = False, and the purpose text ("contribution", "donation", "transfer").
+- Test used (ours): the payee name, normalized, equals the normalized name of a committee that filed a report in the
+  same folders ("matches a filing committee"); failing that, the name contains a word such as PAC, committee, caucus,
+  "for Delegate", "Friends of", Republican, Democratic ("reads as a political committee").
+
+| | 2015 | 2025 |
+|---|---|---|
+| Payee matches a filing committee | 1,402 lines, $7.24M, 30.5% of dollars | 2,293 lines, $17.75M, 30.9% |
+| Payee only reads as a political committee | 554 lines, $0.62M, 2.6% | 511 lines, $2.08M, 3.6% |
+| Of the matched dollars: to "Political Party Committee" filers (the legislative caucuses are registered under this type) | $5.29M | $13.61M |
+| to other candidate committees | $1.28M | $3.64M |
+| to "Political Action Committee" filers (leadership PACs are in this type) | $0.67M | $0.50M |
+| **Counted as transfers after removing fee and refund lines** | **$7.81M, 32.9%** | **$19.74M, 34.3%** |
+
+- The fee lines removed are mostly payments to a contribution processor that is itself a registered committee
+  (purposes like "processing fee"). A name match alone would count them as transfers.
+- A payment to a party committee with a purpose like "campaign services" or "event ticket" is counted as a transfer
+  here. Whether that is a contribution or a purchase is a judgment the data does not make.
+- The largest receivers in both years are the House and Senate caucuses of the two parties and the two state
+  parties; the largest single receiver took $1.79M of the 2015 sample and $10.64M of the 2025 sample. So the money
+  does flow through intermediaries, in volume.
+- Receiver names vary: 2 to 5 spellings each for the top receivers. Only one line in the four folders matched a
+  name shared by two committee codes.
+- The Department's `CommitteeType` does not separate caucuses or leadership PACs from other party committees and
+  PACs. That label would have to be ours.
+
+### 4. Do transfers reconcile with the receiver's Schedule A?
+
+Checked every transfer over $100 from a House/Senate candidate committee to a payee matching exactly one filing
+committee, against that committee's latest-version Schedule A: same amount, giver's committee name or candidate
+surname in the donor name, date within 45 days.
+
+| | 2015 | 2025 |
+|---|---|---|
+| Transfers tested | 1,017 | 1,109 |
+| Not checkable: receiver has no regular report covering that date in the sampled folders | 268 | 444 |
+| Checkable | 749 | 665 |
+| Found, same date | 195 | 261 |
+| Found, date differs (median 4 and 3 days; max 27 and 41) | 448 | 331 |
+| **Found, total** | **643 (86%)** | **592 (89%)** |
+| Receiver lists the giver, but no line with that amount near that date | 43 | 31 |
+| Receiver's Schedule A has no line from the giver | 63 | 42 |
+
+Ten per year, taken at even intervals through the checkable list (giver code -> receiver code, giver's date, amount,
+result, receiver's ReportId):
+
+| Year | ScheduleDId | Giver -> receiver | Date | Amount | Result |
+|---|---|---|---|---|---|
+| 2015 | 991185 | CC-12-00242 -> CC-12-00160 | 06/03/2015 | $250 | giver listed, no matching amount |
+| 2015 | 1009238 | CC-13-00560 -> PAC-15-00594 | 06/19/2015 | $250 | found, dated 06/28 (report 65978) |
+| 2015 | 1022529 | CC-12-01059 -> CC-15-00454 | 06/24/2015 | $1,000 | found, dated 06/30 (64961) |
+| 2015 | 1029026 | CC-15-00400 -> CC-13-00292 | 06/30/2015 | $624.20 | found, same date (65608) |
+| 2015 | 1123313 | CC-13-00560 -> PP-15-00809 | 09/28/2015 | $500 | found, dated 09/29 (72431) |
+| 2015 | 1139593 | CC-12-00951 -> CC-15-00435 | 09/09/2015 | $1,000 | found, dated 09/16 (74009) |
+| 2015 | 1150004 | CC-14-00214 -> PP-14-00250 | 09/23/2015 | $5,000 | found, dated 09/25 (74849) |
+| 2015 | 1154224 | CC-15-00454 -> PP-12-00331 | 09/30/2015 | $25,000 | giver listed, no matching amount |
+| 2015 | 1172544 | CC-12-00946 -> CC-12-01105 | 10/19/2015 | $1,000 | found, dated 10/21 (78912) |
+| 2015 | 1181715 | CC-12-00169 -> CC-12-01139 | 10/16/2015 | $20,000 | found, dated 10/19 (78411) |
+| 2025 | 5244191 | CC-22-00695 -> CC-24-00514 | 06/09/2025 | $2,500 | found, same date (448293) |
+| 2025 | 5264616 | CC-18-00505 -> CC-23-02436 | 05/03/2025 | $500 | found, same date (448375) |
+| 2025 | 5274235 | CC-12-01191 -> PP-12-00583 | 06/20/2025 | $110 | found, dated 06/24 (444695) |
+| 2025 | 5286371 | CC-25-00058 -> PP-12-00331 | 06/09/2025 | $3,250 | found, same date (448990) |
+| 2025 | 5398998 | CC-13-00560 -> PAC-19-00567 | 09/30/2025 | $25,000 | found, same date (459026) |
+| 2025 | 5409535 | CC-18-00529 -> PP-12-00331 | 09/24/2025 | $19,600 | found, same date (461749) |
+| 2025 | 5420794 | CC-25-00052 -> PP-12-00331 | 09/29/2025 | $19,400 | found, same date (461749) |
+| 2025 | 5424204 | CC-22-00098 -> PP-12-00331 | 09/10/2025 | $1,000 | found, same date (461749) |
+| 2025 | 5444467 | CC-23-00139 -> CC-21-00057 | 10/17/2025 | $500 | no line from this giver |
+| 2025 | 5454300 | CC-20-00299 -> CC-23-00119 | 10/17/2025 | $2,000 | found, dated 10/16 (466106) |
+
+- These twenty: 8 of 10 (2015) and 9 of 10 (2025) found, in line with the full count.
+- The receiver types the giver's name its own way: the committee name, a shortened committee name, or only the
+  candidate's surname. The receiver's line carries no committee code either. A trace has to match names at both ends.
+- "Not found" means not found by this match, not that the receiver failed to report it. The 11 to 14% were not
+  investigated. Possible reasons, none confirmed: recorded as an in-kind gift (Schedule B, downloaded for one month
+  only), recorded under a name this match misses, amounts split or combined, or filed in a report submitted in
+  another month.
+- The surname fallback is loose and could accept a different donor with the same surname, amount and date window.
+  Not measured.
+- Most matches are a few days apart (check written vs check deposited), so a quarter-end can put the two sides in
+  different reports.
+
+### 5. Largest categories of spending (our classification)
+
+Rule: first keyword match on the purpose text, in a fixed order; a payee that is a political committee is a transfer
+unless the text says fee or refund. This is our labelling, not the Department's, and is unreviewed.
+
+| Category | 2015 | 2025 |
+|---|---|---|
+| Media buys and advertising | $8.68M (36.5%) | $29.49M (51.3%) |
+| Transfers to other political committees | $7.81M (32.9%) | $19.74M (34.3%) |
+| Mail and printing | $1.95M (8.2%) | $1.71M (3.0%) |
+| Consultants and professional services | $1.51M (6.4%) | $1.72M (3.0%) |
+| Staff and payroll | $1.21M (5.1%) | $1.55M (2.7%) |
+| Office, rent and technology | $0.52M (2.2%) | $0.60M (1.1%) |
+| Donations and gifts, recipient not a political committee | $0.45M (1.9%) | $0.34M (0.6%) |
+| Fundraising and events | $0.44M (1.8%) | $0.67M (1.2%) |
+| Fees (bank, card, processing) | $0.33M (1.4%) | $0.56M (1.0%) |
+| Travel and lodging | $0.10M (0.4%) | $0.19M (0.3%) |
+| Meals and food | $0.07M (0.3%) | $0.08M (0.1%) |
+| Refunds of contributions | $0.01M (0.0%) | $0.04M (0.1%) |
+| **Not categorized** | **$0.69M (2.9%), 1,728 lines** | **$0.79M (1.4%), 1,509 lines** |
+| Total | $23.7M | $57.5M |
+
+- By dollars almost everything lands in a category. By lines, 10% (2015) and 8% (2025) do not: a long tail of small
+  one-off descriptions. The largest uncategorized purpose in both years is "campaign services" ($169k and $199k).
+- The keyword list was widened once after looking at the largest uncategorized purposes (first pass left 4.3% and
+  2.5% of dollars uncategorized), so the low remainder partly reflects fitting to this sample.
+- Keyword rules misfile some lines. The error rate was not measured. Before categories are published, a
+  hand-labelled sample is needed, judged without seeing the rule's answer.
+- Two months around an election are media-heavy; the shares would differ over a whole cycle.
+
+### 6. Amendments
+
+- Same structure as contributions: every version of a report keeps its own D lines. For House/Senate candidate
+  committees, **11.3% (2,208 of 19,455) of D rows in the 2015 folders and 13.4% (3,004 of 22,352) in 2025 belong to
+  superseded versions** and must be dropped, or spending is double-counted.
+- The same rule works: per ReportUID keep the highest AmendmentCount, keep only lines with that ReportId, across all
+  folders.
+- After that, 20.3% (2015) and 33.7% (2025) of kept lines sit in amended reports.
+- Whether a `ScheduleDId` survives from an original into its amendment was not tested.
+- All kept House/Senate D lines are in filings of type "Report". The 2025 "Large Expenditure Report" filing type
+  contributed none for these committees.
+
+### Not verified
+- The meaning of each schedule and of the E codes R and P (no documentation fetched).
+- Why 11 to 14% of checkable transfers were not found on the receiving side.
+- The accuracy of the keyword categories and of the political-committee name test.
+- Schedules B, C, E, F, G, H, I were opened for 2025_07 only, and E, F, I were not analysed for House/Senate
+  committees. Loan repayments and surplus payouts are therefore not in the category table.
+- Whether Schedule D in the 1999 to 2011 yearly folders has the same content (not opened).
+- Domain wanted but not fetched: www.elections.virginia.gov (schedule instructions).

@@ -44,3 +44,18 @@ How the sample was chosen (not random): two monthly folders per year, July and O
 filed after the June 30 and September 30 period ends. A folder holds reports by submission month, so each also contains
 amendments to older periods. "House / Senate" = committee type "Candidate Campaign Committee" and office text containing
 "deleg" or "senat", or IsGeneralAssembly = True. Losing candidates are included.
+
+## Update: expenditures (Schedule D and others)
+
+Retrieval date: 2026-12-17. Host contacted: apps.elections.virginia.gov only (11 files, 24.5 MB, one at a time, 1.2 s apart,
+redirects not followed). Original downloads are in `raw/<folder>/` (git-ignored; they contain payees' street addresses).
+
+| File here | Source URL | What it is |
+|---|---|---|
+| bulk_expenditures_2015_house_senate_sample.csv | https://apps.elections.virginia.gov/SBE_CSV/CF/2015_07/ScheduleD.csv, .../2015_10/ScheduleD.csv, joined to .../2015_07/Report.csv and .../2015_10/Report.csv | Schedule D (itemized expenditure) lines joined to their report header, latest version of each report only, candidate committees for House of Delegates / Senate only, every 5th line (3,450 of 17,247). Street address and AuthorizingName dropped. The last three columns (`our_category`, `our_payee_committee_test`, `our_payee_committee_code`) are our own keyword classification and name match, not the Department's. Made by scripts/bulk_expenditures.py. |
+| bulk_expenditures_2025_house_senate_sample.csv | https://apps.elections.virginia.gov/SBE_CSV/CF/2025_07/ScheduleD.csv, .../2025_10/ScheduleD.csv, joined to .../2025_07/Report.csv and .../2025_10/Report.csv | Same, every 5th line (3,870 of 19,348). |
+
+Also downloaded to `raw/2025_07/` and read, not redistributed: .../CF/2025_07/ScheduleB.csv, ScheduleC.csv, ScheduleE.csv,
+ScheduleF.csv, ScheduleG.csv, ScheduleH.csv, ScheduleI.csv (to see what each schedule holds; scripts/bulk_schedule_peek.py).
+
+Same sample choice and same "House / Senate" definition as the bulk contributions sample above. Not random; losing candidates included.
