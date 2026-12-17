@@ -50,6 +50,8 @@ Gaps in the record are published without waiting for review, labelled "not found
 
 ## Standing rules
 
+- Languages: Python for building the data (loaders, matching, labelling runs). TypeScript for everything else, including the server and the page. Do not add a dependency for a few lines of code.
+
 - Stay neutral. Say only what the record shows. Write "aligned with", never "influenced by". Never write "pro" or "anti" for a topic; name the end.
 - Use official bulk downloads first. Do not scrape vpap.org. Rate-limit everything: one request a second, no parallel crawling.
 - Record the source URL and retrieval date for every sample, in a `SOURCES.md` beside it.

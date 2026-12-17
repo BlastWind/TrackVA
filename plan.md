@@ -205,7 +205,9 @@ The user changed the front door. Earlier text in this plan says the front door i
 - **Then members.** From a topic, drill down to how each member voted on it; from a member, see their votes across topics.
 - **"Find my legislator" is a pinpoint, not the entrance.** Entering an address highlights and pins the visitor's delegate and senator wherever members are shown.
 
-First slice: the 2026 regular session and the energy topics only. SQLite database, Python loaders, a small local web page. Floor votes on final passage only; committee votes, money, news and other sessions come later. Topics and assignments are shown as drafts with how they were made (for example "agreed by two raters, not checked by a person").
+**Languages, decided by the user:** Python for building the data only. Everything else, the server and the page included, is TypeScript.
+
+First slice: the 2026 regular session and the energy topics only. SQLite database built by Python loaders; server and page to be ported from the first Python and plain-JavaScript version to TypeScript. Floor votes on final passage only; committee votes, money, news and other sessions come later. Topics and assignments are shown as drafts with how they were made (for example "agreed by two raters, not checked by a person").
 
 ## Features
 
