@@ -1,82 +1,106 @@
 'use strict';
 // Every piece of data reaches the page through h(), which adds strings as text nodes. No innerHTML anywhere.
-const app = document.getElementById('app');
-const BODY_TITLE = { House: 'Del.', Senate: 'Sen.' };
-const ROLE = { House: 'your delegate', Senate: 'your senator' };
+// The shapes below are the JSON files app/export_json.py writes into static/data/.
+type BodyName = 'House' | 'Senate';
+type End = 'A' | 'B' | 'mixed';
+type Cell = 'A' | 'B' | 'y' | 'n' | '-' | ''; // counted toward an end; vote on a mixed bill; did not vote; no vote recorded
+interface Topic { id: string; question: string; end_a: string; end_b: string }
+interface TopicCard extends Topic { bills: Record<End, number>; contested: Record<End, number> }
+interface Tally { yeas: number; nays: number; contested: boolean; date: string; history_raw: string; lis_url: string }
+interface Member { id: string; body: BodyName; party: string; district: string; name: string }
+interface Bill { id: string; number: string; title: string; lis_url: string; end: End; reason: string; votes: Partial<Record<BodyName, Tally>> }
+interface Chamber { bills: string[]; members: (Member & { cells: Cell[] })[] }
+interface TopicPage { topic: Topic; bills: Bill[]; chambers: Record<BodyName, Chamber> }
+interface MemberBill { number: string; lis_url: string; end: End; reason: string; vote: string; toward: 'A' | 'B' | null; tally: Tally }
+interface MemberPage { member: Member; topics: (Topic & { bills: MemberBill[] })[] }
+interface Meta { basis: string[]; source_url: string; source_name: string; session: string; retrieved: string }
+interface Person { id: string; name: string }
+interface Pin { delegate: Person; senator: Person }
+type Kid = Node | string | null | false | undefined | Kid[];
+type View = [title: string, body: Kid[]];
+type Sort = 'name' | 'most' | 'least'; // most: largest share toward end A first
+
+const el = (id: string): HTMLElement => document.getElementById(id)!;
+const app = el('app');
+const BODIES: BodyName[] = ['House', 'Senate'];
+const BODY_TITLE: Record<BodyName, string> = { House: 'Del.', Senate: 'Sen.' };
+const ROLE: Record<BodyName, string> = { House: 'your delegate', Senate: 'your senator' };
 let pin = readPin();
 let showAll = false; // uncontested bills in the matrix
-let sort = 'name'; // name | most (largest share toward end A first) | least
+let sort: Sort = 'name';
 
-function h(tag, attrs, ...kids) {
+const flat = (kid: Kid): (Node | string)[] => (Array.isArray(kid) ? kid.flatMap(flat) : kid == null || kid === false ? [] : [kid]);
+
+function h(tag: string, attrs: Record<string, unknown> | null, ...kids: Kid[]): HTMLElement {
   const e = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs || {})) {
     if (v == null || v === false) continue;
-    if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
-    else if (k === 'checked') e.checked = true;
-    else e.setAttribute(k, v);
+    if (k.startsWith('on')) e.addEventListener(k.slice(2), v as EventListener);
+    else if (k === 'checked') (e as HTMLInputElement).checked = true;
+    else e.setAttribute(k, String(v));
   }
-  for (const kid of kids.flat(Infinity)) if (kid != null && kid !== false) e.append(kid);
+  e.append(...flat(kids));
   return e;
 }
 
-async function api(path) {
-  const r = await fetch(path);
+async function api<T>(path: string): Promise<T> {
+  const r = await fetch('/data/' + path + '.json');
   if (!r.ok) throw new Error(r.status === 404 ? 'Not found.' : 'The local server returned an error.');
   return r.json();
 }
 
-function readPin() {
+function readPin(): Pin | null {
   try {
-    const p = JSON.parse(localStorage.getItem('trackva-pin'));
-    const ok = m => m && typeof m.id === 'string' && typeof m.name === 'string';
+    const p = JSON.parse(localStorage.getItem('trackva-pin') ?? 'null');
+    const ok = (m: any) => m && typeof m.id === 'string' && typeof m.name === 'string';
     return p && ok(p.delegate) && ok(p.senator) ? p : null;
   } catch (e) { return null; }
 }
-const pinned = id => !!pin && (pin.delegate.id === id || pin.senator.id === id);
-const pinnedFirst = members => [...members.filter(m => pinned(m.id)), ...members.filter(m => !pinned(m.id))];
-const memberHref = id => '#/member/' + encodeURIComponent(id);
-const topicHref = id => '#/topic/' + encodeURIComponent(id);
-const short = s => (s.length <= 48 ? s : s.slice(0, 48).replace(/\s+\S*$/, '') + '…');
-const count = (n, word) => n + ' ' + word + (n === 1 ? '' : 's');
+const pinned = (id: string) => !!pin && (pin.delegate.id === id || pin.senator.id === id);
+const pinnedFirst = <T extends { id: string }>(members: T[]) => [...members.filter(m => pinned(m.id)), ...members.filter(m => !pinned(m.id))];
+const memberHref = (id: string) => '#/member/' + encodeURIComponent(id);
+const topicHref = (id: string) => '#/topic/' + encodeURIComponent(id);
+const short = (s: string) => (s.length <= 48 ? s : s.slice(0, 48).replace(/\s+\S*$/, '') + '…');
+const count = (n: number, word: string) => n + ' ' + word + (n === 1 ? '' : 's');
 
-function memberLabel(m) {
+function memberLabel(m: Member): Kid {
   return [h('a', { href: memberHref(m.id) }, m.name), m.party ? ' (' + m.party + ')' : '',
     pinned(m.id) && h('span', { class: 'small' }, ' ', ROLE[m.body])];
 }
 
-function endChip(end) {
+function endChip(end: End): HTMLElement {
   if (end === 'A') return h('span', { class: 'chip end-a' }, 'A');
   if (end === 'B') return h('span', { class: 'chip end-b' }, 'B');
   return h('span', { class: 'chip none' }, 'mixed');
 }
 
-function endWords(topic, end) {
+function endWords(topic: Topic, end: End): Kid {
   if (end === 'A') return [endChip('A'), topic.end_a];
   if (end === 'B') return [endChip('B'), topic.end_b];
   return [endChip(end), 'parts of the bill move toward each end; listed, not counted'];
 }
 
-function endsLegend(topic) {
+function endsLegend(topic: Topic): HTMLElement {
   return h('dl', { class: 'ends' },
     h('dt', null, endChip('A')), h('dd', null, 'End A: ', topic.end_a),
     h('dt', null, endChip('B')), h('dd', null, 'End B: ', topic.end_b));
 }
 
-function tallyLink(t) {
+function tallyLink(t: Tally | undefined): Kid {
   if (!t) return h('span', { class: 'small' }, 'no final passage vote');
   return [h('a', { class: 'data', href: t.lis_url, title: t.history_raw + ' (' + t.date + ')' }, t.yeas + '-' + t.nays),
     t.contested ? '' : h('span', { class: 'small' }, ' uncontested')];
 }
 
-function summary(topic, a, n) {
+function summary(topic: Topic, a: number, n: number): string {
   return n ? 'toward A (' + short(topic.end_a) + '): ' + a + ' of ' + n : 'no counted votes';
 }
 
 // ---- views ----
 
-async function topicsView() {
-  const topics = await api('/api/topics');
-  const line = (t, end, words) => h('li', null, endChip(end), words, ' ',
+async function topicsView(): Promise<View> {
+  const topics = await api<TopicCard[]>('topics');
+  const line = (t: TopicCard, end: End, words: string) => h('li', null, endChip(end), words, ' ',
     h('span', { class: 'small' }, count(t.bills[end], 'bill') + ', ' + t.contested[end] + ' with a contested floor vote'));
   return ['Topics', [
     h('p', null, 'Each topic is a neutral question with two named ends. Pick a topic to see its bills and how each member voted on them.'),
@@ -86,9 +110,9 @@ async function topicsView() {
         t.bills.mixed ? line(t, 'mixed', 'parts move toward each end') : null))))]];
 }
 
-function matrix(topic, body, chamber, bills, rerender) {
-  const all = chamber.bills.map((id, i) => ({ bill: bills.find(b => b.id === id), i }));
-  const cols = all.filter(c => showAll || c.bill.votes[body].contested);
+function matrix(topic: Topic, body: BodyName, chamber: Chamber, bills: Bill[], rerender: () => void): HTMLElement {
+  const all = chamber.bills.map((id, i) => ({ bill: bills.find(b => b.id === id)!, i }));
+  const cols = all.filter(c => showAll || c.bill.votes[body]!.contested);
   const hidden = all.length - cols.length;
   const rows = chamber.members.map(m => {
     const cells = cols.map(c => m.cells[c.i]);
@@ -97,19 +121,19 @@ function matrix(topic, body, chamber, bills, rerender) {
   });
   if (sort !== 'name') rows.sort((x, y) => (sort === 'most' ? y.share - x.share : (x.n ? x.share : 2) - (y.n ? y.share : 2)));
   const ordered = [...rows.filter(r => pinned(r.m.id)), ...rows.filter(r => !pinned(r.m.id))];
-  const toggle = h('label', null, h('input', { type: 'checkbox', checked: showAll, onchange: e => { showAll = e.target.checked; rerender(); } }),
+  const toggle = h('label', null, h('input', { type: 'checkbox', checked: showAll, onchange: (e: Event) => { showAll = (e.target as HTMLInputElement).checked; rerender(); } }),
     ' Show uncontested bills' + (showAll ? '' : ' (' + hidden + ' hidden)'));
-  const cellText = { A: 'A', B: 'B', y: 'Y', n: 'N', '-': '–', '': '' };
-  const cellSays = { A: 'voted toward end A', B: 'voted toward end B', y: 'voted yes on a mixed bill, not counted',
+  const cellText: Record<Cell, string> = { A: 'A', B: 'B', y: 'Y', n: 'N', '-': '–', '': '' };
+  const cellSays: Record<Cell, string> = { A: 'voted toward end A', B: 'voted toward end B', y: 'voted yes on a mixed bill, not counted',
     n: 'voted no on a mixed bill, not counted', '-': 'did not vote', '': 'no vote recorded' };
-  const cellClass = { A: 'cell end-a', B: 'cell end-b' };
+  const cellClass: Partial<Record<Cell, string>> = { A: 'cell end-a', B: 'cell end-b' };
   const head = [h('h2', null, 'How ' + body + ' members voted on this topic'),
     h('p', { class: 'small' }, 'Final passage votes in the ' + body + '. A bill counts as contested when the smaller of yeas and nays is at least 10% of their sum. ' +
       'A = voted toward end A, B = voted toward end B, Y or N = vote on a mixed bill (not counted), – = did not vote.'),
     toggle];
   if (!all.length) return h('section', { class: 'stack' }, head[0], h('p', null, 'None of this topic\'s bills had a final passage vote in the ' + body + '.'));
   if (!cols.length) return h('section', { class: 'stack' }, head, h('p', null, 'No contested final passage votes in the ' + body + ' on this topic.'));
-  const sortButton = (label, next) => h('button', { class: 'plain', type: 'button', onclick: () => { sort = next; rerender(); } }, label);
+  const sortButton = (label: string, next: Sort) => h('button', { class: 'plain', type: 'button', onclick: () => { sort = next; rerender(); } }, label);
   return h('section', { class: 'stack' }, head,
     h('div', { class: 'scroll', tabindex: '0', role: 'region', 'aria-label': body + ' votes on this topic' },
       h('table', { class: 'matrix' },
@@ -117,7 +141,7 @@ function matrix(topic, body, chamber, bills, rerender) {
         h('thead', null, h('tr', null,
           h('th', { scope: 'col', 'aria-sort': sort === 'name' ? 'ascending' : null }, sortButton('Member', 'name')),
           cols.map(c => h('th', { scope: 'col', class: 'bill' },
-            h('a', { class: 'data', href: c.bill.lis_url, title: c.bill.title }, c.bill.number), h('br'), endChip(c.bill.end))),
+            h('a', { class: 'data', href: c.bill.lis_url, title: c.bill.title }, c.bill.number), h('br', null), endChip(c.bill.end))),
           h('th', { scope: 'col', 'aria-sort': sort === 'most' ? 'descending' : sort === 'least' ? 'ascending' : null },
             sortButton('Share toward end A' + (sort === 'most' ? ' (largest first)' : sort === 'least' ? ' (smallest first)' : ''), sort === 'most' ? 'least' : 'most')))),
         h('tbody', null, ordered.map(r => h('tr', { class: pinned(r.m.id) ? 'pinned' : null },
@@ -127,10 +151,10 @@ function matrix(topic, body, chamber, bills, rerender) {
           h('td', { class: 'summary' }, summary(topic, r.a, r.n))))))));
 }
 
-async function topicView(id) {
-  const d = await api('/api/topic?id=' + encodeURIComponent(id));
+async function topicView(id: string): Promise<View> {
+  const d = await api<TopicPage>('topic/' + encodeURIComponent(id));
   const sections = h('div', { class: 'sections' });
-  const draw = () => sections.replaceChildren(...['House', 'Senate'].map(body => matrix(d.topic, body, d.chambers[body], d.bills, draw)));
+  const draw = () => sections.replaceChildren(...BODIES.map(body => matrix(d.topic, body, d.chambers[body], d.bills, draw)));
   draw();
   return [d.topic.question, [
     endsLegend(d.topic),
@@ -147,10 +171,10 @@ async function topicView(id) {
     sections]];
 }
 
-async function memberView(id) {
-  const d = await api('/api/member?id=' + encodeURIComponent(id));
+async function memberView(id: string): Promise<View> {
+  const d = await api<MemberPage>('member/' + encodeURIComponent(id));
   const m = d.member;
-  const voteWords = { Y: 'Yes', N: 'No' };
+  const voteWords: Record<string, string> = { Y: 'Yes', N: 'No' };
   return [BODY_TITLE[m.body] + ' ' + m.name + (m.party ? ' (' + m.party + ')' : ''), [
     h('p', null, m.body === 'House' ? 'House of Delegates' : 'Senate of Virginia',
       m.district ? [', district ', h('span', { class: 'data' }, m.district)] : ', district not available',
@@ -173,9 +197,9 @@ async function memberView(id) {
     })]];
 }
 
-async function membersView() {
-  const members = await api('/api/members');
-  return ['Members', ['House', 'Senate'].map(body => h('section', { class: 'stack' },
+async function membersView(): Promise<View> {
+  const members = await api<Member[]>('members');
+  return ['Members', BODIES.map(body => h('section', { class: 'stack' },
     h('h2', null, body === 'House' ? 'House of Delegates' : 'Senate of Virginia'),
     h('ul', { class: 'members' }, pinnedFirst(members.filter(m => m.body === body)).map(m =>
       h('li', { class: pinned(m.id) ? 'pinned' : null }, memberLabel(m),
@@ -184,40 +208,40 @@ async function membersView() {
 
 // ---- shell ----
 
-async function route() {
-  const [, view, arg] = location.hash.split('/').map(decodeURIComponent);
-  let title, body;
+async function route(): Promise<void> {
+  let title: string, body: Kid[];
   try {
+    const [, view, arg = ''] = location.hash.split('/').map(decodeURIComponent);
     [title, body] = await (view === 'topic' ? topicView(arg) : view === 'member' ? memberView(arg)
       : view === 'members' ? membersView() : topicsView());
   } catch (e) {
-    [title, body] = ['Could not show this page', [h('p', null, e.message), h('p', null, h('a', { href: '#/' }, 'Back to topics'))]];
+    [title, body] = ['Could not show this page', [h('p', null, e instanceof Error ? e.message : 'Unreadable address.'), h('p', null, h('a', { href: '#/' }, 'Back to topics'))]];
   }
   const h1 = h('h1', { tabindex: '-1' }, title);
-  app.replaceChildren(h1, ...body.flat(Infinity).filter(Boolean));
+  app.replaceChildren(h1, ...flat(body));
   document.title = title + ' | TrackVA';
   h1.focus();
 }
 
-function drawPin(message) {
-  const kids = pin ? ['Your delegate: ', h('a', { href: memberHref(pin.delegate.id) }, pin.delegate.name),
+function drawPin(message?: string): void {
+  const kids: Kid[] = pin ? ['Your delegate: ', h('a', { href: memberHref(pin.delegate.id) }, pin.delegate.name),
     '. Your senator: ', h('a', { href: memberHref(pin.senator.id) }, pin.senator.name), '. ',
     h('button', { class: 'plain', type: 'button', onclick: () => { pin = null; localStorage.removeItem('trackva-pin'); drawPin(); route(); } }, 'Clear'), ' '] : [];
-  document.getElementById('pin').replaceChildren(...kids, message || '');
+  el('pin').replaceChildren(...flat(kids), message || '');
 }
 
-document.getElementById('find').addEventListener('submit', async e => {
+el('find').addEventListener('submit', async e => {
   e.preventDefault();
-  const input = document.getElementById('address');
+  const input = el('address') as HTMLInputElement;
   drawPin('Looking up…');
-  let out;
+  let out: { error?: string; delegate?: Person; senator?: Person };
   try {
     const r = await fetch('/api/lookup', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ address: input.value }) });
     out = await r.json();
   } catch (err) {
     out = { error: 'The local server could not be reached. You can pick your members from the members list instead.' };
   }
-  if (out.error) return drawPin(out.error);
+  if (out.error || !out.delegate || !out.senator) return drawPin(out.error || 'The local server gave an unreadable answer.');
   pin = { delegate: out.delegate, senator: out.senator }; // the members only: the address is never stored
   localStorage.setItem('trackva-pin', JSON.stringify(pin));
   input.value = '';
@@ -225,9 +249,9 @@ document.getElementById('find').addEventListener('submit', async e => {
   route();
 });
 
-api('/api/meta').then(meta => {
-  document.getElementById('draft').replaceChildren('Draft. Topics, their ends and the assignment of bills to them are drafts: ' + meta.basis.join('; ') + '.');
-  document.getElementById('footer').replaceChildren('Source: ', h('a', { href: meta.source_url }, meta.source_name),
+api<Meta>('meta').then(meta => {
+  el('draft').replaceChildren('Draft. Topics, their ends and the assignment of bills to them are drafts: ' + meta.basis.join('; ') + '.');
+  el('footer').replaceChildren('Source: ', h('a', { href: meta.source_url }, meta.source_name),
     ' bulk data files, ' + meta.session + ', retrieved ' + meta.retrieved + '. Votes shown are final passage floor votes only.');
 });
 window.addEventListener('hashchange', route);

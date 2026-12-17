@@ -4,7 +4,7 @@ from pathlib import Path
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import build_db, server  # noqa: E402
+import build_db, export_json as server  # noqa: E402
 
 # The vote-orientation rule.
 assert server.orient("A", "Y") == "A" and server.orient("A", "N") == "B"
@@ -16,16 +16,6 @@ assert [server.cell("A", "N"), server.cell("mixed", "Y"), server.cell("B", "A"),
 # The contested rule: the smaller side is at least 10% of the sum.
 assert server.contested(90, 10) and server.contested(10, 90) and server.contested(21, 19)
 assert not server.contested(91, 9) and not server.contested(40, 0) and not server.contested(0, 0)
-
-# Address input and the member_key mapping, without touching the network.
-assert server.check_address("  1000 Bank St,  Richmond, VA 23219 ") == "1000 Bank St, Richmond, VA 23219"
-assert all(server.check_address(a) is None for a in (None, 5, "", "abc", "x" * 201, "1 Main St <script>", "1 Main St\x00"))
-assert server.lookup("<bad>", fetch=None)[0] == 400
-assert server.lis_id("H0212") == "H0212" and server.lis_id("S114") == "S0114" and server.lis_id("X1") == ""
-def refuse(url):
-    raise OSError("down")
-status, body = server.lookup("1000 Bank St, Richmond, VA 23219", fetch=refuse)
-assert status == 502 and "Census" in body["error"] and "Bank" not in body["error"]
 
 # Party matching never guesses.
 key = build_db.person_key
@@ -40,11 +30,11 @@ assert match([row("Jane Doe", "Democratic", "Sheriff")]) == {}  # not a General 
 assert match([row("Jane Doe", "Republican", "Member, Senate Of Virginia", "Senate - 3rd District")])["H0001"][:2] == ("R", "")
 
 # The page: tokens are current, and the two words the design rules ban are nowhere in what a visitor is served.
-static = Path(__file__).resolve().parent / "static"
-assert build_db.tokens_css() in (static / "style.css").read_text(), "style.css tokens are stale: run build_db.py"
-for f in static.iterdir():
+app = Path(__file__).resolve().parent
+assert build_db.tokens_css() in (app / "static/style.css").read_text(), "style.css tokens are stale: run build_db.py"
+for f in [app / "src/app.ts", *(p for p in (app / "static").rglob("*") if p.is_file())]:
     assert not re.search(r"\b(pro|anti)\b", f.read_text(), re.I), f
-assert "innerHTML" not in (static / "app.js").read_text().split("\n", 2)[2]
+assert "innerHTML" not in (app / "src/app.ts").read_text().split("\n", 2)[2]
 
 # After a build.
 assert build_db.DB.exists(), "run app/build_db.py first"
@@ -71,4 +61,9 @@ for name in ("T01", next(iter(con.execute("SELECT id FROM topic ORDER BY id DESC
     assert len(seen) == len(set(seen))
     assert all(len(m["cells"]) == len(t["chambers"][b]["bills"]) for b in server.BODIES for m in t["chambers"][b]["members"])
 assert server.api_topic(server.db(), {"id": "nope' OR 1=1"}) is None
+# The exported files are what the functions above return.
+import json  # noqa: E402
+data = app / "static/data"
+assert json.loads((data / "topic/T01.json").read_text()) == server.plain(server.api_topic(server.db(), {"id": "T01"}))
+assert len(list((data / "member").iterdir())) == one("SELECT COUNT(*) FROM member") == len(json.loads((data / "roster.json").read_text()))
 print(f"all checks pass ({printed} roll calls with a printed tally compared)")
