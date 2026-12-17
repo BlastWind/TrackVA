@@ -198,6 +198,15 @@ Decided by the user:
 - **Gaps are published without waiting for review.** Showing what is missing is the point. Each gap still shows its cause, its evidence, the date checked and whether anyone has confirmed it, and stays open to correction. A gap we have not confirmed is published as "not found by us", not as "not recorded".
 - **The checklist is a core list plus extras.** Every jurisdiction answers the core list (votes by name, where a measure died, who sits where, donations, address to district). Extras apply only where the thing exists, such as lobbying filings or budget amendments at state level. An extra that does not apply is marked "does not apply", which is not a gap.
 
+## First slice and the front door (decided by the user)
+
+The user changed the front door. Earlier text in this plan says the front door is an address; that is superseded.
+- **Lead with topics.** The first screen lists topics. A topic shows its two ends, its bills, and how each chamber voted on them.
+- **Then members.** From a topic, drill down to how each member voted on it; from a member, see their votes across topics.
+- **"Find my legislator" is a pinpoint, not the entrance.** Entering an address highlights and pins the visitor's delegate and senator wherever members are shown.
+
+First slice: the 2026 regular session and the energy topics only. SQLite database, Python loaders, a small local web page. Floor votes on final passage only; committee votes, money, news and other sessions come later. Topics and assignments are shown as drafts with how they were made (for example "agreed by two raters, not checked by a person").
+
 ## Features
 
 | Feature | Status | Notes |
