@@ -1,0 +1,291 @@
+row_id,bill_number,role,matched_keywords,matched_catch_line
+N001,SB347,subject,electric; energy; generation facilit; solar; utilit,Solar facilities
+N002,HB1439,subject,energy; power purchase; solar,
+N003,HB743,control,,
+N004,HB920,subject,electric; generation facilit; megawatt; utilit; wind\b,Electric utilities
+N005,HB607,subject,data center; generator,
+N006,SB98,control,,
+N007,SB509,subject,electric; energy; megawatt; utilit,Licensed suppliers of electric energy
+N008,HB549,subject,climate,
+N009,HB764,subject,utilit,Public utilities
+N010,HB1393,subject,appalachian power; dominion energy; electric; energy; grid; utilit; weatheriz,Electric utilities
+N011,HB389,subject,climate,
+N012,HB395,subject,electric; electric cooperative; generating facilit; generator; interconnect; net metering; solar; utilit,Electric utilities
+N013,HB1457,subject,coal\b,
+N014,HB889,subject,electric; transmission infrastructure; transmission line; utilit,"Transmission lines, certain"
+N015,HB779,subject,electric; electric cooperative; grid; interconnect; solar; utilit,Electric utilities
+N016,SB687,subject,gas\b,Gas-powered leaf blowers
+N017,SB175,subject,dominion energy; electric; energy; generation facilit; kilowatt; megawatt; power purchase; renewable; solar; utilit; wind\b,Renewable energy portfolio standard program
+N018,HB661,subject,electric,
+N019,HB563,subject,emission; energy; generator,
+N020,SB627,subject,appalachian power; dominion energy; electric; energy; renewable; utilit,Electric utilities
+N021,HB1082,subject,gas\b,
+N022,SB253,subject,appalachian power; dominion energy; electric; energy; utilit; weatheriz,Electric utilities
+N023,SB279,subject,electric,
+N024,HB258,control,,
+N025,HB1356,subject,climate,
+N026,HB407,subject,energy,
+N027,SB93,subject,data center,Data centers
+N028,SB360,subject,gas\b,
+N029,HB832,control,,
+N030,HB658,subject,appalachian power; data center; dominion energy; electric; energy; utilit,State Corporation Commission
+N031,HB615,subject,electric; energy; megawatt; renewable; solar; utilit; wind\b,Electric utilities
+N032,HB1120,subject,electric,"Electric power-assisted bicycles, etc."
+N033,HB1075,subject,appalachian power; electric; phase i utilit; utilit,State Corporation Commission
+N034,HB3,subject,energy; utilit; weatheriz,Income-Qualified Energy Efficiency and Weatherization Task Force
+N035,SB225,subject,emission; energy; gas\b; greenhouse,Virginia Clean Energy Innovation Bank
+N036,HB1255,subject,electric; energy; generating facilit; kilowatt; utilit,Net energy metering
+N037,SB553,subject,data center,
+N038,HB1487,subject,electric; transmission line; utilit,Underground transmission lines
+N039,HB903,subject,electric; utilit,Electric utilities
+N040,SB448,subject,appalachian power; dominion energy; electric; energy; energy storage; interconnect; megawatt; utilit,Electric utilities
+N041,SB310,subject,transmission line,State Corporation Commission
+N042,SB382,subject,energy; solar,Smart Solar Permitting Platform
+N043,SB503,subject,dominion energy; electric; energy; utilit,Phase II Utility
+N044,SB395,control,,
+N045,HB1091,subject,electric; solar,
+N046,HB1184,subject,carbon; electric; emission; fuel; gas\b; greenhouse; utilit,Electric utilities
+N047,HB1151,subject,electric; energy; grid; interconnect; megawatt; utilit,Electric utilities
+N048,HB672,subject,energy,Appliance minimum energy and water conservation standards
+N049,SB334,subject,data center; electric; utilit,
+N050,SB327,subject,dominion energy; electric; energy; solar; utilit,Electric utilities
+N051,SB43,subject,energy,
+N052,HB1515,subject,data center; electric; interconnect; utilit,Local approval of data centers
+N053,HB1512,subject,biomass; electric; energy; fossil; fuel; gas\b; renewable; utilit,Electric utilities
+N054,SB457,subject,carbon; electric; energy; nuclear; renewable; utilit,Electric utilities
+N055,HB242,subject,utilit,Public utilities
+N056,HB323,subject,data center; energy,Data centers
+N057,SB646,subject,electric; fuel,
+N058,HB1225,subject,appalachian power; charging station; dominion energy; electric; energy; utilit; vehicle charging,Transportation electrification
+N059,HB1191,subject,electric; electric cooperative; interconnect; megawatt; substation; transmission line; utilit,Electric substation construction agreements
+N060,HB1101,subject,data center,
+N061,SB267,subject,electric; energy; interconnect; utilit,Electric utility infrastructure
+N062,SB255,subject,appalachian power; electric; phase i utilit; solar; utilit,Electric utilities
+N063,SB336,subject,data center; generator,Tier 2 emergency generators
+N064,SB651,subject,electric; energy; transmission line; utilit,Underground electric distribution & transmission improvement
+N065,SB825,subject,coal\b; energy,Coal Surface Mining Reclamation Fund
+N066,SB138,control,,
+N067,HB1065,subject,appalachian power; carbon; dominion energy; electric; energy; energy storage; generating facilit; grid; interconnect; utilit,Electric utilities
+N068,SB758,subject,electric; energy; generation facilit; solar,Solar energy facility work
+N069,SB397,subject,electric,
+N070,HB891,subject,electric; energy; energy storage; generation facilit; interconnect; solar; utilit,Siting of battery energy storage projects
+N071,SB294,subject,energy; utilit,
+N072,SB502,subject,utilit,
+N073,SB834,subject,energy; energy storage; solar; utilit,Virginia Solar Energy and Battery Energy Storage Systems Grant Program
+N074,HB67,subject,energy; wind\b,Offshore Wind Industry Workforce Program and Fund
+N075,HB828,subject,electric; electric cooperative; utilit,Electric utilities
+N076,SB26,subject,solar,
+N077,HB492,subject,utilit,Public utilities
+N078,HB508,subject,energy; renewable; solar,Small renewable energy projects
+N079,SB648,subject,utilit,
+N080,SB691,subject,appalachian power; electric; phase i utilit; utilit,State Corporation Commission
+N081,SB72,subject,appalachian power; dominion energy; electric; energy; utilit,Electric utilities
+N082,HB1062,subject,dominion energy; electric; energy; solar; utilit,Electric utilities
+N083,SB340,subject,energy; renewable; solar,Small renewable energy projects
+N084,SB761,subject,electric; gas\b; utilit,Electric and gas utilities
+N085,HB74,subject,dominion energy; electric; energy; reactor; utilit,Electric utilities
+N086,SB256,subject,energy,Appliance minimum energy and water conservation standards
+N087,SB465,subject,carbon; data center; electric; energy; renewable,
+N088,HB434,subject,appalachian power; dominion energy; electric; energy; grid; utilit,Electric utilities
+N089,SB645,subject,biomass; carbon; electric; emission; energy; generation facilit; interconnect; megawatt; renewable,
+N090,SB512,subject,appalachian power; dominion energy; electric; energy; fuel; gas\b; generation facilit; greenhouse; megawatt; utilit,Electric utilities
+N091,HB833,subject,charging station; electric; utilit; vehicle charging,
+N092,HB1079,subject,appalachian power; dominion energy; electric; energy; utilit,Electric utilities
+N093,SB40,subject,electric; energy; megawatt; renewable; utilit,Electric utilities
+N094,HB928,subject,electric; electric cooperative; generating facilit; generator; interconnect; net metering; solar; utilit,Electric utilities
+N095,HB1141,subject,carbon; electric; energy; energy storage; renewable; utilit,Electric utilities
+N096,SB751,subject,electric; energy; utilit,Utility Facilities Act
+N097,SB554,subject,electric; energy; grid,
+N098,HB890,subject,charging station; electric; energy; vehicle charging,Electric vehicles & charging stations
+N099,SB249,subject,appalachian power; electric; energy; energy storage; generating facilit; grid; interconnect; transmission infrastructure; transmission line; utilit,Electric utilities
+N100,SB836,subject,electric; transformer,Transformer Manufacturing Expansion Grant Fund
+N101,SB5,subject,energy; utilit; weatheriz,Income-Qualified Energy Efficiency and Weatherization Task Force
+N102,HB219,subject,emission,
+N103,SB467,subject,electric; grid; high load; utilit,High load facilities
+N104,HB1102,subject,dominion energy; electric; energy; geothermal; renewable; solar; utilit,Renewable energy portfolio standard program
+N105,HB284,subject,appalachian power; dominion energy; electric; electric cooperative; energy; grid; utilit,Electric utilities
+N106,SB508,subject,appalachian power; carbon; dominion energy; electric; energy; energy storage; generating facilit; grid; interconnect; utilit,Electric utilities
+N107,HB240,control,,
+N108,SB487,subject,battery storage; electric; electric cooperative; energy; grid; power plant; utilit,Electric cooperatives
+N109,HB884,subject,appalachian power; dominion energy; electric; energy; utilit,Electric utilities
+N110,HB881,subject,gas\b,Gas-powered leaf blowers
+N111,SB251,subject,electric; utilit,Electric utilities
+N112,SB667,subject,electric; public service compan,Public service company
+N113,SB650,subject,utilit,Public utilities
+N114,HB562,subject,battery storage; electric; electric cooperative; energy; grid; power plant; utilit,Electric cooperatives
+N115,SB333,subject,appalachian power; carbon; dominion energy; electric; energy; gas\b; renewable; utilit,Remediated Mine Gas Grant Program
+N116,SB621,subject,appalachian power; dominion energy; electric; energy; grid; utilit,Electric utilities
+N117,HB1051,control,,
+N118,SB700,subject,electric; energy; megawatt; utilit,Large-Scale Electricity Consumer Infrastructure Impact Fund
+N119,HB906,subject,electric; energy; megawatt; utilit,Energy load flexibility protocols
+N120,SB250,subject,electric; electric cooperative; grid; interconnect; solar; utilit,Electric utilities
+N121,HB525,control,,
+N122,HB312,subject,emission,
+N123,HB1275,subject,carbon; electric; emission; fuel; generation facilit; utilit,Electric utilities
+N124,HB1077,subject,electric; energy; renewable; utilit,Electric utilities
+N125,HB2,subject,appalachian power; dominion energy; electric; energy; utilit,Electric utilities
+N126,HB472,subject,electric; grid; solar,
+N127,HB120,subject,utilit,"Public Utility Ombudsman, Office of the"
+N128,HB1037,subject,climate,
+N129,HB289,subject,electric; electric cooperative; grid; interconnect; solar; utilit,Electric utilities
+N130,HB397,subject,energy; gas\b; greenhouse,Clean energy and community flood preparedness
+N131,HB420,subject,rate case; utilit,Public utilities
+N132,SB420,subject,climate; emission; fossil; fuel; gas\b; greenhouse,
+N133,HB1372,subject,electric; energy; generation facilit; solar,Solar energy facilities
+N134,SB371,subject,appalachian power; dominion energy; electric; electric cooperative; energy; grid; utilit,Electric utilities
+N135,SB458,subject,appalachian power; dominion energy; electric; energy; utilit,Electric utilities
+N136,HB1132,subject,battery storage; data center; electric; energy; fossil; fuel; generation facilit; renewable; solar; transmission line; utilit,Data center tax revenue
+N137,SB802,subject,carbon; electric; emission; energy; gas\b; greenhouse,Clean energy and community flood preparedness
+N138,SB25,subject,energy; wind\b,Offshore wind industry
+N139,SB598,subject,appalachian power; carbon; dominion energy; electric; emission; energy; megawatt; power purchase; renewable; utilit; wind\b,Electric utilities
+N140,HB314,subject,electric; grid,
+N141,HB634,subject,appalachian power; dominion energy; electric; energy; utilit; weatheriz,Electric utilities
+N142,HB809,subject,appalachian power; electric; phase i utilit; solar; utilit,Electric utilities
+N143,SB443,subject,electric; energy; energy storage; generation facilit; interconnect; solar; utilit,Siting of battery energy storage projects
+N144,HB1360,subject,electric; energy; fuel; generation facilit; utilit,Investor-owned electric utilities
+N145,HB935,subject,battery storage; energy; energy storage; grid; solar,Virginia Clean Energy and Battery Storage Promotion Program
+N146,HB847,subject,climate; emission; fossil; fuel; gas\b; greenhouse,
+N147,SB552,subject,data center; emission,Siting of large data centers
+N148,SB339,subject,appalachian power; data center; dominion energy; electric; energy; utilit,
+N149,HB1011,subject,generator,
+N150,SB470,subject,carbon; electric; energy; generating facilit; renewable; solar; utilit; wind\b,Electric utilities
+N151,HB1230,subject,fuel,
+N152,SB659,subject,electric; energy; grid; interconnect; renewable; solar; utilit,Solar Interconnection Grant Program
+N153,HB769,subject,utilit,Damage or trespass to public services or utilities or critical infrastructure
+N154,SB104,subject,appalachian power; dominion energy; electric; energy; utilit,Electric utilities
+N155,SB767,subject,emission,
+N156,HB1087,subject,appalachian power; dominion energy; electric; energy; fuel; gas\b; utilit,High energy use facilities
+N157,HB898,subject,electric; gas\b; utilit,"Electric utilities, certain"
+N158,HB511,subject,data center,Data centers
+N159,HB760,subject,energy,
+N160,HB1530,subject,electric; transformer,Transformer Manufacturing Expansion Grant Fund
+N161,SB515,subject,coal\b; electric; energy; gas\b; utilit,"Electric Utility Regulation, Commission on"
+N162,SB743,subject,utilit,Damage or trespass to public services or utilities or critical infrastructure
+N163,SB377,subject,electric; electric cooperative; interconnect; megawatt; substation; transmission line; utilit,Electric substation construction agreements
+N164,SB349,subject,electric; gas\b; utilit,
+N165,SB823,subject,energy; power purchase; solar,
+N166,SB818,subject,appalachian power; dominion energy; electric; energy; megawatt; renewable; utilit,Electric utilities
+N167,HB807,subject,dominion energy; electric; energy; megawatt; solar; utilit,Electric utilities
+N168,SB307,subject,gas\b,
+N169,HB369,subject,carbon; dominion energy; electric; energy; nuclear; renewable; utilit,Electric utilities
+N170,HB1165,subject,renewable,
+N171,HB503,subject,data center; electric; megawatt; utilit,Electric utilities
+N172,HB1002,subject,appalachian power; dominion energy; electric; energy; gas\b; utilit,"Utilities, certain"
+N173,SB516,subject,electric; electric cooperative; utilit,Electric utilities
+N174,HB1379,subject,electric; grid; interconnect; utilit,Electric utilities
+N175,HB893,subject,dominion energy; electric; energy; energy storage; utilit,Electric utility integrated resource planning
+N176,HB914,subject,energy,
+N177,HB324,subject,charging station; electric; energy; utilit; vehicle charging,Electric Vehicle Rural Infrastructure Program and Fund
+N178,SB827,subject,electric; transmission line; utilit,Underground transmission lines
+N179,HB1444,subject,emission; energy; gas\b; greenhouse,Virginia Clean Energy Innovation Bank
+N180,HB153,subject,data center; electric; energy; megawatt,Data centers
+N181,HB1445,subject,carbon; electric; energy; nuclear; renewable; utilit,Electric utilities
+N182,HB983,control,,
+N183,HB771,subject,utilit,
+N184,HB346,subject,utilit,
+N185,SB722,control,,
+N186,HB565,subject,carbon; electric; energy; generating facilit; renewable; solar; utilit; wind\b,Electric utilities
+N187,HB648,subject,gas\b,
+N188,SB393,subject,data center,
+N189,HB766,subject,electric; generating facilit; megawatt,Electrical generating facilities
+N190,SB252,subject,dominion energy; electric; energy; geothermal; renewable; solar; utilit,Renewable energy portfolio standard program
+N191,HB812,subject,electric,
+N192,HB895,subject,appalachian power; dominion energy; electric; energy; energy storage; interconnect; megawatt; utilit,Electric utilities
+N193,HB1467,subject,appalachian power; electric; grid; phase i utilit; power plant; utilit,Electric utilities
+N194,HB628,subject,dominion energy; electric; energy; generation facilit; kilowatt; megawatt; power purchase; renewable; solar; utilit; wind\b,Renewable energy portfolio standard program
+N195,HB897,subject,carbon; data center; energy; energy storage; generating facilit; generator; renewable,
+N196,HB1340,subject,electric; emission,Virginia Electric Vehicle Grant Fund and Program
+N197,HB317,subject,utilit,Damage or trespass to public services or utilities or critical infrastructure
+N198,HB1256,subject,appalachian power; dominion energy; electric; energy; fuel; utilit,"Electric utilities, certain"
+N199,HB1234,subject,solar,
+N200,HB1106,subject,carbon; electric; energy; nuclear; renewable; utilit,Electric utilities
+N201,SB94,subject,data center; energy,Data centers
+N202,HB285,subject,energy,Distributed Energy Resources Task Force
+N203,SB588,subject,energy; solar,Solar facilities
+N204,SB423,subject,electric; energy; grid; interconnect; megawatt; utilit,Electric utilities
+N205,HB633,subject,coal\b; electric; energy; gas\b; utilit,"Electric Utility Regulation, Commission on"
+N206,SB69,subject,carbon; electric; emission; energy; energy storage; generation facilit; nuclear; renewable; solar; utilit; wind\b,Electric utilities
+N207,SB437,subject,utilit,
+N208,HB1090,subject,appalachian power; dominion energy; electric; emission; energy; generation facilit; renewable; utilit,Electric utilities
+N209,HB64,control,,
+N210,HB154,subject,data center,Data centers
+N211,SB521,subject,data center,Data centers
+N212,SB497,subject,electric; transmission infrastructure; transmission line; utilit,"Transmission lines, certain"
+N213,SB403,subject,transformer,Power Transformer Manufacturing Grant Fund
+N214,SB822,control,,
+N215,SB777,subject,electric; utilit,Electric utilities and licensed suppliers of electricity
+N216,HB1491,subject,electric; transmission line; utilit,Electric utilities
+N217,HB466,subject,energy; renewable; transmission line; utilit,State Corporation Commission
+N218,SB415,subject,coal\b; electric; energy; kilowatt; renewable; utilit,Va. Brownfield & Coal Mine Renewable Energy Grant Fund
+N219,SB459,subject,gas\b; petroleum,Liquefied petroleum gas fitters
+N220,SB551,subject,electric; energy; megawatt; utilit,Energy load flexibility protocols
+N221,SB466,subject,data center; electric; utilit,Electric utilities
+N222,HB714,subject,utilit,
+N223,SB97,control,,
+N224,HB155,subject,carbon; electric; energy; energy storage; grid; megawatt; utilit,Electric utilities
+N225,HB1073,subject,gas\b; pipeline,
+N226,HB892,subject,appalachian power; dominion energy; electric; electric cooperative; energy; renewable; utilit,Electric utilities
+N227,HB770,subject,utilit,Public utilities
+N228,HB1031,subject,appalachian power; carbon; dominion energy; electric; emission; energy; generating facilit; renewable; utilit,Electric utilities
+N229,HB343,subject,electric,
+N230,SB752,subject,carbon; electric; emission; energy; energy storage; generation facilit; nuclear; renewable; solar; utilit; wind\b,Electric utilities
+N231,HB899,subject,energy; renewable; solar,Small renewable energy projects
+N232,HB1089,subject,coal\b; electric; energy; kilowatt; renewable; utilit,Va. Brownfield & Coal Mine Renewable Energy Grant Fund
+N233,HB557,subject,electric,
+N234,HB1112,subject,electric; energy; grid,
+N235,HB921,subject,appalachian power; dominion energy; electric; energy; megawatt; renewable; utilit,Electric utilities
+N236,HB683,subject,electric; energy; grid; interconnect; renewable; solar; utilit,Solar Interconnection Grant Program
+N237,SB505,subject,appalachian power; dominion energy; electric; energy; fuel; utilit,"Electric utilities, certain"
+N238,HB616,subject,electric; gas\b; utilit,
+N239,HB799,subject,transformer,Power Transformer Manufacturing Grant Fund
+N240,HB617,subject,appalachian power; electric; grid; phase i utilit; power plant; utilit,Electric utilities
+N241,HB1133,subject,energy; energy storage; solar; utilit,Virginia Solar Energy and Battery Energy Storage Systems Program
+N242,HB457,subject,solar,
+N243,HB114,subject,electric; energy; utilit,Electric utility infrastructure
+N244,SB223,subject,energy,Distributed Energy Resources Task Force
+N245,HB84,subject,electric; grid; interconnect; utilit,Electric utilities and licensed suppliers of electricity
+N246,SB417,subject,data center,
+N247,HB690,control,,
+N248,HB844,subject,utilit,Public utilities
+N249,HB961,subject,data center; energy,
+N250,HB646,subject,utilit,
+N251,HB115,subject,energy,Waste to Energy Grant Program
+N252,SB510,subject,electric; energy; grid; interconnect; ratepayer; utilit,Virginia Clean Energy Research and Support Center
+N253,HB641,subject,data center,
+N254,HB1152,subject,carbon,Carbon market participation
+N255,HB1502,subject,data center; emission; generator,Standby generators
+N256,HB711,subject,electric; energy; generation facilit; solar; utilit,Solar facilities
+N257,HB589,subject,data center,Data centers
+N258,HB784,subject,data center,
+N259,HB1420,subject,energy; nuclear,Nuclear energy industry
+N260,HB496,subject,data center,
+N261,HB945,subject,electric; energy; geothermal; megawatt; utilit,Geothermal energy
+N262,HB339,subject,energy,
+N263,HB351,control,,
+N264,HB1175,subject,appalachian power; carbon; dominion energy; electric; energy; generating facilit; utilit,Electric utilities
+N265,HB1205,subject,electric; fuel,
+N266,HB591,subject,data center; energy; energy storage; grid; interconnect; ratepayer; renewable,Data centers
+N267,HB296,control,,
+N268,HB918,subject,electric; energy; grid; interconnect; ratepayer; utilit,Virginia Clean Energy Research and Support Center
+N269,HB1409,subject,utilit,
+N270,SB407,subject,appalachian power; charging station; dominion energy; electric; energy; utilit; vehicle charging,Transportation electrification
+N271,HB1345,control,,
+N272,HB1008,subject,electric,
+N273,HB429,subject,appalachian power; electric; generating facilit; grid; transmission infrastructure; transmission line; utilit,Electric utilities
+N274,SB562,subject,appalachian power; carbon; dominion energy; electric; emission; energy; generating facilit; renewable; utilit,Electric utilities
+N275,HB608,subject,fuel,
+N276,HB1422,subject,energy; solar,Solar energy equipment
+N277,HB507,subject,carbon; data center; emission; energy; energy storage; fuel; generator; grid,Data centers
+N278,HB422,subject,utilit,Water utilities
+N279,SB226,subject,generator,
+N280,HB590,subject,energy; solar,Smart Solar Permitting Platform
+N281,SB772,subject,electric; utilit,State Corporation Commission
+N282,HB54,control,,
+N283,SB254,subject,dominion energy; electric; energy; megawatt; solar; utilit,Electric utilities
+N284,SB619,subject,carbon; electric; energy; energy storage; grid; megawatt; utilit,Electric utilities
+N285,HB377,subject,energy,
+N286,HB1081,subject,energy; renewable,
+N287,SB353,control,,
+N288,HB824,subject,data center; energy; energy storage,Data centers
+N289,SB130,subject,data center; electric; energy; megawatt,Data centers
+N290,HB260,subject,public service compan,Public service companies

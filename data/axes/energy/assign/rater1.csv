@@ -1,0 +1,322 @@
+row_id,topic_id,end,reason
+N001,T06,A,Makes ground-mounted solar a permitted use under ordinance criteria and requires localities to report reasons for adverse decisions.
+N002,T25,A,"Requires written contract provisions and disclosures for residential solar sales, leases and power purchase agreements, with penalties."
+N003,,none,"Concerns telephone caller authentication, not energy."
+N004,T01,A,Raises the offshore wind capacity deemed in the public interest and moves the deadline earlier.
+N005,,none,Only directs a study of air pollution from data center generators.
+N006,,none,"Emergency management grant program, not an energy topic."
+N007,T14,A,Lets nonresidential customers aggregate demand to buy from licensed suppliers without commission approval and makes monitoring optional.
+N008,,none,"Tree conservation during development, not an energy topic."
+N009,,none,"Water and sewer fee discounts in one town, not an energy topic."
+N010,T05,B,Allows recovery of costs of certain electrical facilities notwithstanding existing time limits on recovery.
+N010,T16,A,Extends and funds the utility energy assistance and weatherization pilot programs through 2038.
+N011,,none,"Fisheries climate adaptation plan, not an energy topic."
+N012,T13,A,"Lets customers use plug-in solar devices without utility approval, interconnection requirements or fees."
+N013,,none,"Vehicle weight limit liability, not an energy topic."
+N014,T07,B,Imposes an order of priority for routing transmission lines of 138 kV or more.
+N015,T13,A,Lets customers use plug-in solar devices without utility approval or fees and bars local and landlord prohibitions.
+N016,T22,A,Authorizes dense localities to prohibit or regulate gas-powered leaf blowers.
+N017,T14,A,Removes the 50 kW minimum size for facilities to qualify for third-party power purchase agreements; direction of the portfolio standard change is not stated.
+N018,,none,"Bicycle and scooter traffic rules, not an energy topic."
+N019,T11,B,Allows a lower personal property tax rate on cleaner backup generators bought by major energy consumers.
+N020,T01,B,Repeals the renewable energy portfolio standard program for both utilities.
+N021,,none,"Gang crime definitions, not an energy topic."
+N022,T05,B,Allows recovery of costs of certain electrical facilities notwithstanding existing time limits on recovery.
+N022,T16,A,Extends and sets funding for the utility energy assistance and weatherization pilot programs through 2038.
+N023,,none,"Apprentice licensure for tradesmen generally, not a wage or apprenticeship rule on energy construction."
+N024,,none,"Child care terminology, not an energy topic."
+N025,,none,"Precipitation design standards, not an energy topic."
+N026,,none,"Light pollution education, voluntary and advisory only."
+N027,T11,A,Ends the data center sales tax exemption where a tenant is a bank and taxes bank equipment in data centers.
+N028,,none,"Nitrous oxide sales, not an energy topic."
+N029,,none,"School meals, not an energy topic."
+N030,,none,Directs the commission to review whether cost allocation is reasonable without itself changing the allocation.
+N031,T01,B,Cuts the portfolio standard deficiency payment to one cent and removes the solar and wind shortfall payment.
+N032,,none,Work group on e-bike and scooter safety only.
+N033,T05,A,Bars a higher return on equity for Appalachian Power unless shown to be lowest cost to customers.
+N034,,none,Task force and report on weatherization only.
+N035,T15,A,Creates a state clean energy bank to finance projects with grants and loans.
+N036,T13,A,Raises the facility size at which net metering customers must pay a standby charge.
+N037,T12,A,Requires monthly reporting of water supplied to data centers.
+N038,T23,A,Authorizes the commission to approve up to four underground 500 kV transmission projects under a pilot program.
+N039,,none,Work group and report on performance-based regulation only.
+N040,T01,A,Increases the energy storage capacity targets the utilities must seek approval to procure.
+N041,T07,A,Sets a nine-month deadline for commission decisions on transmission lines of 138 kV or more.
+N042,T06,A,Requires automated instant permitting for compliant residential solar systems.
+N043,T10,A,Requires customers in the GS-5 large-user rate class to pay a minimum generation charge equal to all of their contracted demand.
+N044,,none,"Detention transportation, not an energy topic."
+N045,T06,A,"Brings solar generation co-located with farming under the Right to Farm law, limiting local actions against it."
+N046,T03,B,Exempts gas units with carbon capture and emissions-positive units from the 2045 retirement requirement.
+N047,T09,A,Lets a utility delay service to customers above 90 megawatts for reliability or capacity reasons.
+N048,T21,A,Fixes state appliance efficiency minimums at the federal standards as of 2026 and bans sale of noncompliant products.
+N049,T07,B,Requires a public hearing before a locality conveys property interests for electric transmission facilities.
+N049,T08,A,Requires a public hearing with impact disclosure before a locality conveys property interests for data center uses.
+N050,,none,Requires utility on-bill energy upgrade programs; no topic covers utility-run efficiency financing.
+N051,,none,Only directs an evaluation and report on demand response.
+N052,T08,A,Bars local final approval of new data centers until interconnection requests are fulfilled or July 2028.
+N053,T02,B,"Restricts which waste-to-energy, landfill gas and biomass resources qualify and requires revoking improper certificates."
+N054,T02,A,Adds in-state zero-carbon nuclear facilities as eligible sources.
+N055,,none,Limits how often budget-plan payments may rise; a billing rule rather than assistance or disconnection.
+N056,,none,Directs planning and a report on data center waste heat only.
+N057,,none,"Fiscal impact statement contents, not an energy topic."
+N058,T17,A,Requires the utilities to file transportation electrification plans every three years.
+N058,T18,mixed,Permits utility tariffs for charging infrastructure but bars utility fast chargers within a set distance of private ones.
+N059,,none,Lets a large cooperative member build and transfer a substation; no topic covers this.
+N060,,none,"School funding formula treatment of data center revenue, not a data center tax change."
+N061,,none,Analysis and report on utility infrastructure only.
+N062,T13,A,Allows more frequent distribution of excess shared solar credits and requires net crediting on bills.
+N063,T12,A,"Limits Tier 2 emergency generator use to sudden, unforeseeable outages."
+N064,T23,A,"Authorizes localities to contract with utilities to place lines underground, funded by a customer levy."
+N065,,none,"Coal mine reclamation fund fees, not covered by any topic."
+N066,,none,"PFAS wastewater monitoring, not an energy topic."
+N067,T01,A,Requires the utilities to solicit and submit zero-carbon and storage proposals on surplus interconnection sites.
+N067,T06,A,Lets storage charge from the grid without additional interconnection or permitting requirements.
+N068,T15,A,Exempts certified solar generation facilities from state and local taxation.
+N068,T20,A,Requires prevailing wages and apprentice labor hours on solar facility work.
+N069,,none,"Court cost assessments, not an energy topic."
+N070,T06,A,Makes battery storage a permitted accessory use on parcels with an approved solar special exception.
+N071,,none,Landlord record-keeping for submetered utility billing; no topic covers it.
+N072,T26,A,Prohibits public utilities from making campaign contributions to candidates and committees.
+N073,T15,A,Creates a tax credit for solar and battery storage installations.
+N074,T27,A,Directs the Department of Energy to develop training resources for the offshore wind workforce.
+N075,T17,A,Requires utilities to file monthly residential disconnection reports with the commission.
+N076,,none,Lets localities require solar canopies over large parking areas; no topic covers solar mandates on development.
+N077,,none,"Utility tree trimming in parks, not covered by any topic."
+N078,,none,Defines agrivoltaics and convenes an advisory panel without changing approval rules or funding.
+N079,,none,"Town governance, not an energy topic."
+N080,T05,A,Bars a higher return on equity for Appalachian Power unless shown to be lowest cost to customers.
+N081,T16,A,Requires the utilities to seek to deliver efficiency measures to 30 percent of qualifying low-income households.
+N082,,none,Requires utility on-bill energy upgrade programs; no topic covers utility-run efficiency financing.
+N083,,none,Defines agrivoltaics and convenes an advisory panel without changing approval rules or funding.
+N084,T05,A,Prohibits recovering political influence and promotional advertising costs through rates.
+N084,T26,A,Requires utilities to file public annual reports of political influence spending.
+N085,T05,A,Lets the commission require refund of small modular reactor development costs if a deadline is missed.
+N086,T21,A,Fixes state appliance efficiency minimums at the federal standards as of 2026 and bans sale of noncompliant products.
+N087,T11,A,Conditions the data center sales tax exemption on efficiency and clean energy procurement standards.
+N088,T17,A,"Requires a grid utilization standard, programs and annual reports from the utilities."
+N089,T03,B,Exempts waste-to-energy facilities from certain air board regulations and widens permit by rule for waste-fired generation.
+N090,T03,B,Prohibits retiring generation facilities over 20 megawatts until the commission finds in-state capacity sufficient.
+N090,T04,B,Prohibits recovering allowance program costs above $10 million from customers if the state rejoins the program.
+N090,T05,A,Bars rate increases unless the utility shows a net increase in generating capacity.
+N091,T18,A,Authorizes localities to require charging equipment or charger-ready parking in new developments.
+N092,T17,A,Directs the commission to conduct and review an all-source competitive procurement process for the utilities.
+N093,T01,B,Removes the deficiency payments owed for missing portfolio standard requirements.
+N094,T13,A,Lets customers use plug-in solar devices without utility approval or fees and limits landlord prohibitions.
+N095,T01,B,Suspends portfolio standard and related mandates when cost or reliability triggers are met.
+N096,T14,A,Excludes companies supplying on-site behind-the-meter electricity from the definition of public utility.
+N097,T08,A,Lets localities weigh grid impacts of high-energy users in zoning and requires applicants to disclose projected usage.
+N098,T18,A,Requires state fleet electrification goals and charging station targets at state facilities.
+N099,T17,A,"Expands integrated resource plan content, coverage and stakeholder access duties, though filing becomes triennial."
+N100,T27,A,Creates a grant fund for an electrical transformer manufacturer.
+N101,,none,Task force and report on weatherization only.
+N102,,none,"Kei vehicle rules, not an energy topic."
+N103,T08,A,Bars local approval of high load facilities until the commission issues a finding of no or minimal grid impact.
+N104,T01,A,Requires the utilities to procure set percentages of certificates from geothermal heating and cooling systems.
+N105,T09,A,Establishes demand flexibility standards directed at high energy demand customers.
+N105,T19,A,Directs the commission to establish demand flexibility programs for the utilities and cooperatives.
+N106,T01,A,Requires the utilities to solicit and submit zero-carbon and storage proposals on surplus interconnection sites.
+N106,T06,A,Lets storage charge from the grid without additional interconnection or permitting requirements.
+N107,,none,"Bail terms, not an energy topic."
+N108,T19,A,Authorizes electric cooperatives to run virtual power plant programs aggregating customer resources.
+N109,T16,A,Widens eligibility for the Percentage of Income Payment Program to 400 percent of poverty guidelines.
+N110,T22,A,Authorizes dense localities to prohibit or regulate gas-powered leaf blowers.
+N111,,none,Work group and report on performance-based regulation only.
+N112,T20,A,Requires prevailing wages and 15 percent apprentice hours on work for portfolio-eligible generating sources.
+N113,,none,"Water and sewer rate discounts, not an energy topic."
+N114,T19,A,Authorizes electric cooperatives to run virtual power plant programs aggregating customer resources.
+N115,T02,A,Makes electricity from remediated mine gas an eligible source if its life-cycle carbon score is zero.
+N115,T05,B,Provides for recovery of remediated mine gas project costs through base rates.
+N116,T17,A,Requires the utilities to petition for approval of grid utilization metrics with assessments.
+N117,,none,"Real property tax relief credit, not an energy topic."
+N118,T10,A,Imposes an annual infrastructure impact fee on large-scale electricity consumers to offset costs and credit residential bills.
+N119,,none,Work group and report on load flexibility only.
+N120,T13,A,Lets customers use plug-in solar devices without utility approval or fees and bars local and landlord prohibitions.
+N121,,none,"Medical assistance literacy pilot, not an energy topic."
+N122,,none,"Motor vehicle glass repair, not an energy topic."
+N123,T03,B,Exempts those generation facilities from existing retirement requirements.
+N123,T05,B,Permits a rate adjustment clause for development costs of up to five generation facilities of any fuel.
+N124,,none,Investigation and report only.
+N125,T16,A,Requires the utilities to seek to deliver efficiency measures to 30 percent of qualifying low-income households.
+N126,,none,Emergency resilience hub pilot; summary states no funding or legal change within any topic.
+N127,,none,Creates a utility ombudsman office at the commission; no topic covers customer advocacy.
+N128,,none,"School instructional materials on climate, not an energy topic."
+N129,T13,A,"Lets customers use plug-in solar devices without utility approval, interconnection requirements or fees."
+N130,T04,A,Requires the allowance auction program and actions to rejoin the regional trading program.
+N131,T05,A,Lets the commission reopen a recent rate increase case when control of the utility is being acquired.
+N132,T24,A,Makes large fossil fuel extractors and refiners strictly liable for climate cost recovery payments.
+N133,T15,A,Exempts certified solar generation facilities from state and local taxation.
+N133,T20,A,Requires prevailing wages and apprentice labor hours on solar facility work.
+N134,T09,A,Establishes demand flexibility standards directed at high energy demand customers.
+N134,T19,A,Directs the commission to establish demand flexibility programs for the utilities and cooperatives.
+N135,,none,Permits the utilities to join a regional energy market; no topic covers market membership.
+N136,T15,A,Authorizes localities to fund residential solar and battery storage incentives from data center tax revenue.
+N137,T04,A,Directs the state to establish and maintain a carbon dioxide trading program consistent with the regional initiative.
+N138,T27,A,Directs the Department of Energy to develop training resources for the offshore wind workforce.
+N139,T01,A,Adds zero-carbon procurement requirements for 2035 to 2045 and moves solar and wind procurement earlier.
+N139,T02,A,Makes verified zero-carbon generation in the regional transmission area eligible through zero emission credits.
+N139,T14,A,Raises the share of capacity that must come from third-party power purchase agreements from 35 to 50 percent.
+N140,,none,"Exempts off-grid homes from electrical building code provisions, which are not efficiency standards."
+N141,T05,B,Allows recovery of costs of certain electrical facilities notwithstanding existing time limits on recovery.
+N141,T16,A,Extends and sets funding for the utility energy assistance and weatherization pilot programs through 2038.
+N142,T13,A,Allows more frequent distribution of excess shared solar credits and requires net crediting on bills.
+N143,T06,A,Makes battery storage a permitted accessory use on parcels with an approved solar special exception.
+N144,T05,A,Presumes costs unreasonable when a utility runs a plant above the market clearing price.
+N145,T15,mixed,Creates a state solar and storage promotion fund but finances it with a per-watt fee on solar and storage developers.
+N146,T24,A,Makes large fossil fuel extractors and refiners strictly liable for climate cost recovery payments.
+N147,T08,A,Requires two public hearings and a state-reviewed site assessment before local approval of large data centers.
+N148,,none,Directs the commission to review whether cost allocation is reasonable without itself changing the allocation.
+N149,,none,"Organic waste and composting, not an energy topic."
+N150,T02,A,Makes new in-state zero-carbon generating facilities eligible sources after July 2030.
+N150,T14,A,Widens the generation that accelerated renewable energy buyers may contract for directly.
+N151,,none,Aviation fuel production credit; no topic covers transportation fuels.
+N152,T15,A,Creates a grant program to offset solar interconnection costs for public bodies.
+N153,,none,"Criminal penalties for damaging utility infrastructure, not covered by any topic."
+N154,T17,A,Requires the utilities to itemize rate adjustment clauses on bills and post related information.
+N155,,none,"Motor vehicle glass repair, not an energy topic."
+N156,T14,A,Lets high energy use facilities generate with on-site gas fuel cells under contracts for bill credits and excess sales.
+N157,T16,A,Prohibits disconnection and reconnection fees for residential customers cut off for nonpayment.
+N158,T08,A,Requires localities to zone data centers as industrial and add noise and residential-impact requirements.
+N159,T15,A,Creates income tax credits for building or buying energy-efficient homes.
+N160,T27,A,Creates a grant fund for an electrical transformer manufacturer.
+N161,,none,Renames and rescopes a legislative commission.
+N162,,none,"Criminal penalties for damaging utility infrastructure, not covered by any topic."
+N163,,none,Lets a large cooperative member build and transfer a substation; no topic covers this.
+N164,,none,"Landlord pre-tenancy fees and deposits, not an energy topic."
+N165,T25,A,"Requires written contract provisions and disclosures for residential solar sales, leases and power purchase agreements, with penalties."
+N166,T14,A,"Lets individual customers above five megawatts buy from licensed suppliers, removing the current load cap."
+N167,T13,A,Releases an additional 525 megawatts of shared solar capacity and sets up a further expansion.
+N168,,none,"Gang crime definitions, not an energy topic."
+N169,T02,A,Adds fusion and nuclear generation to zero-carbon electricity under the portfolio standard.
+N169,T14,A,Extends accelerated buyer provisions to zero-carbon electricity and requires terms for certifying clean energy buyers.
+N170,,none,"School superintendent qualifications, not an energy topic."
+N171,T10,A,Bars recovering costs caused by large data center customers except from those customers.
+N172,T16,A,Requires payment assistance efforts before disconnection and widens payment program eligibility.
+N173,T17,A,Requires utilities to file monthly residential disconnection reports with the commission.
+N174,T09,A,Requires the commission to set interconnection service standards for high-demand customers.
+N175,T17,A,Requires Dominion to assess energy storage with a power flow model in its integrated resource plan.
+N176,T15,A,Authorizes localities to create grant funds for energy-efficient equipment purchases.
+N177,T18,A,Creates a grant program covering 70 percent of non-utility costs of rural charging stations.
+N178,T23,A,Authorizes the commission to approve up to four underground 500 kV transmission projects under a pilot program.
+N179,T15,A,Creates a state clean energy bank to finance projects with grants and loans.
+N180,T08,A,Requires a sound-profile site assessment before local approval of new high energy use facilities.
+N181,T02,A,Adds in-state zero-carbon nuclear facilities as eligible sources.
+N182,,none,"Childhood immunization requirements, not an energy topic."
+N183,,none,"Subdivision performance guarantees, not an energy topic."
+N184,,none,"Public records exclusion for utility account numbers, not covered by any topic."
+N185,,none,"Movie theater captioning, not an energy topic."
+N186,T02,A,Makes new in-state zero-carbon generating facilities eligible sources after July 2030.
+N186,T14,A,Widens the generation that accelerated renewable energy buyers may contract for directly.
+N187,,none,"Nitrous oxide sales, not an energy topic."
+N188,T11,A,Creates a tax of $3 per square foot on data center facilities.
+N189,T17,A,Requires owners of generating facilities of one megawatt or more to report output and capacity factor annually.
+N190,T01,A,Requires the utilities to procure set percentages of certificates from geothermal heating and cooling systems.
+N191,,none,"Bicycle signal traffic rules, not an energy topic."
+N192,T01,A,Increases the energy storage capacity targets the utilities must seek approval to procure.
+N193,T19,A,Requires Appalachian Power to seek approval of a virtual power plant demand optimization pilot.
+N194,T14,A,Removes the 50 kW minimum size for third-party power purchase agreements; direction of the portfolio standard changes is not stated.
+N195,T11,A,"Conditions the data center sales tax exemption on clean energy, non-emitting backup power and efficiency requirements."
+N196,T18,A,Widens who may receive electric vehicle grants and removes the bar on state funding of the fund.
+N197,,none,"Criminal penalties for damaging communications facilities, not an energy topic."
+N198,T05,A,Requires a mechanism under which the utilities bear a share of fuel and purchased power cost variability.
+N199,,none,Lets localities require solar canopies over large parking areas; no topic covers solar mandates on development.
+N200,T02,A,Adds in-state zero-carbon nuclear facilities as eligible sources.
+N201,T08,A,Allows local approval of data centers only on land zoned or used for industrial purposes.
+N202,,none,Advisory task force and reports only.
+N203,T06,B,Requires every solar land use application to be sent to the state for siting appropriateness scoring.
+N204,T09,A,Lets a utility delay service to customers above 90 megawatts for reliability or capacity reasons.
+N205,,none,Renames and rescopes a legislative commission.
+N206,T01,B,"Repeals provisions on development of solar, wind and storage capacity and renewable and zero-carbon generation."
+N206,T03,B,Repeals the bar on approving new utility-owned carbon-emitting generation and carbon regulations for generating units.
+N206,T04,B,Repeals authority for the carbon dioxide allowance auction program.
+N207,,none,"Vehicle warning lights, not an energy topic."
+N208,T01,B,Repeals the renewable energy portfolio standard program once the new regulations are adopted.
+N208,T03,A,Requires an emissions intensity target program for the utilities to reach net-zero emissions.
+N209,,none,"Health insurance coverage, not an energy topic."
+N210,T12,A,Requires data centers to publicly report emergency generator operating times within 24 hours.
+N211,T12,A,Requires new or expanded data centers to install rainwater harvesting for non-potable water needs.
+N212,T07,B,Imposes an order of priority for routing transmission lines of 138 kV or more.
+N213,T27,A,Creates a grant fund for a power transformer manufacturer.
+N214,,none,"School nurse training, not an energy topic."
+N215,T17,A,Requires utilities and suppliers to report annually their votes at regional transmission entities.
+N216,T07,B,"Bars approval of transmission lines within 500 feet of homes, schools and similar sites or conflicting with local plans."
+N217,T06,A,Sets a 180-day deadline for commission decisions on utility small renewable energy projects.
+N217,T07,A,Sets a 180-day deadline for commission decisions on certain transmission line applications.
+N218,T15,A,Doubles the per-kilowatt grant for renewable projects on brownfields.
+N219,,none,Propane delivery consumer protection; no topic covers it.
+N220,,none,Work group and report on load flexibility only.
+N221,T10,A,Bars recovering distribution infrastructure costs that primarily serve a data center from other customers.
+N222,,none,"State park property conveyance, not an energy topic."
+N223,,none,"Campus hunger grant program, not an energy topic."
+N224,T09,A,Requires new facilities above 25 megawatts to obtain a commission certificate of operation.
+N225,T22,A,Requires state leak detection and repair standards for intrastate gas pipelines.
+N226,T17,A,Requires portfolio compliance forecasting in Dominion's resource plans and a commission review of load forecasts.
+N227,,none,"Water and sewer rate discounts, not an energy topic."
+N228,T01,B,Pauses annual portfolio requirements until 2044 and delays the 100 percent deadlines by 20 years.
+N228,T03,B,Moves required carbon reduction regulations for power plants from 2031-2050 to 2051-2070.
+N229,,none,"Helmet ordinances, not an energy topic."
+N230,T01,B,"Repeals provisions on development of solar, wind and storage capacity and renewable and zero-carbon generation."
+N230,T03,B,Repeals the bar on approving new utility-owned carbon-emitting generation and carbon regulations for generating units.
+N230,T04,B,Repeals authority for the carbon dioxide allowance auction program.
+N231,,none,Defines agrivoltaics and convenes an advisory panel without changing approval rules or funding.
+N232,T15,A,Doubles the per-kilowatt grant for renewable projects on brownfields.
+N233,,none,Local tax classification for electric landscaping equipment; not a vehicle or state support measure.
+N234,T08,A,Lets localities weigh grid impacts of high-energy users in zoning and requires applicants to disclose projected usage.
+N235,T14,A,"Lets individual customers above five megawatts buy from licensed suppliers, removing the current load cap."
+N236,T15,A,Creates a grant program to offset solar interconnection costs for public bodies.
+N237,T05,A,Requires a mechanism under which the utilities bear a share of fuel and purchased power cost variability.
+N238,,none,"Landlord statements of utility charges, not covered by any topic."
+N239,T27,A,Creates a grant fund for a power transformer manufacturer.
+N240,T19,A,Requires Appalachian Power to seek approval of a virtual power plant demand optimization pilot.
+N241,T15,A,Creates a tax credit for solar and battery storage installations.
+N242,,none,Lets localities require solar canopies over large parking areas; no topic covers solar mandates on development.
+N243,,none,Analysis and report on utility infrastructure only.
+N244,,none,Advisory task force and reports only.
+N245,T17,A,Requires utilities and suppliers to report annually their votes and actions at regional transmission entities.
+N246,T12,A,Requires data centers seeking a state grant to use rising shares of reclaimed water for cooling.
+N247,,none,"Search warrant procedure, not an energy topic."
+N248,,none,"Water and sewer fee discounts in one town, not an energy topic."
+N249,T11,A,Limits the data center equipment sales tax exemption to pre-operation purchases and efficiency-improving refreshes.
+N250,,none,"Farm vehicle warning lights, not an energy topic."
+N251,,none,Grants to localities for waste disposal at waste-to-energy plants; a waste management measure.
+N252,,none,Creates a research and technical assistance center without changing law within any topic.
+N253,T11,A,Creates a tax of $3 per square foot on data center facilities.
+N254,,none,Work group and report on carbon credits only.
+N255,T12,A,Requires emissions standards for standby generators at data centers.
+N256,T06,A,Makes ground-mounted solar a permitted use under ordinance criteria and requires localities to report reasons for adverse decisions.
+N257,T12,A,Requires monthly reporting of water supplied to data centers.
+N258,,none,Publishes which operators claim the data center exemption without changing the exemption.
+N259,T27,A,Directs the Department of Energy to develop training resources for the nuclear energy workforce.
+N260,T08,A,Requires a water-use site assessment before local approval of a new data center.
+N260,T12,A,Requires disclosure of expected data center water use and bars confidentiality terms that would hide it.
+N261,T09,A,Directs the commission to set geothermal capacity requirements for users with demand of 100 megawatts.
+N262,,none,"General public works prevailing wage and worker protection rules, not specific to energy construction."
+N263,,none,"Emergency vehicle lights, not an energy topic."
+N264,T03,A,Requires an independent evaluation of non-emitting options before a utility may seek approval of a carbon-emitting plant.
+N265,,none,Removes the highway use fee for fuel-efficient vehicles while leaving the electric vehicle fee unchanged.
+N266,,none,Statement of state policy on data centers without operative requirements.
+N267,,none,"Correctional facility visitation, not an energy topic."
+N268,,none,Creates a research and technical assistance center without changing law within any topic.
+N269,,none,"Rental agreement fee provisions, not an energy topic."
+N270,T17,A,Requires the utilities to file transportation electrification plans every three years.
+N270,T18,mixed,Permits utility tariffs for charging infrastructure but bars utility fast chargers within a set distance of private ones.
+N271,,none,"School indoor air quality inspections, not an energy topic."
+N272,T18,A,Widens the sales tax credit for electric vehicles bought in another state.
+N273,T17,A,"Expands integrated resource plan content, coverage and stakeholder access duties, though filing becomes triennial."
+N274,T01,B,Pauses annual portfolio requirements until 2044 and delays the 100 percent deadlines by 20 years.
+N274,T03,B,Moves required carbon reduction regulations for power plants from 2031-2050 to 2051-2070.
+N275,,none,"Dealer license plates, not an energy topic."
+N276,T15,A,Creates an income tax credit for buying and installing solar energy equipment.
+N277,T12,A,"Limits data center backup generator use and requires storage-first backup, emissions monitoring and reporting."
+N278,,none,"Water utility rate filings, not an energy topic."
+N279,,none,"Compost procurement and organic waste, not an energy topic."
+N280,T06,A,Requires automated instant permitting for compliant residential solar systems.
+N281,,none,States the commission's primary duty in general terms without a specific change within any topic.
+N282,,none,"State internship coordinator, not an energy topic."
+N283,T13,A,Releases an additional 525 megawatts of shared solar capacity and sets up a further expansion.
+N284,T09,A,Requires new facilities above 25 megawatts to obtain a commission certificate of operation.
+N285,T21,A,Requires the building code to adopt standards at least as stringent as each new energy conservation code.
+N286,,none,Assigns administration of existing in-lieu fees for small renewable projects.
+N287,,none,"Tribal consultation on permits, not an energy topic."
+N288,,none,Work group and report on data center generation and storage only.
+N289,T08,A,Requires a sound-profile site assessment before local approval of new high energy use facilities.
+N290,T20,A,Requires public service companies to pay prevailing wages on underground infrastructure work.

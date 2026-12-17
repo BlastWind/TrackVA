@@ -1,0 +1,6 @@
+measure,value
+"bills with identical (topic, end) sets",285/290 (98%)
+bills with identical topic sets,285/290 (98%)
+"same, among bills either rater gave a topic: identical (topic, end) sets",175/180 (97%)
+"same, among bills either rater gave a topic: identical topic sets",175/180 (97%)
+"Cohen's kappa, assigned or not, over 290 bills x 27 topics",0.99

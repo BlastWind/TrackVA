@@ -1,0 +1,1 @@
+energy_bills.csv lists bills of the 2026 regular session of the Virginia General Assembly on energy. Each row is one House or Senate bill. The title and the summary as introduced are taken from the Virginia Legislative Information System (LIS), with HTML tags removed. row_id is an arbitrary identifier and the row order carries no meaning.

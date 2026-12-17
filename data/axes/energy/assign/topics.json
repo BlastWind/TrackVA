@@ -1,0 +1,166 @@
+{
+ "topics": [
+  {
+   "id": "T01",
+   "question": "Amount and timing of renewable energy and storage that electric utilities must procure",
+   "end_a": "raises the required amounts, adds required categories, or moves deadlines earlier",
+   "end_b": "repeals, suspends or delays the requirements, or lowers the payments owed for missing them"
+  },
+  {
+   "id": "T02",
+   "question": "Which energy sources count toward the renewable energy portfolio standard",
+   "end_a": "adds sources that count",
+   "end_b": "removes or restricts sources that count"
+  },
+  {
+   "id": "T03",
+   "question": "Building, running and retiring power plants that emit carbon dioxide",
+   "end_a": "adds conditions or limits on building or running such plants, or requires their retirement",
+   "end_b": "removes such limits, exempts plants from retirement deadlines, or prohibits retirement until other conditions are met"
+  },
+  {
+   "id": "T04",
+   "question": "Participation in a carbon dioxide allowance trading program for power plants",
+   "end_a": "requires or authorizes participation in such a program",
+   "end_b": "repeals the authority for it, or prohibits recovering its costs from customers"
+  },
+  {
+   "id": "T05",
+   "question": "Which costs and returns electric and gas utilities may collect from customers through rates",
+   "end_a": "limits or conditions what a utility may recover, or shifts costs to the utility",
+   "end_b": "authorizes or extends recovery of additional costs from customers"
+  },
+  {
+   "id": "T06",
+   "question": "Approval of solar and battery storage projects",
+   "end_a": "limits the grounds or steps for refusing a project, makes projects permitted uses, or shortens permitting",
+   "end_b": "adds review steps, fees, restrictions or conditions a project must meet"
+  },
+  {
+   "id": "T07",
+   "question": "Approval of new high-voltage transmission lines",
+   "end_a": "shortens or sets deadlines for deciding applications, or limits grounds for refusal",
+   "end_b": "adds routing restrictions, review steps or hearing requirements"
+  },
+  {
+   "id": "T08",
+   "question": "Local and state approval of data centers",
+   "end_a": "adds assessments, hearings, zoning limits or other conditions before a data center may be approved",
+   "end_b": "removes or limits such conditions, or makes approval easier"
+  },
+  {
+   "id": "T09",
+   "question": "Conditions on electric service to very large electricity users",
+   "end_a": "adds certificates, demand-flexibility duties or other conditions on serving large users",
+   "end_b": "removes or limits such conditions"
+  },
+  {
+   "id": "T10",
+   "question": "Division of grid costs between very large electricity users and other customers",
+   "end_a": "shifts costs toward the large users",
+   "end_b": "shifts costs toward other customers, or limits charges on large users"
+  },
+  {
+   "id": "T11",
+   "question": "Taxes and tax exemptions for data centers",
+   "end_a": "narrows, conditions or ends an exemption, or adds a tax",
+   "end_b": "creates, widens or extends an exemption, or lowers a tax"
+  },
+  {
+   "id": "T12",
+   "question": "Backup generators, air emissions and water use at data centers",
+   "end_a": "adds limits, standards, monitoring or reporting",
+   "end_b": "removes or loosens such limits or reporting"
+  },
+  {
+   "id": "T13",
+   "question": "Customer-owned and shared solar (net metering, shared solar, plug-in solar)",
+   "end_a": "expands eligibility, raises caps or removes limits and charges on customers",
+   "end_b": "narrows eligibility, lowers caps or adds limits and charges on customers"
+  },
+  {
+   "id": "T14",
+   "question": "Buying or producing electricity outside the incumbent utility",
+   "end_a": "expands what customers or third parties may buy, sell or produce outside the incumbent utility",
+   "end_b": "restricts it"
+  },
+  {
+   "id": "T15",
+   "question": "State financial support for solar, storage, clean energy and efficient equipment",
+   "end_a": "creates or increases grants, tax credits, funds or financing",
+   "end_b": "reduces or ends them, or adds fees on such projects"
+  },
+  {
+   "id": "T16",
+   "question": "Bill assistance, weatherization and disconnection rules for residential customers",
+   "end_a": "expands assistance or limits disconnections and fees",
+   "end_b": "reduces assistance or widens when service may be disconnected"
+  },
+  {
+   "id": "T17",
+   "question": "Planning, reporting and oversight duties of electric utilities",
+   "end_a": "adds planning, reporting or oversight duties",
+   "end_b": "removes or reduces such duties"
+  },
+  {
+   "id": "T18",
+   "question": "Electric vehicles and charging",
+   "end_a": "adds funding, targets, tax relief or authority for electric vehicles or charging",
+   "end_b": "removes or reduces them, or adds fees or restrictions"
+  },
+  {
+   "id": "T19",
+   "question": "Demand response and demand flexibility programs",
+   "end_a": "authorizes or requires such programs",
+   "end_b": "prohibits or limits them"
+  },
+  {
+   "id": "T20",
+   "question": "Wage and apprenticeship rules on energy construction",
+   "end_a": "requires prevailing wages or apprenticeship hours",
+   "end_b": "removes or limits such requirements"
+  },
+  {
+   "id": "T21",
+   "question": "Energy efficiency standards for appliances and buildings",
+   "end_a": "sets or raises standards",
+   "end_b": "lowers standards or exempts buildings or products from them"
+  },
+  {
+   "id": "T22",
+   "question": "Local authority over gas-powered equipment and gas infrastructure",
+   "end_a": "grants localities or the state authority to restrict it, or adds safety standards",
+   "end_b": "limits or removes such authority or standards"
+  },
+  {
+   "id": "T23",
+   "question": "Undergrounding of power lines",
+   "end_a": "authorizes or requires undergrounding",
+   "end_b": "limits or prohibits it"
+  },
+  {
+   "id": "T24",
+   "question": "Liability of fossil fuel producers for climate-related costs",
+   "end_a": "imposes payments or liability",
+   "end_b": "limits or bars such liability"
+  },
+  {
+   "id": "T25",
+   "question": "Requirements on sellers of residential solar systems",
+   "end_a": "adds contract, disclosure or licensing requirements",
+   "end_b": "removes or reduces such requirements"
+  },
+  {
+   "id": "T26",
+   "question": "Political contributions and lobbying disclosure by utilities",
+   "end_a": "prohibits contributions or adds disclosure",
+   "end_b": "removes such prohibitions or disclosure"
+  },
+  {
+   "id": "T27",
+   "question": "State grants for energy equipment manufacturing and energy workforce training",
+   "end_a": "creates or increases such grants or programs",
+   "end_b": "reduces or ends them"
+  }
+ ]
+}

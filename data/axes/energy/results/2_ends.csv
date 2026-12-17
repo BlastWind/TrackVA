@@ -1,0 +1,28 @@
+topic,r1_A,r1_B,r1_mixed,r2_A,r2_B,r2_mixed,cons_A,cons_B,cons_mixed,flag
+T01,8,9,0,7,9,1,7,9,0,
+T02,8,1,0,8,1,0,8,1,0,under 2 consensus bills at an end
+T03,2,8,0,2,8,0,2,8,0,
+T04,2,3,0,2,3,0,2,3,0,
+T05,9,5,0,9,5,0,9,5,0,
+T06,10,1,0,10,1,0,10,1,0,under 2 consensus bills at an end
+T07,2,4,0,2,3,0,2,3,0,
+T08,11,0,0,10,0,0,10,0,0,under 2 consensus bills at an end
+T09,8,0,0,8,0,0,8,0,0,under 2 consensus bills at an end
+T10,4,0,0,6,0,0,4,0,0,under 2 consensus bills at an end
+T11,6,1,0,6,1,0,6,1,0,under 2 consensus bills at an end
+T12,9,0,0,8,0,0,8,0,0,under 2 consensus bills at an end
+T13,10,0,0,10,0,0,10,0,0,under 2 consensus bills at an end
+T14,11,0,0,10,0,0,10,0,0,under 2 consensus bills at an end
+T15,14,0,1,14,0,1,14,0,1,under 2 consensus bills at an end
+T16,8,0,0,8,0,0,8,0,0,under 2 consensus bills at an end
+T17,15,0,0,15,0,0,15,0,0,under 2 consensus bills at an end
+T18,5,0,2,5,0,2,5,0,2,under 2 consensus bills at an end
+T19,6,0,0,6,0,0,6,0,0,under 2 consensus bills at an end
+T20,4,0,0,4,0,0,4,0,0,under 2 consensus bills at an end
+T21,3,0,0,3,0,0,3,0,0,under 2 consensus bills at an end
+T22,3,0,0,3,0,0,3,0,0,under 2 consensus bills at an end
+T23,3,0,0,3,0,0,3,0,0,under 2 consensus bills at an end
+T24,2,0,0,2,0,0,2,0,0,under 2 consensus bills at an end
+T25,2,0,0,2,0,0,2,0,0,under 2 consensus bills at an end
+T26,2,0,0,2,0,0,2,0,0,under 2 consensus bills at an end
+T27,7,0,0,7,0,0,7,0,0,under 2 consensus bills at an end

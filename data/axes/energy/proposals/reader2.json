@@ -1,0 +1,484 @@
+{
+ "topics": [
+  {
+   "id": "B1",
+   "question": "Amount and timing of renewable energy and storage that electric utilities must procure",
+   "end_a": "raises the required amounts, adds new required categories, or moves deadlines earlier",
+   "end_b": "repeals, suspends, or delays the requirements, or lowers the payments owed for missing them",
+   "scope": "Covers the renewable energy portfolio standard percentages and deadlines, the deficiency payments that enforce them, and the related offshore wind, storage and zero-carbon procurement targets. Out: which sources count toward the standard (B2), rules on carbon-emitting plants (B3), and emissions trading (B4). HB1090 (N208) swaps the standard for an emissions-intensity target and N139 moves solar targets both ways; neither is listed at an end.",
+   "end_a_rows": [
+    "N004",
+    "N040",
+    "N192",
+    "N104",
+    "N190",
+    "N067",
+    "N106"
+   ],
+   "end_b_rows": [
+    "N020",
+    "N031",
+    "N093",
+    "N095",
+    "N206",
+    "N230",
+    "N228",
+    "N274"
+   ]
+  },
+  {
+   "id": "B2",
+   "question": "Which energy sources count toward the renewable energy portfolio standard",
+   "end_a": "adds sources that count (nuclear, fusion, other zero-carbon generation, remediated mine gas)",
+   "end_b": "removes or restricts sources that count (certain waste-to-energy, landfill gas and biomass output)",
+   "scope": "Covers only the list of eligible sources and the conditions a source must meet to earn certificates. Out: how much must be procured and by when (B1). A bill that sets aside a share for one source already eligible (geothermal, N104 and N190) is in B1.",
+   "end_a_rows": [
+    "N054",
+    "N181",
+    "N200",
+    "N169",
+    "N150",
+    "N186",
+    "N115",
+    "N139"
+   ],
+   "end_b_rows": [
+    "N053"
+   ]
+  },
+  {
+   "id": "B3",
+   "question": "Building, running and retiring power plants that emit carbon dioxide",
+   "end_a": "adds conditions before such plants may be built or used, or withholds a benefit from users of them",
+   "end_b": "removes limits on building them, exempts plants from the retirement deadline, or prohibits retirement until other conditions are met",
+   "scope": "Covers the 2045 retirement requirement, limits on approving new carbon-emitting utility generation, and conditions on carbon-emitting generation located at large customers. Out: emergency backup generators at data centers (one-ended area), renewable procurement amounts (B1), and emissions trading (B4).",
+   "end_a_rows": [
+    "N264",
+    "N195"
+   ],
+   "end_b_rows": [
+    "N046",
+    "N123",
+    "N090",
+    "N206",
+    "N230"
+   ]
+  },
+  {
+   "id": "B4",
+   "question": "Participation in a carbon dioxide allowance trading program for power plants (Regional Greenhouse Gas Initiative)",
+   "end_a": "requires the state to establish the allowance auction and rejoin the program",
+   "end_b": "repeals the authority for the program, or prohibits utilities from recovering its costs from customers",
+   "scope": "Covers the allowance auction, the regulations that cap power plant carbon dioxide emissions for trading, and who bears the cost of allowances. Out: other rules on carbon-emitting plants (B3).",
+   "end_a_rows": [
+    "N130",
+    "N137"
+   ],
+   "end_b_rows": [
+    "N206",
+    "N230",
+    "N090"
+   ]
+  },
+  {
+   "id": "B5",
+   "question": "Which costs and returns utilities may collect from customers through rates",
+   "end_a": "limits or conditions what a utility may recover (caps return on equity, excludes categories of cost, requires refunds or cost sharing, limits how often rates may rise)",
+   "end_b": "authorizes or extends recovery of additional costs from customers",
+   "scope": "Covers rate of return, fuel and purchased power pass-through, rate adjustment clauses, and named cost categories such as lobbying, advertising, project development and vehicle charging infrastructure. Out: how costs are divided between customer classes such as data centers and households (one-ended area), and bill assistance programs (one-ended area).",
+   "end_a_rows": [
+    "N033",
+    "N080",
+    "N084",
+    "N085",
+    "N198",
+    "N237",
+    "N144",
+    "N131",
+    "N278"
+   ],
+   "end_b_rows": [
+    "N123",
+    "N115",
+    "N010",
+    "N022",
+    "N141",
+    "N058",
+    "N270"
+   ]
+  },
+  {
+   "id": "B6",
+   "question": "Approval of solar and battery storage projects",
+   "end_a": "limits the grounds or steps for local approval, makes projects permitted uses, or sets automated or time-limited permitting",
+   "end_b": "adds a review step, a fee, or a condition that a project must meet",
+   "scope": "Covers local zoning and permitting of ground-mounted solar, storage and residential solar, and state steps laid on top of them. Out: public grants and tax credits for solar (one-ended area), installer contract rules, and rules on small plug-in solar devices in utility law except where they limit local prohibition.",
+   "end_a_rows": [
+    "N001",
+    "N256",
+    "N070",
+    "N143",
+    "N045",
+    "N042",
+    "N280",
+    "N217",
+    "N015",
+    "N120"
+   ],
+   "end_b_rows": [
+    "N203",
+    "N145"
+   ]
+  },
+  {
+   "id": "B7",
+   "question": "Approval of new high-voltage transmission lines",
+   "end_a": "sets a deadline for the State Corporation Commission to decide applications",
+   "end_b": "adds routing restrictions or hearing requirements that a line must satisfy",
+   "scope": "Covers Commission proceedings and route requirements for lines of 138 kilovolts or more, and local conveyance of land for lines. Out: undergrounding pilots and who pays for them (one-ended area). N014 and N212 both restrict routes by a priority order and ask for ways to speed siting in existing corridors; they are not listed at an end.",
+   "end_a_rows": [
+    "N041",
+    "N217"
+   ],
+   "end_b_rows": [
+    "N216",
+    "N049"
+   ]
+  }
+ ],
+ "one_ended": [
+  {
+   "name": "Local and state approval of data centers and other large electricity users",
+   "direction": "adds assessments, hearings, zoning limits, certificates or a moratorium before approval or service",
+   "rows": [
+    "N052",
+    "N201",
+    "N158",
+    "N147",
+    "N180",
+    "N289",
+    "N260",
+    "N097",
+    "N234",
+    "N103",
+    "N224",
+    "N284",
+    "N047",
+    "N204"
+   ]
+  },
+  {
+   "name": "Who pays grid costs caused by data centers and other large electricity users",
+   "direction": "shifts costs from other customers to the large users, or orders review of whether other customers subsidise them",
+   "rows": [
+    "N171",
+    "N221",
+    "N118",
+    "N043",
+    "N030",
+    "N148"
+   ]
+  },
+  {
+   "name": "Taxes and tax exemptions for data centers",
+   "direction": "narrows or conditions the sales tax exemption, adds a tax, or requires disclosure (N019, a lower local tax rate for cleaner backup generators, is the only bill pulling the other way)",
+   "rows": [
+    "N027",
+    "N087",
+    "N195",
+    "N249",
+    "N188",
+    "N253",
+    "N258",
+    "N246"
+   ]
+  },
+  {
+   "name": "Backup generators, air emissions and water use at data centers",
+   "direction": "adds limits, standards, monitoring or reporting",
+   "rows": [
+    "N063",
+    "N277",
+    "N255",
+    "N210",
+    "N005",
+    "N037",
+    "N257",
+    "N211"
+   ]
+  },
+  {
+   "name": "Bill assistance, weatherization and shutoff rules for residential utility customers",
+   "direction": "expands eligibility or funding, extends programs, or limits disconnections and fees",
+   "rows": [
+    "N109",
+    "N172",
+    "N157",
+    "N010",
+    "N022",
+    "N141",
+    "N081",
+    "N125",
+    "N113",
+    "N227",
+    "N009",
+    "N248",
+    "N075",
+    "N173",
+    "N127",
+    "N055",
+    "N050",
+    "N082"
+   ]
+  },
+  {
+   "name": "Customer-owned generation, shared solar and supply from non-utility sellers",
+   "direction": "expands what customers may own or buy outside the incumbent utility",
+   "rows": [
+    "N012",
+    "N015",
+    "N094",
+    "N120",
+    "N129",
+    "N036",
+    "N096",
+    "N017",
+    "N194",
+    "N167",
+    "N283",
+    "N062",
+    "N142",
+    "N007",
+    "N166",
+    "N235",
+    "N108",
+    "N114"
+   ]
+  },
+  {
+   "name": "Public grants, tax credits and financing for solar, storage and other clean energy projects",
+   "direction": "creates or increases public funding",
+   "rows": [
+    "N035",
+    "N179",
+    "N073",
+    "N241",
+    "N276",
+    "N152",
+    "N236",
+    "N218",
+    "N232",
+    "N136",
+    "N126"
+   ]
+  },
+  {
+   "name": "Demand flexibility and grid utilization programs",
+   "direction": "requires utilities or regulators to set them up",
+   "rows": [
+    "N105",
+    "N134",
+    "N088",
+    "N116",
+    "N193",
+    "N240"
+   ]
+  },
+  {
+   "name": "Energy efficiency standards for appliances and buildings",
+   "direction": "sets or raises minimum standards, or adds incentives",
+   "rows": [
+    "N048",
+    "N086",
+    "N285",
+    "N159",
+    "N176"
+   ]
+  },
+  {
+   "name": "Electric vehicles and charging",
+   "direction": "adds funding, targets or local authority to require charging infrastructure",
+   "rows": [
+    "N177",
+    "N196",
+    "N098",
+    "N091",
+    "N272"
+   ]
+  },
+  {
+   "name": "Prevailing wage and apprenticeship rules on energy construction work",
+   "direction": "requires prevailing wage or apprentice hours",
+   "rows": [
+    "N068",
+    "N133",
+    "N112",
+    "N290"
+   ]
+  },
+  {
+   "name": "Utility political activity and disclosure",
+   "direction": "prohibits contributions or requires reporting of votes and spending",
+   "rows": [
+    "N072",
+    "N084",
+    "N215",
+    "N245",
+    "N154"
+   ]
+  },
+  {
+   "name": "Liability of fossil fuel producers for climate costs",
+   "direction": "imposes cost recovery payments on large producers",
+   "rows": [
+    "N132",
+    "N146"
+   ]
+  },
+  {
+   "name": "Local authority to require or restrict equipment (parking-lot solar canopies, gas leaf blowers)",
+   "direction": "grants localities new authority",
+   "rows": [
+    "N076",
+    "N199",
+    "N242",
+    "N016",
+    "N110"
+   ]
+  },
+  {
+   "name": "Undergrounding of power lines",
+   "direction": "authorizes undergrounding with localities or local customers paying the added cost",
+   "rows": [
+    "N038",
+    "N178",
+    "N064"
+   ]
+  },
+  {
+   "name": "State grants for transformer manufacturing and energy workforce training",
+   "direction": "creates grants or training programs",
+   "rows": [
+    "N100",
+    "N160",
+    "N213",
+    "N239",
+    "N074",
+    "N138",
+    "N259"
+   ]
+  }
+ ],
+ "off_subject_or_directionless": [
+  "N003",
+  "N006",
+  "N008",
+  "N011",
+  "N013",
+  "N018",
+  "N021",
+  "N023",
+  "N024",
+  "N025",
+  "N026",
+  "N028",
+  "N029",
+  "N032",
+  "N044",
+  "N057",
+  "N060",
+  "N066",
+  "N069",
+  "N079",
+  "N102",
+  "N107",
+  "N117",
+  "N121",
+  "N122",
+  "N149",
+  "N153",
+  "N155",
+  "N162",
+  "N164",
+  "N168",
+  "N170",
+  "N182",
+  "N183",
+  "N184",
+  "N185",
+  "N187",
+  "N191",
+  "N197",
+  "N207",
+  "N209",
+  "N214",
+  "N222",
+  "N223",
+  "N229",
+  "N238",
+  "N247",
+  "N250",
+  "N262",
+  "N263",
+  "N265",
+  "N267",
+  "N269",
+  "N271",
+  "N275",
+  "N279",
+  "N282",
+  "N287",
+  "N065",
+  "N071",
+  "N128",
+  "N140",
+  "N219",
+  "N225",
+  "N254",
+  "N039",
+  "N111",
+  "N051",
+  "N061",
+  "N243",
+  "N119",
+  "N220",
+  "N124",
+  "N161",
+  "N205",
+  "N189",
+  "N202",
+  "N244",
+  "N252",
+  "N268",
+  "N288",
+  "N056",
+  "N034",
+  "N101",
+  "N078",
+  "N083",
+  "N231",
+  "N099",
+  "N273",
+  "N226",
+  "N175",
+  "N286",
+  "N002",
+  "N165",
+  "N014",
+  "N212",
+  "N059",
+  "N163",
+  "N077",
+  "N092",
+  "N135",
+  "N174",
+  "N208",
+  "N251",
+  "N089",
+  "N261",
+  "N266",
+  "N281",
+  "N156"
+ ],
+ "notes": "I read all 290 rows and grouped bills by the legal change each makes, then kept as topics only the groups where bills change the law in opposite directions. Most opposition in this file is around the 2020 clean-energy requirements on utilities, which I split into four axes (amount and timing, eligible sources, carbon-emitting plants, emissions trading) because single bills take different positions on each. Most data center, consumer assistance and customer-generation bills pull the same way, so they are listed as one-ended areas. Rows can appear in more than one list when one bill makes changes on more than one question."
+}

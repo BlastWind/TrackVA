@@ -1,0 +1,76 @@
+row_id_a,bill_a,row_id_b,bill_b,how_identified,introduced_summaries_same_text
+N002,HB1439,N165,SB823,same scorecard item (10); identical title,yes
+N010,HB1393,N022,SB253,near-identical title (ratio 0.99),no
+N012,HB395,N120,SB250,identical title,no
+N014,HB889,N212,SB497,identical title,yes
+N015,HB779,N120,SB250,near-identical title (ratio 0.91),no
+N021,HB1082,N168,SB307,identical title,yes
+N031,HB615,N093,SB40,near-identical title (ratio 0.96),no
+N033,HB1075,N080,SB691,identical title,yes
+N034,HB3,N101,SB5,identical title,no
+N038,HB1487,N178,SB827,identical title,yes
+N039,HB903,N111,SB251,identical title,yes
+N047,HB1151,N204,SB423,identical title,yes
+N048,HB672,N086,SB256,identical title,yes
+N058,HB1225,N270,SB407,same scorecard item (20); identical title,yes
+N059,HB1191,N163,SB377,identical title,yes
+N067,HB1065,N106,SB508,identical title,yes
+N070,HB891,N143,SB443,identical title,yes
+N074,HB67,N138,SB25,same scorecard item (2),yes
+N075,HB828,N173,SB516,identical title,yes
+N078,HB508,N083,SB340,same scorecard item (5); identical title,yes
+N082,HB1062,N050,SB327,identical title,yes
+N088,HB434,N116,SB621,identical title,no
+N094,HB928,N120,SB250,identical title,no
+N104,HB1102,N190,SB252,identical title,yes
+N105,HB284,N134,SB371,same scorecard item (3); identical title,yes
+N110,HB881,N016,SB687,identical title,yes
+N114,HB562,N108,SB487,identical title,yes
+N119,HB906,N220,SB551,identical title,yes
+N122,HB312,N155,SB767,identical title,yes
+N125,HB2,N081,SB72,identical title,yes
+N130,HB397,N137,SB802,same scorecard item (4); identical title,no
+N141,HB634,N022,SB253,identical title,yes
+N142,HB809,N062,SB255,identical title,yes
+N142,HB809,N283,SB254,near-identical title (ratio 0.99),no
+N146,HB847,N132,SB420,identical title,yes
+N149,HB1011,N279,SB226,identical title,no
+N153,HB769,N162,SB743,identical title,yes
+N160,HB1530,N100,SB836,identical title,yes
+N167,HB807,N283,SB254,same scorecard item (8); identical title,yes
+N167,HB807,N062,SB255,near-identical title (ratio 0.99),no
+N169,HB369,N139,SB598,identical title,no
+N169,HB369,N150,SB470,identical title,no
+N171,HB503,N221,SB466,identical title,no
+N179,HB1444,N035,SB225,identical title,yes
+N180,HB153,N201,SB94,same scorecard item (18); identical title,no
+N181,HB1445,N054,SB457,identical title,yes
+N186,HB565,N139,SB598,identical title,no
+N186,HB565,N150,SB470,identical title,yes
+N187,HB648,N028,SB360,identical title,no
+N192,HB895,N040,SB448,same scorecard item (9); identical title,yes
+N194,HB628,N017,SB175,same scorecard item (7); identical title,no
+N197,HB317,N162,SB743,identical title,no
+N198,HB1256,N237,SB505,identical title,yes
+N199,HB1234,N076,SB26,identical title,yes
+N200,HB1106,N054,SB457,identical title,yes
+N202,HB285,N244,SB223,identical title,no
+N205,HB633,N161,SB515,identical title,yes
+N217,HB466,N041,SB310,identical title,no
+N224,HB155,N284,SB619,identical title,yes
+N227,HB770,N113,SB650,identical title,no
+N228,HB1031,N274,SB562,identical title,yes
+N232,HB1089,N218,SB415,identical title,yes
+N234,HB1112,N097,SB554,identical title,yes
+N235,HB921,N166,SB818,identical title,yes
+N236,HB683,N152,SB659,identical title,yes
+N239,HB799,N213,SB403,identical title,no
+N241,HB1133,N073,SB834,near-identical title (ratio 0.96),no
+N243,HB114,N061,SB267,near-identical title (ratio 0.91),no
+N245,HB84,N215,SB777,identical title,no
+N253,HB641,N188,SB393,identical title,no
+N256,HB711,N001,SB347,identical title,yes
+N260,HB496,N037,SB553,same scorecard item (24); identical title,no
+N268,HB918,N252,SB510,identical title,yes
+N273,HB429,N099,SB249,identical title,no
+N280,HB590,N042,SB382,same scorecard item (6); identical title,yes

@@ -1,0 +1,338 @@
+AXIS-FINDING TEST: SCORES
+Base: data/axes/energy
+Bills in key: 290. Covered by rater1: 290, by rater2: 290, by both: 290. Topics: 27.
+Consensus = assignments where both raters gave the same topic and the same end.
+
+Topics:
+  T01 [two-ended] Amount and timing of renewable energy and storage that electric utilities must procure
+        A: raises the required amounts, adds required categories, or moves deadlines earlier
+        B: repeals, suspends or delays the requirements, or lowers the payments owed for missing them
+  T02 [two-ended] Which energy sources count toward the renewable energy portfolio standard
+        A: adds sources that count
+        B: removes or restricts sources that count
+  T03 [two-ended] Building, running and retiring power plants that emit carbon dioxide
+        A: adds conditions or limits on building or running such plants, or requires their retirement
+        B: removes such limits, exempts plants from retirement deadlines, or prohibits retirement until other conditions are met
+  T04 [two-ended] Participation in a carbon dioxide allowance trading program for power plants
+        A: requires or authorizes participation in such a program
+        B: repeals the authority for it, or prohibits recovering its costs from customers
+  T05 [two-ended] Which costs and returns electric and gas utilities may collect from customers through rates
+        A: limits or conditions what a utility may recover, or shifts costs to the utility
+        B: authorizes or extends recovery of additional costs from customers
+  T06 [two-ended] Approval of solar and battery storage projects
+        A: limits the grounds or steps for refusing a project, makes projects permitted uses, or shortens permitting
+        B: adds review steps, fees, restrictions or conditions a project must meet
+  T07 [two-ended] Approval of new high-voltage transmission lines
+        A: shortens or sets deadlines for deciding applications, or limits grounds for refusal
+        B: adds routing restrictions, review steps or hearing requirements
+  T08 [one-ended] Local and state approval of data centers
+        A: adds assessments, hearings, zoning limits or other conditions before a data center may be approved
+        B: removes or limits such conditions, or makes approval easier
+  T09 [one-ended] Conditions on electric service to very large electricity users
+        A: adds certificates, demand-flexibility duties or other conditions on serving large users
+        B: removes or limits such conditions
+  T10 [one-ended] Division of grid costs between very large electricity users and other customers
+        A: shifts costs toward the large users
+        B: shifts costs toward other customers, or limits charges on large users
+  T11 [one-ended] Taxes and tax exemptions for data centers
+        A: narrows, conditions or ends an exemption, or adds a tax
+        B: creates, widens or extends an exemption, or lowers a tax
+  T12 [one-ended] Backup generators, air emissions and water use at data centers
+        A: adds limits, standards, monitoring or reporting
+        B: removes or loosens such limits or reporting
+  T13 [one-ended] Customer-owned and shared solar (net metering, shared solar, plug-in solar)
+        A: expands eligibility, raises caps or removes limits and charges on customers
+        B: narrows eligibility, lowers caps or adds limits and charges on customers
+  T14 [one-ended] Buying or producing electricity outside the incumbent utility
+        A: expands what customers or third parties may buy, sell or produce outside the incumbent utility
+        B: restricts it
+  T15 [one-ended] State financial support for solar, storage, clean energy and efficient equipment
+        A: creates or increases grants, tax credits, funds or financing
+        B: reduces or ends them, or adds fees on such projects
+  T16 [one-ended] Bill assistance, weatherization and disconnection rules for residential customers
+        A: expands assistance or limits disconnections and fees
+        B: reduces assistance or widens when service may be disconnected
+  T17 [one-ended] Planning, reporting and oversight duties of electric utilities
+        A: adds planning, reporting or oversight duties
+        B: removes or reduces such duties
+  T18 [one-ended] Electric vehicles and charging
+        A: adds funding, targets, tax relief or authority for electric vehicles or charging
+        B: removes or reduces them, or adds fees or restrictions
+  T19 [one-ended] Demand response and demand flexibility programs
+        A: authorizes or requires such programs
+        B: prohibits or limits them
+  T20 [one-ended] Wage and apprenticeship rules on energy construction
+        A: requires prevailing wages or apprenticeship hours
+        B: removes or limits such requirements
+  T21 [one-ended] Energy efficiency standards for appliances and buildings
+        A: sets or raises standards
+        B: lowers standards or exempts buildings or products from them
+  T22 [one-ended] Local authority over gas-powered equipment and gas infrastructure
+        A: grants localities or the state authority to restrict it, or adds safety standards
+        B: limits or removes such authority or standards
+  T23 [one-ended] Undergrounding of power lines
+        A: authorizes or requires undergrounding
+        B: limits or prohibits it
+  T24 [one-ended] Liability of fossil fuel producers for climate-related costs
+        A: imposes payments or liability
+        B: limits or bars such liability
+  T25 [one-ended] Requirements on sellers of residential solar systems
+        A: adds contract, disclosure or licensing requirements
+        B: removes or reduces such requirements
+  T26 [one-ended] Political contributions and lobbying disclosure by utilities
+        A: prohibits contributions or adds disclosure
+        B: removes such prohibitions or disclosure
+  T27 [one-ended] State grants for energy equipment manufacturing and energy workforce training
+        A: creates or increases such grants or programs
+        B: reduces or ends them
+
+1. Inter-rater agreement
+========================
+  topic  both  only_rater1  only_rater2  same_end
+  T01    17    0            0            16
+  T02    9     0            0            9
+  T03    10    0            0            10
+  T04    5     0            0            5
+  T05    14    0            0            14
+  T06    11    0            0            11
+  T07    5     1            0            5
+  T08    10    1            0            10
+  T09    8     0            0            8
+  T10    4     0            2            4
+  T11    7     0            0            7
+  T12    8     1            0            8
+  T13    10    0            0            10
+  T14    10    1            0            10
+  T15    15    0            0            15
+  T16    8     0            0            8
+  T17    15    0            0            15
+  T18    7     0            0            7
+  T19    6     0            0            6
+  T20    4     0            0            4
+  T21    3     0            0            3
+  T22    3     0            0            3
+  T23    3     0            0            3
+  T24    2     0            0            2
+  T25    2     0            0            2
+  T26    2     0            0            2
+  T27    7     0            0            7
+
+  measure                                                                   value
+  bills with identical (topic, end) sets                                    285/290 (98%)
+  bills with identical topic sets                                           285/290 (98%)
+  same, among bills either rater gave a topic: identical (topic, end) sets  175/180 (97%)
+  same, among bills either rater gave a topic: identical topic sets         175/180 (97%)
+  Cohen's kappa, assigned or not, over 290 bills x 27 topics                0.99
+
+Direct end conflicts (same topic, A vs B): 0
+  (none)
+
+2. Bills at each end
+====================
+  topic  r1_A  r1_B  r1_mixed  r2_A  r2_B  r2_mixed  cons_A  cons_B  cons_mixed  flag
+  T01    8     9     0         7     9     1         7       9       0
+  T02    8     1     0         8     1     0         8       1       0           under 2 consensus bills at an end
+  T03    2     8     0         2     8     0         2       8       0
+  T04    2     3     0         2     3     0         2       3       0
+  T05    9     5     0         9     5     0         9       5       0
+  T06    10    1     0         10    1     0         10      1       0           under 2 consensus bills at an end
+  T07    2     4     0         2     3     0         2       3       0
+  T08    11    0     0         10    0     0         10      0       0           under 2 consensus bills at an end
+  T09    8     0     0         8     0     0         8       0       0           under 2 consensus bills at an end
+  T10    4     0     0         6     0     0         4       0       0           under 2 consensus bills at an end
+  T11    6     1     0         6     1     0         6       1       0           under 2 consensus bills at an end
+  T12    9     0     0         8     0     0         8       0       0           under 2 consensus bills at an end
+  T13    10    0     0         10    0     0         10      0       0           under 2 consensus bills at an end
+  T14    11    0     0         10    0     0         10      0       0           under 2 consensus bills at an end
+  T15    14    0     1         14    0     1         14      0       1           under 2 consensus bills at an end
+  T16    8     0     0         8     0     0         8       0       0           under 2 consensus bills at an end
+  T17    15    0     0         15    0     0         15      0       0           under 2 consensus bills at an end
+  T18    5     0     2         5     0     2         5       0       2           under 2 consensus bills at an end
+  T19    6     0     0         6     0     0         6       0       0           under 2 consensus bills at an end
+  T20    4     0     0         4     0     0         4       0       0           under 2 consensus bills at an end
+  T21    3     0     0         3     0     0         3       0       0           under 2 consensus bills at an end
+  T22    3     0     0         3     0     0         3       0       0           under 2 consensus bills at an end
+  T23    3     0     0         3     0     0         3       0       0           under 2 consensus bills at an end
+  T24    2     0     0         2     0     0         2       0       0           under 2 consensus bills at an end
+  T25    2     0     0         2     0     0         2       0       0           under 2 consensus bills at an end
+  T26    2     0     0         2     0     0         2       0       0           under 2 consensus bills at an end
+  T27    7     0     0         7     0     0         7       0       0           under 2 consensus bills at an end
+
+3. Controls
+===========
+  rater   control_rows  left_with_no_topic
+  rater1  20            20
+  rater2  20            20
+
+4. Companion pairs given identical assignments
+==============================================
+  summaries_same_text  rater   pairs  identical  share  identical_because_both_no_topic
+  yes                  rater1  46     46         1.00   11
+  yes                  rater2  46     46         1.00   11
+  no                   rater1  29     25         0.86   7
+  no                   rater2  29     25         0.86   7
+
+5. Scorecard items by end (the group supports every item)
+=========================================================
+Scorecard items: 14 (companions sharing an item number count once). An item with companions at different ends is counted under 'differ'.
+  topic  r1_A  r1_B  r1_mixed  r1_differ  r2_A  r2_B  r2_mixed  r2_differ  cons_A  cons_B  cons_mixed  cons_differ  flag
+  T01    1     0     0         0          1     0     0         0          1       0       0           0
+  T04    1     0     0         0          1     0     0         0          1       0       0           0
+  T06    1     0     0         0          1     0     0         0          1       0       0           0
+  T08    2     0     0         0          2     0     0         0          2       0       0           0
+  T09    1     0     0         0          1     0     0         0          1       0       0           0
+  T12    1     0     0         0          1     0     0         0          1       0       0           0
+  T13    1     0     0         0          1     0     0         0          1       0       0           0
+  T14    1     0     0         0          1     0     0         0          1       0       0           0
+  T17    1     0     0         0          1     0     0         0          1       0       0           0
+  T18    1     0     1         0          1     0     1         0          1       0       1           0
+  T19    1     0     0         0          1     0     0         0          1       0       0           0
+  T25    1     0     0         0          1     0     0         0          1       0       0           0
+  T27    1     0     0         0          1     0     0         0          1       0       0           0
+
+Topics where scorecard items sit at both A and B: none
+
+6. Vote coherence (consensus assignments, final passage votes, per chamber)
+===========================================================================
+Party is NOT available in these files, so nothing here is compared with party.
+If correlations are high everywhere (see the baseline), votes mostly follow one overall
+divide rather than the topic, and a high within-topic figure says little about the topic.
+Contested = smaller of Y and N is at least 10% of Y+N. X and A count as missing.
+A pair of bills needs at least 20 members voting Y or N on both. Mixed-end bills are
+not oriented and are in no pair. End A: Y=+1, N=-1. End B: Y=-1, N=+1.
+
+Final passage votes (one per bill and chamber): 310, on 165 bills. Contested: 170.
+Bill-chambers with more than one final passage vote (latest used): 0.
+Block votes among final passage votes: 20; unanimous (no N): 20; with any N: 0; contested: 0.
+Unanimous block votes are never contested, so they are in no pair. No block vote had an N, so none is in any pair.
+Member ids in final passage votes not in members.csv: 0.
+
+  topic  chamber  consensus_bills  with_final_vote  contested  contested_A_or_B  pairs  pairs_that_are_companions  pairs_skipped  mean_corr  min_corr
+  T01    H        16               6                6          6                 15     3                          0              0.90       0.81
+  T01    S        16               6                6          6                 15     3                          0              0.90       0.79
+  T02    H        9                3                0          0                 0      0                          0
+  T02    S        9                3                0          0                 0      0                          0
+  T03    H        10               1                0          0                 0      0                          0
+  T03    S        10               1                0          0                 0      0                          0
+  T04    H        5                2                2          2                 1      1                          0              1.00       1.00
+  T04    S        5                2                2          2                 1      1                          0              1.00       1.00
+  T05    H        14               7                3          3                 3      1                          0              -0.02      -0.48
+  T05    S        14               6                1          1                 0      0                          0
+  T06    H        11               9                9          9                 36     4                          0              0.79       0.38
+  T06    S        11               9                9          9                 36     4                          0              0.60       -0.31
+  T07    H        5                5                3          3                 3      1                          0              0.02       -0.44
+  T07    S        5                5                1          1                 0      0                          0
+  T08    H        10               3                2          2                 1      0                          0              0.42       0.42
+  T08    S        10               3                3          3                 3      1                          0              0.80       0.76
+  T09    H        8                4                2          2                 1      1                          0              0.98       0.98
+  T09    S        8                5                3          3                 3      1                          0              0.85       0.78
+  T10    H        4                0                0          0                 0      0                          0
+  T10    S        4                0                0          0                 0      0                          0
+  T11    H        7                1                1          1                 0      0                          0
+  T11    S        7                0                0          0                 0      0                          0
+  T12    H        8                3                3          3                 3      0                          0              0.75       0.63
+  T12    S        8                3                2          2                 1      0                          0              0.89       0.89
+  T13    H        10               7                3          3                 3      0                          0              0.70       0.56
+  T13    S        10               7                7          7                 21     5                          0              0.72       0.48
+  T14    H        10               5                0          0                 0      0                          0
+  T14    S        10               5                2          2                 1      1                          0              0.84       0.84
+  T15    H        15               4                4          4                 6      2                          0              0.65       0.53
+  T15    S        15               6                4          4                 6      1                          0              0.72       0.54
+  T16    H        8                7                7          7                 21     2                          0              0.83       0.55
+  T16    S        8                7                5          5                 10     1                          0              0.89       0.74
+  T17    H        15               12               4          4                 6      1                          0              0.62       0.51
+  T17    S        15               12               8          8                 28     3                          0              0.97       0.89
+  T18    H        7                4                2          1                 0      0                          0
+  T18    S        7                3                1          1                 0      0                          0
+  T19    H        6                5                0          0                 0      0                          0
+  T19    S        6                5                3          3                 3      1                          0              0.53       0.38
+  T20    H        4                1                1          1                 0      0                          0
+  T20    S        4                1                1          1                 0      0                          0
+  T21    H        3                2                2          2                 1      1                          0              0.98       0.98
+  T21    S        3                2                2          2                 1      1                          0              1.00       1.00
+  T22    H        3                1                0          0                 0      0                          0
+  T22    S        3                1                0          0                 0      0                          0
+  T23    H        3                3                3          3                 3      1                          0              1.00       1.00
+  T23    S        3                3                3          3                 3      1                          0              0.84       0.76
+  T24    H        2                0                0          0                 0      0                          0
+  T24    S        2                0                0          0                 0      0                          0
+  T25    H        2                2                0          0                 0      0                          0
+  T25    S        2                2                0          0                 0      0                          0
+  T26    H        2                0                0          0                 0      0                          0
+  T26    S        2                0                0          0                 0      0                          0
+  T27    H        7                6                2          2                 1      1                          0              0.81       0.81
+  T27    S        7                6                2          2                 1      1                          0              1.00       1.00
+
+Baseline: every pair of contested final passage votes in the whole bill set, votes NOT
+oriented, any topic or none. Mean of the absolute correlation.
+  chamber  contested_bills  pairs  mean_abs_corr  min_abs_corr
+  H        85               3570   0.73           0.06
+  S        85               3570   0.80           0.02
+
+7. Topics the proposers marked one-ended
+========================================
+Tests the idea that an axis with bills at one end is still valid if their votes were contested.
+  topic  consensus_bills  cons_A  cons_B  cons_mixed  with_contested_final_vote_either_chamber
+  T08    10               10      0       0           3
+  T09    8                8       0       0           5
+  T10    4                4       0       0           0
+  T11    7                6       1       0           1
+  T12    8                8       0       0           3
+  T13    10               10      0       0           7
+  T14    10               10      0       0           2
+  T15    15               14      0       1           6
+  T16    8                8       0       0           7
+  T17    15               15      0       0           9
+  T18    7                5       0       2           2
+  T19    6                6       0       0           3
+  T20    4                4       0       0           2
+  T21    3                3       0       0           2
+  T22    3                3       0       0           0
+  T23    3                3       0       0           3
+  T24    2                2       0       0           0
+  T25    2                2       0       0           0
+  T26    2                2       0       0           0
+  T27    7                7       0       0           2
+
+8. Summary
+==========
+  topic  kind       cons_A  cons_B  end_agreement  contested_votes  mean_oriented_corr  suggested_status
+  T01    two-ended  7       9       16/17          6                0.90                two real ends
+  T02    two-ended  8       1       9/9            0                                    one end, uncontested
+  T03    two-ended  2       8       10/10          0                                    two real ends
+  T04    two-ended  2       3       5/5            2                1.00                two real ends
+  T05    two-ended  9       5       14/14          3                -0.02               two real ends
+  T06    two-ended  10      1       11/11          9                0.69                one end, contested
+  T07    two-ended  2       3       5/5            3                0.02                two real ends
+  T08    one-ended  10      0       10/10          3                0.71                one end, contested
+  T09    one-ended  8       0       8/8            5                0.88                one end, contested
+  T10    one-ended  4       0       4/4            0                                    one end, uncontested
+  T11    one-ended  6       1       7/7            1                                    one end, uncontested
+  T12    one-ended  8       0       8/8            3                0.79                one end, contested
+  T13    one-ended  10      0       10/10          7                0.72                one end, contested
+  T14    one-ended  10      0       10/10          2                0.84                one end, contested
+  T15    one-ended  14      0       15/15          6                0.69                one end, contested
+  T16    one-ended  8       0       8/8            7                0.85                one end, contested
+  T17    one-ended  15      0       15/15          9                0.91                one end, contested
+  T18    one-ended  5       0       7/7            2                                    one end, contested
+  T19    one-ended  6       0       6/6            3                0.53                one end, contested
+  T20    one-ended  4       0       4/4            2                                    one end, contested
+  T21    one-ended  3       0       3/3            2                0.99                one end, contested
+  T22    one-ended  3       0       3/3            0                                    one end, uncontested
+  T23    one-ended  3       0       3/3            3                0.92                one end, contested
+  T24    one-ended  2       0       2/2            0                                    too few bills
+  T25    one-ended  2       0       2/2            0                                    too few bills
+  T26    one-ended  2       0       2/2            0                                    too few bills
+  T27    one-ended  7       0       7/7            2                0.90                one end, contested
+
+end_agreement = bills given the same end / bills both raters assigned to the topic.
+contested_votes = consensus bills with a contested final passage vote in either chamber.
+mean_oriented_corr = mean over all pairs in both chambers (section 6).
+Rules for suggested_status:
+  - "two real ends": at least 2 consensus bills at end A and at least 2 at end B.
+  - otherwise "too few bills": under 3 consensus bills (A + B + mixed).
+  - otherwise "one end, contested": at least 2 consensus bills with a contested final passage vote in either chamber.
+  - otherwise "one end, uncontested".
+  - Rules are applied in that order. A topic with 1 bill at the smaller end is treated as one-ended.
+
+CSV files written to data/axes/energy/results

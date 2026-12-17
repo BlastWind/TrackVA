@@ -1,0 +1,5 @@
+summaries_same_text,rater,pairs,identical,share,identical_because_both_no_topic
+yes,rater1,46,46,1.00,11
+yes,rater2,46,46,1.00,11
+no,rater1,29,25,0.86,7
+no,rater2,29,25,0.86,7

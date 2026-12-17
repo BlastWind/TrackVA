@@ -168,13 +168,21 @@ Virginia items already known from Phase 0, as seeds:
 - A topic must have one axis. A subject with several ("data centers": how many, who pays for the grid, what review is required) is a parent with one child topic per axis. Local, finer-grained topics sit below those.
 - The Part B labels convert directly: for each test topic, "pro" is the end its proposition named and "anti" is the other. The design system's `pro` and `anti` colors become the two ends' colors and need renaming.
 
-How axes are found. Nothing here is tested; the original plan asked for automatic clustering and said no more. Proposed method, to be tried on one subject before it is built:
+How axes are found. The original plan asked for automatic clustering and said no more. Proposed method, tried once on 2026 energy bills (results below the list):
 1. Subjects: group bills by text similarity, seeded by the LIS subject index and Code titles where they exist. (The 2026 subject index has only 110 rows, so it cannot be the only seed.)
 2. Axes: for each subject, a model reads the bills and proposes the questions on which bills pull in opposite directions, with both ends worded.
-3. Keep an axis only if real bills sit at both ends, or it has contested votes. An axis with bills at one end only is a subject, not a question.
+3. Keep an axis if real bills sit at both ends, or if bills at one end drew contested votes. An area with bills at one end and no contested votes is a subject, not yet a question.
 4. Use roll calls as a check, not as the source. If bills on one end of an axis draw unrelated voting coalitions, the axis is probably two axes. Do not derive axes from vote splits alone: that would define topics by party.
 5. A person approves each topic's name and end wording before it is shown. It is an editorial claim.
 6. Each session, assign new bills to existing topics first; cluster what is left over to propose new topics. Splits and merges keep the old IDs in history.
+
+First test, 2026 energy bills (270 bills plus 20 controls; files in `data/axes/energy/`, report in `results_report.txt`):
+- Two independent model readers proposed nearly the same questions; they differed only on how finely to split two of them.
+- Two independent model raters then gave 285 of 290 bills identical topic and end assignments, with no bill placed at opposite ends, and left all 20 controls unassigned. Both raters are the same model, so this shows the wording can be applied consistently, not that the assignments are right. No person has checked them.
+- Only 5 of 27 candidate topics have at least two bills at each end. Most energy bills in a session pull one way; nobody files the opposite bill. Step 3 is therefore changed: keep a topic that has bills at one end if at least two of them drew contested floor votes (17 topics here). The other end stays named but may be empty in a given session.
+- Roll calls cannot confirm a topic: any two contested votes in the set already line up strongly (0.73 House, 0.80 Senate). They can flag one. Two topics (costs recovered through rates; transmission line approval) show no alignment between end and vote, on three vote pairs each. Either those are cross-cutting questions or each is more than one question.
+- Not tested: grouping all bills into subjects automatically (the subject was picked by keyword), and labelling from bill text where a summary says only that a figure is "amended".
+- Known faults in the merged list: one catch-all topic (utility planning and reporting duties), and bill groups left without a topic (solar canopies over parking, agrivoltaics, on-bill upgrade programs, landlord utility billing).
 
 **Names and IDs.** Every Legislator, Funder, Bill, Topic, Committee and district has a permanent ID. Names are labels in one table: ID, kind, name, in use from, in use to, jurisdiction, source. A rename adds a row and changes nothing else. This covers PAC versus sponsoring organization (the Funder is the organization), donor spellings, members who change chamber, renumbered committees and districts, and topic vocabulary that shifts ("data center", "high-load facility"). Deciding whether a new term is a rename or a change in meaning is a recorded, disputable ruling, not an automatic step.
 
