@@ -113,13 +113,6 @@
    "status": "draft"
   },
   {
-   "id": "T17",
-   "question": "Planning, reporting and oversight duties of electric utilities",
-   "end_a": "adds planning, reporting or oversight duties",
-   "end_b": "removes or reduces such duties",
-   "status": "draft"
-  },
-  {
    "id": "T18",
    "question": "Electric vehicles and charging",
    "end_a": "adds funding, targets, tax relief or authority for electric vehicles or charging",
@@ -187,6 +180,41 @@
    "question": "State grants for energy equipment manufacturing and energy workforce training",
    "end_a": "creates or increases such grants or programs",
    "end_b": "reduces or ends them",
+   "status": "draft"
+  },
+  {
+   "id": "T28",
+   "question": "Contents and process of the long-term resource plans electric utilities file with the State Corporation Commission",
+   "end_a": "adds required analyses or content, extends the plans to more utilities, or adds stakeholder access and review steps",
+   "end_b": "removes required analyses or content, exempts utilities from filing, or removes stakeholder access and review steps",
+   "status": "draft"
+  },
+  {
+   "id": "T29",
+   "question": "Recurring data that electric utilities and power plant owners must report to regulators or show to customers",
+   "end_a": "requires additional recurring reports, public data or itemized information on customer bills",
+   "end_b": "removes or reduces such reporting or bill-itemization requirements",
+   "status": "draft"
+  },
+  {
+   "id": "T30",
+   "question": "Standards for how fully electric utilities use their existing grid infrastructure",
+   "end_a": "requires utilities to adopt grid utilization metrics, standards or programs",
+   "end_b": "removes or limits such metrics, standards or programs",
+   "status": "draft"
+  },
+  {
+   "id": "T31",
+   "question": "Utility-run programs that install energy upgrades at a customer's premises and recover the cost through a charge on that customer's bill",
+   "end_a": "requires or authorizes utilities to offer such programs",
+   "end_b": "prohibits or limits such programs",
+   "status": "draft"
+  },
+  {
+   "id": "T32",
+   "question": "Local authority to require solar installations as a condition of new development",
+   "end_a": "grants or widens local authority to require solar installations",
+   "end_b": "removes or narrows such authority",
    "status": "draft"
   }
  ]
