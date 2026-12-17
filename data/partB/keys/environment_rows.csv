@@ -1,0 +1,320 @@
+row_id,role,matched_keywords
+E001,keyword,chesapeake bay
+E002,keyword,electric utilit; renewable
+E003,keyword,electric utilit
+E004,control,
+E005,keyword,easement; flood; marine resources
+E006,keyword,natural gas
+E007,keyword,electric utilit
+E008,keyword,electric utilit; renewable
+E009,keyword,conservation; environmental; groundwater; natural resources
+E010,keyword,carbon; electric utilit; emission; energy storage; nuclear; pollut; renewable; solar; wind
+E011,keyword,waterworks
+E012,keyword,data center; environmental
+E013,control,
+E014,scorecard,
+E015,keyword,charging
+E016,keyword,environmental; erosion
+E017,keyword,forest
+E018,keyword,climate; conservation; flood; pollut; resilien; stormwater; tree
+E019,keyword,high energy; natural gas
+E020,keyword,carbon; data center; energy efficien; renewable
+E021,control,
+E022,keyword,mining; waterworks
+E023,keyword,electric utilit; solar
+E024,keyword,agrivoltaic; forest; renewable; solar
+E025,scorecard,
+E026,keyword,electric cooperative; electric utilit
+E027,keyword,electric utilit; environmental
+E028,control,
+E029,scorecard,
+E030,keyword,data center; fossil; renewable; solar
+E031,keyword,forest
+E032,keyword,conservation; state park
+E033,keyword,chesapeake bay; environmental; pollut
+E034,keyword,conservation; invasive
+E035,scorecard,
+E036,keyword,clean energy; energy storage; solar
+E037,scorecard,
+E038,keyword,conservation; electric utilit; environmental; solar
+E039,keyword,charging; electric cooperative; electric utilit; net metering; solar
+E040,keyword,carbon; electric utilit; renewable; solar; wind
+E041,keyword,carbon; electric utilit; energy storage
+E042,keyword,carbon; electric utilit; emission; pollut; renewable
+E043,keyword,data center; electric utilit
+E044,keyword,data center; electric utilit
+E045,keyword,conservation; flood; resilien; stormwater
+E046,keyword,carbon; electric utilit; emission; pollut; renewable
+E047,keyword,electric utilit; energy efficien; renewable; solar
+E048,scorecard,
+E049,keyword,energy efficien
+E050,keyword,chesapeake bay; fisher; marine resources; menhaden
+E051,keyword,carbon; electric utilit; nuclear; renewable
+E052,keyword,conservation
+E053,keyword,conservation; easement
+E054,keyword,air quality; carbon; data center; emission; energy storage; environmental; hazardous; pollut
+E055,keyword,energy efficien
+E056,keyword,conservation; state park
+E057,keyword,chesapeake bay; fisher; marine resources; menhaden
+E058,keyword,electric utilit; renewable
+E059,keyword,carbon; emission; pollut; renewable; solid waste
+E060,keyword,solar
+E061,scorecard,
+E062,keyword,electric utilit; wind
+E063,control,
+E064,keyword,air quality; environmental
+E065,control,
+E066,keyword,electric utilit
+E067,keyword,conservation; data center; forest
+E068,keyword,conservation; state park
+E069,keyword,waterworks
+E070,keyword,electric utilit; energy efficien; renewable; solar
+E071,scorecard,
+E072,scorecard,
+E073,keyword,sewage
+E074,scorecard,
+E075,control,
+E076,scorecard,
+E077,keyword,tree
+E078,keyword,conservation; state park
+E079,keyword,electric utilit; renewable
+E080,keyword,carbon; electric utilit; renewable; solar; wind
+E081,keyword,septic
+E082,keyword,conservation; flood; resilien; wetland
+E083,scorecard,
+E084,keyword,carbon; electric utilit; nuclear; renewable
+E085,scorecard,
+E086,scorecard,
+E087,control,
+E088,keyword,coal; conservation; electric utilit; energy efficien; mining; natural gas
+E089,keyword,easement
+E090,keyword,plastic
+E091,keyword,electric utilit; solar
+E092,keyword,carbon; electric utilit; nuclear; renewable
+E093,control,
+E094,control,
+E095,keyword,electric utilit
+E096,keyword,electric utilit; emission; pollut; renewable
+E097,keyword,conservation; forest; invasive; natural resources; water quality; wildlife
+E098,keyword,data center; forest; high energy; surface water
+E099,keyword,carbon; electric utilit; energy storage
+E100,keyword,air quality; conservation; tree
+E101,keyword,conservation; flood
+E102,keyword,electric utilit; energy storage; environmental; solar
+E103,control,
+E104,control,
+E105,keyword,electric utilit
+E106,keyword,chesapeake bay
+E107,keyword,conservation; forest; wildlife
+E108,keyword,carbon; electric utilit; emission; energy storage; nuclear; pollut; renewable; solar; wind
+E109,keyword,conservation
+E110,keyword,erosion; stormwater
+E111,keyword,electric utilit; energy storage
+E112,control,
+E113,keyword,electric utilit
+E114,keyword,invasive; noxious weed; pesticide
+E115,keyword,fisher; marine resources; menhaden
+E116,keyword,conservation; fisher; marine resources; natural resources; oyster
+E117,keyword,coal; conservation; electric utilit; energy efficien; mining; natural gas
+E118,keyword,energy storage; mining; solar
+E119,keyword,environmental; mining; perfluoro; solid waste
+E120,keyword,drinking water; pollut; sewage
+E121,keyword,biosolid; environmental; pfas; sewage
+E122,scorecard,
+E123,scorecard,
+E124,keyword,conservation; forest; natural resources
+E125,keyword,drinking water; pollut; sewage
+E126,keyword,clean energy; electric utilit; environmental
+E127,keyword,waterworks
+E128,keyword,pfas
+E129,keyword,forest
+E130,keyword,clean energy; emission; greenhouse
+E131,keyword,carbon; electric utilit; energy storage
+E132,scorecard,
+E133,keyword,chesapeake bay
+E134,keyword,charging; electric vehicle
+E135,keyword,charging; clean energy; electric vehicle
+E136,control,
+E137,keyword,climate; conservation; emission; fossil; greenhouse
+E138,keyword,nuclear
+E139,keyword,erosion; stormwater
+E140,keyword,forest
+E141,keyword,climate; environmental; flood
+E142,keyword,electric utilit; energy efficien
+E143,keyword,conservation; environmental; flood; marine resources
+E144,keyword,state park
+E145,keyword,climate; environmental
+E146,control,
+E147,keyword,data center
+E148,keyword,conservation; invasive
+E149,keyword,clean energy; electric utilit
+E150,keyword,flood
+E151,keyword,data center; environmental
+E152,keyword,wind
+E153,scorecard,
+E154,keyword,data center; energy efficien
+E155,control,
+E156,keyword,resilien
+E157,keyword,mining
+E158,keyword,electric utilit; energy storage
+E159,keyword,carbon; electric utilit; emission; greenhouse; natural gas
+E160,keyword,chesapeake bay; conservation; natural resources; surface water; water withdrawal
+E161,keyword,electric utilit; geothermal; renewable; solar
+E162,scorecard,
+E163,keyword,solar
+E164,scorecard,
+E165,keyword,coal; electric utilit; renewable
+E166,keyword,electric cooperative; electric utilit
+E167,keyword,charging; electric cooperative; electric utilit; net metering; solar
+E168,keyword,carbon; electric utilit; emission; pollut
+E169,keyword,fisher; marine resources
+E170,keyword,carbon; conservation; forest; marine resources; natural resources
+E171,keyword,conservation; state park
+E172,keyword,conservation; state park
+E173,keyword,electric utilit; greenhouse
+E174,control,
+E175,keyword,wildlife
+E176,keyword,electric utilit
+E177,keyword,flood
+E178,control,
+E179,keyword,conservation; easement
+E180,scorecard,
+E181,keyword,resilien; solar
+E182,keyword,conservation; state park
+E183,keyword,data center
+E184,keyword,conservation; data center; forest
+E185,keyword,electric utilit
+E186,keyword,electric utilit; geothermal; renewable; solar
+E187,scorecard,
+E188,scorecard,
+E189,keyword,solar
+E190,scorecard,
+E191,keyword,fisher; wildlife
+E192,keyword,electric utilit; energy efficien
+E193,keyword,data center
+E194,keyword,electric utilit
+E195,keyword,groundwater
+E196,keyword,easement; wildlife
+E197,keyword,electric utilit
+E198,keyword,environmental; sewage
+E199,keyword,charging; electric cooperative; electric utilit; solar
+E200,keyword,conservation
+E201,scorecard,
+E202,keyword,recycl
+E203,keyword,electric cooperative; electric utilit
+E204,keyword,conservation; energy efficien
+E205,keyword,sewage
+E206,keyword,electric utilit; solar
+E207,keyword,coal; electric utilit; renewable
+E208,keyword,electric utilit
+E209,keyword,data center; electric utilit
+E210,keyword,conservation; easement
+E211,keyword,wind
+E212,keyword,forest
+E213,keyword,easement
+E214,keyword,electric utilit
+E215,keyword,geothermal; high energy
+E216,keyword,data center; electric utilit
+E217,keyword,conservation; flood; natural resources
+E218,control,
+E219,scorecard,
+E220,keyword,data center; environmental
+E221,keyword,solar
+E222,keyword,air quality; data center; emission; pollut
+E223,keyword,electric utilit; energy storage; environmental; solar
+E224,keyword,data center; electric utilit
+E225,scorecard,
+E226,keyword,electric utilit
+E227,keyword,tree
+E228,keyword,electric cooperative; electric utilit
+E229,keyword,pollut; sewage; surface water; water quality
+E230,scorecard,
+E231,keyword,wind
+E232,keyword,electric utilit; renewable; solar; wind
+E233,keyword,septic
+E234,keyword,charging; electric cooperative; electric utilit; solar
+E235,control,
+E236,keyword,plastic
+E237,scorecard,
+E238,keyword,conservation
+E239,keyword,data center; energy storage; renewable
+E240,scorecard,
+E241,scorecard,
+E242,scorecard,
+E243,keyword,carbon; electric utilit; energy storage; renewable
+E244,keyword,coal; mining
+E245,keyword,chesapeake bay; environmental; pollut
+E246,keyword,climate; environmental; fisher; marine resources
+E247,keyword,marine resources
+E248,control,
+E249,keyword,electric utilit
+E250,keyword,flood; resilien
+E251,keyword,data center; water use; water withdrawal
+E252,control,
+E253,keyword,conservation; state park
+E254,keyword,electric utilit; renewable
+E255,control,
+E256,control,
+E257,keyword,forest
+E258,control,
+E259,keyword,chesapeake bay; marine resources
+E260,keyword,solar
+E261,scorecard,
+E262,keyword,air quality; conservation; tree
+E263,scorecard,
+E264,keyword,carbon; electric utilit; energy storage
+E265,keyword,conservation; easement; renewable
+E266,keyword,carbon; electric utilit
+E267,keyword,electric utilit; fossil; landfill; renewable
+E268,keyword,conservation; flood; resilien
+E269,keyword,electric vehicle; emission
+E270,scorecard,
+E271,keyword,electric utilit
+E272,keyword,data center; emission; environmental; pollut
+E273,keyword,invasive
+E274,keyword,conservation; natural resources
+E275,keyword,clean energy; emission; greenhouse
+E276,keyword,conservation
+E277,keyword,resilien
+E278,keyword,coal
+E279,keyword,conservation; electric utilit; environmental; solar
+E280,keyword,air quality; conservation; data center; environmental; natural resources; pollut
+E281,keyword,charging; electric cooperative; electric utilit; solar
+E282,keyword,electric utilit
+E283,scorecard,
+E284,keyword,electric utilit; solar
+E285,keyword,conservation; natural resources; recycl; wildlife
+E286,keyword,environmental
+E287,keyword,conservation; forest; natural resources
+E288,keyword,fisher
+E289,keyword,carbon; clean energy; data center; energy efficien; energy storage; environmental; renewable
+E290,keyword,carbon; clean energy; electric utilit; nuclear; renewable
+E291,control,
+E292,keyword,chesapeake bay; conservation; fisher; marine resources; menhaden; natural resources
+E293,keyword,climate; conservation; emission; fossil; greenhouse
+E294,keyword,energy storage; mining; solar
+E295,keyword,clean energy; electric utilit; environmental
+E296,keyword,chesapeake bay; marine resources; wetland
+E297,keyword,charging; electric utilit; wastewater
+E298,scorecard,
+E299,keyword,conservation; environmental; pollut; wildlife
+E300,scorecard,
+E301,keyword,electric cooperative; electric utilit; renewable
+E302,keyword,coal
+E303,keyword,electric utilit
+E304,keyword,conservation; invasive
+E305,control,
+E306,keyword,conservation; easement
+E307,keyword,pesticide
+E308,control,
+E309,keyword,carbon; electric utilit; emission; mining; renewable; wind
+E310,keyword,energy efficien; environmental
+E311,control,
+E312,keyword,conservation; natural resources; wildlife
+E313,scorecard,
+E314,keyword,flood; marine resources
+E315,control,
+E316,keyword,solar
+E317,keyword,data center; energy storage
+E318,keyword,conservation; invasive
+E319,keyword,chesapeake bay; environmental; pollut; stormwater

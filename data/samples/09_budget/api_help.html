@@ -1,0 +1,90 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <title>Operations at https://budget.lis.virginia.gov/BudgetPortalWebService</title>
+    <style>BODY { color: #000000; background-color: white; font-family: Verdana; margin-left: 0px; margin-top: 0px; } #content { margin-left: 30px; font-size: .70em; padding-bottom: 2em; } A:link { color: #336699; font-weight: bold; text-decoration: underline; } A:visited { color: #6699cc; font-weight: bold; text-decoration: underline; } A:active { color: #336699; font-weight: bold; text-decoration: underline; } .heading1 { background-color: #003366; border-bottom: #336699 6px solid; color: #ffffff; font-family: Tahoma; font-size: 26px; font-weight: normal;margin: 0em 0em 10px -20px; padding-bottom: 8px; padding-left: 30px;padding-top: 16px;} pre { font-size:small; background-color: #e5e5cc; padding: 5px; font-family: Courier New; margin-top: 0px; border: 1px #f0f0e0 solid; white-space: pre-wrap; white-space: -pre-wrap; word-wrap: break-word; } table { border-collapse: collapse; border-spacing: 0px; font-family: Verdana;} table th { border-right: 2px white solid; border-bottom: 2px white solid; font-weight: bold; background-color: #cecf9c;} table td { border-right: 2px white solid; border-bottom: 2px white solid; background-color: #e5e5cc;}</style>
+  </head>
+  <body>
+    <div id="content">
+      <p class="heading1">Operations at https://budget.lis.virginia.gov/BudgetPortalWebService</p>
+      <p>This page describes the service operations at this endpoint.</p>
+      <table>
+        <tr>
+          <th>Uri</th>
+          <th>Method</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>Budget.Amendments.1.ListOfYearSessionAmendment/</td>
+          <td title="https://budget.lis.virginia.gov/BudgetPortalWebService/Budget.Amendments.1.ListOfYearSessionAmendment/">
+            <a rel="operation" href="help/operations/BillAmendmentsGetListOfAll">GET</a>
+          </td>
+          <td>This service returns a list of Years, Sessions and Amendments related to the Virginia Budget</td>
+        </tr>
+        <tr>
+          <td>Budget.Amendments.2.ListOfAllItems/{SessionYear}/{SessionType}/{BillNumber}/{BillType}/{BillStatusAbbreviation}/</td>
+          <td title="https://budget.lis.virginia.gov/BudgetPortalWebService/Budget.Amendments.2.ListOfAllItems/{SESSIONYEAR}/{SESSIONTYPE}/{BILLNUMBER}/{BILLTYPE}/{BILLSTATUSABBREVIATION}/">
+            <a rel="operation" href="help/operations/BillAmendmentsGetListOfAllItems">GET</a>
+          </td>
+          <td>This service returns a list of Amendments associated with a particular Year, Session, Bill Number, Bill Type and Bill Status Abbreviation</td>
+        </tr>
+        <tr>
+          <td>Budget.Amendments.3.ListOfDetailsByYearSessionBillNumberTypeStatusItem/{SessionYear}/{SessionType}/{BillNumber}/{BillType}/{Part}/{ItemNumber}/</td>
+          <td title="https://budget.lis.virginia.gov/BudgetPortalWebService/Budget.Amendments.3.ListOfDetailsByYearSessionBillNumberTypeStatusItem/{SESSIONYEAR}/{SESSIONTYPE}/{BILLNUMBER}/{BILLTYPE}/{PART}/{ITEMNUMBER}/">
+            <a rel="operation" href="help/operations/AmendmentsGetListOfDetailsofItemByItemNumber">GET</a>
+          </td>
+          <td>This service returns the details of an Amendments associated with a particular Year, Session, Bill Number, Bill Type, Part and Expense Item Number</td>
+        </tr>
+        <tr>
+          <td>Budget.Bills.1.ListOfYearSessionBill/</td>
+          <td title="https://budget.lis.virginia.gov/BudgetPortalWebService/Budget.Bills.1.ListOfYearSessionBill/">
+            <a rel="operation" href="help/operations/BillsListOfYearsSessionsBills">GET</a>
+          </td>
+          <td>This service returns a list of Years, Sessions and Bills related to the Virginia Budget</td>
+        </tr>
+        <tr>
+          <td>Budget.Bills.2.ListOfYearSessionBillNumberTypeSecretariat/{SessionYear}/{SessionType}/{BillNumber}/{BillType}/</td>
+          <td title="https://budget.lis.virginia.gov/BudgetPortalWebService/Budget.Bills.2.ListOfYearSessionBillNumberTypeSecretariat/{SESSIONYEAR}/{SESSIONTYPE}/{BILLNUMBER}/{BILLTYPE}/">
+            <a rel="operation" href="help/operations/BillsListOfYearSessionBillNumberTypeSecretariat">GET</a>
+          </td>
+          <td>This service returns a list of Items associated with a particular Year, Session, Bill Number and Bill Type</td>
+        </tr>
+        <tr>
+          <td>Budget.Bills.3.ListOfPart12YearSessionBillNumberTypeSecretariatItems/{SessionYear}/{SessionType}/{BillNumber}/{BillType}/{BillPart}/{SecretariatShortName}/</td>
+          <td title="https://budget.lis.virginia.gov/BudgetPortalWebService/Budget.Bills.3.ListOfPart12YearSessionBillNumberTypeSecretariatItems/{SESSIONYEAR}/{SESSIONTYPE}/{BILLNUMBER}/{BILLTYPE}/{BILLPART}/{SECRETARIATSHORTNAME}/">
+            <a rel="operation" href="help/operations/BillsListOfYearSessionBillNumberTypeSecretariatItems12">GET</a>
+          </td>
+          <td>This service returns a list of Items associated with a particular Year, Session, Bill Number, Bill Type, Bill Part and Secretariat for Parts 1 and 2</td>
+        </tr>
+        <tr>
+          <td>Budget.Bills.4.ListOfPart34YearSessionBillNumberTypeItems/{SessionYear}/{SessionType}/{BillNumber}/{BillType}/{BillPart}/</td>
+          <td title="https://budget.lis.virginia.gov/BudgetPortalWebService/Budget.Bills.4.ListOfPart34YearSessionBillNumberTypeItems/{SESSIONYEAR}/{SESSIONTYPE}/{BILLNUMBER}/{BILLTYPE}/{BILLPART}/">
+            <a rel="operation" href="help/operations/BillsListOfYearSessionBillNumberTypeSecretariatItems34">GET</a>
+          </td>
+          <td>This service returns a list of Items associated with a particular Year, Session, Bill Number, Bill Type and Bill Part for Parts 3 and 4</td>
+        </tr>
+        <tr>
+          <td>Budget.Bills.5.ListOfDetailsByYearSessionBillNumberTypePartItem/{SessionYear}/{SessionType}/{BillNumber}/{BillType}/{BillPart}/{ItemNumber}/</td>
+          <td title="https://budget.lis.virginia.gov/BudgetPortalWebService/Budget.Bills.5.ListOfDetailsByYearSessionBillNumberTypePartItem/{SESSIONYEAR}/{SESSIONTYPE}/{BILLNUMBER}/{BILLTYPE}/{BILLPART}/{ITEMNUMBER}/">
+            <a rel="operation" href="help/operations/BillsGetListOfDetailsofItemByItemNumber">GET</a>
+          </td>
+          <td>This service returns the details of an Item associated with a particular Year, Session, Bill Number, Bill Type, Part and Expense Item Number</td>
+        </tr>
+        <tr>
+          <td>Committee.Reports.1.ListOfYearsSessions/</td>
+          <td title="https://budget.lis.virginia.gov/BudgetPortalWebService/Committee.Reports.1.ListOfYearsSessions/">
+            <a rel="operation" href="help/operations/CommitteeReportsGetListOfYearSessions">GET</a>
+          </td>
+          <td>This service returns a list of all of the current Years and Sessions available to use to pull Committee Reports</td>
+        </tr>
+        <tr>
+          <td>Committee.Reports.2.ListOfCommitteeReportsByYearsSessions/{SessionYear}/{SessionType}/</td>
+          <td title="https://budget.lis.virginia.gov/BudgetPortalWebService/Committee.Reports.2.ListOfCommitteeReportsByYearsSessions/{SESSIONYEAR}/{SESSIONTYPE}/">
+            <a rel="operation" href="help/operations/CommitteeReportsGetListOfDetailsByYearSessions">GET</a>
+          </td>
+          <td>This service returns a list of all of Committee Reports and links to PDFs based on Year and Session</td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>

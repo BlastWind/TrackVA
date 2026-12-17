@@ -1,0 +1,47 @@
+### HB3  Failed=Y Carried_over=N Last_house_committee_id=H14 Last_senate_committee_id= Last_actid=H1494
+    11/20/23 | H Referred to Committee on Labor and Commerce | 
+    01/16/24 | H Assigned L & C sub: Subcommittee #4 | 
+    02/08/24 | H Subcommittee recommends laying on the table (3-Y 2-N) | H1404V0002
+    02/13/24 | H Left in Labor and Commerce | H14V0129
+### HB16  Failed=Y Carried_over=N Last_house_committee_id=H15 Last_senate_committee_id= Last_actid=H1590
+    12/09/23 | H Referred to Committee on Public Safety | 
+    01/19/24 | H Passed by indefinitely in Public Safety (12-Y 9-N) | H15V0013
+### HB11  Failed=Y Carried_over=N Last_house_committee_id=H15 Last_senate_committee_id= Last_actid=H1598
+    12/06/23 | H Referred to Committee on Public Safety | 
+    01/19/24 | H Tabled in Public Safety (12-Y 9-N) | H15V0012
+### HB176  Failed=Y Carried_over=N Last_house_committee_id=H18 Last_senate_committee_id= Last_actid=H1892
+    01/03/24 | H Referred to Committee on Privileges and Elections | 
+    01/26/24 | H Assigned P & E sub: Election Administration | 
+    01/29/24 | H Subcommittee recommends reporting with substitute (5-Y 3-N) | H1801V0017
+    02/09/24 | H Failed to report (defeated) in Privileges and Elections (9-Y 13-N) | H18V0080
+### HB9  Failed=N Carried_over=Y Last_house_committee_id=H01 Last_senate_committee_id= Last_actid=H0140
+    12/04/23 | H Referred to Committee on Agriculture, Chesapeake and Natural Resources | 
+    01/15/24 | H Assigned ACNR sub: Agriculture | 
+    01/31/24 | H Subcommittee recommends continuing to 2025 | H0101V0020
+    02/07/24 | H Continued to 2025 in Agriculture, Chesapeake and Natural Resources | H01V0041
+### HB10  Failed=Y Carried_over=N Last_house_committee_id=H09 Last_senate_committee_id= Last_actid=H0993
+    12/06/23 | H Referred to Committee on Education | 
+    01/19/24 | H Assigned Education sub: K-12 Subcommittee | 
+    01/23/24 | H Subcommittee recommends laying on the table (8-Y 0-N) | H0901V0008
+    01/24/24 | H Stricken from docket by Education (21-Y 0-N) | H09V0020
+### HB12  Failed=Y Carried_over=N Last_house_committee_id=H15 Last_senate_committee_id= Last_actid=H1599
+    12/07/23 | H Referred to Committee on Public Safety | 
+    01/13/24 | H Assigned PS sub: Firearms | 
+    01/25/24 | H Subcommittee recommends incorporating (HB158-McClure) | H1501V0020
+    01/26/24 | H Incorporated by Public Safety (HB158-McClure) | H15V0032
+### HB52  Failed=Y Carried_over=N Last_house_committee_id=H24 Last_senate_committee_id=S12 Last_actid=S9520
+    12/21/23 | H Referred to Committee on Health and Human Services | 
+    01/17/24 | H Assigned sub: Health | 
+    01/30/24 | H House subcommittee amendments and substitutes offered | 
+    01/30/24 | H Subcommittee recommends reporting with amendments (7-Y 1-N) | H2401V0011
+    02/01/24 | H Reported from Health and Human Services with amendment(s) (19-Y 3-N) | H24V0079
+    02/06/24 | H Committee amendments agreed to | 
+    02/06/24 | H Printed as engrossed 24100900D-E | 
+    02/07/24 | H VOTE: Passage (53-Y 47-N) | HV0334
+    02/08/24 | S Referred to Committee on General Laws and Technology | 
+    02/14/24 | S Reported from General Laws and Technology (8-Y 7-N) | S12V0138
+    02/19/24 | S Defeated by Senate (6-Y 32-N) | SV0459
+### SB86  Failed=Y Carried_over=N Last_house_committee_id= Last_senate_committee_id=S13 Last_actid=S1381
+    01/01/24 | S Referred to Committee for Courts of Justice | 
+    01/10/24 | S Moved from Judiciary to Courts of Justice due to a change of the committee name | 
+    02/12/24 | S Stricken at request of Patron in Courts of Justice (15-Y 0-N) | S13V0141

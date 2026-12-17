@@ -1,0 +1,305 @@
+P001|unrelated|The bill creates a felony for intentionally discharging untreated sewage. It is an environmental crime measure with no bearing on public employees' rights or pay.
+P002|unrelated|The bill raises the state minimum wage in steps to $15.00 per hour and then indexes it to inflation. It is a general wage floor for employers at large and the summary does not address public school or other public employees specifically, so it has no direct bearing on the proposition as scoped.
+P003|unrelated|The bill makes it a misdemeanor to orally threaten social services employees or call-center contractors. It is a criminal penalty on third parties and does not change the employment rights, job protections or pay of those employees.
+P004|unrelated|The bill creates a locally awarded one-year credential for part-time career and technical education instructors. It concerns licensure and credentialing, which the scope note treats as out of scope.
+P005|unrelated|The bill requires temporary transitional health coverage for disabled persons and dependents moving into Line of Duty Act health plans. It concerns disability and survivor benefits akin to retirement and workers' compensation benefits, which are out of scope.
+P006|unrelated|The bill defines agrivoltaics and convenes an advisory panel on such energy projects. It has no bearing on public employment.
+P007|unrelated|The bill requires public service companies and their contractors to pay prevailing wages and use apprentices on certain energy construction work. The workers concerned are private-sector utility and contractor employees, not public employees.
+P008|unrelated|The bill changes who may sign an evaluation letter for a home-instructed student. It concerns home instruction rules and not public employment.
+P009|unrelated|The bill aligns Fairfax City elections with November and lets the council set compensation for board and commission members. Appointed board members are not public employees and no employee right or pay is changed.
+P010|unrelated|The bill adds a self-evaluation component to division superintendent evaluations and requires they be sent to the Department of Education. It is an evaluation and reporting requirement that does not change job protections or pay.
+P011|unrelated|The bill directs a cost-sharing mechanism for electric utility fuel costs. It is utility regulation with no bearing on public employment.
+P012|unrelated|The bill requires localities to include prevailing wage requirements in public works contracts. The workers who benefit are employees of private contractors rather than public employees.
+P013|unrelated|The bill creates an At-Risk Program and per-pupil funding add-ons for special education and English learner students. It is a school funding formula bill, which is out of scope.
+P014|unrelated|The bill sets deadlines for circuit court clerks to disburse condemnation awards. It concerns eminent domain procedure and not public employment.
+P015|unrelated|The bill raises and indexes workers' compensation burial expenses. Workers' compensation benefits are out of scope under the scope note.
+P016|unrelated|The bill requires correctional facilities to report monthly on pregnant and postpartum inmates. It is a data reporting measure with no bearing on employee rights or pay.
+P017|pro|The bill requires school boards to grant unpaid educational leave of up to four years to employees serving as state or local employee association officers and lets them buy retirement service credit for that time. It adds a leave right tied to employee association activity for school board employees.
+P018|unrelated|The bill requires the Department of Education to employ at least one certified school library specialist with listed duties. It creates a staff position and does not change the rights, protections or pay of public employees.
+P019|unrelated|The bill defines Islamophobia for purposes of assault and battery and hate crime reporting. It is criminal law with no bearing on public employment.
+P020|unrelated|The bill lets survivors of certain deceased State Police officers buy the officer's service handgun for $1. It is a ceremonial survivor privilege and not a workplace right, job protection or pay.
+P021|pro|The bill extends National Board certification incentive awards from teachers to all public school staff and raises the annual award to $7,500 plus $2,500 in Title I schools. It increases and widens a pay supplement for public school employees.
+P022|unrelated|The bill directs a work group review of alternative teacher licensure pathways. Licensure requirements are out of scope.
+P023|unrelated|The bill expands the first-time home buyer savings plan. It has no bearing on public employment.
+P024|unrelated|The bill creates an income tax subtraction for gains on the sale of a principal residence. It is a tax measure unrelated to public employment.
+P025|unrelated|The bill requires agencies to post regulations with an economic analysis. It is administrative procedure and does not affect employee rights or pay.
+P026|unrelated|The bill requires a citizen committee to recommend salaries for Newport News city council members. Elected council members' salaries are not public employee pay or protections.
+P027|unrelated|The bill grants excused absences to students visiting deploying military family members. It concerns student attendance and not public employment.
+P028|unrelated|The bill bars employers from disciplining or firing an employee for missing work while responding as a volunteer emergency responder and creates a civil action. It is a general employment protection and the summary does not apply it to public employers, so it has no direct bearing on public employees' rights as scoped.
+P029|unrelated|The bill caps treasurers' liens on wages at 25 percent of disposable earnings. It is a tax collection and debtor protection measure, not a workplace right or pay provision for public employees.
+P030|unrelated|The bill prohibits denying a public education based on immigration status and requires related school policies and training. It concerns student rights and not the rights or pay of employees.
+P031|unrelated|The bill sets a two-year period to sue over prohibited employer retaliation and allows treble damages for willful violations. It strengthens a general employee retaliation law and the summary does not apply it to public employers, so it has no direct bearing on public employees as scoped.
+P032|unrelated|The bill creates a refundable tax credit for health insurance premiums. It is a tax and insurance measure unrelated to public employment.
+P033|unrelated|The bill penalizes selling tianeptine products without a prescription. It has no bearing on public employment.
+P034|unrelated|The bill creates a three-year license for college instructors to teach career and technical or dual enrollment courses. Licensure requirements are out of scope.
+P035|unrelated|The bill removes health carriers' authority to charge tobacco users higher premiums. It is insurance regulation unrelated to public employment.
+P036|pro|The bill removes the Department of Elections from the provision exempting chief deputies and confidential assistants from the Virginia Personnel Act. It brings those state employees under the Act's personnel protections, which strengthens their job protections.
+P037|unrelated|The bill clarifies local authority to test and monitor land application of sewage sludge. It is environmental regulation unrelated to public employment.
+P038|unrelated|The bill restricts facial coverings by law-enforcement officers on duty, with discipline, a misdemeanor and civil liability for violations. It regulates on-duty conduct toward the public rather than the workplace rights, job protections or pay named in the scope.
+P039|unrelated|The bill creates a task force on access to housing. It has no bearing on public employment.
+P040|unrelated|The bill creates a pilot pairing superintendents to share teacher recruitment and retention practices. It is a mentorship and reporting program that does not itself change teacher rights, protections or pay.
+P041|unrelated|The bill regulates prescription drug cost-sharing and pharmacy benefits managers. It is health insurance regulation unrelated to public employment.
+P042|unrelated|The bill sets rules for operating and registering kei vehicles. It has no bearing on public employment.
+P043|unrelated|The bill requires compensation to the Commonwealth and locality when eased land is condemned. It concerns eminent domain and not public employment.
+P044|unrelated|The bill changes how out-of-state concealed handgun permits are recognized. It is firearms law unrelated to public employment.
+P045|unrelated|The bill creates a fund to finance local infrastructure for residential development. It is housing finance unrelated to public employment.
+P046|unrelated|The resolution nominates a person for election to the Workers' Compensation Commission. It is an appointment and does not change employee rights or pay.
+P047|pro|The bill provides that the public-body exemption from Title 40.1 does not apply where expressly stated and defines employer to include the Commonwealth, its agencies, political subdivisions and public bodies for various employee protection requirements. It extends labor and employment protections to public employees.
+P048|unrelated|The bill sets low-flow protections for the Occoquan Reservoir. It is water regulation unrelated to public employment.
+P049|unrelated|The bill requires nursing facilities to disclose related-party rent payments. It is Medicaid provider regulation unrelated to public employment.
+P050|unrelated|The bill requires history and social science standards and materials to include historically marginalized communities. Curriculum is out of scope.
+P051|unrelated|The bill lets the Department of Motor Vehicles release certain data to colleges with special license plates. It has no bearing on public employment.
+P052|unrelated|The bill prohibits charging for veterans' benefits assistance except as federal law allows. It is consumer protection unrelated to public employment.
+P053|unrelated|The bill sets minimum compensation rates for transportation network company drivers. It concerns private-sector work only.
+P054|unrelated|The bill restricts facial coverings by law-enforcement officers on duty, with discipline, a misdemeanor and civil liability for violations. It regulates on-duty conduct toward the public rather than the workplace rights, job protections or pay named in the scope.
+P055|pro|The bill removes the $25,000 cap and income and price guidelines on homeownership and housing assistance grants that localities may give to local, school board and constitutional officer employees. It allows larger employment-related financial benefits for public employees, which works like an expanded pay supplement.
+P056|unrelated|The bill restricts facial coverings by state and local law-enforcement officers and requires visible identification, with discipline, a misdemeanor and civil liability for violations. It regulates on-duty conduct toward the public rather than the workplace rights, job protections or pay named in the scope.
+P057|unrelated|The bill requires solar developers to pay prevailing wages and use apprentices and exempts certified solar facilities from taxation. The workers concerned are private-sector employees.
+P058|unrelated|The bill adds several groups of sworn officers and probation officers to the Virginia Law Officers' Retirement System. Retirement benefits are out of scope under the scope note.
+P059|unrelated|The bill creates a library of pre-certified onsite sewage system designs and a fast-track permit timeline. It has no bearing on public employment.
+P060|unrelated|The bill creates a State Government Internship Coordinator and professional development for interns and supervisors. It is a recruitment program that does not change employee rights, protections or pay.
+P061|unrelated|The bill creates a fund to help localities pay for cancer screenings for firefighters and emergency responders. It funds a health screening program rather than adding a workplace right, job protection or pay.
+P062|unrelated|The bill narrows the exemption allowing firearms in buildings of public institutions of higher education. It is firearms regulation unrelated to employee rights or pay.
+P063|unrelated|The bill revises rules on Standards of Learning assessments and local alternative assessments. Testing is out of scope.
+P064|unrelated|The bill creates a three-year license for college instructors to teach career and technical or dual enrollment courses. Licensure requirements are out of scope.
+P065|unrelated|The bill regulates health carriers' use of artificial intelligence in coverage decisions. It is insurance regulation unrelated to public employment.
+P066|unrelated|The bill restricts recovery of data center-related utility costs from other customers. It is utility regulation unrelated to public employment.
+P067|unrelated|The bill expands prevailing wage coverage on public works and requires state regulations to preserve federal wage, safety and mining protections if those are weakened. Its main effect is on contractors' workers and on general labor standards, and the summary does not apply it to public employees, so it is treated as outside the scope although it has some general protective effect.
+P068|unrelated|The bill eases co-holding requirements for small conservation easements. It has no bearing on public employment.
+P069|unrelated|The bill bars utilities from charging disconnection and reconnection fees to residential customers. It is utility regulation unrelated to public employment.
+P070|unrelated|The bill expands income tax subtractions for uniformed services and foreign service retirement income. It is a tax measure unrelated to public employees' rights or pay.
+P071|unrelated|The bill increases criminal penalties for killing or injuring correctional officers and related staff. It is a criminal penalty on offenders and does not change the employment rights, protections or pay of those employees.
+P072|unrelated|The bill prohibits stay-or-pay contracts between employers and employees with a civil penalty and private action. It is a general employment protection and the summary does not apply it to public employers, so it has no direct bearing as scoped.
+P073|unrelated|The bill requires full reimbursement to localities for housing state felons in local jails. It is state-local funding unrelated to employee rights or pay.
+P074|unrelated|The bill changes the state-facilitated IRA savings program for employers without retirement plans. It concerns retirement savings for mainly private-sector workers and is out of scope.
+P075|unrelated|The bill has the Commonwealth pay for evidence collection exams for strangulation victims. It is victim services unrelated to public employment.
+P076|unrelated|The bill sets a floor for prevailing wage rates on public works and adds penalties for contractors who underpay. The workers concerned are employees of private contractors.
+P077|unrelated|The bill requires an accessory dwelling unit construction guide. It has no bearing on public employment.
+P078|unrelated|The bill changes the board membership of the New College Institute. It is governance of a higher education entity and does not change employee rights or pay.
+P079|unrelated|The bill requires school boards to adopt divisionwide plans for student diabetes care. It concerns student health services and not employee rights, protections or pay.
+P080|unrelated|The bill adds notice and hearing requirements for local economic development incentives. It has no bearing on public employment.
+
+P081|unrelated|The bill directs a Medicaid waiver change so direct support professionals can be paid while a recipient is in an acute care hospital. It concerns Medicaid provider reimbursement and not public employees.
+P082|pro|The bill requires salary placement rules to let career and technical education teachers receive a year of teaching credit for each one or two years of occupational work experience. It raises salary placement, and therefore pay, for those public school teachers.
+P083|unrelated|The bill creates a zoning pilot program with grants for housing production. It has no bearing on public employment.
+P084|unrelated|The bill defines agrivoltaics and convenes an advisory panel. It has no bearing on public employment.
+P085|unrelated|The bill requires prevailing wages for underground infrastructure work contracted by public service companies. The workers concerned are private-sector contractor employees.
+P086|unrelated|The bill changes rules for charitable poker tournaments. It has no bearing on public employment.
+P087|unrelated|The bill requires reporting and public posting of data about special education eligibility and compliance. It is a data reporting measure and is out of scope.
+P088|unrelated|The bill creates a grant program for cancer screenings and health costs of emergency responders exposed to qualifying emergencies. It funds health benefits akin to workers' compensation rather than workplace rights, job protections or pay.
+P089|pro|The bill removes the school board's ability to end a continuing teacher contract by giving notice of noncontinuation by June 15, leaving that notice option to the teacher only. It strengthens continuing-contract status and job security for public school teachers.
+P090|unrelated|The bill adds the killing of a correctional officer to aggravated murder with a mandatory life term. It is a criminal penalty and does not change employment rights or pay.
+P091|unrelated|The bill sets visitation standards for state correctional facilities. It concerns inmates and visitors and not employee rights or pay.
+P092|pro|The bill requires notice of noncontinuation of a continuing teacher contract to come from the teacher, removing the school board's ability to give such notice. It strengthens continuing-contract status and job security for public school teachers.
+P093|unrelated|The bill directs a study of whether required annual trainings for state employees and teachers could be reduced in frequency. It is a study that does not itself change rights, job protections or pay.
+P094|unrelated|The bill lets professional regulatory boards defer findings and dismiss disciplinary cases against licensees. It concerns occupational licensing discipline and not public employee discipline.
+P095|unrelated|The bill amends the definition of an acknowledged power of attorney. It has no bearing on public employment.
+P096|unrelated|The bill sets a time limit for local decisions on by-right permits with grants and penalties. It is land use policy unrelated to employee rights or pay.
+P097|unrelated|The bill lets a principal relieve an agent of disclosure duties under a power of attorney. It has no bearing on public employment.
+P098|unrelated|The bill lets courts dismiss vehicle suspension and bumper height summonses on proof of compliance. It has no bearing on public employment.
+P099|unrelated|The bill directs a work group review of alternative teacher licensure pathways. Licensure requirements are out of scope.
+P100|unrelated|The bill provides for a referendum on a constitutional amendment on marriage. It has no bearing on public employment.
+P101|unrelated|The bill requires wage replacement payments to the spouse of a law-enforcement officer injured in the line of duty through a workers' compensation process. Workers' compensation benefits are out of scope.
+P102|unrelated|The bill creates a public database of domestic and sexual assault convictions. It has no bearing on public employment.
+P103|unrelated|The bill makes locked-out employees eligible for unemployment benefits in most cases. It concerns unemployment insurance in private-sector labor disputes and is out of scope.
+P104|unrelated|The bill defines agrivoltaics and convenes an advisory panel. It has no bearing on public employment.
+P105|unrelated|The bill requires testing of sewage sludge for PFAS. It is environmental regulation unrelated to public employment.
+P106|unrelated|The bill limits wage garnishment for state tax debt. It is a debtor protection measure and not a workplace right or pay provision for public employees.
+P107|unrelated|The bill changes who may inspect school HVAC systems and what the inspection covers. School facilities are out of scope.
+P108|unrelated|The bill requires disclaimers in advertising for immigration assistance services. It is consumer protection unrelated to public employment.
+P109|unrelated|The bill raises the cap on appeal suspension bonds. It is civil procedure unrelated to public employment.
+P110|unrelated|The bill changes the birth-related neurological injury compensation program. It has no bearing on public employment.
+P111|unrelated|The bill creates a state income tax subtraction for overtime income. It is a tax measure for workers generally and does not change public employees' rights, protections or pay from their employers.
+P112|pro|The bill requires state agencies to report workforce impacts of artificial intelligence and gives state employees whose jobs are eliminated or restructured by it retraining, priority consideration for vacancies and transition services. It adds job protections for state employees.
+P113|unrelated|The resolution nominates a person for election to the Workers' Compensation Commission. It is an appointment and does not change employee rights or pay.
+P114|unrelated|The bill provides for automatic reinstatement of certain suspended alcohol licenses. It has no bearing on public employment.
+P115|unrelated|The bill requires the Department of Education to employ at least one certified school library specialist with listed duties. It creates a staff position and does not change the rights, protections or pay of public employees.
+P116|unrelated|The bill eliminates court-appointed counsel and jury fees for indigent defendants. It is criminal justice policy unrelated to public employment.
+P117|unrelated|The bill directs an investigation of renewable portfolio standard incentives. It is utility regulation unrelated to public employment.
+P118|unrelated|The bill amends the Fairfax City charter on taxes, election timing and compensation of board and commission members. Appointed board members are not public employees and no employee right or pay is changed.
+P119|unrelated|The bill requires school boards to report race, ethnicity and reasons for staff exits. Data reporting is out of scope.
+P120|unrelated|The bill allows housing trust fund loans for mixed-income developments. It has no bearing on public employment.
+
+P121|unrelated|The bill changes distributions from historical horse racing wagering. It has no bearing on public employment.
+P122|unrelated|The bill designates a state native pollinator. It has no bearing on public employment.
+P123|unrelated|The bill creates a Tribal Medicaid Advisory Group and consultation duties. It is Medicaid policy unrelated to public employment.
+P124|unrelated|The bill exempts certain home and farm food sales from inspection. It has no bearing on public employment.
+P125|unrelated|The bill repeals several carbon reduction and renewable energy provisions. It is energy policy unrelated to public employment.
+P126|unrelated|The bill creates a first-time homebuyer income tax credit. It is a tax measure unrelated to public employment.
+P127|unrelated|The bill exempts agritourism sewage pump-and-haul from a regulatory prohibition. It has no bearing on public employment.
+P128|unrelated|The bill adds lung cancer and non-Hodgkin's lymphoma to a workers' compensation presumption. Workers' compensation benefits are out of scope.
+P129|unrelated|The bill reduces penalties for underage possession of alcohol or marijuana and limits related searches. It is criminal justice policy unrelated to public employment.
+P130|unrelated|The bill creates a public list of felony animal cruelty convictions. It has no bearing on public employment.
+P131|unrelated|The bill bars prospective employers from seeking or relying on salary history and requires pay ranges in job postings, with a cause of action. It is a general employment rule and the summary does not apply it to public employers, so it has no direct bearing as scoped.
+P132|unrelated|The bill prohibits denying public education based on immigration status and restricts school staff cooperation with immigration enforcement. It concerns student rights and staff duties, not employee rights, protections or pay.
+P133|unrelated|The bill makes animal control officers eligible for enhanced hazardous duty retirement benefits. Retirement benefits are out of scope.
+P134|pro|The bill permits employees of sheriffs in certain localities to form or join a union and bargain collectively with their locality over salary and benefit supplements. It extends collective bargaining rights to a group of public employees.
+P135|unrelated|The bill requires schools and public colleges to notify staff, parents and students when immigration enforcement is on site and to bar access to nonpublic areas without a judicial warrant. It concerns immigration enforcement on campus and not employment rights or pay.
+P136|unrelated|The bill restricts covenants not to compete for certain employees. It concerns private-sector employment contracts.
+P137|unrelated|The resolution proposes a constitutional amendment on marriage. It has no bearing on public employment.
+P138|unrelated|The bill adds labor peace agreements to due diligence review for major economic development incentive projects. It concerns private businesses receiving incentives and their employees.
+P139|unrelated|The bill licenses and regulates all-lines insurance adjusters. It is occupational regulation unrelated to public employment.
+P140|unrelated|The bill allows administrative approval of affordable housing rezonings. It has no bearing on public employment.
+P141|unrelated|The bill creates a three-year license for college instructors to teach career and technical or dual enrollment courses. Licensure requirements are out of scope.
+P142|unrelated|The bill adds dry needling to the practice of athletic training. It is scope-of-practice regulation unrelated to public employment.
+P143|unrelated|The bill prohibits certain waivers of rights in plea agreements. It is criminal procedure unrelated to public employment.
+P144|unrelated|The bill defines which laws and regulations are covered by the general prohibition on retaliating against employees who report violations. It adjusts a general employment statute and the summary does not apply it to public employers, so it has no direct bearing as scoped.
+P145|pro|The bill removes the $25,000 cap and income and price guidelines on homeownership and housing assistance grants that localities may give to local, school board and constitutional officer employees. It allows larger employment-related financial benefits for public employees, which works like an expanded pay supplement.
+P146|pro|The bill directs the Department of Fire Programs to encourage employers to adopt schedules that keep paid firefighters' normal shifts at or under 42 hours per week. It is only an encouragement, but it points toward better working conditions for firefighters, who are mostly local public employees.
+P147|unrelated|The bill creates a state hiring preference for certain terminated federal employees. It affects who is hired rather than the rights, job protections or pay of public employees.
+P148|pro|The bill gives law-enforcement officers employed by the Commonwealth or its political subdivisions up to 388 hours of paid military leave. It expands paid leave for a group of public employees.
+P149|unrelated|The bill criminalizes aggravated bullying of students and requires school policies and reporting. It concerns student conduct and not employee rights or pay.
+P150|unrelated|The bill lets certain retirees return to full-time work at the Department of Corrections while still drawing a pension. It concerns retirement benefits, which are out of scope.
+P151|unrelated|The bill creates a firearm purchaser license requirement. It is firearms law unrelated to public employment.
+P152|pro|The bill requires the school board employee grievance procedure to provide timely and fair dispute resolution before dismissal or other disciplinary action is taken. It strengthens grievance and dismissal protections for school board employees.
+P153|unrelated|The bill narrows the definition of instructional material in the sexually explicit content notification law and bars its use to remove books. It concerns curriculum and library materials, which are out of scope.
+P154|pro|The bill requires safeguards, disclosures, opt-outs, complaint processes and a human decision maker when state agencies or local government employers use automated systems in employment decisions. It adds employment protections for public employees and applicants.
+P155|pro|The bill prohibits employers, expressly including the Commonwealth and its agencies and political subdivisions, from coercing or threatening employees over immigration status to further wage violations. It adds an enforceable wage-related protection that covers public employees.
+P156|unrelated|The bill expands prohibited landlord retaliation against tenants. It is landlord-tenant law unrelated to public employment.
+P157|unrelated|The bill requires solar developers to pay prevailing wages and use apprentices and exempts certified solar facilities from taxation. The workers concerned are private-sector employees.
+P158|unrelated|The bill changes distributions from historical horse racing wagering. It has no bearing on public employment.
+P159|unrelated|The bill gives career and technical education teachers weighted retirement service credit. Retirement benefits are out of scope.
+P160|unrelated|The bill creates scholarships of up to $7,500 for unpaid student teachers in public schools. Student teachers are not yet employees and the award is a scholarship, so it does not change public employees' rights, protections or pay.
+
+P161|unrelated|The bill limits local vehicle license and registration suspensions to the vehicle on which taxes or fees are owed. It has no bearing on public employment.
+P162|unrelated|The bill removes minimum wage exemptions for farm laborers and certain temporary foreign workers. It concerns private-sector agricultural employment.
+P163|unrelated|The bill requires the state employee health insurance plan to cover medically necessary prosthetic devices. It changes insurance coverage rather than the workplace rights, job protections, leave or pay named in the scope, though it is a benefit for state employees.
+P164|unrelated|The bill changes the state-facilitated IRA savings program for employers without retirement plans. It concerns retirement savings for mainly private-sector workers and is out of scope.
+P165|unrelated|The bill creates tax credits for semiconductor manufacturers. It is an economic development tax measure unrelated to public employment.
+P166|unrelated|The bill requires chief judges to set policies on portable electronic devices in courthouses. It has no bearing on public employment.
+P167|unrelated|The bill creates an income tax subtraction for volunteer firefighters and emergency medical personnel. It is a tax measure for volunteers, not a right or pay for public employees.
+P168|pro|The bill requires the Governor's budgets and state funding to provide compensation supplements sufficient to raise average teacher salary to at least the national average by the end of fiscal year 2029. It directly aims to raise the pay of public school teachers and support positions.
+P169|unrelated|The bill makes the wage-nonpayment civil remedies available for minimum wage, overtime and misclassification violations. It strengthens a general wage enforcement law and the summary does not apply it to public employers, so it has no direct bearing as scoped.
+P170|unrelated|The bill requires localities to include prevailing wage requirements in public works contracts. The workers who benefit are employees of private contractors rather than public employees.
+P171|pro|The bill requires one hour of paid sick leave per 30 hours worked for employees of private employers and of state and local governments, with enforcement by penalty and civil action. It adds a paid leave right that expressly covers public employees.
+P172|unrelated|The bill revises rules on Standards of Learning assessments and local alternative assessments. Testing is out of scope.
+P173|unrelated|The bill exempts agritourism sewage pump-and-haul from a regulatory prohibition. It has no bearing on public employment.
+P174|unrelated|The bill pays the Uninsured Employer's Fund's administrative costs from the fund. It concerns workers' compensation administration, which is out of scope.
+P175|unrelated|The bill creates a fund to reimburse medical costs of mass violence victims. It has no bearing on public employment.
+P176|unrelated|The bill requires public schools to offer privacy accommodations in sex-designated bathrooms, changing facilities and sleeping quarters to students, teachers and employees who request them, with appeals and a civil action. Its main subject is school facility use across students and staff rather than the employment rights, protections or pay named in the scope, though it does give employees an accommodation process.
+P177|unrelated|The bill requires zoning ordinances to allow temporary wireless support structures. It has no bearing on public employment.
+P178|unrelated|The bill raises the bond limit for the Route 58 corridor program. It has no bearing on public employment.
+P179|unrelated|The bill prohibits denying public education based on immigration status and restricts school staff cooperation with immigration enforcement. It concerns student rights and staff duties, not employee rights, protections or pay.
+P180|anti|The bill prohibits school boards from paying a division superintendent more than the salary authorized for the Superintendent of Public Instruction. It caps the pay of a public school employee.
+P181|pro|The bill bars suspending a school board employee without notice and an opportunity to be heard and continues salary during any suspension, not only those over five days, until the board decides otherwise after a hearing. It strengthens suspension procedures and pay protection for public school employees.
+P182|pro|The bill repeals the prohibition on collective bargaining by public employees, creates a Public Employee Relations Board and requires good-faith bargaining over wages, hours and conditions. It broadly expands collective bargaining rights for state and local employees.
+P183|unrelated|The bill creates a firearm give-back program. It has no bearing on public employment.
+P184|pro|The bill creates incentive awards of $5,000 initially and $2,500 a year for school psychologists who obtain national certification. It adds a pay supplement for a group of public school employees.
+P185|unrelated|The bill creates a firearm purchaser license requirement. It is firearms law unrelated to public employment.
+P186|unrelated|The bill extends Virginia Law Officers' Retirement System membership to certain emergency dispatchers. Retirement benefits are out of scope.
+P187|unrelated|The bill creates a three-year license for college instructors to teach career and technical or dual enrollment courses. Licensure requirements are out of scope.
+P188|unrelated|The resolution sets House of Delegates salaries and contingent and incidental expenses. It is a legislative operating resolution with no stated change to public employees' rights or protections.
+P189|unrelated|The bill bars school boards from hiring or contracting with anyone convicted of a violent felony or barrier crime of moral turpitude, removing current exceptions. It sets hiring eligibility rather than changing the rights, protections or pay of employees.
+P190|unrelated|The bill extends overtime pay provisions to domestic workers. It concerns private-sector employment.
+P191|unrelated|The bill creates an income tax subtraction for gains on the sale of a principal residence. It is a tax measure unrelated to public employment.
+P192|unrelated|The bill changes wage requirements for companies receiving economic development incentives. It concerns private-sector employers.
+P193|unrelated|The bill makes exacerbation of certain mental health disorders compensable for law-enforcement officers and firefighters under workers' compensation. Workers' compensation benefits are out of scope.
+P194|unrelated|The bill renames a health sciences center at Old Dominion University. It has no bearing on public employment.
+P195|unrelated|The bill suspends renewable portfolio requirements under certain cost or reliability conditions. It is energy policy unrelated to public employment.
+P196|unrelated|The bill lets localities create film industry community zones. It has no bearing on public employment.
+P197|pro|The bill extends the paid sick leave requirement now covering home health workers to all employees of private employers and state and local governments. It adds a paid leave right that expressly covers public employees.
+P198|unrelated|The bill sets minimum compensation rates for transportation network company drivers. It concerns private-sector work only.
+P199|unrelated|The resolution commends a church. It has no bearing on public employment.
+P200|unrelated|The bill adds health insurance and health care literacy to instructional standards. Curriculum is out of scope.
+
+P201|unrelated|The bill lets federally recognized tribes hold conservation easements. It has no bearing on public employment.
+P202|unrelated|The bill regulates social media platforms and artificial intelligence systems as to minors and bars schools and staff from using social media as the sole channel for extracurricular communication. It is a technology and student-communication measure that does not change employee rights, protections or pay.
+P203|unrelated|The bill lets survivors of certain deceased State Police officers buy the officer's service handgun for $1. It is a ceremonial survivor privilege and not a workplace right, job protection or pay.
+P204|unrelated|The resolution commends a church. It has no bearing on public employment.
+P205|unrelated|The bill lets localities use data center tax revenue for residential energy incentives and vehicle tax reimbursements. It has no bearing on public employment.
+P206|unrelated|The bill prohibits distributing or land applying sewage sludge containing PFAS. It is environmental regulation unrelated to public employment.
+P207|unrelated|The bill creates a grant fund for a power transformer manufacturer. It is an economic development incentive unrelated to public employment.
+P208|unrelated|The bill changes Virginia's conformity to the federal tax code. It is tax policy unrelated to public employment.
+P209|unrelated|The bill requires temporary transitional health coverage for disabled persons and dependents moving into Line of Duty Act health plans. It concerns disability and survivor benefits akin to retirement and workers' compensation benefits, which are out of scope.
+P210|unrelated|The bill changes quarterly meeting requirements for continuing care facilities. It has no bearing on public employment.
+P211|unrelated|The bill changes procedures and limits for technical probation violations. It is criminal procedure unrelated to public employment.
+P212|unrelated|The bill changes the board membership of the New College Institute. It is governance of a higher education entity and does not change employee rights or pay.
+P213|unrelated|The bill compensates a named individual for wrongful incarceration. It has no bearing on public employment.
+P214|unrelated|The bill requires private schools to adopt bullying and cyberbullying policies. It concerns private schools and student conduct.
+P215|unrelated|The resolution commends the 2026 Virginia Teacher of the Year. It is ceremonial and changes no rights, protections or pay.
+P216|unrelated|The bill assigns State Police executive protection duties for those in the line of gubernatorial succession. It sets agency duties and does not change employee rights or pay.
+P217|unrelated|The bill makes it a misdemeanor to orally threaten social services employees or call-center contractors. It is a criminal penalty on third parties and does not change the employment rights, job protections or pay of those employees.
+P218|unrelated|The bill creates a palliative care information program and advisory council. It is health policy unrelated to public employment.
+P219|unrelated|The bill creates a diploma seal for excellence in fine arts. It concerns graduation credentials and curriculum, which are out of scope.
+P220|unrelated|The bill lets technical professional license applicants take required coursework at community colleges. Licensure requirements are out of scope.
+P221|unrelated|The resolution commends a music festival. It has no bearing on public employment.
+P222|unrelated|The bill creates a statewide paid family and medical leave insurance program funded by employer and employee premiums. It is a general insurance program for covered workers and the summary does not say it applies to public employers, so it is treated as having no direct bearing, although leave for public employees would be in scope if they were covered.
+P223|unrelated|The bill changes the birth-related neurological injury compensation program. It has no bearing on public employment.
+P224|unrelated|The bill has the Office of Working Lands Preservation administer in-lieu fees for conservation easements. It has no bearing on public employment.
+P225|unrelated|The bill sets a 26-week maximum duration for unemployment benefits. Unemployment insurance for workers generally is not among the public employee rights, protections or pay in scope.
+P226|unrelated|The bill requires local governing bodies to fund school budgets at or above the school board's needs-based budget. It is a school funding measure, which is out of scope.
+P227|unrelated|The bill regulates assisted living referral agencies. It has no bearing on public employment.
+P228|unrelated|The bill lets trained local government employees, not only law-enforcement officers, measure decibel levels. It changes who may perform a task and not employee rights or pay.
+P229|unrelated|The bill expands law-enforcement use of unmanned aircraft. It is policing policy unrelated to employee rights or pay.
+P230|unrelated|The bill removes duplicative charitable gaming permit provisions. It has no bearing on public employment.
+P231|unrelated|The bill requires by-right multifamily zoning in commercial districts. It has no bearing on public employment.
+P232|unrelated|The resolution requests a study of reduced tuition for dependents of public school teachers. It is a study only and does not itself add any right, protection or pay.
+P233|unrelated|The bill requires electronic filing of birth-injury claims and changes related timelines and fees. It has no bearing on public employment.
+P234|unrelated|The bill clarifies service of process rules for out-of-state credit unions. It has no bearing on public employment.
+P235|unrelated|The bill sets rules for student diabetes care in schools, including tasks trained employees must or may perform. It concerns student health services and not employee rights, protections or pay.
+P236|unrelated|The bill directs a cost-sharing mechanism for electric utility fuel costs. It is utility regulation unrelated to public employment.
+P237|unrelated|The bill repeals driver's license suspension for unpaid child support and certain judgments. It has no bearing on public employment.
+P238|unrelated|The bill requires the Superintendent of Public Instruction to restore rescinded equity and cultural competency policies and resources. It concerns education policy and curriculum resources, not employee rights or pay.
+P239|unrelated|The bill broadly defines wages for the wage payment law to include bonuses, severance and similar payments. It amends a general wage payment statute and the summary does not apply it to public employers, so it has no direct bearing as scoped.
+P240|unrelated|The bill creates tax credits for semiconductor manufacturers. It is an economic development tax measure unrelated to public employment.
+
+P241|unrelated|The bill makes the wage-nonpayment civil remedies available for minimum wage, overtime and misclassification violations. It strengthens a general wage enforcement law and the summary does not apply it to public employers, so it has no direct bearing as scoped.
+P242|unrelated|The bill bars localities from prohibiting long-term rental of accessory dwellings on agricultural property. It has no bearing on public employment.
+P243|unrelated|The bill removes minimum wage exemptions for farm laborers and certain temporary foreign workers. It concerns private-sector agricultural employment.
+P244|unrelated|The bill extends overtime pay provisions to domestic workers. It concerns private-sector employment.
+P245|unrelated|The bill creates a presumption against bail for certain offenses and expands aggravated murder. It is criminal procedure unrelated to public employees' rights or pay.
+P246|pro|The bill removes the $25,000 cap on homeownership grants that localities may give to employees of the locality, school board and constitutional officers. It allows larger employment-related financial benefits for public employees, which works like an expanded pay supplement.
+P247|unrelated|The bill bans proxy discrimination by name or address, bars salary history inquiries, requires pay range disclosure and imposes predictive scheduling on large retail, hospitality and food employers. It is a general and largely private-sector employment measure and the summary does not apply it to public employers, so it has no direct bearing as scoped.
+P248|unrelated|The bill changes wage requirements for companies receiving economic development incentives. It concerns private-sector employers.
+P249|unrelated|The bill applies wage-nonpayment remedies and penalties to violations of the Virginia Minimum Wage Act. It strengthens a general wage enforcement law and the summary does not apply it to public employers, so it has no direct bearing as scoped.
+P250|unrelated|The bill expands the first-time home buyer savings plan. It has no bearing on public employment.
+P251|unrelated|The resolution elects judges and members of two state commissions. It is an election of officials and changes no employee rights or pay.
+P252|unrelated|The bill requires large warehouse employers to disclose quotas and keep work-speed records and bars retaliation. It concerns private-sector warehouse employment.
+P253|unrelated|The bill creates grants for localities to hire more firefighters and buy equipment. It funds staffing and equipment rather than changing the rights, job protections or pay of employees.
+P254|unrelated|The bill bars prospective employers from seeking or relying on salary history and requires pay ranges in job postings, with a cause of action. It is a general employment rule and the summary does not apply it to public employers, so it has no direct bearing as scoped.
+P255|pro|The bill mainly revises prison education programs and creates a task force, and also requires salary schedules for licensed teachers employed by the Department of Corrections to be updated to be competitive with the local school division, with recommended increases for the budget. The effects are mixed in subject, but the only part bearing on the proposition points toward higher pay for those state-employed teachers.
+P256|unrelated|The bill changes bail hearing procedures and appointment of counsel. It is criminal procedure unrelated to public employment.
+P257|unrelated|The bill repeals the right-to-work provisions that prohibit agreements making union membership a condition of employment. It governs union security agreements between employers and unions generally and the summary does not address public employees, so it is treated as having no direct bearing as scoped.
+P258|unrelated|The bill caps treasurers' liens on wages at 25 percent of disposable earnings. It is a tax collection and debtor protection measure, not a workplace right or pay provision for public employees.
+P259|pro|The bill requires the school board employee grievance procedure to provide timely and fair dispute resolution before dismissal or other disciplinary action is taken. It strengthens grievance and dismissal protections for school board employees.
+P260|pro|The bill creates an annual supplemental payment for professionally licensed teachers working in public schools with the highest vacancy rates. It adds a pay supplement for public school teachers.
+P261|unrelated|The bill penalizes releasing hunting dogs near roadways and creates a special landowner license. It has no bearing on public employment.
+P262|pro|The bill requires the Governor's budgets and state funding to provide compensation supplements sufficient to raise average teacher salary to at least the national average by the end of fiscal year 2029. It directly aims to raise the pay of public school teachers and support positions.
+P263|unrelated|The bill lets the Health Insurance Reform Commission assess legislation affecting health insurance costs. It has no bearing on public employment.
+P264|unrelated|The bill creates an income tax subtraction for certain incentive stock option gains. It is a tax measure unrelated to public employment.
+P265|unrelated|The bill lets localities give a bid preference to local goods and firms. It is procurement policy unrelated to public employment.
+P266|unrelated|The bill allows license suspension and deferred judgment in certain criminal and impaired driving cases. It has no bearing on public employment.
+P267|unrelated|The bill bars prospective employers from seeking or relying on salary history and requires pay ranges in job postings, with a cause of action. It is a general employment rule and the summary does not apply it to public employers, so it has no direct bearing as scoped.
+P268|unrelated|The bill bars chatbots from acting in ways that would be unlicensed practice of listed professions, including teaching, and requires chatbot notices. It is technology and licensing regulation that does not change employee rights, protections or pay.
+P269|unrelated|The bill changes the birth-related neurological injury compensation program. It has no bearing on public employment.
+P270|unrelated|The bill raises the state minimum wage in steps to $15.00 per hour and then indexes it to inflation. It is a general wage floor for employers at large and the summary does not address public school or other public employees specifically, so it has no direct bearing on the proposition as scoped.
+P271|unrelated|The bill creates a statewide paid family and medical leave insurance program funded by employer and employee premiums. It is a general insurance program for covered workers and the summary does not say it applies to public employers, so it is treated as having no direct bearing, although leave for public employees would be in scope if they were covered.
+P272|unrelated|The bill eliminates the remaining local sales tax on food and hygiene products. It is tax policy unrelated to public employment.
+P273|pro|The bill creates incentive awards of $5,000 initially and $2,500 a year for school psychologists who obtain national certification. It adds a pay supplement for a group of public school employees.
+P274|unrelated|The bill creates a forgivable loan program for medical students who practice in designated service areas. It is higher education financial aid unrelated to public employees' rights or pay.
+P275|unrelated|The bill changes the licensure qualifications for division superintendents. Licensure requirements are out of scope.
+P276|pro|The bill repeals the prohibition on collective bargaining by public employees, creates a Public Employee Relations Board and requires good-faith bargaining over wages, hours and conditions. It broadly expands collective bargaining rights for state and local employees.
+P277|unrelated|The bill requires localities contracting with private transit companies to make those companies match public employee compensation and benefits, and to offer jobs and recognize bargaining representatives if the locality later runs the service itself. The employees mainly concerned work for private companies, so it is treated as outside the scope, though the conversion provision would require collective bargaining for a future public workforce.
+P278|unrelated|The bill changes how out-of-state concealed handgun permits are recognized. It is firearms law unrelated to public employment.
+P279|unrelated|The bill specifies the content of mental health awareness training that full-time teachers and other personnel must complete. It adjusts a training requirement and does not change rights, job protections or pay.
+P280|unrelated|The bill changes food-to-beverage ratios for mixed beverage licensees. It has no bearing on public employment.
+
+P281|unrelated|The bill raises the additional salary school boards may pay their chairmen and vice-chairmen. School board members are elected or appointed officials rather than employees, so employee pay is not changed.
+P282|unrelated|The bill broadens the general prohibition on employer retaliation against employees who report legal violations and bars policies that impede such disclosures. It amends a general employment statute and the summary does not apply it to public employers, so it has no direct bearing as scoped.
+P283|unrelated|The bill removes a requirement to develop a model addiction recovery program for jails. It has no bearing on employee rights or pay.
+P284|unrelated|The bill sets a statewide plan and placement and funding rules for juvenile secure detention facilities. It is juvenile justice administration, and its workers' compensation provision concerns an out-of-scope benefit.
+P285|unrelated|The bill requires school boards to report staff exits disaggregated by race. Data reporting is out of scope.
+P286|unrelated|The bill lets the State Corporation Commission set standards for contingent deferred annuities. It is insurance regulation unrelated to public employment.
+P287|unrelated|The bill changes the employer's offset when a workers' compensation claimant recovers from a third party. Workers' compensation benefits are out of scope.
+P288|unrelated|The bill increases penalties for causing bodily injury to correctional officers. It is a criminal penalty on offenders and does not change the employment rights, protections or pay of those employees.
+P289|unrelated|The bill creates a firearm purchaser license requirement. It is firearms law unrelated to public employment.
+P290|unrelated|The bill enters Virginia into the Interstate Teacher Mobility Compact as a pathway to licensure. Licensure requirements are out of scope.
+P291|unrelated|The bill creates an At-Risk Program and per-pupil funding add-ons for special education and English learner students. It is a school funding formula bill, which is out of scope.
+P292|unrelated|The bill removes Virginia Military Institute's authority to require counseling for cadets who disclose substance use when reporting sexual violence. It concerns student discipline and not public employment.
+P293|pro|The bill extends the paid sick leave requirement now covering home health workers to all employees of private employers and state and local governments. It adds a paid leave right that expressly covers public employees.
+P294|unrelated|The resolution commends a music festival. It has no bearing on public employment.
+P295|unrelated|The bill extends a workers' compensation cancer presumption to sheriffs and deputy sheriffs. Workers' compensation benefits are out of scope.
+P296|pro|The bill increases the salary of certain full-time deputy sheriffs by $100 for each full year of service. It raises pay for a group of public employees.
+P297|unrelated|The bill changes the content of the training course required for armed school security officers. It adjusts a training requirement and does not change rights, job protections or pay.
+P298|unrelated|The bill raises energy storage targets for electric utilities and directs a model ordinance and work groups. It is energy policy unrelated to public employment.
+P299|unrelated|The bill eliminates the remaining local sales tax on food and hygiene products. It is tax policy unrelated to public employment.

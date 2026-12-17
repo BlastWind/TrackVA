@@ -1,0 +1,11 @@
+         5  tl_2026_51_sldu.cpg
+      7970  tl_2026_51_sldu.dbf
+       165  tl_2026_51_sldu.prj
+   5033580  tl_2026_51_sldu.shp
+     26244  tl_2026_51_sldu.shp.ea.iso.xml
+     50413  tl_2026_51_sldu.shp.iso.xml
+       420  tl_2026_51_sldu.shx
+records: 40 fields: ['STATEFP', 'SLDUST', 'GEOID', 'GEOIDFQ', 'NAMELSAD', 'LSAD', 'LSY', 'MTFCC', 'FUNCSTAT', 'ALAND', 'AWATER', 'INTPTLAT', 'INTPTLON']
+{'STATEFP': '51', 'SLDUST': '002', 'GEOID': '51002', 'GEOIDFQ': '610UA00US51002', 'NAMELSAD': 'State Senate District 2', 'LSAD': 'LU', 'LSY': '2026', 'MTFCC': 'G5210', 'FUNCSTAT': 'N', 'ALAND': '7392333714', 'AWATER': '42437403', 'INTPTLAT': '+38.3390305', 'INTPTLON': '-079.1783734'}
+{'STATEFP': '51', 'SLDUST': '003', 'GEOID': '51003', 'GEOIDFQ': '610UA00US51003', 'NAMELSAD': 'State Senate District 3', 'LSAD': 'LU', 'LSY': '2026', 'MTFCC': 'G5210', 'FUNCSTAT': 'N', 'ALAND': '6009975087', 'AWATER': '35911363', 'INTPTLAT': '+37.7012658', 'INTPTLON': '-079.7446564'}
+{'STATEFP': '51', 'SLDUST': '005', 'GEOID': '51005', 'GEOIDFQ': '610UA00US51005', 'NAMELSAD': 'State Senate District 5', 'LSAD': 'LU', 'LSY': '2026', 'MTFCC': 'G5210', 'FUNCSTAT': 'N', 'ALAND': '6079221956', 'AWATER': '51958266', 'INTPTLAT': '+37.0859511', 'INTPTLON': '-081.1338826'}

@@ -1,0 +1,48 @@
+E180|pro|Defines agrivoltaics and convenes a panel to recommend grant eligibility criteria, permitting and incentives for agrivoltaic projects. It lays groundwork for expanding solar generation co-located with farming.
+E181|pro|Creates a two-year pilot of resilience hubs, defined as solar panels and batteries that keep a public building powered during outages. Its purpose is emergency preparedness, but it does so by deploying solar generation and battery storage.
+E182|pro|Authorises the Department of Conservation and Recreation to accept about 1,240 acres in Loudoun County to establish a state park. Bringing the land into the state park system conserves it.
+E183|unrelated|Requires localities to treat data centers as industrial uses and review zoning to limit noise and other impacts on residential areas. It is a land use and noise measure and adds no pollution, energy or conservation requirement in scope.
+E184|pro|Creates a per-square-foot tax on data centers and directs at least $250 million of it to land protection and preservation, while repealing a general fund land preservation recommendation of up to $20 million. The net effect is a large increase in funding for land conservation.
+E185|unrelated|Convenes a work group to design a performance-based regulatory framework for electric utilities. It concerns utility regulation and governance.
+E186|pro|Requires the two large utilities to procure and retire set percentages of renewable energy certificates from geothermal heating and cooling systems. It adds a renewable procurement requirement.
+E187|pro|Creates a state online platform that automates plan review and instantly issues permits for compliant residential solar systems, which localities must accept. It speeds permitting of solar generation.
+E188|pro|Lets utilities offer infrastructure for vehicle charging stations and requires them to file transportation electrification plans every three years, while limiting utility-owned fast chargers near private ones. The predominant effect is to add planning and infrastructure for vehicle electrification.
+E189|pro|Requires the Department of Energy to score every proposed solar facility's site for appropriateness, with the locality keeping final approval authority. It adds a state siting assessment to solar permitting, which fits the scope's treatment of assessments, though it also adds a review step for solar projects.
+E190|pro|Requires industrial wastewater sources discharging to public treatment works to monitor for PFAS quarterly and report results. It adds PFAS pollution monitoring.
+E191|unrelated|Directs an early muzzleloading deer season and limits hunting with dogs for three weeks after it. Hunting seasons are not among the subjects in scope.
+E192|pro|Requires the two large utilities to make best efforts to provide efficiency measures to at least 30 percent of qualifying low-income households by 2031. It expands energy efficiency delivery and so reduces electricity demand.
+E193|pro|Directs the Department of Energy to find opportunities and develop a strategic plan for reusing waste heat from data centers. Planning for waste heat reuse is a modest step toward reducing energy demand and emissions.
+E194|unrelated|Requires utilities to list each rate adjustment clause and its amount on residential bills. It deals only with billing.
+E195|pro|Prohibits bioslurry injection wells in a groundwater management area. Banning this injection protects groundwater from a waste disposal practice.
+E196|unrelated|Authorises an exchange of access easements at a wildlife management area. It is a routine access conveyance with no conservation effect.
+E197|unrelated|Convenes a work group to design a performance-based regulatory framework for electric utilities. It concerns utility regulation and governance.
+E198|unrelated|Directs a library of pre-certified onsite sewage system designs usable by right and a 30-day fast-track review for subdivisions using them. It streamlines septic permitting for development and neither tightens nor clearly weakens pollution standards.
+E199|pro|Lets utility customers use small plug-in solar devices on notice to the utility, without interconnection requirements or fees, and limits local and landlord prohibitions. Removing these barriers expands small-scale solar generation.
+E200|unrelated|Commends a soil and water conservation district. A commending resolution changes no rule, programme or funding.
+E201|pro|Requires wetland standards and permits to achieve no net loss of existing wetland acreage and functions, with compensation for impacts. It tightens wetland protection.
+E202|pro|Establishes a recycling development centre and infrastructure fund to support recycling of materials such as tires, mattresses and bulky waste. Funding recycling is a modest waste pollution reduction measure, though solid waste is at the edge of the scope.
+E203|pro|Authorises electric cooperatives to run virtual power plant programmes and offer incentives for residential battery storage. It enables demand management and energy storage.
+E204|pro|Requires the building code to be updated within 18 months of each new international energy conservation code and to be at least as stringent. It tightens building energy efficiency standards and so reduces energy demand.
+E205|pro|Creates a Class 6 felony and a fine of up to $50,000 for intentionally discharging untreated sewage onto land or into state waters. It strengthens penalties for water pollution.
+E206|pro|Allows shared solar bill credits to be distributed more than once a year and requires net crediting on bills in Appalachian Power's programme. It makes the shared solar programme more workable for subscribers, which supports solar participation.
+E207|pro|Doubles the grant for renewable energy projects on brownfields from $100 to $200 per kilowatt. It increases funding for renewable generation.
+E208|pro|Requires Appalachian Power to seek approval for a pilot to optimise demand, including virtual power plants providing peak-shaving. It adds an electricity demand management programme.
+E209|unrelated|Bars utilities from recovering data center-driven costs from other customers. It deals only with cost allocation and rates.
+E210|pro|Exempts low-value conservation easements held by accredited land trusts from the in-state office and co-holder requirements. It makes it easier for land trusts to hold conservation easements.
+E211|unrelated|Commends a community event. It has no bearing on environmental protection.
+E212|unrelated|Creates a recognition programme for farms held by the same family for 200 years. It is honorary and does not conserve land or change any environmental rule.
+E213|unrelated|Lets the owner of land crossed by an easement set reasonable rules for its use and sue for violations. It is general property law about access easements.
+E214|unrelated|Requires utilities and suppliers to report their votes at regional transmission entity meetings. It concerns utility governance and transparency.
+E215|pro|Orders a geothermal energy study and a Commission proceeding to set requirements for high energy users to use geothermal generation and heating and cooling capacity. It moves toward new renewable energy requirements.
+E216|unrelated|Bars recovery from other customers of distribution infrastructure costs that primarily serve a data center. It deals only with cost allocation and rates.
+E217|unrelated|Creates a fund to help localities pay their cost share of storm and flood risk management projects. Flood risk projects are outside the pollution, energy and conservation subjects in scope.
+E218|unrelated|Defines Islamophobia for the assault and battery statute and hate crime reporting. It has no bearing on environmental protection.
+E219|pro|Prohibits permit holders from distributing or land applying sewage sludge containing any trace of PFAS, with a civil penalty, but exempts agricultural operations applying sludge on their own land. It tightens PFAS limits on sewage sludge, though the agricultural exemption narrows its reach.
+E220|pro|Requires data centers to post publicly within 24 hours when their emergency generators will operate. It adds public disclosure about a source of air emissions, though it sets no emission limit.
+E221|pro|Lets localities require solar canopies over up to half of large nonresidential surface parking areas. This gives localities a new tool to expand solar generation.
+E222|pro|Requires the Air Pollution Control Board to set emission standards for data center standby generators, with existing units to comply within five years. It adds air pollution limits.
+E223|pro|Makes battery storage a permitted accessory use on parcels already approved for commercial solar and bars localities from requiring further land use approval. This speeds the siting of energy storage.
+E224|unrelated|Pauses local approval of new data centers until pending interconnection requests are met or July 2028. It is a moratorium tied to grid capacity and not an environmental measure in scope.
+E225|pro|Requires larger cities and counties to consider adopting an environmental justice strategy when reviewing their comprehensive plans. It adds environmental considerations to local planning, though only consideration is required.
+E226|unrelated|Requires the Commission to set a grid utilization standard and programmes for the two large utilities, with possible performance incentives. It is a utility performance measure and the summary states no direct demand reduction, renewable or pollution requirement.
+E227|unrelated|Commends a church. It has no bearing on environmental protection.

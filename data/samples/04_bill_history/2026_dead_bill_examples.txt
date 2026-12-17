@@ -1,0 +1,92 @@
+### HB10  Failed=Y Carried_over=N Last_house_committee_id=H10 Last_senate_committee_id= Last_actid=H1094
+    12/19/2025 | H Referred to Committee on Finance | H10
+    1/16/2026 | H Assigned HFIN sub: Subcommittee #2 | 002
+    1/19/2026 | H Placed on Finance Agenda | 5172
+    1/20/2026 | H Subcommittee recommends laying on the table (10-Y 0-N) | H10002V2610057
+    2/18/2026 | H Left in Finance | H10
+### HB148  Failed=Y Carried_over=N Last_house_committee_id=H08 Last_senate_committee_id=S13 Last_actid=S8122
+    1/5/2026 | H Referred to Committee for Courts of Justice | H08
+    1/22/2026 | H Fiscal Impact Statement from Department of Planning and Budget (HB148) | HB148F122
+    1/23/2026 | H Assigned HCJ sub: Criminal | 001
+    1/24/2026 | H Placed on Courts of Justice Agenda | 5239
+    1/26/2026 | H Subcommittee recommends reporting with substitute (9-Y 0-N) | H08001V2610402
+    1/27/2026 | H Placed on Courts of Justice Agenda | 5222
+    1/28/2026 | H Reported from Courts of Justice with substitute (18-Y 0-N) | H08V2610784
+    1/28/2026 | H Incorporates HB274 (Walker) | 
+    1/28/2026 | H Incorporates HB688 (Zehr) | 
+    2/2/2026 | H committee substitute agreed to | 
+    2/3/2026 | H Passed by for the day | 
+    2/4/2026 | H Reconsideration of passage agreed to by House | 
+    2/4/2026 | H Passed House (98-Y 0-N 0-A) | 2619969
+    2/5/2026 | H Fiscal Impact Statement from Department of Planning and Budget (HB148) | HB148H1F122
+    2/5/2026 | S Referred to Committee for Courts of Justice | S13
+    3/9/2026 | S Senate committee offered | 26109270A
+    3/9/2026 | S Passed by indefinitely in Courts of Justice (8-Y 7-N) | S13V2765
+### HB387  Failed=Y Carried_over=N Last_house_committee_id=H01 Last_senate_committee_id= Last_actid=H0198
+    1/12/2026 | H Referred to Committee on Agriculture, Chesapeake and Natural Resources | H01
+    1/26/2026 | H Fiscal Impact Statement from Department of Planning and Budget (HB387) | HB387F122
+    1/30/2026 | H Placed on Agriculture, Chesapeake and Natural Resources Agenda | 5353
+    2/3/2026 | H Placed on Agriculture, Chesapeake and Natural Resources Agenda | 5375
+    2/9/2026 | H Placed on Agriculture, Chesapeake and Natural Resources Agenda | 5444
+    2/11/2026 | H Tabled in Agriculture, Chesapeake and Natural Resources (22-Y 0-N) | H01V2612690
+### HB133  Failed=Y Carried_over=N Last_house_committee_id=H08 Last_senate_committee_id=S13 Last_actid=S1305
+    1/3/2026 | H Referred to Committee for Courts of Justice | H08
+    1/22/2026 | H Assigned HCJ sub: Civil | 002
+    1/22/2026 | H Placed on Courts of Justice Agenda | 5212
+    1/26/2026 | H House subcommittee offered | 26106186D_H8120
+    1/26/2026 | H Subcommittee recommends reporting with substitute (10-Y 0-N) | H08002V2610404
+    1/27/2026 | H Placed on Courts of Justice Agenda | 5222
+    1/28/2026 | H Reported from Courts of Justice with substitute (19-Y 0-N) | H08V2610720
+    2/2/2026 | H committee substitute agreed to | 
+    2/4/2026 | S Referred to Committee for Courts of Justice | S13
+    2/25/2026 | S Failed to report (defeated) in Courts of Justice (6-Y 8-N 1-A) | S13V2060
+### HB9  Failed=Y Carried_over=Y Last_house_committee_id=H20 Last_senate_committee_id= Last_actid=H2094
+    12/19/2025 | H Referred to Committee on Rules | H20
+    1/30/2026 | H Assigned HRUL sub: Studies Subcommittee | 001
+    1/31/2026 | H Placed on Rules Agenda | 5354
+    2/2/2026 | H Subcommittee recommends continuing to  (Voice Vote) | 
+    2/5/2026 | H Placed on Rules Agenda | 5393
+    2/6/2026 | H Continued to next session in Rules (Voice Vote) | 
+### HB23  Failed=Y Carried_over=N Last_house_committee_id=H18 Last_senate_committee_id= Last_actid=H1893
+    12/22/2025 | H Referred to Committee on Privileges and Elections | H18
+    1/21/2026 | H Fiscal Impact Statement from Department of Planning and Budget (HB23) | HB23F122
+    1/29/2026 | H Placed on Privileges and Elections Agenda | 5324
+    2/6/2026 | H Assigned HPE sub: Election Administration | 001
+    2/6/2026 | H Placed on Privileges and Elections Agenda | 5431
+    2/9/2026 | H Subcommittee recommends striking from the docket (8-Y 0-N) | H18001V2612395
+    2/13/2026 | H Stricken from docket by Privileges and Elections (21-Y 0-N) | H18V2613126
+### HB46  Failed=Y Carried_over=N Last_house_committee_id=H08 Last_senate_committee_id= Last_actid=H0899
+    12/26/2025 | H Referred to Committee for Courts of Justice | H08
+    1/27/2026 | H Fiscal Impact Statement from Department of Planning and Budget (HB46) | HB46F122
+    1/30/2026 | H Assigned HCJ sub: Criminal | 001
+    1/30/2026 | H Placed on Courts of Justice Agenda | 5355
+    2/2/2026 | H Subcommittee recommends incorporating (Voice Vote) | 
+    2/3/2026 | H Placed on Courts of Justice Agenda | 5379
+    2/4/2026 | H Incorporated by Courts of Justice (HB443-Hope)  (Voice Vote) | HB443
+### HB344  Failed=Y Carried_over=N Last_house_committee_id=H08 Last_senate_committee_id=S13 Last_actid=S5100
+    1/12/2026 | H Referred to Committee for Courts of Justice | H08
+    1/19/2026 | H Assigned HCJ sub: Civil | 002
+    1/19/2026 | H Placed on Courts of Justice Agenda | 5162
+    1/21/2026 | H Subcommittee recommends reporting (10-Y 0-N) | H08002V2610094
+    1/27/2026 | H Placed on Courts of Justice Agenda | 5222
+    1/28/2026 | H Reported from Courts of Justice (19-Y 0-N) | H08V2610724
+    2/4/2026 | S Referred to Committee for Courts of Justice | S13
+    3/9/2026 | S Reported from Courts of Justice (9-Y 6-N) | S13V2756
+    3/10/2026 | S Rules suspended | 
+    3/10/2026 | S Passed by for the day  Block Vote (Voice Vote) | 
+    3/11/2026 | S Defeated by Senate (18-Y 22-N 0-A) | SV1229
+### HB579  Failed=Y Carried_over=N Last_house_committee_id=H24 Last_senate_committee_id=S04 Last_actid=S0481
+    1/13/2026 | H Referred to Committee on Health and Human Services | H24
+    1/19/2026 | H Fiscal Impact Statement from Department of Planning and Budget (HB579) | HB579F122
+    1/21/2026 | H Assigned sub: Health Professions | 002
+    1/21/2026 | H Placed on Health and Human Services Agenda | 5202
+    1/22/2026 | H House subcommittee offered | 26105477A_H8120
+    1/22/2026 | H Subcommittee recommends reporting with amendment(s) (9-Y 0-N 1-A) | H24002V2610164
+    1/26/2026 | H Placed on Health and Human Services Agenda | 5246
+    1/27/2026 | H Reported from Health and Human Services with amendment(s) (22-Y 0-N) | H24V2610471
+    1/30/2026 | H committee amendments agreed to | 
+    2/2/2026 | H Moved from Uncontested Calendar to Regular Calendar | 
+    2/3/2026 | S Referred to Committee on Education and Health | S04
+    2/11/2026 | H Fiscal Impact Statement from Department of Planning and Budget (HB579) | HB579EF122
+    2/20/2026 | S Assigned Education sub: Health Professions | 
+    2/26/2026 | S Stricken at request of Patron in Education and Health (15-Y 0-N) | S4V2129

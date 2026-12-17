@@ -1,0 +1,178 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>CSV File Download</title>
+<meta http-equiv="Content-Type" content="text/html" />
+<script type="text/javascript" src="../js/div.js"></script>
+<link href="../s1.css" rel="stylesheet" type="text/css" />
+    <style type="text/css">
+
+td
+	{border-style: none;
+            border-color: inherit;
+            border-width: medium;
+            padding-top:1px;
+	        padding-right:1px;
+	        padding-left:1px;
+	        color:black;
+	        font-size:11.0pt;
+	        font-weight:400;
+	        font-style:normal;
+	        text-decoration:none;
+	        font-family:Calibri, sans-serif;
+	        text-align:general;
+	        vertical-align:bottom;
+	        white-space:nowrap;
+	}
+    </style>
+</head>
+<body>
+<div id="wrap">
+  <ul id="mainNav">
+    <li><a href="http://virginiageneralassembly.gov/">Virginia General Assembly</a></li>
+    <li><a href="http://lis.virginia.gov/">LIS Home</a></li>
+    <li><a href="/h005.htm">LIS Help</a></li>
+    <li><a href="/priv.htm">Privacy Statement</a></li>
+    <li><a href="/live.htm">Live Help</a></li>
+    <li><a href="http://leg1.state.va.us/">LIS Classic</a></li>
+    <li><a href="/cgi-bin/legp604.exe?ses=000&typ=lnk&val=22">Login</a></li>
+  </ul>
+  <div id="hdr"></div>
+  <div id="main">
+    <div id="ltSide">
+      <div id="srch">
+        <h5>SEARCH SITE</h5>
+        </a>
+        <form action="http://legsearch.state.va.us/search" method="get" target="_blank">
+          <input type="text" name="q" size="22" maxlength="80" value="enter keyword here" onclick="this.value=''">
+          <input class="goBtn" type="image" src="../images/go_btn.jpg" name="button" id="but1" value="Submit" />
+          <input type="hidden" name="site" value="LIS"/>
+          <input type="hidden" name="client" value="LIS"/>
+          <input type="hidden" name="output" value="xml_no_dtd"/>
+          <input type="hidden" name="proxystylesheet" value="LIS"/>
+          <input type="hidden" name="filter" value="0"/>
+          <p class="noMarg"><a href="http://legis.state.va.us/help/help_search_faqs.html">Search FAQs</a></p>
+        </form>
+      </div>
+
+      <h5></h5>
+      <ul class="sideLink">
+        <li><a href="../h005.htm">LIS Help</a></li>
+        <li><a href="SiteInformation.html">Site Information and History</a></li>
+        <li><a href="LISUserguides.html">LIS User Guides</a></li>
+        <li><span class="linkSelect">FTP CSV File</span></li>
+        <li><a href="SubscriptionServices.html">LIS Subscription Services</a></li>
+        <li><a href="liabtraining.html">Lobbyist-in-a-Box Training Schedule</a></li>
+        <li><a href="MobileDevices.html">Mobile Devices</a></li>
+         
+      </ul>
+      <p>Need Acrobat Reader? <a href="http://get.adobe.com/reader/">Get it here</a></p>
+      <p class="tiny">Developed and maintained by the Division of Legislative Automated Systems.</p>
+    </div>
+    <div id="mainC">
+      <h2 class="xpad">CSV FILE DOWNLOAD</h2>
+      <p class="sectMarg">Users having the desire and ability to do their own bill tracking have csv files available for download using this page. These csv files are suitable for spreadsheet or database input. Location of these files is https://lis.virginia.gov/SiteInformation/csv/[session_num]/[csv_filename]. <br/><br/>For questions or assistance with csv files, please contact our Help Desk at (804) 786-9631, or helpdesk@dlas.virginia.gov.</p>
+      <h4>BILLS.CSV</h4>
+      <p class="noMarg">The <b>bills.csv</b> file contains one row per bill. This file is updated hourly during session and reflects a 'snapshot' status of all bills. This is a comma separated values file with the following columns: </p>
+      <div class="colContainer">
+      <div class="colSm">
+        <ul class="linkSect">
+          <li>1. Bill_id</li>
+          <li>2. Bill_description</li>
+          <li>3. Patron_id</li>
+          <li>4. Patron_name</li>
+          <li>5. Last_house_committee_id</li>
+          <li>6. Last_house_action</li>
+          <li>7. Last_house_action_date</li>
+          <li>8. Last_senate_committee_id</li>
+          <li>9. Last_senate_action</li>
+          <li>10. Last_senate_action_date</li>
+          <li>11. Last_conference_action</li>
+          <li>12. Last_conference_action_dateril</li>
+          <li>13. Last_governor_action</li>
+          <li>14. Last_governor_action_date</li>
+          
+        </ul>
+      </div>
+      <div class="colSm">
+        <ul class="linkSect">
+          <li>15. Emergency</li>
+          <li>16. Passed_house</li>
+          <li>17. Passed_senate</li>
+          <li>18. Passed</li>
+          <li>19. Failed</li>
+          <li>20. Carried_over</li>
+          <li>21. Approved</li>
+          <li>22. Vetoed</li>
+          <li>23. Full_text_doc1</li>
+          <li>24. Full_text_date1</li>
+          <li>25. Full_text_doc2</li>
+          <li>26. Full_text_date2</li>
+          <li>27. Full_text_doc3</li>
+          <li>28. Full_text_date3</li> 
+        </ul>
+      </div>
+      <div class="colSm">
+        <ul class="linkSect">
+         
+          <li>29. Full_text_doc4</li>
+          <li>30. Full_text_date4</li>
+          <li>31. Full_text_doc5</li>
+          <li>32. Full_text_date5</li>
+          <li>33. Full_text_doc6</li>
+          <li>34. Full_text_date6</li>
+          <li>35. Last_house_actid</li>
+          <li>36. Last_senate_actid</li>	
+          <li>37. Last_conference_act</li>
+          <li>38. Last_governor_actid</li>	
+          <li>39. Chapter_id</li>	
+          <li>40. Introduction_date </li>
+          <li>41. Last_actid </li>
+    
+          </ul>
+                
+
+      </div>
+      </div>
+      <h4>HISTORY.CSV</h4>
+      <p class="noMarg">The <b>history.csv</b> file contains one row for each history "action" related to a given bill. It is updated once a day, overnight.<br />
+        This is a comma separated values file with the following columns:</p>
+      <ul class="linkSect">
+        <li>1. Bill_id</li>
+        <li>2. History_date</li>
+        <li>3. History_description</li>
+      </ul>
+	  <h4>2024 CSV FILES FOR DOWNLOAD</h4>
+      <p>Below are links to all the files that are available for download. All these files, except the <b>history.csv (as explained above)</b> are updated once an hour during session.</p>
+	  <div class="colSm">
+	  <ul class="linkSect">
+        <!--li>Agenda.csv (not created yet)</li-->
+        <li><a href="csv/241/Amendments.csv">Amendments.csv</a></li>
+        <li><a href="csv/241/Bills.csv">Bills.csv</a></li>
+		<li><a href="csv/241/CiBillSubjects.csv">CiBillSubjects.csv</a></li>
+        <li><a href="csv/241/CiParentChildSubjects.csv">CiParentChildSubjects.csv</a></li>
+        <li><a href="csv/241/CommitteeMembers.csv">CommitteeMembers.csv</a></li>
+		<li><a href="csv/241/Committees.csv">Committees.csv</a></li>
+        <li><a href="csv/241/Docket.csv">Docket.csv</a></li>
+        <li><a href="csv/241/Fiscalimpactstatements.csv">Fiscalimpactstatements.csv</a></li>
+	</ul>	
+	</div>
+		<div class="colSm">
+		<ul class="linkSect">
+		<li><a href="csv/241/History.csv">History.csv</a></li>
+        <li><a href="csv/241/Members.csv">Members.csv</a></li>
+        <li><a href="csv/241/Section.csv">Section.csv</a></li>
+		<li><a href="csv/241/Sponsors.csv">Sponsors.csv</a></li>
+        <li><a href="csv/241/SubCommitteeMembers.csv">SubCommitteeMembers.csv</a></li>
+		<li><a href="csv/241/Subdocket.csv">Subdocket.csv</a></li>
+        <li><a href="csv/241/Summaries.csv">Summaries.csv</a></li>
+        <li><a href="csv/241/Vote.csv">Vote.csv</a></li>
+		<li><a href="csv/241/VoteStatements.csv">VoteStatements.csv</a></li>
+      </ul>
+	  </div>
+    </div>
+  </div>
+  <div id="ftr"></div>
+</div>
+</body>
+</html>

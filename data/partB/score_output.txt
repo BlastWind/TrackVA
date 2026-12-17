@@ -1,0 +1,64 @@
+
+===== environment =====
+Proposition: Strengthen environmental protection in Virginia: reduce pollution and greenhouse gas emissions, expand renewable energy, energy storage and vehicle electrification, and conserve land, water and wetlands.
+Agreement on scorecard judgments (companions counted once): 18/20 (90%)
+  without items flagged borderline when the key was written: 17/18 (94%)
+Confusion (rows: expected; columns: model)
+  expected         pro      anti unrelated     split   missing   invalid
+  pro               18         0         1         1         0         0
+  anti               0         0         0         0         0         0
+Disagreements: 2
+  E-10: expected pro, model unrelated; borderline
+    2026 HB1439 [unrelated] Contractors; regulation, solar installation companies, sale, lease, etc., of solar energy systems.
+      reason: Requires written contracts, disclosures and penalties for companies selling or leasing residential solar systems. It is a consumer protection rule for solar sales and neither expands nor restricts solar generation directly.
+    2026 SB823 [unrelated] Contractors; regulation, solar installation companies, sale, lease, etc., of solar energy systems.
+      reason: Requires written contracts, disclosures and penalties for companies selling or leasing residential solar systems. It is a consumer protection rule for solar sales and neither expands nor restricts solar generation directly.
+  E-18: expected pro, model split; companions' introduced summaries differ
+    2026 HB153 [pro] Data centers; site assessment, sound profile of the high energy use facility.
+      reason: Requires a sound assessment before approving new high energy use facilities and lets localities also require assessment of effects on water resources, farmland, parks and forest. It adds environmental and resource assessment to local siting decisions.
+    2026 SB94 [unrelated] Data centers; site assessment, sound profile of the high energy use facility.
+      reason: Allows local approval of data center siting only on land zoned or used for industrial purposes. It is a zoning restriction on one type of facility and does not add an environmental assessment, pollution rule or conservation measure.
+Controls labelled unrelated: 30/30 (100%)
+Label distribution (all rows)
+  role             pro      anti unrelated   missing   invalid
+  scorecard         32         0         7         0         0
+  keyword          120        22       108         0         0
+  control            0         0        30         0         0
+  all              152        22       145         0         0
+
+===== public_employees =====
+Proposition: Expand the workplace rights, job protections and pay of public school employees and other public employees in Virginia.
+Agreement on scorecard judgments (companions counted once): 7/7 (100%)
+  without items flagged borderline when the key was written: 7/7 (100%)
+Confusion (rows: expected; columns: model)
+  expected         pro      anti unrelated     split   missing   invalid
+  pro                7         0         0         0         0         0
+  anti               0         0         0         0         0         0
+Disagreements: 0
+Controls labelled unrelated: 30/30 (100%)
+Label distribution (all rows)
+  role             pro      anti unrelated   missing   invalid
+  scorecard         10         0         9         0         0
+  keyword           21         1       228         0         0
+  control            0         0        30         0         0
+  all               31         1       267         0         0
+
+===== reproductive_health =====
+Proposition: Limit legal protections for, and access to, abortion and other reproductive health care services, including contraception, in Virginia.
+Agreement on scorecard judgments (companions counted once): 7/7 (100%)
+  without items flagged borderline when the key was written: 4/4 (100%)
+Confusion (rows: expected; columns: model)
+  expected         pro      anti unrelated     split   missing   invalid
+  pro                0         0         0         0         0         0
+  anti               0         7         0         0         0         0
+Disagreements: 0
+Controls labelled unrelated: 30/30 (100%)
+Label distribution (all rows)
+  role             pro      anti unrelated   missing   invalid
+  scorecard          0        12        22         0         0
+  keyword            9        18       188         0         0
+  control            0         0        30         0         0
+  all                9        30       240         0         0
+
+All topics: agreement 32/34 (94%)
+Hand-check: 50 rows written to data/partB/handcheck_50.csv ({'agree': 18, 'control': 9, 'other': 19, 'disagree': 4}); strata in data/partB/handcheck_50.csv.strata.csv

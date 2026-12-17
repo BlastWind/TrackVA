@@ -1,0 +1,200 @@
+1|PARTY|high|Legislative party caucus committee by name
+2|CAND|high|Another candidate's campaign committee (name pattern "for State Senate")
+3|PARTY|high|State party committee
+4|ENERGY|high|Electric utility corporate PAC, named
+5|PARTY|high|State party committee
+6|PARTY|high|RSLC = Republican State Leadership Committee, national party-aligned committee
+7|ENERGY|high|Employer Holtzman Oil (petroleum distribution)
+8|ENERGY|medium|"Dominion PAC" is short for the utility's PAC, but name alone collides with Dominion Leadership Trust; business field says only "PAC"
+9|UNK|low|Generic PAC name, business field says only "PAC"; sponsor not identifiable from record
+10|CAND|medium|Name says leadership PAC; not the utility despite "Dominion" - a known trap
+11|IDEO|high|Advocacy fund focused on utility/energy policy, by name
+12|CAND|high|Another candidate's campaign committee
+13|CAND|medium|Leadership PAC by name; sponsor not in record
+14|CAND|high|Another candidate's campaign committee
+15|PARTY|high|Legislative party caucus committee
+16|UNK|low|Generic name, business field "PAC"; purpose not identifiable
+17|CAND|high|Another candidate's campaign committee
+18|CAND|high|Another candidate's campaign committee
+19|CAND|high|Another candidate's campaign committee
+20|LAW|high|Occupation Lawyer, employer own PLLC (single recipient; could be self-funding, not checkable here)
+21|IDEO|high|Well-known national issue/candidate-support group
+22|NONE|low|Individual, "Not Employed"; no industry signal in record
+23|CAND|high|Another candidate's campaign committee
+24|PARTY|high|National party-aligned committee, named
+25|PARTY|medium|National Republican-aligned organization; party-aligned vs ideological is a judgment call
+26|TRANSPORT|high|Auto and truck dealers trade association PAC
+27|CAND|medium|Leadership PAC by name; sponsor not in record
+28|IDEO|high|Single-issue advocacy (gun policy), named
+29|CAND|high|Another candidate's campaign committee
+30|CAND|medium|Generic name; recalled as an officeholder's leadership PAC - verify
+31|IDEO|high|Self-described reproductive health care; advocacy arm
+32|CAND|high|Another candidate's campaign committee
+33|IDEO|medium|Self-described non-profit; advocacy group, issue area recalled not in record
+34|REALCON|high|Employer is a homebuilder
+35|CAND|high|Another candidate's campaign committee
+36|IDEO|high|Advocacy organization PAC
+37|LAW|high|Trial lawyers association PAC
+38|AGRI|medium|Self-employed farmer (occupation only)
+39|TOB|high|Tobacco company, self-described and well known
+40|BEV|high|Wine wholesalers trade group
+41|IDEO|medium|Relies on self-described "Climate advocacy"; name alone uninformative
+42|CAND|high|Another candidate's campaign committee
+43|IDEO|medium|Environmental advocacy per name and self-description; small/unknown group
+44|IDEO|medium|Generic name; self-described "Democratic Advocacy"
+45|REALCON|high|Realtors association PAC
+46|GAMING|medium|"Operators for Skill" implies skill-game machines; business field says only "PAC"
+47|BEV|high|Beer wholesalers trade group PAC
+48|RETAIL|medium|Self-described Hospitality; parent appears to be a real estate developer, so Real estate is equally defensible
+49|PARTY|high|Legislative caucus committee
+50|GAMING|high|Self-described Gaming (skill-game operator)
+51|IDEO|high|Advocacy organization PAC, self-described single-issue
+52|GAMING|medium|Name implies gambling interests; sponsor not in record
+53|IDEO|high|Climate advocacy group, named
+54|HEALTH|high|Hospital company PAC, self-described health care
+55|UNK|low|Generic name; business field "PAC"
+56|LAW|high|Attorney at own firm
+57|REALCON|high|Builders and contractors trade association PAC
+58|LAW|high|Occupation Attorney at a law firm
+59|HEALTH|medium|Acronym only; read as the dental association PAC - verify (could be misread as auto dealers)
+60|GAMING|high|Sports betting trade group, named
+61|PARTY|high|Legislative party campaign committee
+62|BIZ|high|Regional business group PAC
+63|GAMING|high|Casino company, self-described
+64|REALCON|high|Home builders association PAC (HBAV)
+65|BEV|high|Beverage trade association
+66|TECH|medium|Occupation Software Engineer but employer "Not Employed" - conflicting fields
+67|IDEO|high|Climate advocacy group (same org as rank 53 under an acronym)
+68|NONE|low|Retired individual; no industry signal
+69|TECH|medium|Employer InfoReliance (IT services), occupation "Consulting"
+70|NONE|low|Retired individual, employer blank
+71|NONE|low|Retired individual
+72|FIN|high|Self-described private equity
+73|IDEO|medium|Generic name; self-described "Democratic Advocacy"
+74|GAMING|high|Casino operator, self-described
+75|IDEO|high|Same group as rank 21, different spelling
+76|LABOR|medium|Self-described Labor; sponsoring union not in record
+77|BIZ|low|Self-employed "Consultant"; field unknown
+78|UNK|low|Name suggests public-employee advocacy, business field says "PAC"; could be a candidate vehicle
+79|TECH|high|Employer described as information tech and security services
+80|LABOR|high|Union local
+81|MFG|high|Shipbuilder / defense contractor
+82|LABOR|high|Union political fund
+83|NONE|low|Retired individual
+84|LABOR|high|Laborers union political fund
+85|CAND|high|Another candidate's campaign committee
+86|PARTY|medium|Same organization family as rank 25
+87|IDEO|medium|Partisan-aligned PAC with generic name (same as rank 118 under another spelling)
+88|PARTY|medium|Individual whose employer "RPV" reads as the state Republican party; likely staff reimbursement/in-kind
+89|IDEO|high|Conservation voters PAC
+90|LAW|high|Attorney at law firm
+91|TRANSPORT|high|Self-described trucking company
+92|FIN|high|Bankers PAC
+93|CAND|high|Another candidate's campaign committee (duplicate of rank 32 under another name)
+94|TRANSPORT|high|Maritime/port trade association PAC
+95|IDEO|medium|Self-described advocacy organization; issue area not in record
+96|TRANSPORT|high|Auto dealership
+97|TECH|medium|Self-described AI company; unknown small LLC
+98|LABOR|high|Union local PAC (self-described "Single Issue")
+99|OTHER|medium|Waste management - clear business, no fitting category in this list
+100|TRANSPORT|medium|Self-described trucking; name uninformative
+101|ENERGY|high|Coal mining company
+102|TRANSPORT|medium|Employer RK Automotive, business owner
+103|REALCON|high|Self-described commercial real estate development
+104|UNK|low|Same entity as rank 78 under a variant name
+105|CAND|high|Another candidate's campaign committee
+106|FIN|high|Insurance company
+107|FIN|high|Bank / financial services
+108|PARTY|high|Legislative party campaign committee (name misspelled in record)
+109|HEALTH|high|Long-term care trade association PAC
+110|HEALTH|high|Physicians association PAC
+111|LAW|high|Law firm (also lobbies; record varies between "Law Firm" and "lobbyist")
+112|TECH|high|Cable/telecom trade PAC
+113|NONE|low|Homemaker; no industry signal
+114|CAND|high|Another candidate's campaign committee
+115|NONE|low|Retired individual
+116|TECH|high|Cable/telecom company
+117|ENERGY|high|Coal and gas company
+118|IDEO|medium|Partisan-aligned PAC with generic name
+119|GAMING|high|Casino PAC by name
+120|CAND|medium|Individual whose occupation is listed as Delegate; officeholder giving personally
+121|TECH|medium|Self-described telecommunications; unknown company
+122|ENERGY|high|Gas utility PAC
+123|CAND|high|Another candidate's campaign committee
+124|CAND|high|Another candidate's campaign committee
+125|CAND|high|Another candidate's campaign committee
+126|LAW|high|Attorney at law firm
+127|TRANSPORT|medium|Maritime industry PAC; name vague, self-description helps
+128|CAND|high|Another candidate's (federal) campaign committee
+129|LAW|high|Law firm
+130|FIN|medium|CUPAC read as credit union PAC; acronym only
+131|TECH|high|Self-described data center PAC
+132|CAND|high|Another candidate's campaign committee
+133|CAND|high|Another candidate's campaign committee
+134|LABOR|high|Hospitality workers union
+135|CAND|high|Another candidate's campaign committee
+136|BEV|medium|Recalled as a beer distributor; record says only "Distribution"
+137|HEALTH|high|Physician at a family practice
+138|ENERGY|high|Employer Dominion Resources, occupation CEO
+139|AGRI|high|Fishing / seafood products company
+140|IDEO|medium|Acronym only; read as a gun-rights group PAC
+141|FIN|high|Employer is an insurance holding company
+142|FIN|high|Same employer, self-described Insurance
+143|REALCON|medium|Self-described engineering/construction; could be Manufacturing
+144|UNK|low|Generic PAC name; sponsor not in record
+145|FIN|high|Self-described financial technology (consumer lending)
+146|ENERGY|high|Electric utility PAC
+147|NONE|low|Retired individual
+148|NONE|low|Individual, not employed, out of state
+149|IDEO|high|Voter-turnout advocacy group
+150|CAND|high|Another candidate's campaign committee
+151|NONE|low|Retired individual
+152|ENERGY|medium|Name suggests electric cooperatives; sponsor not in record
+153|REALCON|medium|Road construction trade PAC; Transportation equally defensible
+154|BIZ|low|Generic name, self-described "Consulting"
+155|LAW|high|Law firm
+156|HEALTH|high|Optometrists association
+157|LABOR|high|Labor federation
+158|REALCON|high|General and mechanical contractor
+159|IDEO|medium|Generic name; recalled as an ideological PAC - verify
+160|NONE|low|Retired individual
+161|PUBSEC|medium|Employer "Government", occupation Budget Analyst
+162|LAW|high|Attorney at law firm
+163|LAW|high|Law firm (2015 name of rank 129's firm)
+164|IDEO|medium|Self-described rifle and pistol club PAC
+165|TRANSPORT|high|Railroad
+166|LABOR|high|Union fund mis-flagged as an individual in the record
+167|TOB|medium|"PMI" read as a tobacco company; record says only "Consumer Products"
+168|NONE|low|Individual, not employed
+169|RETAIL|low|Employer name contains "Retail"; nothing else
+170|ENERGY|high|Power generation company
+171|REALCON|low|Self-employed "Developer" - real estate or software unclear
+172|IDEO|medium|Candidate-support PAC; purpose recalled, not in record
+173|IDEO|high|Climate-focused PAC by name
+174|NONE|low|Retired individual
+175|ENERGY|high|Electric utility
+176|LAW|high|Law firm
+177|RETAIL|medium|Self-described Hospitality; employer name uninformative
+178|REALCON|high|Apartment management trade PAC
+179|BEV|high|Self-described beer and wine wholesaler
+180|ENERGY|high|Coal company subsidiary (same parent as rank 101)
+181|FIN|low|Generic name; self-described "Finance"
+182|TRANSPORT|high|Auto dealers association (same as rank 26, non-PAC name)
+183|BEV|high|Same as rank 47, abbreviated name
+184|LAW|high|Same as rank 37, abbreviated name
+185|REALCON|medium|"Build PAC" suggests home builders; sponsor not in record
+186|FIN|low|Self-employed "Investor"
+187|OTHER|medium|Marketing firm - clear business, no fitting category
+188|REALCON|medium|Employer is a building supplies company
+189|LABOR|high|Public employees union
+190|HEALTH|medium|Same acronym as rank 59
+191|NONE|low|Individual, not employed
+192|HEALTH|high|Hospital association
+193|TECH|high|Employer SAIC, software developer
+194|HEALTH|high|Self-described healthcare company
+195|REALCON|medium|Engineering firms trade PAC; closest category
+196|BEV|high|Brewery
+197|UNK|low|Employer "SAS" is an ambiguous acronym; occupation CEO
+198|NONE|low|Retired individual
+199|RETAIL|medium|Self-described Retailer; Technology equally defensible
+200|GAMING|high|Casino company

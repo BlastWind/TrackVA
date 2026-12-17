@@ -1,0 +1,280 @@
+row_id,role,matched_keywords
+R001,keyword,state plan for medical assistance
+R002,keyword,parental consent
+R003,keyword,state plan for medical assistance
+R004,keyword,extradition; reproductive
+R005,keyword,midwi
+R006,keyword,parental consent
+R007,keyword,fertility; health insurance; coverage; state plan for medical assistance
+R008,keyword,midwi
+R009,keyword,parental consent
+R010,keyword,informed consent
+R011,keyword,pregnan
+R012,keyword,state plan for medical assistance
+R013,keyword,abortion; pregnan; viab
+R014,keyword,state plan for medical assistance
+R015,keyword,health insurance; coverage
+R016,keyword,reproductive
+R017,keyword,health insurance; coverage; infant; state plan for medical assistance
+R018,keyword,pregnan
+R019,keyword,health insurance; coverage
+R020,keyword,abortion; pregnan; unborn
+R021,keyword,human rights act
+R022,control,
+R023,keyword,infant
+R024,keyword,viab
+R025,scorecard,
+R026,keyword,abortion; born alive; gestation; infant; pregnan
+R027,control,
+R028,keyword,menstrual
+R029,scorecard,
+R030,scorecard,
+R031,keyword,newborn; surroga
+R032,scorecard,
+R033,keyword,health insurance; coverage
+R034,keyword,pregnan; reproductive
+R035,scorecard,
+R036,keyword,extradition; reproductive
+R037,keyword,fetal; infant
+R038,keyword,abortion; extradition; menstrual; reproductive
+R039,keyword,state plan for medical assistance
+R040,control,
+R041,keyword,parental consent
+R042,keyword,maternal
+R043,keyword,doula; informed consent; newborn; postpartum; pregnan
+R044,keyword,pregnan; reproductive
+R045,scorecard,
+R046,scorecard,
+R047,keyword,maternal; obstetric
+R048,keyword,pregnan
+R049,control,
+R050,keyword,health insurance; coverage
+R051,keyword,parental consent
+R052,keyword,fertility; health insurance; coverage
+R053,keyword,infant
+R054,keyword,state plan for medical assistance
+R055,keyword,health insurance; coverage
+R056,control,
+R057,keyword,abortion; fetus; pregnan; state plan for medical assistance
+R058,keyword,infant
+R059,keyword,state plan for medical assistance
+R060,keyword,informed consent
+R061,keyword,extradition; reproductive
+R062,keyword,contracept
+R063,keyword,infant; maternal; postpartum; pregnan; prenatal
+R064,control,
+R065,scorecard,
+R066,keyword,midwi
+R067,control,
+R068,control,
+R069,keyword,fetal; infant
+R070,keyword,health insurance; coverage
+R071,keyword,doula; health insurance; coverage; obstetric; postpartum
+R072,keyword,human rights act
+R073,keyword,state plan for medical assistance
+R074,keyword,health insurance; coverage
+R075,keyword,maternal; pregnan
+R076,keyword,informed consent
+R077,keyword,human rights act
+R078,keyword,parental consent
+R079,keyword,health insurance; coverage
+R080,keyword,fetal; pregnan
+R081,keyword,fertility; health insurance; coverage; in vitro; obstetric
+R082,keyword,contracept; health insurance; coverage
+R083,keyword,abortion; infant; pregnan; reproductive
+R084,scorecard,
+R085,keyword,fetus; gestation
+R086,keyword,infant
+R087,keyword,doula
+R088,keyword,fetal; state plan for medical assistance
+R089,keyword,conscience
+R090,keyword,infant; maternal; pregnan
+R091,keyword,viab
+R092,scorecard,
+R093,keyword,parental consent
+R094,keyword,abortion; embryo; in vitro; pregnan
+R095,keyword,maternal; obstetric; perinatal; pregnan
+R096,keyword,human rights act
+R097,keyword,midwi
+R098,keyword,state plan for medical assistance
+R099,keyword,surroga
+R100,scorecard,
+R101,keyword,parental consent
+R102,scorecard,
+R103,scorecard,
+R104,control,
+R105,keyword,maternal; postpartum; pregnan; prenatal
+R106,keyword,in vitro
+R107,keyword,human rights act
+R108,keyword,pregnan
+R109,keyword,menstrual
+R110,keyword,informed consent
+R111,keyword,abortion; extradition; menstrual; reproductive
+R112,scorecard,
+R113,keyword,perinatal
+R114,keyword,infant
+R115,keyword,state plan for medical assistance
+R116,keyword,fetal; pregnan
+R117,keyword,midwi
+R118,keyword,human rights act
+R119,keyword,steriliz
+R120,keyword,health insurance; coverage
+R121,keyword,parental consent
+R122,keyword,fetal; infant
+R123,keyword,contracept; health insurance; coverage
+R124,keyword,maternal
+R125,control,
+R126,keyword,maternal
+R127,keyword,state plan for medical assistance
+R128,control,
+R129,keyword,fertility; state plan for medical assistance
+R130,keyword,menstrual
+R131,keyword,state plan for medical assistance
+R132,keyword,health insurance; coverage
+R133,control,
+R134,keyword,infant; maternal; postpartum; pregnan; prenatal
+R135,scorecard,
+R136,scorecard,
+R137,keyword,maternal; postpartum; pregnan
+R138,keyword,parental consent
+R139,keyword,midwi
+R140,keyword,abortion; born alive; gestation; infant; pregnan
+R141,keyword,perinatal
+R142,keyword,doula; health insurance; coverage; obstetric; postpartum
+R143,keyword,midwi
+R144,keyword,contracept; health insurance; coverage
+R145,keyword,health care facility
+R146,keyword,health insurance; coverage
+R147,control,
+R148,control,
+R149,control,
+R150,keyword,infant
+R151,keyword,fertility; state plan for medical assistance
+R152,keyword,parental consent
+R153,keyword,abortion; maternal; unborn; unprofessional conduct
+R154,control,
+R155,keyword,infant
+R156,keyword,parental consent
+R157,keyword,state plan for medical assistance
+R158,keyword,state plan for medical assistance
+R159,keyword,fertility; state plan for medical assistance
+R160,keyword,viab
+R161,keyword,abortion; born alive; gestation; infant; pregnan
+R162,keyword,abortion; steriliz
+R163,keyword,informed consent
+R164,keyword,informed consent
+R165,keyword,health insurance; coverage
+R166,keyword,fetus; newborn; postpartum; pregnan
+R167,control,
+R168,keyword,state plan for medical assistance
+R169,keyword,pregnan
+R170,control,
+R171,keyword,state plan for medical assistance
+R172,keyword,postpartum; pregnan
+R173,keyword,maternal
+R174,keyword,infant; state plan for medical assistance
+R175,keyword,steriliz
+R176,keyword,contracept
+R177,keyword,viab
+R178,keyword,state plan for medical assistance
+R179,scorecard,
+R180,keyword,state plan for medical assistance
+R181,keyword,parental consent
+R182,keyword,pregnan
+R183,keyword,abortion; infant; pregnan; reproductive
+R184,control,
+R185,keyword,contracept
+R186,keyword,postpartum; pregnan
+R187,keyword,newborn
+R188,keyword,parental consent
+R189,keyword,maternal
+R190,scorecard,
+R191,keyword,human rights act
+R192,keyword,fetal; prenatal
+R193,keyword,fertility; health insurance; coverage; in vitro; obstetric; reproductive
+R194,keyword,fertility; state plan for medical assistance
+R195,keyword,infant
+R196,keyword,infant
+R197,scorecard,
+R198,scorecard,
+R199,keyword,postpartum; pregnan
+R200,keyword,health insurance; coverage
+R201,scorecard,
+R202,scorecard,
+R203,keyword,state plan for medical assistance
+R204,keyword,parental consent
+R205,scorecard,
+R206,keyword,midwi
+R207,scorecard,
+R208,keyword,maternal; women's health
+R209,scorecard,
+R210,keyword,maternal
+R211,keyword,maternal
+R212,keyword,infant
+R213,keyword,parental consent
+R214,scorecard,
+R215,keyword,informed consent
+R216,scorecard,
+R217,keyword,maternity
+R218,keyword,maternal; obstetric; perinatal; pregnan
+R219,keyword,pregnan; state plan for medical assistance
+R220,keyword,health insurance; coverage; state plan for medical assistance
+R221,control,
+R222,keyword,maternal
+R223,keyword,conscience
+R224,keyword,reproductive
+R225,keyword,state plan for medical assistance
+R226,keyword,informed consent
+R227,keyword,conscience
+R228,keyword,state plan for medical assistance
+R229,control,
+R230,keyword,informed consent; parental consent
+R231,keyword,maternal
+R232,keyword,state plan for medical assistance
+R233,keyword,abortion; steriliz
+R234,keyword,menstrual
+R235,control,
+R236,keyword,health insurance; coverage
+R237,scorecard,
+R238,scorecard,
+R239,keyword,postpartum
+R240,keyword,perinatal
+R241,keyword,conscience
+R242,keyword,reproductive
+R243,keyword,fertility; pregnan; reproductive; surroga
+R244,keyword,perinatal; postpartum
+R245,scorecard,
+R246,keyword,infant
+R247,keyword,health insurance; coverage
+R248,keyword,parental consent
+R249,keyword,conscience
+R250,control,
+R251,control,
+R252,keyword,health insurance; coverage; infant; state plan for medical assistance
+R253,keyword,state plan for medical assistance
+R254,scorecard,
+R255,control,
+R256,scorecard,
+R257,control,
+R258,keyword,fetus
+R259,keyword,parental consent
+R260,control,
+R261,keyword,human rights act
+R262,keyword,pregnan
+R263,control,
+R264,keyword,health insurance; coverage
+R265,keyword,fertility
+R266,keyword,postpartum; pregnan
+R267,scorecard,
+R268,keyword,maternal; women's health
+R269,keyword,pregnan; reproductive
+R270,control,
+R271,control,
+R272,scorecard,
+R273,keyword,infant
+R274,keyword,parental consent
+R275,keyword,human rights act
+R276,keyword,health insurance; coverage
+R277,keyword,maternal
+R278,keyword,menstrual
+R279,keyword,fertility

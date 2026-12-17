@@ -1,0 +1,2 @@
+group,session_year,item_no,bill_number,position,vote_scored,in_house_table,in_senate_table,category,group_description,note
+The Family Foundation of Virginia,2024-2025 (per search result title only),,,,,,,,,NO ROWS EXTRACTED: reportcard.familyfoundation.org accepted the connection but returned no data on four attempts on 2026-12-17 (three with curl and one with the fetch tool). Bill list not retrieved

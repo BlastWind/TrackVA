@@ -1,0 +1,11 @@
+         5  tl_2026_51_sldl.cpg
+     19250  tl_2026_51_sldl.dbf
+       165  tl_2026_51_sldl.prj
+   7882168  tl_2026_51_sldl.shp
+     27671  tl_2026_51_sldl.shp.ea.iso.xml
+     50518  tl_2026_51_sldl.shp.iso.xml
+       900  tl_2026_51_sldl.shx
+records: 100 fields: ['STATEFP', 'SLDLST', 'GEOID', 'GEOIDFQ', 'NAMELSAD', 'LSAD', 'LSY', 'MTFCC', 'FUNCSTAT', 'ALAND', 'AWATER', 'INTPTLAT', 'INTPTLON']
+{'STATEFP': '51', 'SLDLST': '019', 'GEOID': '51019', 'GEOIDFQ': '620LA00US51019', 'NAMELSAD': 'State House District 19', 'LSAD': 'LL', 'LSY': '2026', 'MTFCC': 'G5220', 'FUNCSTAT': 'N', 'ALAND': '115149922', 'AWATER': '33056936', 'INTPTLAT': '+38.6618867', 'INTPTLON': '-077.2024284'}
+{'STATEFP': '51', 'SLDLST': '025', 'GEOID': '51025', 'GEOIDFQ': '620LA00US51025', 'NAMELSAD': 'State House District 25', 'LSAD': 'LL', 'LSY': '2026', 'MTFCC': 'G5220', 'FUNCSTAT': 'N', 'ALAND': '83017709', 'AWATER': '2534750', 'INTPTLAT': '+38.6833943', 'INTPTLON': '-077.3422606'}
+{'STATEFP': '51', 'SLDLST': '002', 'GEOID': '51002', 'GEOIDFQ': '620LA00US51002', 'NAMELSAD': 'State House District 2', 'LSAD': 'LL', 'LSY': '2026', 'MTFCC': 'G5220', 'FUNCSTAT': 'N', 'ALAND': '22597262', 'AWATER': '267250', 'INTPTLAT': '+38.8721349', 'INTPTLON': '-077.0674615'}

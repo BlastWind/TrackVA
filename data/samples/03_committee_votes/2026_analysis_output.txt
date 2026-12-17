@@ -1,0 +1,88 @@
+== Row 3: committee-stage actions in History.csv, by chamber / level / action / how recorded
+    1  H / committee / continued / named_roll_call   e.g. ('HB1375', '2/11/2026', 'H Continued to next session in Agriculture, Chesapeake and Natural Resources (22-Y 0-N)', 'H01V2612708')
+  216  H / committee / continued / no_vote_recorded   e.g. ('HB9', '2/6/2026', 'H Continued to next session in Rules (Voice Vote)', '')
+  465  H / committee / left_in / no_vote_recorded   e.g. ('HB7', '2/18/2026', 'H Left in Committee Public Safety', 'H15')
+ 1649  H / committee / reported / named_roll_call   e.g. ('HB1', '1/20/2026', 'H Reported from Labor and Commerce and referred to Appropriations (15-Y 7-N)', 'H14V2610034')
+    2  H / committee / reported / no_vote_recorded   e.g. ('HB643', '2/4/2026', 'H Reported from Education with amendment(s) ', '')
+   23  H / committee / stricken / named_roll_call   e.g. ('HB23', '2/13/2026', 'H Stricken from docket by Privileges and Elections (21-Y 0-N)', 'H18V2613126')
+   31  H / committee / tabled / named_roll_call   e.g. ('HB387', '2/11/2026', 'H Tabled in Agriculture, Chesapeake and Natural Resources (22-Y 0-N)', 'H01V2612690')
+ 1637  H / subcommittee / sub_recommend / named_roll_call   e.g. ('HB2', '1/20/2026', 'H Subcommittee recommends reporting with substitute (7-Y 2-N)', 'H14003V2610048')
+  232  H / subcommittee / sub_recommend / no_vote_recorded   e.g. ('HB9', '2/2/2026', 'H Subcommittee recommends continuing to  (Voice Vote)', '')
+  229  S / committee / continued / named_roll_call   e.g. ('HB28', '2/24/2026', 'S Continued to next session in Privileges and Elections (15-Y 0-N)', 'S8V1928')
+   29  S / committee / failed_to_report / named_roll_call   e.g. ('HB133', '2/25/2026', 'S Failed to report (defeated) in Courts of Justice (6-Y 8-N 1-A)', 'S13V2060')
+    1  S / committee / failed_to_report / no_vote_recorded   e.g. ('SB228', '2/4/2026', 'S Failed to report from Courts of Justice with substitute', '')
+   17  S / committee / left_in / no_vote_recorded   e.g. ('HB814', '3/10/2026', 'S Left in Education and Health', 'S04')
+   91  S / committee / pbi / named_roll_call   e.g. ('HB148', '3/9/2026', 'S Passed by indefinitely in Courts of Justice (8-Y 7-N)', 'S13V2765')
+ 1819  S / committee / reported / named_roll_call   e.g. ('HB1', '2/23/2026', 'S Reported from Commerce and Labor and rereferred to Finance and Appropriations (8-Y 5-N)', 'S2V1869')
+   98  S / committee / rereferred_from / named_roll_call   e.g. ('HB32', '2/19/2026', 'S Rereferred from Education and Health to Rehabilitation and Social Services (13-Y 0-N)', 'S4V1717')
+   42  S / committee / stricken / named_roll_call   e.g. ('HB579', '2/26/2026', 'S Stricken at request of Patron in Education and Health (15-Y 0-N)', 'S4V2129')
+SUMMARY H committee: 1704/2387 actions have a named roll call (1704/1922 excluding 'Left in')
+SUMMARY H subcommittee: 1637/1869 actions have a named roll call (1637/1869 excluding 'Left in')
+SUMMARY S committee: 2308/2326 actions have a named roll call (2308/2309 excluding 'Left in')
+SUMMARY S subcommittee: 0/0 actions have a named roll call (0/0 excluding 'Left in')
+Vote.csv roll calls by type: {'1_floor': 1, '2_floor': 1607, 'C_floor': 10, 'H_sub': 1904, 'H_com': 2087, 'S_com': 2537, 'S_floor': 1688, 'V_floor': 1341}
+Vote.csv vote codes: Counter({'Y': 237742, 'N': 67235, 'X': 12626, 'A': 497})
+
+== Row 4: 3646 measures, 2366 bills (HB/SB); Failed=Y bills: 1209; Carried_over=Y: 446
+  820  ('failed', 'continued')
+  458  ('failed', 'left_in')
+   85  ('failed', 'incorporated')
+   81  ('failed', 'pbi')
+   63  ('failed', 'stricken')
+   30  ('failed', 'tabled')
+   17  ('failed', 'failed_to_report')
+   13  ('failed', 'other:S Fiscal Impact Statement from Departmen')
+   10  ('failed', 'other:S Failed to Pass from conference')
+    9  ('failed', 'other:S Senate committee offered')
+    7  ('failed', 'other:H Failed to Pass from conference')
+    7  ('failed', 'other:H Fiscal Impact Statement from Departmen')
+    5  ('failed', 'other:S ')
+    5  ('failed', 'other:H Read third time and defeated by House ')
+    4  ('failed', 'other:H Continued pursuant to House Rule # to ')
+    4  ('failed', 'other:S Read third time and defeated by Senate')
+    3  ('failed', 'other:S Fiscal Impact statement From VCSC (#/#')
+    3  ('carried_over', 'other: Acts of Assembly Chapter text (CHAP#)')
+    2  ('failed', 'other:H Continued  pursuant to House Rule # to')
+    2  ('failed', 'other:H Fiscal Impact statement From VCSC (#/#')
+    2  ('failed', 'other:H House committee offered')
+    2  ('failed', 'other:H Racial and Ethnic Impact Statement Fro')
+    2  ('failed', 'other:S Senate subcommittee offered')
+    2  ('failed', 'other:H Placed on Communications, Technology a')
+    1  ('failed', 'other:S Defeated by Senate (#-Y #-N #-A)')
+    1  ('failed', 'other:S Defeated by Senate')
+    1  ('failed', 'other:S Defeated by Senate  (#-Y #-N #-A)')
+    1  ('failed', 'other:S Failed to pass')
+    1  ('failed', 'other:H Failed to pass')
+dead/carried bills with any subcommittee history line: {'no_subcommittee_line': 446, 'had_subcommittee_line': 1195}
+Last_actid values on Failed bills: [('S059', 194), ('H029', 161), ('H149', 73), ('H209', 68), ('H109', 60), ('H089', 56), ('H079', 53), ('H099', 47), ('H119', 46), ('H199', 44), ('H249', 42), ('S049', 37), ('H159', 33), ('H019', 32), ('S812', 29)]
+Last_actid action codes (last 2 chars) -> wording of last action:
+   00 {'Senate concurred': 75, 'House concurred': 51, '': 12}
+   01 {'Bill text as passed House': 477, 'Bill text as passed Senate and House': 283, 'Bill text as passed House and Senate': 282}
+   05 {'Failed to report': 14, 'Stricken': 1, 'Fiscal Impact Statement': 1}
+   07 {'Fiscal Impact Statement': 1}
+   08 {'Failed to report': 1}
+   15 {'Conference report rejected': 2, 'Conference report agreed to': 1, 'Fiscal Impact Statement': 1}
+   20 {'House subcommittee offered': 1}
+   22 {'Senate committee offered': 27, 'House committee offered': 2}
+   23 {'Floor offered': 3}
+   25 {'Failed to pass': 2}
+   26 {'Failed to Pass from conference': 14}
+   27 {"Presented and laid on Speaker's table 2620010": 3, "Presented and laid on Speaker's table 2620007": 2, "Presented and laid on Speaker's table 2620000": 1}
+   28 {'Presented, ordered printed': 3}
+   30 {'Agreed to': 3}
+   31 {'Senate amendments agreed to': 1}
+   44 {'Introduced bill reprinted 26109688D': 1}
+   46 {"House sustained Governor's veto": 3}
+   60 {'Passed by for the day': 5}
+   80 {'Passed in enrolled form': 1, 'Motion to pass in enrolled form rejected': 1}
+   81 {'Stricken at request of Patron': 41}
+   82 {'Motion to recommit to committee agreed to': 1}
+   87 {'Subcommittee recommends incorporating': 2}
+   90 {'Passed by indefinitely': 67, 'Fiscal Impact Statement': 3}
+   93 {'Stricken from docket': 23}
+   94 {'Left': 922}
+   97 {'Passed by indefinitely': 1, 'Fiscal Impact Statement': 1}
+   98 {'': 627, 'Enrolled Bill communicated to Governor on Mar': 232, 'Fiscal Impact Statement': 116}
+   99 {'Incorporated': 77, 'Fiscal Impact Statement': 3, 'Fiscal Impact statement From VCSC': 1}
+Failed bills whose last line is 'Left in <committee>': {('H', 'never assigned to a subcommittee'): 48, ('H', 'sub recommendation with named roll call'): 363, ('H', 'assigned to sub, no action recorded'): 24, ('H', 'sub recommendation, no names'): 6, ('S', 'assigned to sub, no action recorded'): 5, ('S', 'never assigned to a subcommittee'): 12}
+Senate 'Assigned ... sub:' lines: 347 | Senate 'Subcommittee recommends' lines: 0

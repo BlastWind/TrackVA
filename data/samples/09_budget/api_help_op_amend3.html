@@ -1,0 +1,350 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <title>Reference for  https://budget.lis.virginia.gov/BudgetPortalWebService/Budget.Amendments.3.ListOfDetailsByYearSessionBillNumberTypeStatusItem/{SESSIONYEAR}/{SESSIONTYPE}/{BILLNUMBER}/{BILLTYPE}/{PART}/{ITEMNUMBER}/</title>
+    <style>BODY { color: #000000; background-color: white; font-family: Verdana; margin-left: 0px; margin-top: 0px; } #content { margin-left: 30px; font-size: .70em; padding-bottom: 2em; } A:link { color: #336699; font-weight: bold; text-decoration: underline; } A:visited { color: #6699cc; font-weight: bold; text-decoration: underline; } A:active { color: #336699; font-weight: bold; text-decoration: underline; } .heading1 { background-color: #003366; border-bottom: #336699 6px solid; color: #ffffff; font-family: Tahoma; font-size: 26px; font-weight: normal;margin: 0em 0em 10px -20px; padding-bottom: 8px; padding-left: 30px;padding-top: 16px;} pre { font-size:small; background-color: #e5e5cc; padding: 5px; font-family: Courier New; margin-top: 0px; border: 1px #f0f0e0 solid; white-space: pre-wrap; white-space: -pre-wrap; word-wrap: break-word; } table { border-collapse: collapse; border-spacing: 0px; font-family: Verdana;} table th { border-right: 2px white solid; border-bottom: 2px white solid; font-weight: bold; background-color: #cecf9c;} table td { border-right: 2px white solid; border-bottom: 2px white solid; background-color: #e5e5cc;}</style>
+  </head>
+  <body>
+    <div id="content">
+      <p class="heading1">Reference for  https://budget.lis.virginia.gov/BudgetPortalWebService/Budget.Amendments.3.ListOfDetailsByYearSessionBillNumberTypeStatusItem/{SESSIONYEAR}/{SESSIONTYPE}/{BILLNUMBER}/{BILLTYPE}/{PART}/{ITEMNUMBER}/</p>
+      <p>This service returns the details of an Amendments associated with a particular Year, Session, Bill Number, Bill Type, Part and Expense Item Number</p>
+      <p xmlns="http://www.w3.org/1999/xhtml">
+        <b>Url: </b>
+        <span class="uri-template">https://budget.lis.virginia.gov/BudgetPortalWebService/Budget.Amendments.3.ListOfDetailsByYearSessionBillNumberTypeStatusItem/{SESSIONYEAR}/{SESSIONTYPE}/{BILLNUMBER}/{BILLTYPE}/{PART}/{ITEMNUMBER}/</span>
+      </p>
+      <p xmlns="http://www.w3.org/1999/xhtml">
+        <b>HTTP Method: </b>
+        <span class="method">GET</span>
+      </p>
+      <table>
+        <tr>
+          <th>Message direction</th>
+          <th>Format</th>
+          <th>Body</th>
+        </tr>
+        <tr>
+          <td>Request</td>
+          <td>N/A</td>
+          <td>The Request body is empty.</td>
+        </tr>
+        <tr>
+          <td>Response</td>
+          <td>Xml</td>
+          <td>
+            <a href="#response-xml">Example</a>,<a href="#response-schema">Schema</a></td>
+        </tr>
+        <tr>
+          <td>Response</td>
+          <td>Json</td>
+          <td>
+            <a href="#response-json">Example</a>
+          </td>
+        </tr>
+      </table>
+      <p>
+        <a name="response-xml">The following is an example response Xml body:</a>
+        <pre class="response-xml">&lt;ItemDetailsWebService xmlns="http://schemas.datacontract.org/2004/07/"&gt;
+  &lt;SecretariatName&gt;String content&lt;/SecretariatName&gt;
+  &lt;SecretariatShortName&gt;String content&lt;/SecretariatShortName&gt;
+  &lt;ResponsibleAgencyName&gt;String content&lt;/ResponsibleAgencyName&gt;
+  &lt;ResponsibleAgencyShortName&gt;String content&lt;/ResponsibleAgencyShortName&gt;
+  &lt;AgencyName&gt;String content&lt;/AgencyName&gt;
+  &lt;AgencyNameAbbrev&gt;String content&lt;/AgencyNameAbbrev&gt;
+  &lt;AgencyShortName&gt;String content&lt;/AgencyShortName&gt;
+  &lt;ItemNumber&gt;String content&lt;/ItemNumber&gt;
+  &lt;ProgramName&gt;String content&lt;/ProgramName&gt;
+  &lt;AmendedProgramName&gt;String content&lt;/AmendedProgramName&gt;
+  &lt;AmendedProgramCode&gt;String content&lt;/AmendedProgramCode&gt;
+  &lt;NotSetOutItem&gt;true&lt;/NotSetOutItem&gt;
+  &lt;OmittedItem&gt;true&lt;/OmittedItem&gt;
+  &lt;IsVetoed&gt;true&lt;/IsVetoed&gt;
+  &lt;Governor&gt;String content&lt;/Governor&gt;
+  &lt;VetoDate&gt;String content&lt;/VetoDate&gt;
+  &lt;CustomVetoLabel&gt;String content&lt;/CustomVetoLabel&gt;
+  &lt;SumSufficientEstimated&gt;true&lt;/SumSufficientEstimated&gt;
+  &lt;AmendedSumSufficientEstimated&gt;true&lt;/AmendedSumSufficientEstimated&gt;
+  &lt;BudgetRound&gt;String content&lt;/BudgetRound&gt;
+  &lt;BY1&gt;String content&lt;/BY1&gt;
+  &lt;BY2&gt;String content&lt;/BY2&gt;
+  &lt;FY1&gt;String content&lt;/FY1&gt;
+  &lt;FY2&gt;String content&lt;/FY2&gt;
+  &lt;AmendedFY1&gt;String content&lt;/AmendedFY1&gt;
+  &lt;AmendedFY2&gt;String content&lt;/AmendedFY2&gt;
+  &lt;Amendments&gt;String content&lt;/Amendments&gt;
+  &lt;SubProgramValues&gt;
+    &lt;ItemSubProgramWebService&gt;
+      &lt;SubProgramName&gt;String content&lt;/SubProgramName&gt;
+      &lt;SubProgramCode&gt;String content&lt;/SubProgramCode&gt;
+      &lt;AmendedSubProgramName&gt;String content&lt;/AmendedSubProgramName&gt;
+      &lt;AmendedSubProgramCode&gt;String content&lt;/AmendedSubProgramCode&gt;
+      &lt;FY1&gt;String content&lt;/FY1&gt;
+      &lt;FY2&gt;String content&lt;/FY2&gt;
+      &lt;AmendedFY1&gt;String content&lt;/AmendedFY1&gt;
+      &lt;AmendedFY2&gt;String content&lt;/AmendedFY2&gt;
+      &lt;SumSufficient&gt;true&lt;/SumSufficient&gt;
+      &lt;AmendedSumSufficient&gt;true&lt;/AmendedSumSufficient&gt;
+    &lt;/ItemSubProgramWebService&gt;
+    &lt;ItemSubProgramWebService&gt;
+      &lt;SubProgramName&gt;String content&lt;/SubProgramName&gt;
+      &lt;SubProgramCode&gt;String content&lt;/SubProgramCode&gt;
+      &lt;AmendedSubProgramName&gt;String content&lt;/AmendedSubProgramName&gt;
+      &lt;AmendedSubProgramCode&gt;String content&lt;/AmendedSubProgramCode&gt;
+      &lt;FY1&gt;String content&lt;/FY1&gt;
+      &lt;FY2&gt;String content&lt;/FY2&gt;
+      &lt;AmendedFY1&gt;String content&lt;/AmendedFY1&gt;
+      &lt;AmendedFY2&gt;String content&lt;/AmendedFY2&gt;
+      &lt;SumSufficient&gt;true&lt;/SumSufficient&gt;
+      &lt;AmendedSumSufficient&gt;true&lt;/AmendedSumSufficient&gt;
+    &lt;/ItemSubProgramWebService&gt;
+  &lt;/SubProgramValues&gt;
+  &lt;FundSourceValues&gt;
+    &lt;ItemFundSourceWebService&gt;
+      &lt;FundSourceName&gt;String content&lt;/FundSourceName&gt;
+      &lt;FundSourceCode&gt;String content&lt;/FundSourceCode&gt;
+      &lt;FY1&gt;String content&lt;/FY1&gt;
+      &lt;FY2&gt;String content&lt;/FY2&gt;
+      &lt;AmendedFY1&gt;String content&lt;/AmendedFY1&gt;
+      &lt;AmendedFY2&gt;String content&lt;/AmendedFY2&gt;
+      &lt;SumSufficient&gt;true&lt;/SumSufficient&gt;
+      &lt;AmendedSumSufficient&gt;true&lt;/AmendedSumSufficient&gt;
+    &lt;/ItemFundSourceWebService&gt;
+    &lt;ItemFundSourceWebService&gt;
+      &lt;FundSourceName&gt;String content&lt;/FundSourceName&gt;
+      &lt;FundSourceCode&gt;String content&lt;/FundSourceCode&gt;
+      &lt;FY1&gt;String content&lt;/FY1&gt;
+      &lt;FY2&gt;String content&lt;/FY2&gt;
+      &lt;AmendedFY1&gt;String content&lt;/AmendedFY1&gt;
+      &lt;AmendedFY2&gt;String content&lt;/AmendedFY2&gt;
+      &lt;SumSufficient&gt;true&lt;/SumSufficient&gt;
+      &lt;AmendedSumSufficient&gt;true&lt;/AmendedSumSufficient&gt;
+    &lt;/ItemFundSourceWebService&gt;
+  &lt;/FundSourceValues&gt;
+  &lt;TextValues&gt;
+    &lt;ItemText&gt;
+      &lt;CustomVetoLabel&gt;String content&lt;/CustomVetoLabel&gt;
+      &lt;IsVetoed&gt;true&lt;/IsVetoed&gt;
+      &lt;Order&gt;String content&lt;/Order&gt;
+      &lt;Text&gt;String content&lt;/Text&gt;
+      &lt;VetoDate&gt;String content&lt;/VetoDate&gt;
+    &lt;/ItemText&gt;
+    &lt;ItemText&gt;
+      &lt;CustomVetoLabel&gt;String content&lt;/CustomVetoLabel&gt;
+      &lt;IsVetoed&gt;true&lt;/IsVetoed&gt;
+      &lt;Order&gt;String content&lt;/Order&gt;
+      &lt;Text&gt;String content&lt;/Text&gt;
+      &lt;VetoDate&gt;String content&lt;/VetoDate&gt;
+    &lt;/ItemText&gt;
+  &lt;/TextValues&gt;
+&lt;/ItemDetailsWebService&gt;</pre>
+      </p>
+      <p>
+        <a name="response-json">The following is an example response Json body:</a>
+        <pre class="response-json">{
+	"SecretariatName":"String content",
+	"SecretariatShortName":"String content",
+	"ResponsibleAgencyName":"String content",
+	"ResponsibleAgencyShortName":"String content",
+	"AgencyName":"String content",
+	"AgencyNameAbbrev":"String content",
+	"AgencyShortName":"String content",
+	"ItemNumber":"String content",
+	"ProgramName":"String content",
+	"AmendedProgramName":"String content",
+	"AmendedProgramCode":"String content",
+	"NotSetOutItem":true,
+	"OmittedItem":true,
+	"IsVetoed":true,
+	"Governor":"String content",
+	"VetoDate":"String content",
+	"CustomVetoLabel":"String content",
+	"SumSufficientEstimated":true,
+	"AmendedSumSufficientEstimated":true,
+	"BudgetRound":"String content",
+	"BY1":"String content",
+	"BY2":"String content",
+	"FY1":"String content",
+	"FY2":"String content",
+	"AmendedFY1":"String content",
+	"AmendedFY2":"String content",
+	"Amendments":"String content",
+	"SubProgramValues":[{
+		"SubProgramName":"String content",
+		"SubProgramCode":"String content",
+		"AmendedSubProgramName":"String content",
+		"AmendedSubProgramCode":"String content",
+		"FY1":"String content",
+		"FY2":"String content",
+		"AmendedFY1":"String content",
+		"AmendedFY2":"String content",
+		"SumSufficient":true,
+		"AmendedSumSufficient":true
+	}],
+	"FundSourceValues":[{
+		"FundSourceName":"String content",
+		"FundSourceCode":"String content",
+		"FY1":"String content",
+		"FY2":"String content",
+		"AmendedFY1":"String content",
+		"AmendedFY2":"String content",
+		"SumSufficient":true,
+		"AmendedSumSufficient":true
+	}],
+	"TextValues":[{
+		"CustomVetoLabel":"String content",
+		"IsVetoed":true,
+		"Order":"String content",
+		"Text":"String content",
+		"VetoDate":"String content"
+	}]
+}</pre>
+      </p>
+      <p>
+        <a name="response-schema">The following is the response Xml Schema:</a>
+        <pre class="response-schema">&lt;xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/" xmlns:xs="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;xs:complexType name="ItemDetailsWebService"&gt;
+    &lt;xs:sequence&gt;
+      &lt;xs:element minOccurs="0" name="SecretariatName" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="SecretariatShortName" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="ResponsibleAgencyName" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="ResponsibleAgencyShortName" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="AgencyName" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="AgencyNameAbbrev" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="AgencyShortName" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="ItemNumber" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="ProgramName" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="AmendedProgramName" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="AmendedProgramCode" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="NotSetOutItem" type="xs:boolean" /&gt;
+      &lt;xs:element minOccurs="0" name="OmittedItem" type="xs:boolean" /&gt;
+      &lt;xs:element minOccurs="0" name="IsVetoed" type="xs:boolean" /&gt;
+      &lt;xs:element minOccurs="0" name="Governor" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="VetoDate" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="CustomVetoLabel" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="SumSufficientEstimated" type="xs:boolean" /&gt;
+      &lt;xs:element minOccurs="0" name="AmendedSumSufficientEstimated" type="xs:boolean" /&gt;
+      &lt;xs:element minOccurs="0" name="BudgetRound" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="BY1" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="BY2" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="FY1" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="FY2" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="AmendedFY1" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="AmendedFY2" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="Amendments" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="SubProgramValues" nillable="true" type="tns:ArrayOfItemSubProgramWebService" /&gt;
+      &lt;xs:element minOccurs="0" name="FundSourceValues" nillable="true" type="tns:ArrayOfItemFundSourceWebService" /&gt;
+      &lt;xs:element minOccurs="0" name="TextValues" nillable="true" type="tns:ArrayOfItemText" /&gt;
+    &lt;/xs:sequence&gt;
+  &lt;/xs:complexType&gt;
+  &lt;xs:element name="ItemDetailsWebService" nillable="true" type="tns:ItemDetailsWebService" /&gt;
+  &lt;xs:complexType name="ArrayOfItemSubProgramWebService"&gt;
+    &lt;xs:sequence&gt;
+      &lt;xs:element minOccurs="0" maxOccurs="unbounded" name="ItemSubProgramWebService" nillable="true" type="tns:ItemSubProgramWebService" /&gt;
+    &lt;/xs:sequence&gt;
+  &lt;/xs:complexType&gt;
+  &lt;xs:element name="ArrayOfItemSubProgramWebService" nillable="true" type="tns:ArrayOfItemSubProgramWebService" /&gt;
+  &lt;xs:complexType name="ItemSubProgramWebService"&gt;
+    &lt;xs:sequence&gt;
+      &lt;xs:element minOccurs="0" name="SubProgramName" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="SubProgramCode" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="AmendedSubProgramName" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="AmendedSubProgramCode" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="FY1" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="FY2" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="AmendedFY1" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="AmendedFY2" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="SumSufficient" type="xs:boolean" /&gt;
+      &lt;xs:element minOccurs="0" name="AmendedSumSufficient" type="xs:boolean" /&gt;
+    &lt;/xs:sequence&gt;
+  &lt;/xs:complexType&gt;
+  &lt;xs:element name="ItemSubProgramWebService" nillable="true" type="tns:ItemSubProgramWebService" /&gt;
+  &lt;xs:complexType name="ArrayOfItemFundSourceWebService"&gt;
+    &lt;xs:sequence&gt;
+      &lt;xs:element minOccurs="0" maxOccurs="unbounded" name="ItemFundSourceWebService" nillable="true" type="tns:ItemFundSourceWebService" /&gt;
+    &lt;/xs:sequence&gt;
+  &lt;/xs:complexType&gt;
+  &lt;xs:element name="ArrayOfItemFundSourceWebService" nillable="true" type="tns:ArrayOfItemFundSourceWebService" /&gt;
+  &lt;xs:complexType name="ItemFundSourceWebService"&gt;
+    &lt;xs:sequence&gt;
+      &lt;xs:element minOccurs="0" name="FundSourceName" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="FundSourceCode" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="FY1" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="FY2" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="AmendedFY1" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="AmendedFY2" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="SumSufficient" type="xs:boolean" /&gt;
+      &lt;xs:element minOccurs="0" name="AmendedSumSufficient" type="xs:boolean" /&gt;
+    &lt;/xs:sequence&gt;
+  &lt;/xs:complexType&gt;
+  &lt;xs:element name="ItemFundSourceWebService" nillable="true" type="tns:ItemFundSourceWebService" /&gt;
+  &lt;xs:complexType name="ArrayOfItemText"&gt;
+    &lt;xs:sequence&gt;
+      &lt;xs:element minOccurs="0" maxOccurs="unbounded" name="ItemText" nillable="true" type="tns:ItemText" /&gt;
+    &lt;/xs:sequence&gt;
+  &lt;/xs:complexType&gt;
+  &lt;xs:element name="ArrayOfItemText" nillable="true" type="tns:ArrayOfItemText" /&gt;
+  &lt;xs:complexType name="ItemText"&gt;
+    &lt;xs:sequence&gt;
+      &lt;xs:element minOccurs="0" name="CustomVetoLabel" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="IsVetoed" type="xs:boolean" /&gt;
+      &lt;xs:element minOccurs="0" name="Order" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="Text" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="VetoDate" nillable="true" type="xs:string" /&gt;
+    &lt;/xs:sequence&gt;
+  &lt;/xs:complexType&gt;
+  &lt;xs:element name="ItemText" nillable="true" type="tns:ItemText" /&gt;
+&lt;/xs:schema&gt;</pre>
+      </p>
+      <p>
+        <a name="response-schema">Additional response Xml Schemas:</a>
+        <pre class="response-schema">&lt;xs:schema xmlns:tns="http://schemas.microsoft.com/2003/10/Serialization/" attributeFormDefault="qualified" elementFormDefault="qualified" targetNamespace="http://schemas.microsoft.com/2003/10/Serialization/" xmlns:xs="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;xs:element name="anyType" nillable="true" type="xs:anyType" /&gt;
+  &lt;xs:element name="anyURI" nillable="true" type="xs:anyURI" /&gt;
+  &lt;xs:element name="base64Binary" nillable="true" type="xs:base64Binary" /&gt;
+  &lt;xs:element name="boolean" nillable="true" type="xs:boolean" /&gt;
+  &lt;xs:element name="byte" nillable="true" type="xs:byte" /&gt;
+  &lt;xs:element name="dateTime" nillable="true" type="xs:dateTime" /&gt;
+  &lt;xs:element name="decimal" nillable="true" type="xs:decimal" /&gt;
+  &lt;xs:element name="double" nillable="true" type="xs:double" /&gt;
+  &lt;xs:element name="float" nillable="true" type="xs:float" /&gt;
+  &lt;xs:element name="int" nillable="true" type="xs:int" /&gt;
+  &lt;xs:element name="long" nillable="true" type="xs:long" /&gt;
+  &lt;xs:element name="QName" nillable="true" type="xs:QName" /&gt;
+  &lt;xs:element name="short" nillable="true" type="xs:short" /&gt;
+  &lt;xs:element name="string" nillable="true" type="xs:string" /&gt;
+  &lt;xs:element name="unsignedByte" nillable="true" type="xs:unsignedByte" /&gt;
+  &lt;xs:element name="unsignedInt" nillable="true" type="xs:unsignedInt" /&gt;
+  &lt;xs:element name="unsignedLong" nillable="true" type="xs:unsignedLong" /&gt;
+  &lt;xs:element name="unsignedShort" nillable="true" type="xs:unsignedShort" /&gt;
+  &lt;xs:element name="char" nillable="true" type="tns:char" /&gt;
+  &lt;xs:simpleType name="char"&gt;
+    &lt;xs:restriction base="xs:int" /&gt;
+  &lt;/xs:simpleType&gt;
+  &lt;xs:element name="duration" nillable="true" type="tns:duration" /&gt;
+  &lt;xs:simpleType name="duration"&gt;
+    &lt;xs:restriction base="xs:duration"&gt;
+      &lt;xs:pattern value="\-?P(\d*D)?(T(\d*H)?(\d*M)?(\d*(\.\d*)?S)?)?" /&gt;
+      &lt;xs:minInclusive value="-P10675199DT2H48M5.4775808S" /&gt;
+      &lt;xs:maxInclusive value="P10675199DT2H48M5.4775807S" /&gt;
+    &lt;/xs:restriction&gt;
+  &lt;/xs:simpleType&gt;
+  &lt;xs:element name="guid" nillable="true" type="tns:guid" /&gt;
+  &lt;xs:simpleType name="guid"&gt;
+    &lt;xs:restriction base="xs:string"&gt;
+      &lt;xs:pattern value="[\da-fA-F]{8}-[\da-fA-F]{4}-[\da-fA-F]{4}-[\da-fA-F]{4}-[\da-fA-F]{12}" /&gt;
+    &lt;/xs:restriction&gt;
+  &lt;/xs:simpleType&gt;
+  &lt;xs:attribute name="FactoryType" type="xs:QName" /&gt;
+  &lt;xs:attribute name="Id" type="xs:ID" /&gt;
+  &lt;xs:attribute name="Ref" type="xs:IDREF" /&gt;
+&lt;/xs:schema&gt;</pre>
+      </p>
+      <p>
+        <pre class="response-schema">&lt;tns:schema targetNamespace="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;tns:element name="schema"&gt;
+    &lt;tns:complexType /&gt;
+  &lt;/tns:element&gt;
+&lt;/tns:schema&gt;</pre>
+      </p>
+    </div>
+  </body>
+</html>

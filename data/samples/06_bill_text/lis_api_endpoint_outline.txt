@@ -1,0 +1,161 @@
+👋 Introduction Welcome to the New Legislative Information System Postman API collection. This API collection provides access to information about legislative sessions, members, committees, legislations, search functionalities, minutes, calendars, and other related data. If you have an API-related question, you can also file a request via our helpdesk and our developers will reach out as soon as possible. API usage is authorized and validated for 2025 session data only. The General Assembly has not authorized the usage of data from sessions prior to 2025 to be extracted with this API toolset. If you require data prior to the 2025 session, please use legacylis.virginia.gov via CSV download. Once the General Assembly has authorized the data for use, you will be notified. 🚀 Getting started guide To use this API collection: Obtain a valid web API You can acquire a key through either : Our online portal registration process Following the API steps in the Partner folder Set your webapikey as a collection variable under New LIS API v1 => Variables . All requests in this collection automatically include the webapikey in their headers using this variable. This setup ensures your API key is securely applied across all requests without manual entry. You must use a valid API Key to send requests to the API endpoints. The API only responds to HTTPS-secured communications. Any requests sent via HTTP return an HTTP 301 redirect to the corresponding HTTPS resources. The API returns request responses in JSON format. When an API request returns an error, it is sent in the JSON response as an error key. Authentication All requests to the API must include the webapikey in the request headers: webapikey: YOUR_API_KEY Switch to the Authorization tab for more details about how it is configured. Authentication error response If an API key is missing, malformed, or invalid, you will receive an HTTP 401 Unauthorized response code. Base URL {{baseUrl}} 503 response An HTTP 503 response from our servers indicates there is an unexpected spike in API access traffic. The server is usually operational within the next five minutes. If the outage persists or you receive any other form of an HTTP 5XX error, contact support . Need some help? In case you have questions, please contact our Help Desk at (804) 786-9631 , or lis@dlas.virginia.gov .
+top-level auth: {"type": "apikey", "apikey": {"basicConfig": [{"key": "key", "value": "WebAPIKey"}, {"key": "value", "value": ""}]}}
+variables: ['WebAPIKey']
+
+## Calendar  These endpoints return details about House and Senate Calendars. Calendars list legislation to be consider by the House and Senate for a specific day.
+- GET {{baseUrl}}/Calendar/api/getcalendarlistasync?sessionID=<string>&chamberCode=<string>&sessionCode=<integer>&calendarDate=<dateTime> | auth=apikey hdr=WebAPIKey,Accept | 
+- GET {{baseUrl}}/Calendar/api/getdocketlistasync?sessionID=<string>&chamberCode=<string>&committeeID=<string>&sessionCode=<integer> | auth=apikey hdr=WebAPIKey,Accept | 
+- GET {{baseUrl}}/Calendar/api/getdocketlistbycommitteenumberasync?sessionCode=<string>&chamberCode=<string>&committeeNumber=<string> | auth=apikey hdr=WebAPIKey,Accept | 
+- GET {{baseUrl}}/Calendar/api/getcalendaractionsreferenceasync?calendarCategoryTypeID=<integer>&calendarTypeID=<integer>&chamberCode=<string>&legislationChamberCode=<string> | auth=apikey hdr=WebAPIKey,Accept | 
+- GET {{baseUrl}}/Calendar/api/getcalendarcategorytypesreferenceasync?chamberCode=<string> | auth=apikey hdr=Accept | 
+- GET {{baseUrl}}/Calendar/api/getcalendartypesreferenceasync | auth=apikey hdr=Accept | 
+- GET {{baseUrl}}/Calendar/api/getcategorytypesreferenceasync | auth=apikey hdr=Accept | 
+- GET {{baseUrl}}/Calendar/api/getcalendarsbyidasync?calendarId=<string>&referenceNumber=<string>&sessionID=<string>&sessionCode=<integer> | auth=apikey hdr=Accept | 
+- GET {{baseUrl}}/Calendar/api/getdocketsbyidasync?docketId=<string>&referenceNumber=<string> | auth=apikey hdr=Accept | 
+- GET {{baseUrl}}/Calendar/api/heartbeatasync | auth=apikey hdr=Accept | 
+
+## Committee  
+- GET {{baseUrl}}/Committee/api/getcommitteesasync?effectiveDate=<dateTime>&committeeNumber=<string>&sessionID=<integer> | auth=apikey hdr=Accept | 
+- GET {{baseUrl}}/Committee/api/getcommitteelistasync?sessionID=<integer>&chamberCode=<string>&parentCommitteeID=<integer>&includeSubCommittees=false | auth=apikey hdr=Accept | 
+- GET {{baseUrl}}/Committee/api/getcommitteebyidasync?id=<integer>&sessionID=<integer>&sessionCode=<integer> | auth=apikey hdr=Accept | 
+- GET {{baseUrl}}/Committee/api/heartbeatasync | auth=apikey hdr=Accept | 
+
+## CommitteeLegislationReferral  
+- GET {{baseUrl}}/CommitteeLegislationReferral/api/getcommitteeactionreferencesasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/CommitteeLegislationReferral/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## Legislation  
+- POST {{baseUrl}}/Legislation/api/getlegislationlistasync | auth=noauth hdr=Content-Type,Accept | 
+- GET {{baseUrl}}/Legislation/api/getlegislationbyidasync/:legislationID | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Legislation/api/getlegislationstatuslistasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Legislation/api/getlegislationsessionlistasync?sessionID=<integer>&sessionCode=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Legislation/api/getlegislationamendmentlistasync?sessionID=<integer>&sessionCode=<integer>&chamberCode=<string> | auth=noauth hdr=Accept | 
+- POST {{baseUrl}}/Legislation/api/getlegislationidslistasync | auth=noauth hdr=Content-Type,Accept | 
+- GET {{baseUrl}}/Legislation/api/getconferencelegislationlistasync?sessionID=<integer>&chamberCode=<string>&memberID=<integer> | auth=noauth hdr=Accept | 
+- POST {{baseUrl}}/Legislation/api/getlegislationbylegislationidsasync | auth=noauth hdr=Content-Type,Accept | 
+- GET {{baseUrl}}/Legislation/api/getlegislationclassesasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Legislation/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## LegislationEvent  
+- GET {{baseUrl}}/LegislationEvent/api/getlegislationeventbyidasync/:legislationEventID | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationEvent/api/getlegislationeventbylegislationidasync?legislationID=<integer>&reconsiderationAction=<string>&sessionCode=<string> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationEvent/api/getlegislationeventtypereferencesasync?isSearchable=<boolean>&isPublic=<boolean>&isActive=<boolean>&LegislationChamberCode=<string>&CalendarCategoryTypeID=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationEvent/api/getactortypereferencesasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationEvent/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## LegislationPatron  
+- GET {{baseUrl}}/LegislationPatron/api/getlegislationpatronsbyidasync/:legislationID | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationPatron/api/getlegislationpatronlistasync?chamberCode=<string>&sessionID=<integer>&memberID=<integer>&patronType=<string>&startDate=<dateTime>&sequence=<integer>&sessionCode=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationPatron/api/getmemberpatrontypelistasync?sessionID=<integer>&memberID=<integer>&sessionCode=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationPatron/api/getpatronroletypelistasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationPatron/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## LegislationSubject  
+- GET {{baseUrl}}/LegislationSubject/api/getsubjectreferencesasync?sessionID=<integer>&sessionCode=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationSubject/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## LegislationSummary  
+- GET {{baseUrl}}/LegislationSummary/api/getsummaryversionsreferenceasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationSummary/api/getlegislationsummarylistasync?legislationNumber=<string>&legislationID=<integer>&sessionID=<integer>&sessionCode=<integer> | auth=noauth hdr=Accept | This endpoint will be used to track "frequently-accessed bills" so this endpoint should ONLY be called by the UI in strictly-agreed-upon scenarios (currently only used in /bill-details).
+- GET {{baseUrl}}/LegislationSummary/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## LegislationText  
+- GET {{baseUrl}}/LegislationText/api/gettextdispositionsreferenceasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationText/api/getlegislationtextactionlistasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationText/api/getsponsortypelistasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationText/api/getlegislationversionlistasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationText/api/getlegislationtextlistasync?legislationNumber=<string>&legislationID=<integer>&sessionID=<integer>&sessionCode=<integer>&legislationVersionID=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationText/api/getlegislationtextbyidasync?legislationID=<integer>&legislationTextID=<integer>&IsActive=<boolean>&sessionID=<string>&sessionCode=<integer>&documentNumber=<string>&legislationNumber=<string>&LDNumber=<string> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationText/api/getdrafttextbylegislationtextidasync?legislationTextID=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationText/api/getlegislationhtmlcontentasync?sessionCode=<integer>&documentNumber=<string>&hilite=<boolean> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/LegislationText/api/getpdfasync?sessionCode=<integer>&documentCode=<string>&referenceNumber=<string> | auth=noauth hdr=Accept | 
+- POST {{baseUrl}}/LegislationText/api/getlegislationtextshitcountsasync | auth=noauth hdr=Content-Type,Accept | 
+- GET {{baseUrl}}/LegislationText/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## Member Vote Search  
+- GET {{baseUrl}}/MemberVoteSearch/api/getmembervotelistasync?memberId=<integer>&sessionId=<integer>&voteTypeId=<integer>&sessionCode=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/MemberVoteSearch/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## Members By Committee  
+- GET {{baseUrl}}/MembersByCommittee/api/getcommitteememberslistasync?sessionID=<integer>&committeeID=<integer>&sessionCode=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/MembersByCommittee/api/getcommitteememberslisttextasync?sessionID=<integer>&CommitteeID=<integer>&sessionCode=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/MembersByCommittee/api/getcommitteerolesasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/MembersByCommittee/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## Member  
+- GET {{baseUrl}}/Member/api/getpartyreferencesasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Member/api/getmemberstatustypereferencesasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Member/api/getchambertypereferencesasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Member/api/getdistrictreferencesasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Member/api/getownertypereferencesasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Member/api/getmemberscontactinformationlistasync?sessionCode=<string>&sessionID=<integer>&effectiveDate=<dateTime>&chamberCode=<string>&contactTypeID=<string>&memberNumber=<string>&partyCode=<string> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Member/api/getcommitteeslistasync?effectiveDate=<dateTime>&MemberID=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Member/api/getmemberlistasync?sessionCode=<string>&sessionID=<integer>&chamberCode=<string>&statuses=<string>&memberNumber=<string>&partyCode=<string> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Member/api/getmembersasync?sessionCode=<string>&sessionID=<integer>&chamberCode=<string>&statuses=<string>&memberNumber=<string>&partyCode=<string> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Member/api/getactivemembersasync?sessionID=<integer>&sessionCode=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Member/api/getmembernumberlistasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Member/api/getmemberbyidasync?memberID=<integer>&sessionID=<integer>&sessionCode=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Member/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## MinutesBook  
+- GET {{baseUrl}}/MinutesBook/api/getactionreferencetypelistasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/MinutesBook/api/getpublishedminutesbooklistasync?sessionID=<integer>&committeeID=<integer>&chamberCode=<string>&minutesBookID=<integer>&startDate=<dateTime>&endDate=<dateTime>&sessionCode=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/MinutesBook/api/getminutesbookinteractivecalendarasync?minutesBookID=<integer>&calendarID=<integer>&referenceNumber=<string>&sessionCode=<string> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/MinutesBook/api/getminutesbookasync?minutesBookID=<integer>&calendarID=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/MinutesBook/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## Session  
+- GET {{baseUrl}}/Session/api/getsessionlistasync?year= | auth=apikey hdr=WebAPIKey,Accept | 
+- GET {{baseUrl}}/Session/api/getsessionsbyyearasync/:year | auth=apikey hdr=WebAPIKey,Accept | 
+- GET {{baseUrl}}/Session/api/getsessionbyidasync/:sessionId | auth=apikey hdr=WebAPIKey,Accept | 
+- GET {{baseUrl}}/Session/api/getsessionbycodeasync/:sessionCode | auth=apikey hdr=WebAPIKey,Accept | 
+- GET {{baseUrl}}/Session/api/getdefaultsessionasync | auth=apikey hdr=WebAPIKey,Accept | 
+- GET {{baseUrl}}/Session/api/getsessionshallowlistasync?sessionTypeID=<integer>&sessionYear=<integer>&IsActive=<boolean> | auth=apikey hdr=WebAPIKey,Accept | 
+- GET {{baseUrl}}/Session/api/getsessioneventtypereferencesasync | auth=apikey hdr=WebAPIKey,Accept | 
+- GET {{baseUrl}}/Session/api/getsessiontypereferencesasync | auth=apikey hdr=WebAPIKey,Accept | 
+- GET {{baseUrl}}/Session/api/heartbeatasync | auth=apikey hdr=WebAPIKey,Accept | 
+
+## Vote  
+- GET {{baseUrl}}/Vote/api/getshallowvoteasync?voteNumber=<string>&legislationID=<integer>&memberID=<integer>&startDate=<dateTime>&endDate=<dateTime>&sessionID=<integer>&chamberCode=<string>&sessionCode=<integer>&voteClassificationID=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Vote/api/getvotebyidasync?LegislationID=<integer>&voteID=<integer>&sessionID=<integer>&sessionCode=<string>&voteNumber=<string>&legislationNumber=<string> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Vote/api/getvotelinksasync?legislationEventID=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Vote/api/getvotetypereferencesasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Vote/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## Contact  
+- GET {{baseUrl}}/Contact/api/getcontacttypereferencesasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Contact/api/getownertypereferencesasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Contact/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## Organization  
+- GET {{baseUrl}}/Organization/api/getagencyreferencesasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Organization/api/getorganizationlistasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Organization/api/getorganizationbyidasync/:organizationId | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Organization/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## Statistics  
+- GET {{baseUrl}}/Statistics/api/getcommitteestatisticsasync?sessionCode=<integer>&sessionID=<integer>&chamberCode=<string> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Statistics/api/getchamberstatisticsasync?sessionCode=<integer>&sessionID=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Statistics/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## Schedule  
+- GET {{baseUrl}}/Schedule/api/getschedulelistasync?scheduleIDs=<integer>&scheduleIDs=<integer>&ownerID=<integer>&scheduleTypeID=<integer>&voteRoomID=<integer>&startDate=<dateTime>&endDate=<dateTime>&onCalendar=<boolean> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Schedule/api/previewvcalfileasync?scheduleIDs=<integer>&scheduleIDs=<integer>&ownerID=<integer>&scheduleTypeID=<integer>&voteRoomID=<integer>&startDate=<dateTime>&endDate=<dateTime>&writeToAzureCDN=false | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Schedule/api/getmeetingroomsreferenceasync?chamberCode=<string> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Schedule/api/getscheduletypesreferenceasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/Schedule/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## Partner  
+- GET {{baseUrl}}/Partner/api/checkpartnerkeyasync/:apiKey | auth=noauth hdr=Accept | 
+- POST {{baseUrl}}/Partner/api/registerpartnerasync?emailAddress=<string> | auth=noauth hdr=Accept | 
+- POST {{baseUrl}}/Partner/api/completepartnerregistrationasync | auth=noauth hdr=Content-Type,Accept | 
+- GET {{baseUrl}}/Partner/api/heartbeatasync | auth=noauth hdr=Accept | 
+
+## Advanced Legislation Search  
+- POST {{baseUrl}}/AdvancedLegislationSearch/api/getlegislationlistasync | auth=noauth hdr=Content-Type,Accept | 
+- GET {{baseUrl}}/AdvancedLegislationSearch/api/getstatusreferencesasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/AdvancedLegislationSearch/api/getmostfrequentlegislationsasync?sessionID=<integer>&excludeFailed=<boolean> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/AdvancedLegislationSearch/api/getlegislativenumbersasync?startDate=<dateTime>&endDate=<dateTime>&sessionID=<integer>&sessionCode=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/AdvancedLegislationSearch/api/getintroductiondatelistasync?sessionID=<integer>&sessionCode=<integer> | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/AdvancedLegislationSearch/api/getlegislationcategoryreferencesasync | auth=noauth hdr=Accept | 
+- GET {{baseUrl}}/AdvancedLegislationSearch/api/heartbeatasync | auth=noauth hdr=Accept | 

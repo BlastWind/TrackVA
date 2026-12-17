@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sbe.virginia.gov" targetNamespace="http://www.sbe.virginia.gov" elementFormDefault="qualified" attributeFormDefault="unqualified">
+	<xs:element name="Report">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="ReportHeader" type="reportHeaderType"/>
+				<xs:element name="ScheduleA" type="scheduleACollection"/>
+				<xs:element name="ScheduleB" type="scheduleBCollection"/>
+				<xs:element name="ScheduleC" type="scheduleCCollection"/>
+				<xs:element name="ScheduleD" type="scheduleDCollection"/>
+				<xs:element name="ScheduleE" type="scheduleECollection"/>
+				<xs:element name="ScheduleF" type="scheduleFCollection"/>
+				<xs:element name="ScheduleG" type="scheduleGType"/>
+				<xs:element name="ScheduleH" type="scheduleHType"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="LargeContributionReport">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="ReportHeader" type="reportHeaderType"/>
+				<xs:element name="ScheduleA" type="scheduleACollection"/>
+				<xs:element name="ScheduleB" type="scheduleBCollection"/>
+				<xs:element name="ScheduleE" type="scheduleECollection"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="FinalReport">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="ReportHeader" type="reportHeaderType"/>
+				<xs:element name="ScheduleA" type="scheduleACollection"/>
+				<xs:element name="ScheduleB" type="scheduleBCollection"/>
+				<xs:element name="ScheduleC" type="scheduleCCollection"/>
+				<xs:element name="ScheduleD" type="scheduleDCollection"/>
+				<xs:element name="ScheduleE" type="scheduleECollection"/>
+				<xs:element name="ScheduleF" type="scheduleFCollection"/>
+				<xs:element name="ScheduleG" type="scheduleGType"/>
+				<xs:element name="ScheduleH" type="scheduleHType"/>
+				<xs:element name="ScheduleI" type="scheduleICollection"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+  <xs:element name="OspcReport">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="ReportHeader" type="reportHeaderType"/>
+        <xs:element name="ScheduleA" type="scheduleACollection"/>
+        <xs:element name="ScheduleB" type="scheduleBCollection"/>
+        <xs:element name="ScheduleD" type="scheduleDCollection"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+	<xs:complexType name="reportHeaderType">
+		<xs:sequence>
+			<xs:element name="CommitteeCode">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="50"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="CommitteeName">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="100"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="ReportYear">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:length value="4"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="Address" type="organizationAddressType"/>
+			<xs:element name="FilingDate" type="xs:date"/>
+			<xs:element name="StartDate" type="xs:date"/>
+			<xs:element name="EndDate" type="xs:date"/>
+			<xs:element name="SubmitterPhone">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="25"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="SubmitterEmail">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="100"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="FilingType" type="filingType"/>
+			<xs:element name="IsFinalReport" type="xs:boolean"/>
+			<xs:element name="IsAmendment" type="xs:boolean"/>
+			<xs:element name="AmendedReportNumber" type="positiveOrZeroInteger" minOccurs="0"/>
+			<xs:element name="NoActivity" type="xs:boolean"/>
+			<xs:element name="BalanceLastReportingPeriod" type="positiveDollarType" minOccurs="0"/>
+			<xs:element name="ElectionCycle" minOccurs="0">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="10"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="OfficeSought" minOccurs="0">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="100"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="District" minOccurs="0">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="100"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="DateOfReferendum" type="xs:date" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="scheduleACollection">
+		<xs:sequence minOccurs="0">
+			<xs:element name="LiA" type="scheduleAType" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="scheduleAType">
+		<xs:sequence>
+			<xs:element name="Contributor" type="contributorType"/>
+			<xs:element name="TransactionDate" type="xs:date"/>
+			<xs:element name="Amount" type="positiveDollarType"/>
+			<xs:element name="TotalToDate" type="positiveDollarType"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="scheduleBCollection">
+		<xs:sequence minOccurs="0">
+			<xs:element name="LiB" type="scheduleBType" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="scheduleBType">
+		<xs:complexContent>
+			<xs:extension base="scheduleAType">
+				<xs:sequence>
+					<xs:element name="ValuationBasis" type="valuationBasisType"/>
+					<xs:element name="ProductOrService">
+						<xs:simpleType>
+							<xs:restriction base="xs:string">
+								<xs:maxLength value="150"/>
+							</xs:restriction>
+						</xs:simpleType>
+					</xs:element>
+				</xs:sequence>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="scheduleCCollection">
+		<xs:sequence minOccurs="0">
+			<xs:element name="LiC" type="scheduleCType" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="scheduleCType">
+		<xs:sequence>
+			<xs:element name="Payer" type="contactType"/>
+			<xs:element name="TransactionDate" type="xs:date"/>
+			<xs:element name="Amount" type="positiveDollarType"/>
+			<xs:element name="ReceiptType">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="150"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="scheduleDCollection">
+		<xs:sequence minOccurs="0">
+			<xs:element name="LiD" type="scheduleDType" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="scheduleDType">
+		<xs:sequence>
+			<xs:element name="Payee" type="contactType"/>
+			<xs:element name="TransactionDate" type="xs:date"/>
+			<xs:element name="Amount" type="positiveDollarType"/>
+			<xs:element name="AuthorizingName">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="100"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="ItemOrService">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="150"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="scheduleECollection">
+		<xs:sequence minOccurs="0">
+			<xs:element name="LiE" type="scheduleEType" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="scheduleEType">
+		<xs:sequence>
+			<xs:element name="Lender" type="contactType"/>
+			<xs:element name="CoBorrower" type="contactType" minOccurs="0"/>
+			<xs:element name="TransactionDate" type="xs:date"/>
+			<xs:element name="Amount" type="positiveDollarType"/>
+			<xs:element name="LoanBalance" type="positiveDollarType"/>
+			<xs:element name="TransactionType" type="transactionType"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="scheduleFCollection">
+		<xs:sequence minOccurs="0">
+			<xs:element name="LiF" type="scheduleFType" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="scheduleFType">
+		<xs:sequence>
+			<xs:element name="Creditor" type="contactType"/>
+			<xs:element name="TransactionDate" type="xs:date"/>
+			<xs:element name="Amount" type="positiveDollarType"/>
+			<xs:element name="PurposeOfObligation">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="200"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="scheduleGType">
+		<xs:sequence>
+			<xs:element name="ScheduleACount">
+				<xs:simpleType>
+					<xs:restriction base="xs:integer">
+						<xs:minInclusive value="0"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="ScheduleATotal" type="positiveDollarType"/>
+			<xs:element name="ScheduleBCount">
+				<xs:simpleType>
+					<xs:restriction base="xs:integer">
+						<xs:minInclusive value="0"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="ScheduleBTotal" type="positiveDollarType"/>
+			<xs:element name="UnItemizedCount">
+				<xs:simpleType>
+					<xs:restriction base="xs:integer">
+						<xs:minInclusive value="0"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="UnItemizedTotal" type="positiveDollarType"/>
+			<xs:element name="UnItemizedInKindCount">
+				<xs:simpleType>
+					<xs:restriction base="xs:integer">
+						<xs:minInclusive value="0"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="UnItemizedInKindTotal" type="positiveDollarType"/>
+			<xs:element name="AllContributionsCount">
+				<xs:simpleType>
+					<xs:restriction base="xs:integer">
+						<xs:minInclusive value="0"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="AllContributionsTotal" type="positiveDollarType"/>
+			<xs:element name="ScheduleCTotal" type="positiveDollarType"/>
+			<xs:element name="ScheduleBTotalRepeated" type="positiveDollarType"/>
+			<xs:element name="UnItemizedInKindTotalRepeated" type="positiveDollarType"/>
+			<xs:element name="ScheduleDTotal" type="positiveDollarType"/>
+			<xs:element name="TotalInKindAndExpenditures" type="positiveDollarType"/>
+			<xs:element name="BeginningLoanBalance" type="positiveDollarType"/>
+			<xs:element name="LoansReceivedTotal" type="positiveDollarType"/>
+			<xs:element name="LoansReceivedAndExistingTotal" type="positiveDollarType"/>
+			<xs:element name="LoansPaidTotal" type="positiveDollarType"/>
+			<xs:element name="NewLoanBalance" type="positiveDollarType"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="scheduleHType">
+		<xs:sequence>
+			<xs:element name="BeginningBalance" type="positiveDollarType"/>
+			<xs:element name="ContributionsReceived" type="positiveDollarType"/>
+			<xs:element name="ScheduleCTotal" type="positiveDollarType"/>
+			<xs:element name="LoansReceivedTotal" type="positiveDollarType"/>
+			<xs:element name="ContributionsAndReceiptsReceived" type="positiveDollarType"/>
+			<xs:element name="TotalExpendableFunds" type="positiveDollarType"/>
+			<xs:element name="TotalInKindAndExpenditures" type="positiveDollarType"/>
+			<xs:element name="LoansPaidTotal" type="positiveDollarType"/>
+			<xs:element name="ScheduleITotal" type="positiveDollarType"/>
+			<xs:element name="TotalPaymentsMade" type="positiveDollarType"/>
+			<xs:element name="ExpendableFundsBalance" type="positiveDollarType"/>
+			<xs:element name="TotalUnPaidDebts" type="positiveDollarType"/>
+			<xs:element name="BalanceAtStartOfElectionCycle" type="positiveDollarType"/>
+			<xs:element name="PreviousReceipts" type="positiveDollarType"/>
+			<xs:element name="CurrentReceipts" type="positiveDollarType"/>
+			<xs:element name="TotalReceiptsThisElectionCycle" type="positiveDollarType"/>
+			<xs:element name="TotalFundsAvailable" type="positiveDollarType"/>
+			<xs:element name="PreviousDisbursements" type="positiveDollarType"/>
+			<xs:element name="CurrentDisbursements" type="positiveDollarType"/>
+			<xs:element name="TotalDisbursements" type="positiveDollarType"/>
+			<xs:element name="EndingBalance" type="positiveDollarType"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="scheduleICollection">
+		<xs:sequence minOccurs="0">
+			<xs:element name="LiI" type="scheduleIType" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="scheduleIType">
+		<xs:sequence>
+			<xs:element name="Payee" type="contactType"/>
+			<xs:element name="TransactionDate" type="xs:date"/>
+			<xs:element name="Amount" type="positiveDollarType"/>
+			<xs:element name="AuthorizingName">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="100"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="TypeOfDisposition">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="150"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="contactType">
+		<xs:sequence>
+			<xs:element name="Prefix" minOccurs="0">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="10"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="FirstName" minOccurs="0">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="50"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="MiddleName" minOccurs="0">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="50"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="LastName">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="100"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="Suffix" minOccurs="0">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="30"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="Address" type="addressType"/>
+		</xs:sequence>
+		<xs:attribute name="IsIndividual" type="xs:boolean" use="required"/>
+	</xs:complexType>
+	<xs:complexType name="contributorType">
+		<xs:complexContent>
+			<xs:extension base="contactType">
+				<xs:sequence>
+					<xs:element name="NameOfEmployer" minOccurs="0">
+						<xs:simpleType>
+							<xs:restriction base="xs:string">
+								<xs:maxLength value="100"/>
+							</xs:restriction>
+						</xs:simpleType>
+					</xs:element>
+					<xs:element name="OccupationOrTypeOfBusiness" minOccurs="0">
+						<xs:simpleType>
+							<xs:restriction base="xs:string">
+								<xs:maxLength value="50"/>
+							</xs:restriction>
+						</xs:simpleType>
+					</xs:element>
+					<xs:element name="PrimaryCityAndStateOfEmploymentOrBusiness" minOccurs="0">
+						<xs:simpleType>
+							<xs:restriction base="xs:string">
+								<xs:maxLength value="100"/>
+							</xs:restriction>
+						</xs:simpleType>
+					</xs:element>
+				</xs:sequence>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="addressType">
+		<xs:sequence>
+			<xs:element name="Line1">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="100"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="Line2" minOccurs="0">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="100"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="City">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="100"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="State">
+				<xs:simpleType>
+					<xs:restriction base="stateCodeType">
+						<xs:maxLength value="3"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="ZipCode">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="10"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="organizationAddressType">
+		<xs:sequence>
+			<xs:element name="Line1">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="100"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="Line2" minOccurs="0">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="100"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="Line3" minOccurs="0">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="100"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="City">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="100"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="State">
+				<xs:simpleType>
+					<xs:restriction base="stateCodeType">
+						<xs:maxLength value="3"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+			<xs:element name="ZipCode">
+				<xs:simpleType>
+					<xs:restriction base="xs:string">
+						<xs:maxLength value="10"/>
+					</xs:restriction>
+				</xs:simpleType>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:simpleType name="positiveDollarType">
+		<xs:restriction base="xs:decimal">
+			<xs:minInclusive value="0"/>
+			<xs:maxInclusive value="100000000000000"/>
+			<xs:fractionDigits value="2"/>
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:simpleType name="positiveOrZeroInteger">
+		<xs:restriction base="xs:integer">
+			<xs:minInclusive value="0"/>
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:simpleType name="filingType">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="Report"/>
+			<xs:enumeration value="Large Contribution Report"/>
+			<xs:enumeration value="Final Report"/>
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:simpleType name="transactionType">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="P"/>
+			<xs:enumeration value="R"/>
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:simpleType name="valuationBasisType">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="Actual Cost"/>
+			<xs:enumeration value="Fair Market Value"/>
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:simpleType name="stateCodeType">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="N/A"/>
+			<xs:enumeration value="AK"/>
+			<xs:enumeration value="AL"/>
+			<xs:enumeration value="AR"/>
+			<xs:enumeration value="AZ"/>
+			<xs:enumeration value="CA"/>
+			<xs:enumeration value="CO"/>
+			<xs:enumeration value="CT"/>
+			<xs:enumeration value="DC"/>
+			<xs:enumeration value="DE"/>
+			<xs:enumeration value="FL"/>
+			<xs:enumeration value="GA"/>
+			<xs:enumeration value="HI"/>
+			<xs:enumeration value="IA"/>
+			<xs:enumeration value="ID"/>
+			<xs:enumeration value="IL"/>
+			<xs:enumeration value="IN"/>
+			<xs:enumeration value="KS"/>
+			<xs:enumeration value="KY"/>
+			<xs:enumeration value="LA"/>
+			<xs:enumeration value="MA"/>
+			<xs:enumeration value="MD"/>
+			<xs:enumeration value="ME"/>
+			<xs:enumeration value="MI"/>
+			<xs:enumeration value="MN"/>
+			<xs:enumeration value="MO"/>
+			<xs:enumeration value="MS"/>
+			<xs:enumeration value="MT"/>
+			<xs:enumeration value="NC"/>
+			<xs:enumeration value="ND"/>
+			<xs:enumeration value="NE"/>
+			<xs:enumeration value="NH"/>
+			<xs:enumeration value="NJ"/>
+			<xs:enumeration value="NM"/>
+			<xs:enumeration value="NV"/>
+			<xs:enumeration value="NY"/>
+			<xs:enumeration value="OH"/>
+			<xs:enumeration value="OK"/>
+			<xs:enumeration value="OR"/>
+			<xs:enumeration value="PA"/>
+			<xs:enumeration value="RI"/>
+			<xs:enumeration value="SC"/>
+			<xs:enumeration value="SD"/>
+			<xs:enumeration value="TN"/>
+			<xs:enumeration value="TX"/>
+			<xs:enumeration value="UT"/>
+			<xs:enumeration value="VA"/>
+			<xs:enumeration value="VT"/>
+			<xs:enumeration value="WA"/>
+			<xs:enumeration value="WI"/>
+			<xs:enumeration value="WV"/>
+			<xs:enumeration value="WY"/>
+			<xs:enumeration value="AA"/>
+			<xs:enumeration value="AE"/>
+			<xs:enumeration value="AS"/>
+			<xs:enumeration value="FM"/>
+			<xs:enumeration value="GU"/>
+			<xs:enumeration value="MH"/>
+			<xs:enumeration value="MP"/>
+			<xs:enumeration value="PR"/>
+			<xs:enumeration value="PW"/>
+			<xs:enumeration value="VI"/>
+		</xs:restriction>
+	</xs:simpleType>
+</xs:schema>

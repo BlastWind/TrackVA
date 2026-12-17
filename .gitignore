@@ -1,0 +1,11 @@
+# Original LIS bulk files: LIS does not approve redistributing them. SOURCES.md says where to re-download.
+data/samples/**/20[0-9][0-9]_csv/
+data/samples/04_bill_history/2024_Bills.csv
+data/samples/04_bill_history/2024_History.csv
+# Unmodified campaign finance filings: contain donors' street addresses.
+data/samples/01_contributions/example_report_*.xml
+# Raw downloads (pages, PDFs, bulk files) and boundary shapefiles: large, re-downloadable.
+data/samples/**/raw/
+*.zip
+# Verbatim subset of an original LIS vote file.
+data/samples/03_committee_votes/2024_committee_and_subcommittee_roll_calls.csv

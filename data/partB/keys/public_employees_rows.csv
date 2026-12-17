@@ -1,0 +1,300 @@
+row_id,role,matched_keywords
+P001,keyword,wage
+P002,keyword,wage
+P003,keyword,employees of local
+P004,keyword,superintendent
+P005,keyword,human resource management
+P006,keyword,incentive
+P007,keyword,wage
+P008,keyword,teacher
+P009,keyword,compensation
+P010,keyword,superintendent; teacher
+P011,keyword,incentive
+P012,keyword,bargaining; collective bargaining; salaries; wage
+P013,scorecard,
+P014,keyword,compensation
+P015,keyword,compensation
+P016,keyword,superintendent
+P017,scorecard,
+P018,keyword,superintendent
+P019,keyword,state police
+P020,keyword,state police; superintendent
+P021,scorecard,
+P022,keyword,teacher
+P023,keyword,principal
+P024,keyword,principal
+P025,control,
+P026,keyword,compensation; salary
+P027,keyword,superintendent
+P028,keyword,compensation; retaliat; wage
+P029,keyword,salary; wage
+P030,keyword,principal; school personnel
+P031,keyword,retaliat
+P032,control,
+P033,control,
+P034,keyword,teacher
+P035,control,
+P036,keyword,personnel act
+P037,keyword,wage
+P038,keyword,dismissal; suspension
+P039,control,
+P040,keyword,superintendent; teacher
+P041,keyword,compensation
+P042,keyword,state police; superintendent
+P043,keyword,compensation
+P044,keyword,state police; superintendent
+P045,keyword,principal
+P046,keyword,compensation
+P047,scorecard,
+P048,keyword,wage
+P049,keyword,incentive
+P050,scorecard,
+P051,control,
+P052,keyword,compensation
+P053,keyword,compensation
+P054,keyword,dismissal; suspension
+P055,keyword,local employee
+P056,keyword,dismissal; suspension
+P057,keyword,wage
+P058,control,
+P059,keyword,wage
+P060,keyword,human resource management
+P061,keyword,firefighter
+P062,keyword,employees of the commonwealth
+P063,scorecard,
+P064,keyword,teacher
+P065,keyword,compensation; suspension
+P066,control,
+P067,keyword,bargaining; collective bargaining; labor organization; wage
+P068,keyword,principal
+P069,keyword,suspension
+P070,control,
+P071,keyword,correctional officer
+P072,keyword,compensation
+P073,keyword,compensation
+P074,keyword,incentive; wage
+P075,keyword,compensation
+P076,keyword,wage
+P077,keyword,incentive
+P078,keyword,superintendent; teacher
+P079,keyword,school board employee
+P080,keyword,incentive
+P081,keyword,compensation
+P082,keyword,salary; teacher
+P083,keyword,incentive
+P084,keyword,incentive
+P085,keyword,wage
+P086,keyword,principal
+P087,keyword,school board employee; superintendent
+P088,keyword,compensation
+P089,scorecard,
+P090,keyword,correctional officer
+P091,keyword,suspension
+P092,scorecard,
+P093,keyword,employees of the commonwealth; human resource management; state employee; teacher
+P094,keyword,dismissal
+P095,keyword,principal
+P096,keyword,incentive
+P097,keyword,principal
+P098,keyword,suspension
+P099,scorecard,
+P100,keyword,union
+P101,keyword,compensation; wage
+P102,keyword,state police; superintendent
+P103,keyword,bargaining; collective bargaining; compensation
+P104,keyword,incentive
+P105,keyword,wage
+P106,keyword,wage
+P107,scorecard,
+P108,control,
+P109,keyword,suspension
+P110,keyword,compensation
+P111,keyword,overtime
+P112,keyword,human resource management; state employee
+P113,keyword,compensation
+P114,keyword,suspension
+P115,keyword,superintendent
+P116,keyword,compensation
+P117,keyword,incentive
+P118,keyword,compensation
+P119,scorecard,
+P120,control,
+P121,keyword,wage
+P122,control,
+P123,keyword,suspension
+P124,keyword,principal
+P125,control,
+P126,keyword,principal
+P127,keyword,wage
+P128,keyword,compensation
+P129,keyword,dismissal; suspension
+P130,keyword,state police; superintendent
+P131,keyword,retaliat; salary; wage
+P132,keyword,principal; school board employee; school personnel
+P133,keyword,firefighter; local employee
+P134,keyword,bargaining; collective bargaining; compensation; employee organization; labor and employment; labor union; salary; union
+P135,keyword,school board employee; superintendent
+P136,keyword,wage
+P137,keyword,union
+P138,keyword,incentive
+P139,keyword,compensation
+P140,keyword,wage
+P141,keyword,teacher
+P142,control,
+P143,keyword,suspension
+P144,keyword,retaliat
+P145,keyword,local employee
+P146,keyword,firefighter
+P147,keyword,personnel act
+P148,keyword,employees of the commonwealth; paid leave
+P149,keyword,principal; superintendent
+P150,keyword,compensation; correctional officer; incentive
+P151,keyword,state police; superintendent
+P152,scorecard,
+P153,keyword,teacher
+P154,keyword,human resource management
+P155,keyword,wage
+P156,keyword,retaliat
+P157,keyword,wage
+P158,keyword,wage
+P159,keyword,teacher
+P160,keyword,teacher
+P161,keyword,suspension
+P162,keyword,wage
+P163,keyword,human resource management; state employee
+P164,keyword,incentive; wage
+P165,keyword,incentive; salary; wage
+P166,control,
+P167,keyword,firefighter
+P168,keyword,compensation; incentive; salaries; salary; teacher
+P169,keyword,labor and employment; overtime; wage
+P170,keyword,bargaining; collective bargaining; salaries; wage
+P171,keyword,sick leave
+P172,scorecard,
+P173,keyword,wage
+P174,keyword,compensation
+P175,keyword,compensation
+P176,keyword,principal; teacher
+P177,control,
+P178,keyword,principal
+P179,keyword,principal; school board employee; school personnel
+P180,keyword,salary; superintendent
+P181,scorecard,
+P182,scorecard,
+P183,keyword,state police
+P184,keyword,incentive; teacher
+P185,keyword,state police; superintendent
+P186,keyword,state police
+P187,keyword,teacher
+P188,keyword,salaries
+P189,keyword,school board employee
+P190,keyword,overtime
+P191,keyword,principal
+P192,keyword,incentive; wage
+P193,keyword,compensation; firefighter
+P194,control,
+P195,keyword,suspension
+P196,keyword,incentive
+P197,keyword,sick leave
+P198,keyword,compensation
+P199,keyword,union
+P200,control,
+P201,keyword,principal
+P202,keyword,school board employee; superintendent
+P203,keyword,state police; superintendent
+P204,keyword,union
+P205,keyword,incentive
+P206,keyword,wage
+P207,control,
+P208,keyword,bonus; suspension
+P209,keyword,human resource management
+P210,control,
+P211,keyword,suspension
+P212,keyword,superintendent; teacher
+P213,keyword,compensation
+P214,keyword,principal
+P215,keyword,teacher
+P216,keyword,state police
+P217,keyword,employees of local
+P218,control,
+P219,control,
+P220,keyword,teacher
+P221,keyword,union
+P222,keyword,family and medical leave; paid leave; wage
+P223,keyword,compensation
+P224,control,
+P225,keyword,compensation
+P226,keyword,superintendent
+P227,keyword,compensation
+P228,keyword,local government employee
+P229,control,
+P230,keyword,suspension
+P231,keyword,incentive
+P232,keyword,teacher
+P233,keyword,compensation
+P234,keyword,union
+P235,keyword,school employee
+P236,keyword,incentive
+P237,keyword,suspension
+P238,keyword,superintendent
+P239,keyword,bonus; dismissal; labor and employment; salaries; wage
+P240,keyword,salary; wage
+P241,keyword,labor and employment; overtime; wage
+P242,control,
+P243,keyword,wage
+P244,keyword,overtime
+P245,keyword,suspension
+P246,keyword,local employee
+P247,keyword,labor and employment; labor organization; retaliat; salary; wage
+P248,keyword,incentive; wage
+P249,keyword,wage
+P250,keyword,principal
+P251,keyword,compensation
+P252,keyword,bonus; incentive; labor and employment; retaliat
+P253,keyword,firefighter
+P254,keyword,retaliat; salary; wage
+P255,keyword,salary; superintendent; teacher
+P256,keyword,compensation
+P257,keyword,labor organization; labor union; right to work; union
+P258,keyword,salary; wage
+P259,scorecard,
+P260,keyword,compensation; teacher
+P261,control,
+P262,keyword,compensation; incentive; salaries; salary; teacher
+P263,keyword,union
+P264,keyword,incentive
+P265,keyword,principal
+P266,keyword,suspension
+P267,keyword,retaliat; salary; wage
+P268,keyword,principal; superintendent; teacher
+P269,keyword,compensation
+P270,keyword,wage
+P271,keyword,family and medical leave; paid leave; wage
+P272,keyword,compensation
+P273,keyword,incentive; teacher
+P274,control,
+P275,keyword,superintendent
+P276,scorecard,
+P277,keyword,bargaining; collective bargaining; compensation; public employee
+P278,keyword,state police; superintendent
+P279,keyword,teacher
+P280,control,
+P281,keyword,salary
+P282,keyword,retaliat
+P283,keyword,superintendent
+P284,keyword,compensation
+P285,scorecard,
+P286,control,
+P287,keyword,compensation
+P288,keyword,correctional officer
+P289,keyword,state police; superintendent
+P290,keyword,teacher
+P291,scorecard,
+P292,keyword,superintendent
+P293,keyword,sick leave
+P294,keyword,union
+P295,keyword,compensation
+P296,keyword,salaries; salary
+P297,control,
+P298,keyword,incentive
+P299,keyword,compensation

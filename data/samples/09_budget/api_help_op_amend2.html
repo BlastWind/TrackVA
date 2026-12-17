@@ -1,0 +1,335 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <title>Reference for  https://budget.lis.virginia.gov/BudgetPortalWebService/Budget.Amendments.2.ListOfAllItems/{SESSIONYEAR}/{SESSIONTYPE}/{BILLNUMBER}/{BILLTYPE}/{BILLSTATUSABBREVIATION}/</title>
+    <style>BODY { color: #000000; background-color: white; font-family: Verdana; margin-left: 0px; margin-top: 0px; } #content { margin-left: 30px; font-size: .70em; padding-bottom: 2em; } A:link { color: #336699; font-weight: bold; text-decoration: underline; } A:visited { color: #6699cc; font-weight: bold; text-decoration: underline; } A:active { color: #336699; font-weight: bold; text-decoration: underline; } .heading1 { background-color: #003366; border-bottom: #336699 6px solid; color: #ffffff; font-family: Tahoma; font-size: 26px; font-weight: normal;margin: 0em 0em 10px -20px; padding-bottom: 8px; padding-left: 30px;padding-top: 16px;} pre { font-size:small; background-color: #e5e5cc; padding: 5px; font-family: Courier New; margin-top: 0px; border: 1px #f0f0e0 solid; white-space: pre-wrap; white-space: -pre-wrap; word-wrap: break-word; } table { border-collapse: collapse; border-spacing: 0px; font-family: Verdana;} table th { border-right: 2px white solid; border-bottom: 2px white solid; font-weight: bold; background-color: #cecf9c;} table td { border-right: 2px white solid; border-bottom: 2px white solid; background-color: #e5e5cc;}</style>
+  </head>
+  <body>
+    <div id="content">
+      <p class="heading1">Reference for  https://budget.lis.virginia.gov/BudgetPortalWebService/Budget.Amendments.2.ListOfAllItems/{SESSIONYEAR}/{SESSIONTYPE}/{BILLNUMBER}/{BILLTYPE}/{BILLSTATUSABBREVIATION}/</p>
+      <p>This service returns a list of Amendments associated with a particular Year, Session, Bill Number, Bill Type and Bill Status Abbreviation</p>
+      <p xmlns="http://www.w3.org/1999/xhtml">
+        <b>Url: </b>
+        <span class="uri-template">https://budget.lis.virginia.gov/BudgetPortalWebService/Budget.Amendments.2.ListOfAllItems/{SESSIONYEAR}/{SESSIONTYPE}/{BILLNUMBER}/{BILLTYPE}/{BILLSTATUSABBREVIATION}/</span>
+      </p>
+      <p xmlns="http://www.w3.org/1999/xhtml">
+        <b>HTTP Method: </b>
+        <span class="method">GET</span>
+      </p>
+      <table>
+        <tr>
+          <th>Message direction</th>
+          <th>Format</th>
+          <th>Body</th>
+        </tr>
+        <tr>
+          <td>Request</td>
+          <td>N/A</td>
+          <td>The Request body is empty.</td>
+        </tr>
+        <tr>
+          <td>Response</td>
+          <td>Xml</td>
+          <td>
+            <a href="#response-xml">Example</a>,<a href="#response-schema">Schema</a></td>
+        </tr>
+        <tr>
+          <td>Response</td>
+          <td>Json</td>
+          <td>
+            <a href="#response-json">Example</a>
+          </td>
+        </tr>
+      </table>
+      <p>
+        <a name="response-xml">The following is an example response Xml body:</a>
+        <pre class="response-xml">&lt;AmendmentItemsWebService xmlns="http://schemas.datacontract.org/2004/07/"&gt;
+  &lt;Amendments&gt;
+    &lt;PartsWS&gt;
+      &lt;PartNumber&gt;2147483647&lt;/PartNumber&gt;
+      &lt;PartDescription&gt;String content&lt;/PartDescription&gt;
+      &lt;SecretariatList&gt;
+        &lt;SecretariatWS&gt;
+          &lt;Secretariat&gt;String content&lt;/Secretariat&gt;
+          &lt;AgencyList&gt;
+            &lt;AgencyWS&gt;
+              &lt;Agency&gt;String content&lt;/Agency&gt;
+              &lt;Description&gt;String content&lt;/Description&gt;
+              &lt;ExpenseItemNumber&gt;String content&lt;/ExpenseItemNumber&gt;
+              &lt;AmendmentItemNumber&gt;String content&lt;/AmendmentItemNumber&gt;
+              &lt;BienniumYear1&gt;String content&lt;/BienniumYear1&gt;
+              &lt;BienniumYear2&gt;String content&lt;/BienniumYear2&gt;
+              &lt;GeneralFundYear1Change&gt;String content&lt;/GeneralFundYear1Change&gt;
+              &lt;GeneralFundYear2Change&gt;String content&lt;/GeneralFundYear2Change&gt;
+              &lt;NonGeneralFundYear1Change&gt;String content&lt;/NonGeneralFundYear1Change&gt;
+              &lt;NonGeneralFundYear2Change&gt;String content&lt;/NonGeneralFundYear2Change&gt;
+              &lt;Status&gt;String content&lt;/Status&gt;
+              &lt;ChiefPatron&gt;String content&lt;/ChiefPatron&gt;
+            &lt;/AgencyWS&gt;
+            &lt;AgencyWS&gt;
+              &lt;Agency&gt;String content&lt;/Agency&gt;
+              &lt;Description&gt;String content&lt;/Description&gt;
+              &lt;ExpenseItemNumber&gt;String content&lt;/ExpenseItemNumber&gt;
+              &lt;AmendmentItemNumber&gt;String content&lt;/AmendmentItemNumber&gt;
+              &lt;BienniumYear1&gt;String content&lt;/BienniumYear1&gt;
+              &lt;BienniumYear2&gt;String content&lt;/BienniumYear2&gt;
+              &lt;GeneralFundYear1Change&gt;String content&lt;/GeneralFundYear1Change&gt;
+              &lt;GeneralFundYear2Change&gt;String content&lt;/GeneralFundYear2Change&gt;
+              &lt;NonGeneralFundYear1Change&gt;String content&lt;/NonGeneralFundYear1Change&gt;
+              &lt;NonGeneralFundYear2Change&gt;String content&lt;/NonGeneralFundYear2Change&gt;
+              &lt;Status&gt;String content&lt;/Status&gt;
+              &lt;ChiefPatron&gt;String content&lt;/ChiefPatron&gt;
+            &lt;/AgencyWS&gt;
+          &lt;/AgencyList&gt;
+        &lt;/SecretariatWS&gt;
+        &lt;SecretariatWS&gt;
+          &lt;Secretariat&gt;String content&lt;/Secretariat&gt;
+          &lt;AgencyList&gt;
+            &lt;AgencyWS&gt;
+              &lt;Agency&gt;String content&lt;/Agency&gt;
+              &lt;Description&gt;String content&lt;/Description&gt;
+              &lt;ExpenseItemNumber&gt;String content&lt;/ExpenseItemNumber&gt;
+              &lt;AmendmentItemNumber&gt;String content&lt;/AmendmentItemNumber&gt;
+              &lt;BienniumYear1&gt;String content&lt;/BienniumYear1&gt;
+              &lt;BienniumYear2&gt;String content&lt;/BienniumYear2&gt;
+              &lt;GeneralFundYear1Change&gt;String content&lt;/GeneralFundYear1Change&gt;
+              &lt;GeneralFundYear2Change&gt;String content&lt;/GeneralFundYear2Change&gt;
+              &lt;NonGeneralFundYear1Change&gt;String content&lt;/NonGeneralFundYear1Change&gt;
+              &lt;NonGeneralFundYear2Change&gt;String content&lt;/NonGeneralFundYear2Change&gt;
+              &lt;Status&gt;String content&lt;/Status&gt;
+              &lt;ChiefPatron&gt;String content&lt;/ChiefPatron&gt;
+            &lt;/AgencyWS&gt;
+            &lt;AgencyWS&gt;
+              &lt;Agency&gt;String content&lt;/Agency&gt;
+              &lt;Description&gt;String content&lt;/Description&gt;
+              &lt;ExpenseItemNumber&gt;String content&lt;/ExpenseItemNumber&gt;
+              &lt;AmendmentItemNumber&gt;String content&lt;/AmendmentItemNumber&gt;
+              &lt;BienniumYear1&gt;String content&lt;/BienniumYear1&gt;
+              &lt;BienniumYear2&gt;String content&lt;/BienniumYear2&gt;
+              &lt;GeneralFundYear1Change&gt;String content&lt;/GeneralFundYear1Change&gt;
+              &lt;GeneralFundYear2Change&gt;String content&lt;/GeneralFundYear2Change&gt;
+              &lt;NonGeneralFundYear1Change&gt;String content&lt;/NonGeneralFundYear1Change&gt;
+              &lt;NonGeneralFundYear2Change&gt;String content&lt;/NonGeneralFundYear2Change&gt;
+              &lt;Status&gt;String content&lt;/Status&gt;
+              &lt;ChiefPatron&gt;String content&lt;/ChiefPatron&gt;
+            &lt;/AgencyWS&gt;
+          &lt;/AgencyList&gt;
+        &lt;/SecretariatWS&gt;
+      &lt;/SecretariatList&gt;
+    &lt;/PartsWS&gt;
+    &lt;PartsWS&gt;
+      &lt;PartNumber&gt;2147483647&lt;/PartNumber&gt;
+      &lt;PartDescription&gt;String content&lt;/PartDescription&gt;
+      &lt;SecretariatList&gt;
+        &lt;SecretariatWS&gt;
+          &lt;Secretariat&gt;String content&lt;/Secretariat&gt;
+          &lt;AgencyList&gt;
+            &lt;AgencyWS&gt;
+              &lt;Agency&gt;String content&lt;/Agency&gt;
+              &lt;Description&gt;String content&lt;/Description&gt;
+              &lt;ExpenseItemNumber&gt;String content&lt;/ExpenseItemNumber&gt;
+              &lt;AmendmentItemNumber&gt;String content&lt;/AmendmentItemNumber&gt;
+              &lt;BienniumYear1&gt;String content&lt;/BienniumYear1&gt;
+              &lt;BienniumYear2&gt;String content&lt;/BienniumYear2&gt;
+              &lt;GeneralFundYear1Change&gt;String content&lt;/GeneralFundYear1Change&gt;
+              &lt;GeneralFundYear2Change&gt;String content&lt;/GeneralFundYear2Change&gt;
+              &lt;NonGeneralFundYear1Change&gt;String content&lt;/NonGeneralFundYear1Change&gt;
+              &lt;NonGeneralFundYear2Change&gt;String content&lt;/NonGeneralFundYear2Change&gt;
+              &lt;Status&gt;String content&lt;/Status&gt;
+              &lt;ChiefPatron&gt;String content&lt;/ChiefPatron&gt;
+            &lt;/AgencyWS&gt;
+            &lt;AgencyWS&gt;
+              &lt;Agency&gt;String content&lt;/Agency&gt;
+              &lt;Description&gt;String content&lt;/Description&gt;
+              &lt;ExpenseItemNumber&gt;String content&lt;/ExpenseItemNumber&gt;
+              &lt;AmendmentItemNumber&gt;String content&lt;/AmendmentItemNumber&gt;
+              &lt;BienniumYear1&gt;String content&lt;/BienniumYear1&gt;
+              &lt;BienniumYear2&gt;String content&lt;/BienniumYear2&gt;
+              &lt;GeneralFundYear1Change&gt;String content&lt;/GeneralFundYear1Change&gt;
+              &lt;GeneralFundYear2Change&gt;String content&lt;/GeneralFundYear2Change&gt;
+              &lt;NonGeneralFundYear1Change&gt;String content&lt;/NonGeneralFundYear1Change&gt;
+              &lt;NonGeneralFundYear2Change&gt;String content&lt;/NonGeneralFundYear2Change&gt;
+              &lt;Status&gt;String content&lt;/Status&gt;
+              &lt;ChiefPatron&gt;String content&lt;/ChiefPatron&gt;
+            &lt;/AgencyWS&gt;
+          &lt;/AgencyList&gt;
+        &lt;/SecretariatWS&gt;
+        &lt;SecretariatWS&gt;
+          &lt;Secretariat&gt;String content&lt;/Secretariat&gt;
+          &lt;AgencyList&gt;
+            &lt;AgencyWS&gt;
+              &lt;Agency&gt;String content&lt;/Agency&gt;
+              &lt;Description&gt;String content&lt;/Description&gt;
+              &lt;ExpenseItemNumber&gt;String content&lt;/ExpenseItemNumber&gt;
+              &lt;AmendmentItemNumber&gt;String content&lt;/AmendmentItemNumber&gt;
+              &lt;BienniumYear1&gt;String content&lt;/BienniumYear1&gt;
+              &lt;BienniumYear2&gt;String content&lt;/BienniumYear2&gt;
+              &lt;GeneralFundYear1Change&gt;String content&lt;/GeneralFundYear1Change&gt;
+              &lt;GeneralFundYear2Change&gt;String content&lt;/GeneralFundYear2Change&gt;
+              &lt;NonGeneralFundYear1Change&gt;String content&lt;/NonGeneralFundYear1Change&gt;
+              &lt;NonGeneralFundYear2Change&gt;String content&lt;/NonGeneralFundYear2Change&gt;
+              &lt;Status&gt;String content&lt;/Status&gt;
+              &lt;ChiefPatron&gt;String content&lt;/ChiefPatron&gt;
+            &lt;/AgencyWS&gt;
+            &lt;AgencyWS&gt;
+              &lt;Agency&gt;String content&lt;/Agency&gt;
+              &lt;Description&gt;String content&lt;/Description&gt;
+              &lt;ExpenseItemNumber&gt;String content&lt;/ExpenseItemNumber&gt;
+              &lt;AmendmentItemNumber&gt;String content&lt;/AmendmentItemNumber&gt;
+              &lt;BienniumYear1&gt;String content&lt;/BienniumYear1&gt;
+              &lt;BienniumYear2&gt;String content&lt;/BienniumYear2&gt;
+              &lt;GeneralFundYear1Change&gt;String content&lt;/GeneralFundYear1Change&gt;
+              &lt;GeneralFundYear2Change&gt;String content&lt;/GeneralFundYear2Change&gt;
+              &lt;NonGeneralFundYear1Change&gt;String content&lt;/NonGeneralFundYear1Change&gt;
+              &lt;NonGeneralFundYear2Change&gt;String content&lt;/NonGeneralFundYear2Change&gt;
+              &lt;Status&gt;String content&lt;/Status&gt;
+              &lt;ChiefPatron&gt;String content&lt;/ChiefPatron&gt;
+            &lt;/AgencyWS&gt;
+          &lt;/AgencyList&gt;
+        &lt;/SecretariatWS&gt;
+      &lt;/SecretariatList&gt;
+    &lt;/PartsWS&gt;
+  &lt;/Amendments&gt;
+&lt;/AmendmentItemsWebService&gt;</pre>
+      </p>
+      <p>
+        <a name="response-json">The following is an example response Json body:</a>
+        <pre class="response-json">{
+	"Amendments":[{
+		"PartNumber":2147483647,
+		"PartDescription":"String content",
+		"SecretariatList":[{
+			"Secretariat":"String content",
+			"AgencyList":[{
+				"Agency":"String content",
+				"Description":"String content",
+				"ExpenseItemNumber":"String content",
+				"AmendmentItemNumber":"String content",
+				"BienniumYear1":"String content",
+				"BienniumYear2":"String content",
+				"GeneralFundYear1Change":"String content",
+				"GeneralFundYear2Change":"String content",
+				"NonGeneralFundYear1Change":"String content",
+				"NonGeneralFundYear2Change":"String content",
+				"Status":"String content",
+				"ChiefPatron":"String content"
+			}]
+		}]
+	}]
+}</pre>
+      </p>
+      <p>
+        <a name="response-schema">The following is the response Xml Schema:</a>
+        <pre class="response-schema">&lt;xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/" xmlns:xs="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;xs:complexType name="AmendmentItemsWebService"&gt;
+    &lt;xs:sequence&gt;
+      &lt;xs:element minOccurs="0" name="Amendments" nillable="true" type="tns:ArrayOfPartsWS" /&gt;
+    &lt;/xs:sequence&gt;
+  &lt;/xs:complexType&gt;
+  &lt;xs:element name="AmendmentItemsWebService" nillable="true" type="tns:AmendmentItemsWebService" /&gt;
+  &lt;xs:complexType name="ArrayOfPartsWS"&gt;
+    &lt;xs:sequence&gt;
+      &lt;xs:element minOccurs="0" maxOccurs="unbounded" name="PartsWS" nillable="true" type="tns:PartsWS" /&gt;
+    &lt;/xs:sequence&gt;
+  &lt;/xs:complexType&gt;
+  &lt;xs:element name="ArrayOfPartsWS" nillable="true" type="tns:ArrayOfPartsWS" /&gt;
+  &lt;xs:complexType name="PartsWS"&gt;
+    &lt;xs:sequence&gt;
+      &lt;xs:element minOccurs="0" name="PartNumber" type="xs:int" /&gt;
+      &lt;xs:element minOccurs="0" name="PartDescription" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="SecretariatList" nillable="true" type="tns:ArrayOfSecretariatWS" /&gt;
+    &lt;/xs:sequence&gt;
+  &lt;/xs:complexType&gt;
+  &lt;xs:element name="PartsWS" nillable="true" type="tns:PartsWS" /&gt;
+  &lt;xs:complexType name="ArrayOfSecretariatWS"&gt;
+    &lt;xs:sequence&gt;
+      &lt;xs:element minOccurs="0" maxOccurs="unbounded" name="SecretariatWS" nillable="true" type="tns:SecretariatWS" /&gt;
+    &lt;/xs:sequence&gt;
+  &lt;/xs:complexType&gt;
+  &lt;xs:element name="ArrayOfSecretariatWS" nillable="true" type="tns:ArrayOfSecretariatWS" /&gt;
+  &lt;xs:complexType name="SecretariatWS"&gt;
+    &lt;xs:sequence&gt;
+      &lt;xs:element minOccurs="0" name="Secretariat" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="AgencyList" nillable="true" type="tns:ArrayOfAgencyWS" /&gt;
+    &lt;/xs:sequence&gt;
+  &lt;/xs:complexType&gt;
+  &lt;xs:element name="SecretariatWS" nillable="true" type="tns:SecretariatWS" /&gt;
+  &lt;xs:complexType name="ArrayOfAgencyWS"&gt;
+    &lt;xs:sequence&gt;
+      &lt;xs:element minOccurs="0" maxOccurs="unbounded" name="AgencyWS" nillable="true" type="tns:AgencyWS" /&gt;
+    &lt;/xs:sequence&gt;
+  &lt;/xs:complexType&gt;
+  &lt;xs:element name="ArrayOfAgencyWS" nillable="true" type="tns:ArrayOfAgencyWS" /&gt;
+  &lt;xs:complexType name="AgencyWS"&gt;
+    &lt;xs:sequence&gt;
+      &lt;xs:element minOccurs="0" name="Agency" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="Description" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="ExpenseItemNumber" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="AmendmentItemNumber" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="BienniumYear1" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="BienniumYear2" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="GeneralFundYear1Change" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="GeneralFundYear2Change" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="NonGeneralFundYear1Change" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="NonGeneralFundYear2Change" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="Status" nillable="true" type="xs:string" /&gt;
+      &lt;xs:element minOccurs="0" name="ChiefPatron" nillable="true" type="xs:string" /&gt;
+    &lt;/xs:sequence&gt;
+  &lt;/xs:complexType&gt;
+  &lt;xs:element name="AgencyWS" nillable="true" type="tns:AgencyWS" /&gt;
+&lt;/xs:schema&gt;</pre>
+      </p>
+      <p>
+        <a name="response-schema">Additional response Xml Schemas:</a>
+        <pre class="response-schema">&lt;xs:schema xmlns:tns="http://schemas.microsoft.com/2003/10/Serialization/" attributeFormDefault="qualified" elementFormDefault="qualified" targetNamespace="http://schemas.microsoft.com/2003/10/Serialization/" xmlns:xs="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;xs:element name="anyType" nillable="true" type="xs:anyType" /&gt;
+  &lt;xs:element name="anyURI" nillable="true" type="xs:anyURI" /&gt;
+  &lt;xs:element name="base64Binary" nillable="true" type="xs:base64Binary" /&gt;
+  &lt;xs:element name="boolean" nillable="true" type="xs:boolean" /&gt;
+  &lt;xs:element name="byte" nillable="true" type="xs:byte" /&gt;
+  &lt;xs:element name="dateTime" nillable="true" type="xs:dateTime" /&gt;
+  &lt;xs:element name="decimal" nillable="true" type="xs:decimal" /&gt;
+  &lt;xs:element name="double" nillable="true" type="xs:double" /&gt;
+  &lt;xs:element name="float" nillable="true" type="xs:float" /&gt;
+  &lt;xs:element name="int" nillable="true" type="xs:int" /&gt;
+  &lt;xs:element name="long" nillable="true" type="xs:long" /&gt;
+  &lt;xs:element name="QName" nillable="true" type="xs:QName" /&gt;
+  &lt;xs:element name="short" nillable="true" type="xs:short" /&gt;
+  &lt;xs:element name="string" nillable="true" type="xs:string" /&gt;
+  &lt;xs:element name="unsignedByte" nillable="true" type="xs:unsignedByte" /&gt;
+  &lt;xs:element name="unsignedInt" nillable="true" type="xs:unsignedInt" /&gt;
+  &lt;xs:element name="unsignedLong" nillable="true" type="xs:unsignedLong" /&gt;
+  &lt;xs:element name="unsignedShort" nillable="true" type="xs:unsignedShort" /&gt;
+  &lt;xs:element name="char" nillable="true" type="tns:char" /&gt;
+  &lt;xs:simpleType name="char"&gt;
+    &lt;xs:restriction base="xs:int" /&gt;
+  &lt;/xs:simpleType&gt;
+  &lt;xs:element name="duration" nillable="true" type="tns:duration" /&gt;
+  &lt;xs:simpleType name="duration"&gt;
+    &lt;xs:restriction base="xs:duration"&gt;
+      &lt;xs:pattern value="\-?P(\d*D)?(T(\d*H)?(\d*M)?(\d*(\.\d*)?S)?)?" /&gt;
+      &lt;xs:minInclusive value="-P10675199DT2H48M5.4775808S" /&gt;
+      &lt;xs:maxInclusive value="P10675199DT2H48M5.4775807S" /&gt;
+    &lt;/xs:restriction&gt;
+  &lt;/xs:simpleType&gt;
+  &lt;xs:element name="guid" nillable="true" type="tns:guid" /&gt;
+  &lt;xs:simpleType name="guid"&gt;
+    &lt;xs:restriction base="xs:string"&gt;
+      &lt;xs:pattern value="[\da-fA-F]{8}-[\da-fA-F]{4}-[\da-fA-F]{4}-[\da-fA-F]{4}-[\da-fA-F]{12}" /&gt;
+    &lt;/xs:restriction&gt;
+  &lt;/xs:simpleType&gt;
+  &lt;xs:attribute name="FactoryType" type="xs:QName" /&gt;
+  &lt;xs:attribute name="Id" type="xs:ID" /&gt;
+  &lt;xs:attribute name="Ref" type="xs:IDREF" /&gt;
+&lt;/xs:schema&gt;</pre>
+      </p>
+      <p>
+        <pre class="response-schema">&lt;tns:schema targetNamespace="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;tns:element name="schema"&gt;
+    &lt;tns:complexType /&gt;
+  &lt;/tns:element&gt;
+&lt;/tns:schema&gt;</pre>
+      </p>
+    </div>
+  </body>
+</html>

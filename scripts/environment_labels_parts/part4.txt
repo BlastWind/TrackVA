@@ -1,0 +1,45 @@
+E135|pro|Directs the Department of General Services to set fleet electrification goals and targets for charging stations at state facilities for 2028, 2030 and 2032. Setting targets advances vehicle electrification and charging, though it is a goal-setting and reporting step.
+E136|unrelated|Amends the charter of the City of Lexington on city manager residency and the city attorney. It has no bearing on environmental protection.
+E137|pro|Makes large fossil fuel extractors and refiners strictly liable for a share of the state's climate change costs and puts the payments into an extreme weather relief fund. It creates a greenhouse gas cost recovery programme, though the money funds relief projects and the bill does not itself cut emissions.
+E138|unrelated|Directs the Department of Energy to develop training resources for the nuclear energy workforce. Nuclear workforce training is not among the renewable, storage or pollution measures in scope.
+E139|pro|Removes the requirement that an erosion and stormwater programme authority hold a performance bond before entering property to carry out required corrective actions. This makes it easier to enforce erosion and stormwater controls.
+E140|unrelated|Commends a church. It has no bearing on environmental protection.
+E141|unrelated|Makes the State Water Control Board responsible for precipitation design standards based on current federal rainfall estimates for use by agencies and localities. It is a flood and infrastructure design measure and does not directly regulate pollution or conserve water or land.
+E142|pro|Requires the two large utilities to make best efforts to provide efficiency measures to at least 30 percent of qualifying low-income households by 2031. It expands energy efficiency delivery and so reduces electricity demand.
+E143|unrelated|Requires a state guidance document to help localities comply with federal floodplain management rules. It concerns flood insurance compliance and not pollution, energy or conservation measures.
+E144|unrelated|Bars certain convicted sex offenders from going near playgrounds and athletic facilities in state parks. It has no bearing on environmental protection.
+E145|unrelated|Requires the Board of Education to provide instructional materials and model selection policies on climate change and environmental literacy. It is an education measure and does not change any environmental rule, programme or funding.
+E146|unrelated|Changes how fire programme funds are redistributed when a locality fails to file required reports. It has no bearing on environmental protection.
+E147|unrelated|Requires the school funding formula to count local revenue from data centers. It has no bearing on environmental protection.
+E148|pro|Requires the Commonwealth Transportation Board to identify and control listed invasive plants on state highway rights-of-way and bars planting them there. It adds an invasive species control requirement.
+E149|pro|Extends utility energy assistance and weatherization pilot programmes to 2038 with set funding ranges, adds affordability and reliability priorities to the Clean Energy Policy, and allows certain cost recovery. The effect is mixed, but the main operative change is ten more years of funded weatherization.
+E150|unrelated|Continues the Joint Subcommittee on Recurrent Flooding for another year. It extends a flooding study body and changes no environmental rule or programme.
+E151|pro|Requires new or substantially expanded data centers to capture rainwater from at least 30 percent of roof area and use it for non-potable needs. It adds a water conservation requirement.
+E152|unrelated|Commends high school teams in a wind energy competition. A commending resolution changes no rule, programme or funding.
+E153|pro|Requires water suppliers to report monthly to the State Water Control Board the volume of water provided to data centers. It adds water use reporting that supports water resource management, though it sets no limit.
+E154|unrelated|Limits the data center sales tax exemption to equipment bought before operations start or as part of a refresh cycle that improves energy efficiency. It is mainly a tax limitation and the efficiency condition is incidental.
+E155|unrelated|Requires a disclosure on political advertisements containing synthetic media. It has no bearing on environmental protection.
+E156|unrelated|Creates a grant programme for local disaster recovery where federal aid is unavailable. It is disaster relief and not a pollution, energy or conservation measure.
+E157|unrelated|Allows trained local government employees, and not only police, to measure sound levels. Noise measurement is not among the subjects in scope.
+E158|unrelated|Changes the horizon, frequency, stakeholder process and transparency requirements for utility integrated resource plans, including consideration of grid-enhancing technologies and surplus interconnection. It is a utility planning and governance measure without a direct pollution or renewable energy requirement.
+E159|anti|Exempts natural gas units with carbon capture capability and so-called emissions-positive units from the 2045 retirement requirement for carbon-emitting generating units. Adding exceptions weakens the requirement to retire fossil generation.
+E160|pro|Convenes a work group to evaluate the ecological impact of surface water withdrawals excluded from permitting and recommend updated intake rules to protect migratory fish. It is a study, but it points toward tighter protection of surface waters.
+E161|pro|Requires the two large utilities to procure and retire set percentages of renewable energy certificates from geothermal heating and cooling systems. It adds a renewable procurement requirement.
+E162|unrelated|Provides the state's biennial appropriations. The general budget bill is out of scope under the scope note.
+E163|pro|Adds solar generation carried on alongside farming to the Right to Farm law's definition of agricultural operation. This shields agrivoltaic solar from nuisance claims and local restriction.
+E164|pro|Requires anyone condemning land under a conservation or open-space easement to repay the Commonwealth and locality for related tax credits and values. Raising the cost of condemning eased land protects conservation easements.
+E165|pro|Doubles the grant for renewable energy projects on brownfields from $100 to $200 per kilowatt. It increases funding for renewable generation.
+E166|pro|Authorises electric cooperatives to run virtual power plant programmes and offer incentives for residential battery storage. It enables demand management and energy storage.
+E167|pro|Lets utility customers use small plug-in solar devices without interconnection requirements, fees or utility approval, and limits landlords' ability to prohibit them. Removing these barriers expands small-scale solar generation.
+E168|anti|Lets investor-owned utilities recover development costs for up to five generation facilities of any fuel source and exempts those facilities from existing retirement requirements. Exempting new plants from retirement rules weakens limits on carbon-emitting generation.
+E169|unrelated|Changes how Virginia's members of the Potomac River Fisheries Commission are appointed. It is a fisheries governance measure.
+E170|pro|Convenes a work group to evaluate creating a fund for carbon credits from coastal, marine and land resources. It is only a study, but it explores a greenhouse gas programme tied to natural resources.
+E171|unrelated|Creates a state park pass giving free entry to family members of disabled veterans. It concerns park fees and not conservation.
+E172|unrelated|Extends free state park entry and discounts to all veterans. It concerns park fees and not conservation.
+E173|anti|Ties rate increases to added generating capacity, blocks retirement of plants over 20 megawatts unless in-state capacity is sufficient, and bars recovery of large Regional Greenhouse Gas Initiative costs from customers. Parts concern rates, but the retirement block and the greenhouse gas cost provision work against emission reduction measures.
+E174|unrelated|Adjusts the definition of student bullying. It has no bearing on environmental protection.
+E175|unrelated|Prohibits early separation of captive-born mammalian wildlife from their mothers and commercial hybridisation. It is an animal welfare measure.
+E176|unrelated|Requires a mechanism under which utilities share the risk of fuel and purchased power cost swings with customers. It deals only with cost recovery and rates.
+E177|unrelated|Defers interest and repayment on Community Flood Preparedness Fund loans until a project is complete. It changes loan terms for flood protection projects, which are outside the subjects in scope.
+E178|unrelated|Creates an income tax subtraction for volunteer firefighters and emergency personnel. It has no bearing on environmental protection.
+E179|pro|Allows federally recognised tribes to hold conservation easements without the office-location and duration restrictions on other holders. Widening who can hold easements expands the means of conserving land.
