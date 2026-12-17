@@ -176,12 +176,12 @@ How axes are found. The original plan asked for automatic clustering and said no
 5. A person approves each topic's name and end wording before it is shown. It is an editorial claim.
 6. Each session, assign new bills to existing topics first; cluster what is left over to propose new topics. Splits and merges keep the old IDs in history.
 
-Two of everything, as a standing rule for steps 2 and 6 and for every bill assignment:
-- Two independent readers propose the questions for a subject. Neither sees the other's work. Where they differ, a person decides, and the difference is kept on record.
-- Two independent raters assign each bill to topics and ends. They see only the topic list and the bill's title and summary: no proposals, no other rater, no scorecards, votes or sponsors.
-- Where the raters agree, the assignment stands as "agreed by two raters". Where they differ, it goes to a person and is shown as unsettled until decided.
-- Include control bills from outside the subject in every batch; a rater that assigns them is not reading carefully.
-- Two runs of the same model agree with each other more than they should. Agreement measures whether the wording can be applied consistently, not whether it is right. So a person also checks a sample of every batch, and where a second, different model is available, use it as one of the two raters.
+How many readers and raters. Decided by the user: one by default, and the agent asks first.
+- Before starting any run that proposes topics or assigns bills, the agent asks the user one question: one reader and rater, or more than one? It does not start until it has the answer for that run.
+- With one: a single reader proposes the questions for a subject and a single rater assigns each bill. Assignments are shown as "one rater, unchecked" until a person has checked them.
+- With more than one: readers and raters work independently and see none of each other's work. Agreed assignments stand as "agreed by N raters"; differences go to the user and show as unsettled until decided. Two runs of the same model agree more than they should, so agreement shows the wording can be applied consistently, not that it is right; a different model as one of the raters makes it mean more.
+- Either way, a rater sees only the topic list and the bill's title and summary: no proposals, no scorecards, votes or sponsors.
+- Either way, every batch includes control bills from outside the subject, and a person checks a sample. With one rater this sample is the only check there is.
 
 First test, 2026 energy bills (270 bills plus 20 controls; files in `data/axes/energy/`, report in `results_report.txt`):
 - Two independent model readers proposed nearly the same questions; they differed only on how finely to split two of them.
