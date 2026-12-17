@@ -162,10 +162,12 @@ Virginia items already known from Phase 0, as seeds:
 
 **Names and IDs.** Every Legislator, Funder, Bill, Topic, Committee and district has a permanent ID. Names are labels in one table: ID, kind, name, in use from, in use to, jurisdiction, source. A rename adds a row and changes nothing else. This covers PAC versus sponsoring organization (the Funder is the organization), donor spellings, members who change chamber, renumbered committees and districts, and topic vocabulary that shifts ("data center", "high-load facility"). Deciding whether a new term is a rename or a change in meaning is a recorded, disputable ruling, not an automatic step.
 
-Open design questions here:
-- Is a topic shared across jurisdictions with a scope note per jurisdiction, or separate per jurisdiction? Shared allows comparison; separate is simpler.
+Decided by the user:
+- **Topics are shared across jurisdictions.** There is one set of topics. Local governments deal in finer-grained matters, so a topic may have a parent: a local topic ("allow data centers in a named zoning district") sits under a broader one ("permit more data center development"). A local vote counts toward its own topic and rolls up to the parent; a state bill is usually labelled at the broader level. Scope rulings may still differ by jurisdiction and are recorded per jurisdiction.
+- **Gaps are published without waiting for review.** Showing what is missing is the point. Each gap still shows its cause, its evidence, the date checked and whether anyone has confirmed it, and stays open to correction. A gap we have not confirmed is published as "not found by us", not as "not recorded".
+
+Open design question here:
 - Should the checklist be the same for a state and a county, or a core list plus additions?
-- Who reviews a gap before it is published, given that it makes a claim about a named office?
 
 ## Features
 
