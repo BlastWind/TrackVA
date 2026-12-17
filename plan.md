@@ -176,6 +176,13 @@ How axes are found. The original plan asked for automatic clustering and said no
 5. A person approves each topic's name and end wording before it is shown. It is an editorial claim.
 6. Each session, assign new bills to existing topics first; cluster what is left over to propose new topics. Splits and merges keep the old IDs in history.
 
+Two of everything, as a standing rule for steps 2 and 6 and for every bill assignment:
+- Two independent readers propose the questions for a subject. Neither sees the other's work. Where they differ, a person decides, and the difference is kept on record.
+- Two independent raters assign each bill to topics and ends. They see only the topic list and the bill's title and summary: no proposals, no other rater, no scorecards, votes or sponsors.
+- Where the raters agree, the assignment stands as "agreed by two raters". Where they differ, it goes to a person and is shown as unsettled until decided.
+- Include control bills from outside the subject in every batch; a rater that assigns them is not reading carefully.
+- Two runs of the same model agree with each other more than they should. Agreement measures whether the wording can be applied consistently, not whether it is right. So a person also checks a sample of every batch, and where a second, different model is available, use it as one of the two raters.
+
 First test, 2026 energy bills (270 bills plus 20 controls; files in `data/axes/energy/`, report in `results_report.txt`):
 - Two independent model readers proposed nearly the same questions; they differed only on how finely to split two of them.
 - Two independent model raters then gave 285 of 290 bills identical topic and end assignments, with no bill placed at opposite ends, and left all 20 controls unassigned. Both raters are the same model, so this shows the wording can be applied consistently, not that the assignments are right. No person has checked them.

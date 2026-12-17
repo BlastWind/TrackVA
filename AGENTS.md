@@ -43,6 +43,7 @@ Gaps in the record are published without waiting for review, labelled "not found
 
 - **Keep the method with the result.** For anything a model produced, save the instructions it was given, the inputs, the outputs and the date, so it can be re-run and disputed.
 - **Test blind.** When checking a model's judgment against an answer key, the model doing the judging must not see the key. See `data/partB/` for the pattern.
+- **Two of everything.** Topic proposals come from two independent readers, and every bill assignment from two independent raters who see only the topic list and the bill. Disagreements go to the user. Agreement between two runs of one model shows consistency, not correctness. See `plan.md`, "How axes are found", and `data/axes/energy/` for the pattern.
 - **Leave something for a person to check.** Every model-made dataset ships with a small sample and an empty column for the user's own judgment.
 - **Report the weak points first.** Say what was not verified. A confidence level a model gave itself is not an accuracy rate.
 - **Every claim about a named person or group links to its evidence** and can be disputed.
