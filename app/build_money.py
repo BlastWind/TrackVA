@@ -59,17 +59,18 @@ def write_csv(path, cols, rows):
         w.writerows([r[c] for c in cols] if isinstance(r, dict) else r for r in rows)
 
 
-def keep_answers(path, cols, rows, keys):
+def keep_answers(path, cols, rows, keys, unordered=False):
     """rows for a review file, with the person's answers (last column) carried over from the file already on
     disk, matched on the key columns. Answered rows that are no longer proposed are kept at the end."""
     rows = [[r[c] for c in cols] if isinstance(r, dict) else list(r) for r in rows]
+    key = (lambda v: tuple(sorted(v))) if unordered else tuple
     if not path.exists():
         return rows
     with open(path, encoding="utf-8", newline="") as f:
-        old = {tuple(r[k] for k in keys): r for r in csv.DictReader(f) if r.get(cols[-1], "").strip()}
+        old = {key(r[k] for k in keys): r for r in csv.DictReader(f) if r.get(cols[-1], "").strip()}
     at = [cols.index(k) for k in keys]
     for r in rows:
-        r[-1] = r[-1] or old.pop(tuple(str(r[i]) for i in at), {}).get(cols[-1], "")
+        r[-1] = r[-1] or old.pop(key(str(r[i]) for i in at), {}).get(cols[-1], "")
     return rows + [[r.get(c, "") for c in cols] for r in old.values()]
 
 
@@ -217,48 +218,76 @@ def merge_plan(same, diff, totals):
     return plan
 
 
-def near_matches(funders, top_n=300):
-    """Possible same funder, for a person to decide; nothing here is merged. Among the top funders by dollars:
-    a similar normalised name (ratio >= 0.85), or one name's words starting the other's, against any funder
-    that shares the first word; and for individuals, the same name under another ZIP code."""
-    ranked = sorted((f for f in funders.values() if f["id"] != SMALL), key=lambda f: -f["total"])
-    top = ranked[:top_n]
-    by_first, by_person = defaultdict(list), defaultdict(list)
-    for f in ranked:
-        by_first[f["norm"].split(" ")[0] if f["norm"] else ""].append(f)
-        if f["key"][0] == "i":
-            by_person[f["norm"]].append(f)
-    seen, out = set(), []
-    for a in top:
-        cands = [(b, "") for b in by_first[a["norm"].split(" ")[0] if a["norm"] else ""]]
-        if a["key"][0] == "i":
-            cands += [(b, "same name, different ZIP code") for b in by_person[a["norm"]]]
-        for b, why in cands:
-            pair = tuple(sorted((a["id"], b["id"])))
-            if a["id"] == b["id"] or pair in seen:
-                continue
-            if not why:
-                if a["key"][0] != b["key"][0] and "i" in (a["key"][0], b["key"][0]):
-                    wa, wb = a["norm"].split(), b["norm"].split()
+# Spelled-out forms, used only to find possible duplicates (never to group): "VA Beer" meets "Virginia Beer".
+ABBREV = {"va": "virginia", "assoc": "association", "assn": "association", "asso": "association",
+          "intl": "international", "natl": "national", "amer": "american", "govt": "government", "mgmt": "management",
+          "svc": "services", "svcs": "services", "dept": "department", "bros": "brothers", "ctr": "center",
+          "cmte": "committee", "mfg": "manufacturing"}
+
+
+def spelled_out(norm):
+    return " ".join(ABBREV.get(w, w) for w in norm.split())
+
+
+def _person_alike(a, b):
+    """Two individuals' names worth a look: same number of words and each word close (O'Neill/ONeil), so that
+    William Murray does not meet William Ray or William Murdy."""
+    wa, wb = a.split(), b.split()
+    return len(wa) == len(wb) and all(x == y or difflib.SequenceMatcher(None, x, y).ratio() >= 0.8 and x[0] == y[0]
+                                      for x, y in zip(wa, wb))
+
+
+def _ratio(x, y):
+    sm = difflib.SequenceMatcher(None, x, y)
+    return 0.0 if sm.real_quick_ratio() < 0.85 or sm.quick_ratio() < 0.85 else sm.ratio()
+
+
+def near_matches(funders):
+    """Possible same funder, for a person to decide; nothing here is merged. Every funder is compared with every
+    other funder of the same type (individual or not) whose name, with abbreviations spelled out, shares its first
+    word: listed when one name's words start the other's, the spelled-out names are equal, or the spelling is
+    similar (organisations: ratio >= 0.85; individuals: every word close). Individuals with the same name under
+    another ZIP code are listed too, and a name flagged individual in one place and not in another.
+    Each pair is listed once, the funder with more dollars as A; sorted by A's dollars, then B's."""
+    fs = sorted((f for f in funders.values() if f["id"] != SMALL), key=lambda f: (-f["total"], f["id"]))
+    by_first = defaultdict(list)
+    for f in fs:
+        f["_sp"] = spelled_out(f["norm"])
+        by_first[f["_sp"].split(" ")[0] if f["_sp"] else ""].append(f)
+    out = []
+    for bucket in by_first.values():
+        for i, a in enumerate(bucket):
+            ia = a["key"][0] == "i"
+            wa = a["_sp"].split()
+            for b in bucket[i + 1:]:  # b never has more dollars than a
+                ib = b["key"][0] == "i"
+                wb = b["_sp"].split()
+                if ia != ib:
                     if wa != wb:
                         continue
                     why = "same name, one flagged individual and one not"
+                elif ia and a["norm"] == b["norm"]:
+                    why = "same name, different ZIP code"
+                elif ia:
+                    if not _person_alike(a["_sp"], b["_sp"]):
+                        continue
+                    why = "similar spelling (each word close)"
                 else:
-                    wa, wb = a["norm"].split(), b["norm"].split()
-                    ratio = difflib.SequenceMatcher(None, a["norm"], b["norm"]).ratio()
                     short, long_ = sorted((wa, wb), key=len)
-                    if a["key"][0] == "i" and a["norm"] == b["norm"]:
-                        why = "same name, different ZIP code"
+                    if wa == wb:
+                        why = "same name once abbreviations are spelled out"
                     elif len(short) >= 2 and long_[:len(short)] == short:
                         why = "one name begins with the other"
-                    elif ratio >= 0.85:
-                        why = f"similar spelling ({ratio:.2f})"
                     else:
-                        continue
-            seen.add(pair)
-            out.append([a["id"], a["name"], a["kind"], round(a["total"], 2), b["id"], b["name"], b["kind"],
-                        round(b["total"], 2), why, ""])
-    return sorted(out, key=lambda r: -r[3])
+                        ratio = max(_ratio(a["_sp"], b["_sp"]), _ratio(a["norm"], b["norm"]))
+                        if ratio < 0.85:
+                            continue
+                        why = f"similar spelling ({ratio:.2f})"
+                out.append([a["id"], a["name"], a["kind"], round(a["total"], 2), b["id"], b["name"], b["kind"],
+                            round(b["total"], 2), why, ""])
+    for f in fs:
+        del f["_sp"]
+    return sorted(out, key=lambda r: (-r[3], -r[7], r[0], r[4]))
 
 
 def build():
@@ -389,8 +418,10 @@ def build():
     pair_cols = ["funder_a_id", "name_a", "kind_a", "total_a", "funder_b_id", "name_b", "kind_b", "total_b", "why_listed",
                  "same_funder_your_decision"]
     write_csv(OUT / "possible_same_funder.csv", pair_cols,
-              keep_answers(OUT / "possible_same_funder.csv", pair_cols, near, ["funder_a_id", "funder_b_id"]))
+              keep_answers(OUT / "possible_same_funder.csv", pair_cols, near, ["funder_a_id", "funder_b_id"],
+                         unordered=True))
     m["possible_same_funder_pairs"] = len(near)
+    m["possible_same_funder_pairs_by_reason"] = dict(Counter(re.sub(r" \(\d\.\d\d\)", "", r[8]) for r in near))
     show = lambda f: [f["id"], f["kind"], f["detail"], round(f["total"], 2), len(f["rows"]),
                       len({a["rep"]["CommitteeCode"] for a in f["rows"]}),
                       " | ".join(f"{s} ({n})" for s, n in f["spellings"].most_common())]

@@ -19,6 +19,27 @@ try:
 except AssertionError:
     pass
 
+# The duplicate finder: every funder is a starting point; abbreviations spelled out; people's names word by word.
+def _f(i, kind, norm, total):
+    return {"id": i, "key": (kind, norm, i), "norm": norm, "name": norm, "kind": kind, "total": total}
+_fs = {f["id"]: f for f in [_f("o1", "o", "virginia beer wholesalers association", 9.0),
+                             _f("o2", "o", "va beer wholesalers assoc", 500.0),
+                             _f("o3", "o", "tiny shop", 1.0), _f("o4", "o", "tiny shops", 2.0),
+                             _f("i1", "i", "william murray", 9.0), _f("i2", "i", "william ray", 9.0),
+                             _f("i3", "i", "william murdy", 9.0), _f("i4", "i", "sarah oneill", 9.0),
+                             _f("i5", "i", "sarah oneil", 1.0), _f("i6", "i", "ben davenport jr", 1.0),
+                             _f("i7", "i", "ben davenport", 2.0)]}
+_got = {(r[0], r[4]): r[8] for r in B.near_matches(_fs)}
+assert _got == {("o2", "o1"): "same name once abbreviations are spelled out",  # A is the one with more dollars
+                ("o4", "o3"): "similar spelling (0.95)",  # small funders are searched too
+                ("i4", "i5"): "similar spelling (each word close)"}, _got
+import tempfile
+with tempfile.TemporaryDirectory() as _d:
+    _p = Path(_d) / "pairs.csv"
+    _p.write_text("funder_a_id,funder_b_id,answer\nb,a,same (user)\n")
+    assert B.keep_answers(_p, ["funder_a_id", "funder_b_id", "answer"], [["a", "b", ""]], ["funder_a_id", "funder_b_id"],
+                          unordered=True) == [["a", "b", "same (user)"]]  # an answer follows a pair listed the other way round
+
 # Name normalisation.
 org = L.norm_org
 assert org("The Dominion Energy, Inc. PAC") == org("DOMINION ENERGY INC") == "dominion energy"

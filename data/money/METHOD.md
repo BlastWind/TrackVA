@@ -112,8 +112,8 @@ could not be parsed (unescaped quotes) and were skipped.
 - Individuals: first name without a trailing middle initial, last name, Jr/Sr/II/III/IV kept; the middle name is
   ignored. Same normalised name and same 5-digit ZIP code are one funder. The ZIP code is used in memory only. An
   individual with no ZIP code (3 groups) is grouped only within one receiving committee.
-- Nothing is merged on similarity. `possible_same_funder.csv` lists, for the top 300 funders by dollars, every other
-  funder sharing the first word whose normalised name is at least 0.85 similar (Python difflib ratio) or begins with /
+- Nothing is merged on similarity. (Until 2026-12-18; the wider search that replaced this is described at the end.)
+  `possible_same_funder.csv` lists, for the top 300 funders by dollars, every other funder sharing the first word whose normalised name is at least 0.85 similar (Python difflib ratio) or begins with /
   is begun by it, the same individual name under another ZIP code, and the same name flagged individual in one place
   and not in another: 519 pairs, with an empty decision column.
 - Individuals whose gifts total under $100 (1,213 groups, 2,022 gifts, $55,461) are folded into one unnamed aggregate
@@ -203,3 +203,25 @@ ruled these the same for this batch only. It is not a standing rule that a diffe
 Checked before the rebuild: the rulings merge 444 IDs into 162 funders, and no pair ruled different ends up in one
 group. Not yet compared: "VA Beer Wholesalers PAC" and "Virginia Beer Wholesalers Association PAC". The search only
 pairs names with the same first word, so "VA" and "Virginia" never meet.
+
+2026-12-18, one wider pass (the user chose it over small rounds after each rebuild). Until now the duplicate search
+started only from the 300 funders with the most dollars, so a merge that moved funders up the ranking brought new
+pairs at every rebuild, and pairs of two smaller funders were never compared. `near_matches` now:
+- starts from every named funder (the under-$100 aggregate excepted), each pair listed once, the funder with more
+  dollars as A, sorted by A's dollars and then B's, so the review can stop where the amounts stop mattering;
+- spells out common abbreviations before comparing (`ABBREV` in `app/build_money.py`: VA = Virginia, Assoc / Assn =
+  Association, Intl = International and a few more). This is for finding pairs only; it never groups anything. The
+  spelling ratio is the higher of the names with and without abbreviations spelled out;
+- compares people word by word: the same number of words, and each word equal or close (difflib ratio at least 0.8
+  with the same first letter). So Sarah O'Neill meets Sarah ONeil, but William Murray does not meet William Ray or
+  William F. Murdy, and Ben Davenport does not meet Ben Davenport Jr (the user: "Jr is different from senior").
+  Same name under another ZIP code is still listed.
+- carries a decision over even if a pair is now listed the other way round (`keep_answers(..., unordered=True)`).
+
+Checked before the user's rebuild, by rerunning the finder on the names in the 551 pairs already ruled: it finds all
+508 pairs ruled the same. Of the 43 ruled different it no longer lists 7, all pairs of people that the word-by-word
+rule now leaves out (Murray/Ray, Murray/Murdy, Davenport/Jr, Gilliam/Gilliam Jr, Gilliam/Williams, Clemente/Leyen
+twice). Rulings already made stay in the file and keep applying. A filter that also required the words after a
+shared start to look alike was tried and dropped: at every setting it lost more pairs ruled the same than pairs
+ruled different. Timed on 17,500 made-up names: 13 seconds. The number of pairs on the real data is not known until
+the user's rebuild.

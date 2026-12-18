@@ -236,7 +236,7 @@ Built, in `app/` (see `app/README.md` to build and run):
 - Votes: 1,527 final passage roll calls and 3,350 committee and subcommittee roll calls.
 - Bill outcome for every assigned bill, from its history lines: became law 664, died in committee 396, continued then left in committee 262, incorporated 72, vetoed 28, withdrawn by its patron 21, stricken from the docket 17, died in conference 12, defeated on the floor 7. Agrees with Bills.csv's own Approved, Vetoed and Failed flags on all 1,479. Shown under each bill on the topic page, with the line it came from.
 - How divided each roll call was, from members' parties: near-unanimous (the existing 10% rule), party-line (each party at least 90% one way, opposite ways), split across parties. Final passage: 759, 493, 275. Shown beside every tally. The 90% cut-off is the agent's choice, not yet the user's.
-- Campaign money: itemised contributions, 2024-01 to 2026-12, for all 148 members; a page per funder. Not rebuilt on 2026-12-18: the Department of Elections bulk site answered 403 (an Akamai refusal page) to the approved generic client name from the cloud session, so per the standing rule the agent stopped. The build now runs without those files and takes parties from `data/money/member_party.csv`.
+- Campaign money: itemised contributions, 2024-01 to 2026-12, for all 148 members; a page per funder. The Department of Elections bulk site refuses the cloud session (403), so the user fetches and builds on their own computer; rebuilt there on 2026-12-18 from a fresh download with the same totals, and the Schedule G self-check passes on all 129 July 2025 reports. The LIS build takes parties from `data/money/member_party.csv`.
 - Find-my-legislator by address. The topic page was looked at in a headless browser (no errors); the look is still a placeholder.
 
 Done on 2026-12-18, waiting on the user:
@@ -246,7 +246,7 @@ Done on 2026-12-18, waiting on the user:
 
 Next, in order. Items marked (ask) need the user's answer before they start.
 1. Act on the two rulings above once given.
-2. Funder merges: done in code (2026-12-18). The user ruled the undecided pairs the same; the agent held back 27 that looked different (`data/money/held_back_pairs_2026-12-18.csv`, waiting on the user). The money build merges 416 ids into 148 funders; it runs on the user's machine, since the Elections site refuses the cloud session.
+2. Funder merges: every pair listed so far is ruled (551; the rulings merge 444 ids into 162 funders). The duplicate search now starts from every funder, not only the top 300, and reads VA as Virginia and similar abbreviations (`data/money/METHOD.md`). Next: the user rebuilds on their machine (the Elections site refuses the cloud session); the agent gives a first read of the new pairs, largest first; the user rules.
 3. Use outcome and division in the views: hide near-unanimous votes by default (the "contested votes only" feature) and the "where bills die" view.
 4. Later: bill size, stages inside the subjects that have them, lobbying data, the redesign (GitHub as inspiration).
 
