@@ -1,0 +1,231 @@
+row,suggestion,confidence,reason
+p0461,same,medium,Distinctive name; the second adds a middle name to the same first and last name.
+p0462,same,high,"An organisation and its own PAC; only ""the"" differs."
+p0463,unsure,low,Name of middling commonness; could be one person or two.
+p0464,same,medium,Association and its PAC under a shortened name.
+p0465,different,high,Different trades: bankers vs loggers.
+p0466,same,medium,"Same party unit; one adds ""of Virginia""."
+p0467,same,high,Same group; VA PAC vs spelled-out Political Action Committee Virginia Fund.
+p0468,different,high,Different surnames and middle names.
+p0469,same,high,"Same company; one adds ""Operating Account""."
+p0470,unsure,low,"May be the national body vs its Virginia chapter, or a shortened chapter name."
+p0471,same,high,An organisation and its own PAC.
+p0472,different,medium,Common name; probably two people.
+p0473,unsure,low,Name of middling commonness; could be one person or two.
+p0474,same,medium,Same health system; one names its administration company.
+p0475,different,medium,Common name; probably two people.
+p0476,same,high,"Same association; one adds ""Political Account""."
+p0477,different,medium,Barley and Bailey could both be real surnames.
+p0478,same,high,Same PAC; acronym in brackets.
+p0479,different,medium,Common name; probably two people.
+p0480,same,high,Only the abbreviation of Association differs.
+p0481,unsure,low,"Same PAC name but different account letters (H vs N), which may be separate accounts."
+p0482,same,high,Typo in Fulfillment; same company.
+p0483,same,high,Typo in Construction and an added acronym; same PAC.
+p0484,same,medium,Distinctive name; probably one person.
+p0485,same,medium,Pozansky looks like a typo of Poznansky.
+p0486,unsure,low,Manufacturers vs Manufactured may name different groups (manufactured housing).
+p0487,same,medium,Farm Bureau and its AgPAC.
+p0488,same,medium,Environmental Defense Fund and its affiliated action fund PAC.
+p0489,same,high,Same association; one adds PAC and has a truncated abbreviation.
+p0490,different,high,Different surnames.
+p0491,different,medium,Baron and Barron could both be real surnames.
+p0492,different,medium,Common name; probably two people.
+p0493,same,medium,Distinctive name; probably one person.
+p0494,unsure,low,Name of middling commonness; could be one person or two.
+p0495,unsure,low,"One names account H, the other is a short name; accounts may be separate."
+p0496,same,medium,A company and its own PAC.
+p0497,same,high,Same name entered once as a person and once as an organisation.
+p0498,same,high,Only abbreviations differ.
+p0499,same,high,Typo in Political; same fund.
+p0500,same,medium,Distinctive name; probably one person.
+p0501,same,medium,Distinctive name; one adds a middle initial.
+p0502,same,medium,Fairly distinctive name; probably one person.
+p0503,same,high,Distinctive name; one adds a middle initial.
+p0504,same,high,"Same association; one adds ""Political Account"" with a typo."
+p0505,same,high,Only VA vs Virginia differs.
+p0506,same,medium,Distinctive name; one adds a middle name.
+p0507,same,high,Same PAC; second name truncated.
+p0508,same,high,Same PAC; word order and acronym differ.
+p0509,different,high,An association vs a company with similar first words.
+p0510,same,high,Typo in Pamunkey.
+p0511,same,medium,Cigna Corp was renamed The Cigna Group; same employees PAC.
+p0512,different,medium,Common name; probably two people.
+p0513,unsure,low,"Different account letters (S vs N), which may be separate accounts."
+p0514,same,high,Only abbreviations differ.
+p0515,same,medium,Company PAC vs company committee; same funder.
+p0516,same,medium,State police association and its PAC.
+p0517,same,high,"One adds ""Account""."
+p0518,unsure,medium,"Likely the apartment management association, but one name lacks ""Management""."
+p0519,same,high,Typo in the first name of the same campaign committee.
+p0520,same,high,A union and its own political committee (COPE).
+p0521,same,medium,Distinctive name; probably one person.
+p0522,unsure,low,Name of middling commonness; one adds a middle initial.
+p0523,same,high,Same PAC; one adds former name and registration number.
+p0524,same,medium,Same PAC; one adds a code.
+p0525,different,high,Common name; probably two people.
+p0526,same,high,An association and its own PAC.
+p0527,different,high,Colley and Cole are two real surnames.
+p0528,same,high,Same association; acronym of its PAC added.
+p0529,same,high,"Same association; one adds ""Political Account""."
+p0530,same,high,Singular vs plural only.
+p0531,unsure,low,Name of middling commonness; could be one person or two.
+p0532,same,medium,Same PAC; one adds a code and acronym.
+p0533,same,high,Singular vs plural only.
+p0534,same,high,"Same campaign committee; case and ""Fund"" differ."
+p0535,same,high,Palchick looks like a typo of Palchik.
+p0536,different,medium,Different committee names (The Virginia Way vs Virginia Our Way).
+p0537,unsure,low,Name of middling commonness; could be one person or two.
+p0538,same,high,Typos and case only.
+p0539,same,high,Only abbreviations differ.
+p0540,same,high,Abbreviated words only.
+p0541,same,high,"Only ""No."" differs."
+p0542,unsure,low,Name of middling commonness with the same middle initial.
+p0543,different,medium,Common name; probably two people.
+p0544,same,high,"Same law firm; one adds ""Attorneys""."
+p0545,same,high,Distinctive name; probably one person.
+p0546,different,high,Different associations: realtors vs health plans.
+p0547,same,medium,Fairly distinctive name; probably one person.
+p0548,same,high,An association and its own PAC.
+p0549,same,medium,"Same group; one adds ""Assn of""."
+p0550,same,medium,"Same PAC; one adds ""Agents""."
+p0551,same,high,Same campaign committee entered once as a person.
+p0552,same,high,"Same fund; punctuation and ""Campaign"" differ."
+p0553,unsure,low,Name of middling commonness; could be one person or two.
+p0554,same,high,Same PAC; punctuation differs.
+p0555,same,high,Only abbreviation differs.
+p0556,different,medium,Common name; probably two people.
+p0557,same,medium,Cigna Corp was renamed The Cigna Group; same employee PAC.
+p0558,same,high,Only abbreviations differ.
+p0559,unsure,low,Hearring may be a typo of Herring or a real surname.
+p0560,same,medium,Threewits looks like a typo of the rare surname Threewitts.
+p0561,different,high,A party committee vs a county.
+p0562,same,medium,Same manufactured housing association and its PAC; abbreviations differ.
+p0563,unsure,low,"A local's PAC vs a name without the local number, which may be the wider union."
+p0564,different,medium,Jr. on one name and not the other.
+p0565,same,medium,Distinctive name; probably one person.
+p0566,same,medium,Maritime association and its political council.
+p0567,same,high,"Same PAC; one adds ""Association""."
+p0568,same,high,Only abbreviation and punctuation differ.
+p0569,same,medium,Fairly distinctive name; probably one person.
+p0570,same,high,"Same PAC; one adds ""Assoc.""."
+p0571,same,high,A union and its own political committee (COPE).
+p0572,unsure,low,Name of middling commonness; could be one person or two.
+p0573,same,high,An association and its own PAC.
+p0574,same,medium,Fairly distinctive name; probably one person.
+p0575,same,high,"Same PAC; one adds ""Association""."
+p0576,unsure,low,"One names account H, the other no letter; accounts may be separate."
+p0577,same,high,Word order only.
+p0578,same,high,Abbreviations only.
+p0579,unsure,low,Manufactured vs Manufacturers may name different groups.
+p0580,different,high,Common name; probably two people.
+p0581,same,high,Sierra Club Virginia chapter and its PAC.
+p0582,unsure,low,Name of middling commonness; could be one person or two.
+p0583,different,medium,One is the processor giving on behalf of Amazon; the other is the processor alone.
+p0584,same,medium,Same manufactured housing association and its PAC.
+p0585,same,high,Only abbreviations differ.
+p0586,same,medium,Same CRNA PAC; one gives a longer name.
+p0587,same,high,Abbreviations and acronym only.
+p0588,unsure,low,Name of middling commonness with the same middle initial.
+p0589,same,high,An association and its fund.
+p0590,unsure,low,Name of middling commonness; one adds a middle initial.
+p0591,different,medium,Common name; probably two people.
+p0592,same,high,Distinctive name; probably one person.
+p0593,different,medium,Riley and Ridley are two real surnames.
+p0594,unsure,low,"Processor ""for benefit of"" an unnamed client vs Amazon; client may differ."
+p0595,different,high,Feldman and Friedman are different surnames.
+p0596,different,high,Common name; probably two people.
+p0597,same,high,Only abbreviation differs.
+p0598,same,high,One adds acronym.
+p0599,same,high,Typos; one adds PAC.
+p0600,same,high,AF abbreviates Action Fund.
+p0601,same,medium,Same contractors association PAC under a shortened name.
+p0602,same,high,Abbreviations and a typo only.
+p0603,same,medium,Food industry association and its PAC.
+p0604,same,high,Abbreviations only.
+p0605,same,medium,Maritime association and its political council.
+p0606,same,high,An association and its own PAC.
+p0607,unsure,low,Name of middling commonness; could be one person or two.
+p0608,unsure,low,Name of middling commonness with the same middle initial.
+p0609,unsure,low,Name of middling commonness; one adds a middle initial.
+p0610,same,high,One adds AFL-CIO.
+p0611,same,high,Abbreviation and PAC only.
+p0612,same,high,An association and its own PAC.
+p0613,different,medium,Different companies in the same family (Resources vs Services Group).
+p0614,same,medium,"One adds ""Trust""."
+p0615,unsure,low,Name of middling commonness; could be one person or two.
+p0616,same,high,Dems abbreviates Democrats.
+p0617,same,medium,Thorton looks like a typo of Thornton.
+p0618,same,low,Fairly distinctive name with the same middle initial.
+p0619,same,high,BEH abbreviates Behavioral.
+p0620,same,high,Distinctive name; probably one person.
+p0621,same,high,Repeated word only.
+p0622,same,medium,Production vs Producers looks like a spelling variant of one association.
+p0623,same,high,Word order and abbreviation only.
+p0624,same,high,Abbreviation and acronym only.
+p0625,same,high,Same local; punctuation and PAC differ.
+p0626,different,high,Murray and McMurray are different surnames.
+p0627,different,low,Fairly common name; probably two people.
+p0628,same,medium,A company and its own PAC.
+p0629,unsure,low,VA Forest PAC may belong to the forest products group or another forestry group.
+p0630,different,high,Different associations: dental vs hospital.
+p0631,same,high,Punctuation and acronym only.
+p0632,same,high,Typos only.
+p0633,same,high,Only VA vs Virginia.
+p0634,different,high,Different associations: realtors vs health care.
+p0635,same,medium,Manufactured vs Manufacturing in the same housing association PAC.
+p0636,different,high,Common name; probably two people.
+p0637,same,high,Typo only; same local.
+p0638,same,high,"One adds ""Assn""."
+p0639,same,high,Prosperity is a typo of Property.
+p0640,unsure,low,"One adds ""Woodstock"", which may name a different LLC."
+p0641,same,high,Word order and acronym only.
+p0642,different,medium,Common name; probably two people.
+p0643,different,medium,Common name; probably two people.
+p0644,same,medium,Distinctive name; probably one person.
+p0645,same,medium,Same wood products PAC; one adds a code.
+p0646,same,high,Word order and acronym only.
+p0647,unsure,low,Agents and Employees PAC vs Agents PAC may be one PAC or two.
+p0648,same,medium,Same manufactured housing association and its PAC.
+p0649,unsure,low,Name of middling commonness; could be one person or two.
+p0650,different,high,A company PAC vs a law firm.
+p0651,different,high,Harris and Harrison are different surnames.
+p0652,same,medium,"Same PAC; one adds ""in Virginia""."
+p0653,different,medium,Stoney and Stone are two real surnames.
+p0654,different,high,Common name; probably two people.
+p0655,unsure,low,Name of middling commonness; could be one person or two.
+p0656,same,medium,Distinctive name with the same middle initial.
+p0657,same,medium,Distinctive name; probably one person.
+p0658,different,high,Baker and Baer are different surnames.
+p0659,same,high,Typo and acronym only.
+p0660,same,high,Typo only.
+p0661,same,high,Typo only.
+p0662,same,high,Same fund entered once as a person.
+p0663,same,high,An association and its own PAC.
+p0664,same,high,An association and its own PAC.
+p0665,same,high,"Same association; one adds ""Political Account""."
+p0666,same,high,Singular vs plural only.
+p0667,same,high,Distinctive name; probably one person.
+p0668,same,medium,An association and its own PAC.
+p0669,same,medium,An association and its own PAC.
+p0670,same,medium,"One drops ""Network""."
+p0671,same,high,Typos only.
+p0672,unsure,low,Name of middling commonness; one adds a middle initial.
+p0673,unsure,low,"Name of middling commonness; one adds a middle initial, both Jr."
+p0674,same,medium,"Same firm; one adds ""Govt. Relations""."
+p0675,same,medium,"Same company; one adds ""Division""."
+p0676,same,high,Only abbreviation differs.
+p0677,same,medium,Gaming LLC vs Games looks like the same company.
+p0678,same,high,"Same company; one adds ""Operating Account""."
+p0679,different,high,Common name; probably two people.
+p0680,different,high,Common name; probably two people.
+p0681,same,high,Same PAC; one adds the company.
+p0682,same,high,Spacing only.
+p0683,unsure,low,"Virginia PAC vs a PAC name without Virginia, which may be the national PAC."
+p0684,different,medium,Company PAC vs agents PAC may be separate committees.
+p0685,same,medium,An association and its own PAC.
+p0686,different,high,Different groups: wine vs beer wholesalers.
+p0687,unsure,low,Name of middling commonness; could be one person or two.
+p0688,same,high,Only VA vs Virginia.
+p0689,same,high,Only VA vs Virginia.
+p0690,same,high,Union suffixes and acronym only.

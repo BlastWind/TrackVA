@@ -1,0 +1,10 @@
+user ruled,rater suggested,rater confidence,pairs
+different,different,high,37
+different,different,medium,3
+different,same,high,1
+different,unsure,medium,1
+same,different,medium,2
+same,same,high,56
+same,same,medium,17
+same,unsure,low,2
+same,unsure,medium,3

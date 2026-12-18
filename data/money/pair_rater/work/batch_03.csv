@@ -1,0 +1,231 @@
+row,name_a,kind_a,total_a,name_b,kind_b,total_b,why_listed
+p0461,Eva Hardy,individual,25000.0,Eva Teig Hardy,individual,8500.0,"same name, different ZIP code"
+p0462,Virginia Society of the American Institute of Architects,business or organisation,7550.0,Virginia Society of American Institute of Architects PAC,political committee,500.0,similar spelling (0.96)
+p0463,Michael Henke,individual,312.5,Michael Henke,individual,200.0,"same name, different ZIP code"
+p0464,Heavy Construction Contractors Association,political committee,6750.0,Heavy Construction Contractors PAC,political committee,500.0,one name begins with the other
+p0465,Virginia Bankers Association PAC,political committee,67000.0,Virginia Loggers Association,political committee,1250.0,similar spelling (0.86)
+p0466,4th District Republican Party,political committee,150.0,4th District Republican Party of Virginia,political committee,150.0,one name begins with the other
+p0467,Community Associations Institute VA PAC,political committee,1500.0,Community Associations Institute Political Action Committee - Virginia Fund,political committee,1000.0,similar spelling (0.90)
+p0468,William L. Harris,individual,2000.0,William Atkinson Harrison,individual,200.0,similar spelling (each word close)
+p0469,"Sideprize, LLC DBA Prizepicks",business or organisation,30000.0,"SidePrize, LLC DBA PrizePicks Operating Account",business or organisation,3500.0,one name begins with the other
+p0470,Associated General Contractors,business or organisation,3250.0,Associated General Contractors of VA,political committee,2750.0,one name begins with the other
+p0471,Virginia Society of the American Institute of Architects (AIA),business or organisation,1500.0,Virginia Society of the American Institute of Architects PAC (AIA PAC),political committee,1000.0,similar spelling (0.97)
+p0472,Cheryl Chang,individual,250.0,Cheryl Chang,individual,100.0,"same name, different ZIP code"
+p0473,Megan Hull,individual,7500.0,Megan Hull,individual,6250.0,"same name, different ZIP code"
+p0474,"Sentara Health Administration, Inc.",business or organisation,81750.0,Sentara Health,business or organisation,500.0,one name begins with the other
+p0475,Ken Morgan,individual,500.0,Ken Morgan,individual,200.0,"same name, different ZIP code"
+p0476,American Property Casualty Insurance Assn,business or organisation,1000.0,American Property Casualty Insurance Ass. Political Account,business or organisation,500.0,similar spelling (0.87)
+p0477,Michael Barley,individual,7500.0,Michael Bailey,individual,2500.0,similar spelling (each word close)
+p0478,Virginia Physical Therapy Association PAC,political committee,5250.0,Virginia Physical Therapy Association (VPTA-PAC),political committee,500.0,one name begins with the other
+p0479,David Foley,individual,2500.0,David Foley,individual,1000.0,"same name, different ZIP code"
+p0480,Asian American Business Owners Assoc. PAC,political committee,4000.0,Asian American Business Owners Assn PAC,political committee,1250.0,same name once abbreviations are spelled out
+p0481,VADPAC Exempt Functions Account H,political committee,15500.0,VADPAC Exempt Functions Account N,political committee,1000.0,similar spelling (0.97)
+p0482,Safelite Fulfillment Inc.,business or organisation,5500.0,"Safelite Fullillment, Inc.",business or organisation,500.0,similar spelling (0.95)
+p0483,Baltimore Washington Construction & Public Employees Laborers PAC,political committee,161500.0,Baltimore Washington Contruction & Public Employees Laborers PAC (LiUNA!),political committee,10000.0,similar spelling (0.92)
+p0484,Evans Poston,individual,350.0,Evans Poston,individual,100.0,"same name, different ZIP code"
+p0485,Joel Pozansky,individual,1000.0,Joel Poznansky,individual,750.0,similar spelling (each word close)
+p0486,Virginia Manufacturers Association PAC,political committee,15916.0,Virginia Manufactured Association,business or organisation,1000.0,similar spelling (0.96)
+p0487,VA Farm Bureau Federation AgPAC,political committee,500.0,VA Farm Bureau,business or organisation,500.0,one name begins with the other
+p0488,Environmental Defense Action Fund PAC,political committee,3000.0,Environmental Defense Fund,business or organisation,2000.0,similar spelling (0.88)
+p0489,Commissioner of Revenue Association PAC,political committee,750.0,Commissioner of Revenue Assoc>,business or organisation,500.0,same name once abbreviations are spelled out
+p0490,Christopher Clemente,individual,70000.0,Christopher Leyen,individual,250.0,similar spelling (0.86)
+p0491,Joseph Baron,individual,1750.0,Joseph Barron,individual,250.0,similar spelling (each word close)
+p0492,Dave Gray,individual,150.0,Dave Gray,individual,150.0,"same name, different ZIP code"
+p0493,West Huddleston,individual,250.0,West Huddleston,individual,250.0,"same name, different ZIP code"
+p0494,Patrice Lewis,individual,500.0,Patrice Lewis,individual,500.0,"same name, different ZIP code"
+p0495,VADPAC Exempt Functions Account H,political committee,15500.0,VADPAC Exempt,political committee,5000.0,one name begins with the other
+p0496,"Apex Clean Energy Holdings, LLC",business or organisation,21500.0,Apex Clean Energy PAC,political committee,4000.0,one name begins with the other
+p0497,ND CH Development LLC,business or organisation,10000.0,ND CH Development,individual,5000.0,"same name, one flagged individual and one not"
+p0498,Virginia Pharmacists Association,political committee,11078.0,VA Pharmacists Assn,business or organisation,1000.0,same name once abbreviations are spelled out
+p0499,Mid-Atlantic Laborers Political Education Fund,political committee,163500.0,Mid-Atlantic Laborers Poltical Education Fund,business or organisation,5000.0,similar spelling (0.99)
+p0500,Wilson Sprenkle,individual,1050.0,Wilson Sprenkle,individual,175.0,"same name, different ZIP code"
+p0501,Richard T Bulova,individual,500.0,Richard Bulova,individual,200.0,"same name, different ZIP code"
+p0502,Shawn Ghuman,individual,300.0,Shawn Ghuman,individual,100.0,"same name, different ZIP code"
+p0503,Daun Hester,individual,200.0,Daun S. Hester,individual,200.0,"same name, different ZIP code"
+p0504,American Property Casualty Insurance Assn,business or organisation,1000.0,American Property Casualty Insurance Association Poltical Account,business or organisation,500.0,one name begins with the other
+p0505,Virginia Bankers Association State PAC,political committee,311000.0,VA Bankers Association State PAC,political committee,500.0,same name once abbreviations are spelled out
+p0506,Michael Sifen,individual,3000.0,Michael Dennis Sifen,individual,1000.0,"same name, different ZIP code"
+p0507,Virginia Pharmacist Association Pharmacist Care PAC,political committee,1000.0,Virginia Pharmacist Association Pharmacist Care Political,business or organisation,250.0,one name begins with the other
+p0508,Community Associations Institute Virginia PAC,political committee,3250.0,Community Associations Institute CAI PAC Virginia,political committee,1000.0,similar spelling (0.91)
+p0509,VA Beverage Association,political committee,69750.0,Virginia Beverage Company LLC,business or organisation,9000.0,one name begins with the other
+p0510,Boyd-Pamunkey Casino PAC,political committee,435000.0,Boyd-Parmunkey Casino PAC,political committee,1500.0,similar spelling (0.98)
+p0511,The Cigna Group Employees PAC,political committee,3500.0,Cigna Corp Employees PAC,political committee,1000.0,similar spelling (0.88)
+p0512,Paul Berry,individual,1100.0,Paul Berry,individual,400.0,"same name, different ZIP code"
+p0513,VADPAC Exempt Functions Account - S,political committee,1000.0,VADPAC Exempt Functions Account N,political committee,1000.0,similar spelling (0.97)
+p0514,Va Auto Dealers Assoc.,business or organisation,15000.0,Virginia Auto Dealers Association,business or organisation,2500.0,same name once abbreviations are spelled out
+p0515,Erie Insurance PAC,political committee,2000.0,Erie Insurance Committee,business or organisation,250.0,one name begins with the other
+p0516,Virginia State Police PAC,political committee,1750.0,VA state police assn,business or organisation,1000.0,one name begins with the other
+p0517,VADPAC Exempt Functions Account,political committee,12500.0,VADPAC Exempt Functions,political committee,3000.0,one name begins with the other
+p0518,Va Apt. Mgmt. Association,political committee,4500.0,VA Apartment Association PAC,political committee,2000.0,similar spelling (0.86)
+p0519,Friends of Angelia Williams Graves,political committee,6600.0,Friends of Angela Williams Graves,political committee,1500.0,similar spelling (0.99)
+p0520,Communications Workers Of America,business or organisation,4000.0,Communications Workers of America Committee on Political Education,business or organisation,500.0,one name begins with the other
+p0521,Bryan Scrafford,individual,325.0,Bryan Scrafford,individual,108.0,"same name, different ZIP code"
+p0522,Patrice Lewis,individual,1850.0,Patrice L. Lewis,individual,250.0,"same name, different ZIP code"
+p0523,Truist VA PAC,political committee,500.0,Truist Virginia PAC (Formerly Branch Bank and Trust Virginia PAC) (PAC-12-00527),political committee,500.0,one name begins with the other
+p0524,Metro Virginia PAC,political committee,20500.0,Metro Virginia PAC M301,political committee,10750.0,one name begins with the other
+p0525,Kenneth Johnson,individual,1250.0,Kenneth Johnson,individual,1000.0,"same name, different ZIP code"
+p0526,American Property Casualty Insurance PAC,political committee,7750.0,American Property Casualty Insurance Association (APCIA),business or organisation,1500.0,one name begins with the other
+p0527,Mark Colley,individual,44500.0,Mark Cole,individual,163.0,similar spelling (each word close)
+p0528,Virginia Association of Mutual Insurance Companies,political committee,11250.0,Virginia Association of Mutual Insurance Companies (VAMICPAC),political committee,4500.0,one name begins with the other
+p0529,American Property Casualty Insurance Association,political committee,15750.0,American Property Casualty Insurance Association Poltical Account,business or organisation,500.0,one name begins with the other
+p0530,Virginia Certified Registered Nurse Anesthetists PAC,political committee,13500.0,Virginia Certified Registered Nurse Anesthetist PAC,political committee,3000.0,similar spelling (0.99)
+p0531,Robert Spitzer,individual,500.0,Robert Spitzer,individual,250.0,"same name, different ZIP code"
+p0532,Metro Virginia PAC,political committee,20500.0,Metro Virginia PAC M301 (AOBA),political committee,750.0,one name begins with the other
+p0533,American Society of Anesthesiologists PAC,political committee,10000.0,American Society of Anesthesiologist PAC,political committee,5000.0,similar spelling (0.99)
+p0534,L Louise Lucas Campaign Fund,business or organisation,16000.0,L LOUISE LUCAS CAMPAIGN,political committee,11000.0,one name begins with the other
+p0535,Dalia Palchik,individual,1850.0,Dalia Palchick,individual,125.0,similar spelling (each word close)
+p0536,The Virginia Way,political committee,2000.0,Virginia Our Way PAC,political committee,1000.0,similar spelling (0.86)
+p0537,Anthony Fung,individual,587.5,Anthony Fung,individual,250.0,"same name, different ZIP code"
+p0538,ARDA- Resoort Owners Coalition PAC,political committee,3500.0,Arda Resort Owners Coaliation PAC,political committee,1000.0,similar spelling (0.97)
+p0539,Treasurers Association of Virginia,political committee,5900.0,Treasurers Assn of Va,business or organisation,500.0,same name once abbreviations are spelled out
+p0540,United Association of Journeymen & Apprentices,business or organisation,4000.0,United Assoc of JRNYM & APPRNTCS,business or organisation,2000.0,similar spelling (0.91)
+p0541,Plumbers and Steamfitters PAC Local No. 10,political committee,17500.0,Plumbers and Steamfitters PAC Local 10,political committee,2000.0,similar spelling (0.96)
+p0542,Daniel M Siegel,individual,750.0,Daniel M Siegel,individual,500.0,"same name, different ZIP code"
+p0543,William Payne,individual,2500.0,William H. Payne,individual,2500.0,"same name, different ZIP code"
+p0544,Gentry Locke,business or organisation,1600.0,Gentry Locke Attorneys,business or organisation,1000.0,one name begins with the other
+p0545,W. Heywood Fralin,individual,15000.0,W. Heywood Fralin,individual,12500.0,"same name, different ZIP code"
+p0546,Virginia Association of Realtors,political committee,28000.0,Va Assn of Health Plans,business or organisation,2500.0,similar spelling (0.85)
+p0547,Tom Greeson,individual,1750.0,Tom Greeson,individual,250.0,"same name, different ZIP code"
+p0548,Virginia Hospitality & Travel Association Inc.,political committee,1000.0,Virginia Hospitality & Travel Association PAC (VHTA),political committee,500.0,one name begins with the other
+p0549,VA Community Based Providers,business or organisation,500.0,Va Assn of Community Based Providers,business or organisation,250.0,similar spelling (0.88)
+p0550,VA State Farm & Employees PAC,political committee,1011.04,VA State Farm Agents and Employee PAC,political committee,1000.0,similar spelling (0.89)
+p0551,Helmer for Virginia,political committee,51250.0,Helmer For Virginia,individual,1000.0,"same name, one flagged individual and one not"
+p0552,Astellas Pharma US Inc. State Contribution Fund,business or organisation,1000.0,"Astellas Pharma US, Inc. State Campaign Contribution Fund",business or organisation,1000.0,similar spelling (0.91)
+p0553,Kelvin Turner,individual,600.0,Kelvin Turner,individual,250.0,"same name, different ZIP code"
+p0554,Ortho PAC The Virginia Orthopaedic Society,political committee,250.0,Ortho PAC (Virginia Orthopaedic Society),political committee,250.0,similar spelling (0.95)
+p0555,Cannabis Small Business Association,business or organisation,6500.0,Cannabis Small Business Assn,business or organisation,2500.0,same name once abbreviations are spelled out
+p0556,Kimberly Richardson,individual,200.0,Kimberly Richardson,individual,150.0,"same name, different ZIP code"
+p0557,The Cigna Group Employee PAC,political committee,26000.0,Cigna Corp Employee PAC,political committee,9500.0,similar spelling (0.87)
+p0558,Virginia Trucking Association,business or organisation,1000.0,Va Trucking Assn,business or organisation,750.0,same name once abbreviations are spelled out
+p0559,Rebecca Hearring,individual,2000.0,Rebecca Herring,individual,1000.0,similar spelling (each word close)
+p0560,Susan Threewits,individual,130.0,Susan C. Threewitts,individual,120.0,similar spelling (each word close)
+p0561,Fairfax County Democratic Committee Federal Account,political committee,1000.0,Fairfax County,business or organisation,352.8,one name begins with the other
+p0562,Virginia Mfg & Modular Housing Assn,business or organisation,2000.0,VA Manufacturing & Modular Housing Association PAC,political committee,250.0,same name once abbreviations are spelled out
+p0563,Plumbers and Steamfitters PAC Local No. 10,political committee,17500.0,Plumbers and Steamfitters,political committee,5000.0,one name begins with the other
+p0564,Marvin W. Gilliam,individual,85000.0,Marvin W. Gilliam Jr.,individual,20000.0,one name begins with the other
+p0565,Amitabha Sarma,individual,1750.0,Amitabha Sarma,individual,250.0,"same name, different ZIP code"
+p0566,Virginia Maritime Association PAC,political committee,205500.0,VA Maritime Association/Maritime Issues Council,business or organisation,1000.0,one name begins with the other
+p0567,Virginia Physical Therapy PAC,political committee,500.0,Virginia Physical Therapy Association (VPTA-PAC),political committee,500.0,one name begins with the other
+p0568,VCTA Broadband Assn Of Virginia,business or organisation,11000.0,VCTA - Broadband Association of Virginia,business or organisation,1000.0,same name once abbreviations are spelled out
+p0569,Hakim Lucas,individual,5500.0,Hakim Lucas,individual,5000.0,"same name, different ZIP code"
+p0570,Virginia Ready Mixed Concrete Assoc. PAC,political committee,500.0,Virginia Ready Mixed Concrete PAC,political committee,500.0,one name begins with the other
+p0571,Communications Workers Of America,business or organisation,4000.0,COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE,business or organisation,2000.0,one name begins with the other
+p0572,Keith Windle,individual,1000.0,Keith Windle,individual,500.0,"same name, different ZIP code"
+p0573,VA Manufactured & Modular Housing Association PAC,political committee,2125.0,VA Manufactured and Modular Housing Assn,business or organisation,1000.0,same name once abbreviations are spelled out
+p0574,Derek Manners,individual,250.0,Derek Manners,individual,250.0,"same name, different ZIP code"
+p0575,Virginia Physical Therapy Association PAC,political committee,5250.0,Virginia Physical Therapy PAC,political committee,500.0,one name begins with the other
+p0576,VADPAC Exempt Functions Account H,political committee,15500.0,VADPAC Exempt Functions Account,political committee,12500.0,one name begins with the other
+p0577,Community Associations Institute VA PAC,political committee,1500.0,Community Associations Institute PAC VA,political committee,1000.0,similar spelling (0.95)
+p0578,Virginia Automobile & Truck Dealers PAC,political committee,963060.6,Va Automobile and Truck Dealers Political Action Committee,political committee,8500.0,same name once abbreviations are spelled out
+p0579,Virginia Manufactured Association,business or organisation,1000.0,Virginia Manufacturers Associatoin,business or organisation,500.0,similar spelling (0.93)
+p0580,William Johnson,individual,1000.0,William Johnson,individual,250.0,"same name, different ZIP code"
+p0581,Virginia Chapter Sierra Club PAC,political committee,25740.0,Virginia Chapter of Sierra Club,business or organisation,250.0,similar spelling (0.95)
+p0582,Margaret Gupta,individual,10000.0,Margaret Gupta,individual,5000.0,"same name, different ZIP code"
+p0583,"Aristotle International, INC FBO Amazon.com Services LLC",business or organisation,2000.0,"Aristotle International, INC",political committee,1500.0,one name begins with the other
+p0584,VA Manufactured and Modular Housing Assn,business or organisation,1000.0,VA Manufacturing & Modular Housing Association PAC,political committee,250.0,similar spelling (0.95)
+p0585,Virginia Oil & Gas Association,political committee,42000.0,VA Oil and Gas Association,business or organisation,500.0,same name once abbreviations are spelled out
+p0586,Virginia CRNA PAC,political committee,47500.0,Virginia CRNA Who Care About Health Care PAC,political committee,500.0,one name begins with the other
+p0587,VA Assoc of Community Based Providers,business or organisation,500.0,Virginia Association of Community-Based Providers (VACBP),business or organisation,500.0,one name begins with the other
+p0588,Michael W. Pugh,individual,1000.0,Michael W. Pugh,individual,500.0,"same name, different ZIP code"
+p0589,Virginia Education Association Fund,political committee,5750.0,VA Education Association,business or organisation,750.0,one name begins with the other
+p0590,James K. Beazley,individual,260.25,James Beazley,individual,250.0,"same name, different ZIP code"
+p0591,Joshua Cole,individual,2879.02,Joshua Cole,individual,600.0,"same name, different ZIP code"
+p0592,Becky Bowers-Lanier,individual,1050.0,Becky Bowers-Lanier,individual,150.0,"same name, different ZIP code"
+p0593,Kevin Riley,individual,1250.0,Kevin Ridley,individual,200.0,similar spelling (each word close)
+p0594,"Aristotle International, Inc. FBO",business or organisation,2000.0,"Aristotle International, INC FBO Amazon.com Services LLC",business or organisation,2000.0,one name begins with the other
+p0595,Eileen Feldman,individual,100.0,Eileen Friedman,individual,100.0,similar spelling (each word close)
+p0596,Patricia Brown,individual,150.0,Patricia Brown,individual,100.0,"same name, different ZIP code"
+p0597,Psychiatric Society of Virginia,business or organisation,2000.0,Psychiatric Society of Va,business or organisation,500.0,same name once abbreviations are spelled out
+p0598,Pharmaceutical Care Management Assoc. PCMA,business or organisation,2000.0,Pharmaceutical Care Management Assoc,business or organisation,500.0,one name begins with the other
+p0599,ARDA- Resoort Owners Coalition PAC,political committee,3500.0,ARDA Resort Owners Coallition,business or organisation,500.0,similar spelling (0.97)
+p0600,Everytown for Gun Safety Action Fund,political committee,19000.0,Everytown for Gun Safety AF,business or organisation,2250.0,similar spelling (0.86)
+p0601,Heavy Construction PAC,political committee,500.0,Heavy Construction Contractors Association HCCA PAC Account,political committee,500.0,one name begins with the other
+p0602,VA Apt. Mgmt. Assoc. PA,business or organisation,3000.0,VA Apartment Managment Association PAC,political committee,1000.0,similar spelling (0.87)
+p0603,Virginia Food Industry,business or organisation,750.0,Virginia Food Industry Association Political Action Committee (VFIA),political committee,250.0,one name begins with the other
+p0604,VA Apt Management Association,political committee,6500.0,va apt. mgt. assoc,business or organisation,1000.0,similar spelling (0.89)
+p0605,VA Maritime Association,political committee,5500.0,VA Maritime Association/Maritime Issues Council,business or organisation,1000.0,one name begins with the other
+p0606,Virginia Beverage Association,political committee,94500.0,"VA Beverage Assoc. PAC, 91-208",political committee,750.0,one name begins with the other
+p0607,EMILY MCCOY,individual,14950.0,EMILY MCCOY,individual,500.0,"same name, different ZIP code"
+p0608,Michael L Gaylord,individual,300.0,Michael L Gaylord,individual,250.0,"same name, different ZIP code"
+p0609,Brian D. Coyne,individual,500.0,Brian Coyne,individual,500.0,"same name, different ZIP code"
+p0610,International Union of Painters and Allied Trades,business or organisation,1250.0,"International Union of Painters and Allied Trades, AFL-CIO",business or organisation,500.0,one name begins with the other
+p0611,VA Apartment Management Association PAC,political committee,7000.0,VA Apt Management Association,political committee,6500.0,similar spelling (0.92)
+p0612,VA state police assn,business or organisation,1000.0,Virginia State Police Association Political Action Committee Account,political committee,250.0,one name begins with the other
+p0613,Verizon Corporate Resources Group,business or organisation,3500.0,"Verizon Corporate Services Group, LLC",business or organisation,1500.0,similar spelling (0.86)
+p0614,Morrill Family Investment Trust,business or organisation,5000.0,Morrill Family Investment,business or organisation,5000.0,one name begins with the other
+p0615,Toby Latham,individual,275.0,Toby Latham,individual,225.0,"same name, different ZIP code"
+p0616,Historic Triangle Democrats,political committee,11000.0,Historic Triangle Dems,business or organisation,3000.0,similar spelling (0.90)
+p0617,Virgil Thornton,individual,3050.0,Virgil Thorton,individual,125.0,similar spelling (each word close)
+p0618,Mark D Romer,individual,5000.0,Mark D Romer,individual,5000.0,"same name, different ZIP code"
+p0619,VACBP BEH Health Improvement PAC,political committee,3500.0,VACBP Behavioral Health Improvement PAC,political committee,3250.0,similar spelling (0.89)
+p0620,Bradley Beychok,individual,4285.25,Bradley Beychok,individual,250.0,"same name, different ZIP code"
+p0621,NextEra Energy Transmission LLC,business or organisation,4500.0,NextEra Energy Energy Transmission LLC,business or organisation,2000.0,similar spelling (0.89)
+p0622,Southern Crop Production Association Inc,business or organisation,1000.0,Southern Crop Producers Association Inc.,business or organisation,500.0,similar spelling (0.90)
+p0623,Community Associations Institute Virginia PAC,political committee,3250.0,Community Associations Institute PAC VA,political committee,1000.0,similar spelling (0.95)
+p0624,United Services Automobile Association (USAA),business or organisation,4000.0,United Services Automobile Assn,business or organisation,500.0,one name begins with the other
+p0625,Sheet Metal Air Rail & Transportation Local 100,business or organisation,500.0,"Sheet Metal, Air Rail & Transportation Workers' Union Local 100 PAC",political committee,250.0,similar spelling (0.88)
+p0626,Sean Murray,individual,1500.0,Sean S. McMurray,individual,500.0,similar spelling (each word close)
+p0627,Frank Payne,individual,1500.0,Frank Payne,individual,1000.0,"same name, different ZIP code"
+p0628,Apex Clean Energy PAC,political committee,4000.0,Apex Clean Energy Holding LLC,business or organisation,1750.0,one name begins with the other
+p0629,Virginia Forest Products Association,business or organisation,1000.0,VA Forest PAC,political committee,250.0,one name begins with the other
+p0630,VA Dental Association,political committee,12000.0,Virginia Hospital Association PAC,political committee,2000.0,similar spelling (0.86)
+p0631,"American Federation of State, County and Municipal Employees, AFL-CIO",business or organisation,35500.0,American Federation of State County and Municipal Employees (AFSCME),business or organisation,32000.0,similar spelling (0.95)
+p0632,ARDA - Resort Owners Coaltition PAC,political committee,1000.0,Arda Resort Owners Coaliation PAC,political committee,1000.0,similar spelling (0.97)
+p0633,VA Digital Infrastructure PAC,political committee,187500.0,Virginia Digital Infrastructure PAC,political committee,68000.0,same name once abbreviations are spelled out
+p0634,VA Realtors Association PAC,political committee,3500.0,VA Health Care Association PAC,political committee,1000.0,similar spelling (0.85)
+p0635,VA Manufactured & Modular Housing Association PAC,political committee,2125.0,VA Manufacturing & Modular Housing Association PAC,political committee,250.0,similar spelling (0.95)
+p0636,James Martin,individual,772.0,James Martin,individual,125.0,"same name, different ZIP code"
+p0637,International Longshoreman's Association Local 1248,business or organisation,1900.0,International Longshoreman's Assocation Local 1248,business or organisation,1200.0,similar spelling (0.99)
+p0638,Asian American Business Owners Assn PAC,political committee,1250.0,Asian American Business Owners PAC,political committee,1000.0,one name begins with the other
+p0639,American Prosperity Casualty Insurance Association Political Account,business or organisation,500.0,American Property Casualty Insurance Association Poltical Account,business or organisation,500.0,similar spelling (0.98)
+p0640,"Lawyer's Row, LLC",business or organisation,500.0,Lawyers Row Woodstock LLC,business or organisation,500.0,one name begins with the other
+p0641,Pharmaceutical Research and Manufacturers Association (PhRMA),business or organisation,6000.0,Pharmaceutical and Research Manufacturers Association,business or organisation,4500.0,similar spelling (0.88)
+p0642,Michael Pace,individual,17500.0,Michael Pace,individual,5000.0,"same name, different ZIP code"
+p0643,Mark L. Shapiro,individual,500.0,Mark shapiro,individual,500.0,"same name, different ZIP code"
+p0644,Ryan LaFountain,individual,250.0,Ryan LaFountain,individual,150.0,"same name, different ZIP code"
+p0645,Wood Products 2/19 PAC of Virginia,political committee,2000.0,Wood Products Political Action Committee of VA,political committee,500.0,similar spelling (0.92)
+p0646,Community Associations Institute VA PAC,political committee,1500.0,Community Associations Institute CAI PAC Virginia,political committee,1000.0,similar spelling (0.91)
+p0647,State Farm Agents and Employees PAC,political committee,2500.0,State Farm Agents PAC,political committee,500.0,one name begins with the other
+p0648,VA Manufactured & Modular Housing Association PAC,political committee,2125.0,Virginia Mfg & Modular Housing Assn,business or organisation,2000.0,similar spelling (0.95)
+p0649,Greg Garrett,individual,1260.73,Greg Garrett,individual,500.0,"same name, different ZIP code"
+p0650,Johnson & Johnson PAC,political committee,4500.0,Johnson and Johnson Attorneys at Law,business or organisation,200.0,one name begins with the other
+p0651,William Harris,individual,350.0,William Atkinson Harrison,individual,100.0,similar spelling (each word close)
+p0652,Emergency Medicine Political Action Committee in Virginia,political committee,500.0,Emergency Medicine PAC,political committee,500.0,one name begins with the other
+p0653,Robert Stoney,individual,1750.0,Robert Stone,individual,200.0,similar spelling (each word close)
+p0654,Kenneth Johnson,individual,250.0,Kenneth Johnson,individual,200.0,"same name, different ZIP code"
+p0655,Michael Castaneda,individual,600.0,Michael Castaneda,individual,275.0,"same name, different ZIP code"
+p0656,David C. Dodero,individual,3000.0,David C. Dodero,individual,2000.0,"same name, different ZIP code"
+p0657,Maggie Godbold,individual,4500.0,Maggie Godbold,individual,200.0,"same name, different ZIP code"
+p0658,John Baker,individual,500.0,John R Baer,individual,200.0,similar spelling (each word close)
+p0659,Virginia Physical Therapy Association PAC (VPTA-PAC),political committee,1500.0,Virginia Physical Therapy Asssociation PAC,political committee,250.0,similar spelling (0.88)
+p0660,Chiropractic Political Action Committe of VA,political committee,1000.0,Chiropractic Policial Action Committe of VA,business or organisation,500.0,similar spelling (0.97)
+p0661,United Steelworkers District 8 MD/VA Non-Federal Account,business or organisation,1250.0,United Steelworkers Disrict 8 MD/VA Non-Federal Account,business or organisation,250.0,similar spelling (0.99)
+p0662,Community Solar Action Fund,political committee,26500.0,Community Solar Action Fund,individual,2000.0,"same name, one flagged individual and one not"
+p0663,Virginia Independent Auto Dealers PAC,political committee,18000.0,Virginia Independent Auto Dealers Association,political committee,750.0,one name begins with the other
+p0664,Virginia Beer Wholesalers Association PAC,political committee,410492.16,Virginia Beer Wholesalers Asssociation,business or organisation,1000.0,similar spelling (0.99)
+p0665,American Property Casualty Insurance Association,political committee,15750.0,American Property Casualty Insurance Association Political Account,political committee,5500.0,one name begins with the other
+p0666,Virginia Pharmacists Association Pharmacist Care PAC,political committee,10500.0,Virginia Pharmacist Association Pharmacist Care PAC,political committee,1000.0,similar spelling (0.99)
+p0667,H. Benson Dendy,individual,1750.0,H. Benson Dendy,individual,500.0,"same name, different ZIP code"
+p0668,VA Assoc of Community Based Providers,business or organisation,500.0,Virginia Association of Community-Based Providers Behavioral Health Improvement PAC,political committee,500.0,one name begins with the other
+p0669,American Resort Development Association,business or organisation,9500.0,American Resort Development Association (ARDA ROC-PAC),political committee,9000.0,one name begins with the other
+p0670,Chesapeake Climate Action Network,business or organisation,9875.0,Chesapeake Climate Action,business or organisation,500.0,one name begins with the other
+p0671,Virginia Sheriffs' Association,political committee,117200.0,Virginia Sherriff's Assocication,business or organisation,250.0,similar spelling (0.97)
+p0672,Robin D Ray,individual,1000.0,Robin Ray,individual,1000.0,"same name, different ZIP code"
+p0673,Martin Thomas Jr.,individual,500.0,Martin A. Thomas Jr,individual,500.0,"same name, different ZIP code"
+p0674,Principle Advantage,business or organisation,5500.0,Principle Advantage Govt. Relations,business or organisation,500.0,one name begins with the other
+p0675,MGM Resorts International,business or organisation,30500.0,MGM Resorts International Division,business or organisation,1000.0,one name begins with the other
+p0676,VA Optometric Association,business or organisation,250.0,VA Optometric Assn,business or organisation,250.0,same name once abbreviations are spelled out
+p0677,River Portsmouth Gaming LLC,business or organisation,7000.0,River Portsmouth Games,business or organisation,2000.0,similar spelling (0.89)
+p0678,Redfern Market LLC Operating Account,business or organisation,250.0,"Redfern Market, LLC",business or organisation,250.0,one name begins with the other
+p0679,Michael Moore,individual,600.0,Michael Moore,individual,250.0,"same name, different ZIP code"
+p0680,Kenneth Johnson,individual,200.0,Kenneth Johnson,individual,200.0,"same name, different ZIP code"
+p0681,WALPAC For Responsible Government,political committee,6000.0,"WALPAC for Responsible Government Walmart, Inc.",political committee,2000.0,one name begins with the other
+p0682,VA BankPAC,political committee,3000.0,VA Bank PAC,political committee,1500.0,similar spelling (0.90)
+p0683,Community Associations Institute Virginia PAC,political committee,3250.0,Community Association Institute PAC,political committee,2500.0,similar spelling (0.86)
+p0684,State Farm PAC,political committee,3750.0,State Farm Agents PAC,political committee,500.0,one name begins with the other
+p0685,Virginia Sheriffs' Association,political committee,117200.0,Virginia Sheriffs PAC,political committee,3500.0,one name begins with the other
+p0686,Virginia Wine Wholesalers,political committee,353940.3,Virginia Beer Wholesalers,political committee,48500.0,similar spelling (0.88)
+p0687,Zachery Taylor,individual,1104.1,Zachery Taylor,individual,280.25,"same name, different ZIP code"
+p0688,Virginia Orthopaedic Society,political committee,1500.0,VA Orthopaedic Society,business or organisation,500.0,same name once abbreviations are spelled out
+p0689,Virginia Manufactured & Modular Housing Association PAC,political committee,82750.0,VA Manufactured & Modular Housing Association PAC,political committee,2125.0,same name once abbreviations are spelled out
+p0690,"United Food and Commercial Workers International Union, AFL-CIO, CLC",business or organisation,750.0,United Food and Commercial Workers International Union (UFCW),business or organisation,500.0,similar spelling (0.91)

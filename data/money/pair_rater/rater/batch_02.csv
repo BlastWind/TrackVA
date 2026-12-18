@@ -1,0 +1,231 @@
+row,suggestion,confidence,reason
+p0231,unsure,medium,Corp and Group may be two companies in the same family.
+p0232,different,medium,"Golden and Goldean are both real surnames, not plainly a typo."
+p0233,same,high,Differs only by a misspelling of Association.
+p0234,same,medium,Differs only by The and a plural.
+p0235,different,medium,Common name; likely two people.
+p0236,different,high,Very common name; likely two people.
+p0237,same,high,"Same candidate committee, one with a middle name."
+p0238,same,high,The association and its own PAC.
+p0239,different,medium,Common name; likely two people.
+p0240,same,high,Plainly a typo of one surname.
+p0241,same,medium,Distinctive name with middle initial and Jr on both.
+p0242,unsure,low,Name in between: common name narrowed by middle initial and Jr.
+p0243,same,high,Typo in District and Account added.
+p0244,same,medium,Distributing vs Distribution looks like a spelling variant.
+p0245,different,high,Jr on one name and not the other.
+p0246,different,high,Common name; likely two people.
+p0247,same,high,"Chapter and its PAC, VA abbreviation."
+p0248,same,high,Distinctive name; middle initial matches the spelled-out middle name.
+p0249,different,high,Common name; likely two people.
+p0250,same,high,Fun is a typo of Gun.
+p0251,same,high,Differs only by abbreviation and Inc.
+p0252,unsure,low,"Name in between: common first name, less common surname."
+p0253,same,high,Distinctive name.
+p0254,different,high,Bankers vs Mortgage Bankers is a narrower group.
+p0255,same,medium,Fairly distinctive name.
+p0256,same,high,"Association and its PAC, abbreviations differ."
+p0257,same,medium,County dropped from the same local party committee name.
+p0258,same,high,Differs only by VA abbreviation.
+p0259,same,high,Distinctive name; Ruther is plainly a typo of Reuther.
+p0260,different,high,Common name; likely two people.
+p0261,same,medium,Fairly distinctive name.
+p0262,unsure,medium,Educators vs Education Association could name a different group.
+p0263,same,high,Distinctive name.
+p0264,same,high,Company and its state campaign account.
+p0265,same,high,Distinctive name.
+p0266,different,high,Different middle initials and different surnames.
+p0267,same,medium,Fairly distinctive surname.
+p0268,same,high,Differs only by abbreviation and Inc.
+p0269,same,medium,Same company with its full corporate name.
+p0270,same,high,Distinctive name; middle initials consistent.
+p0271,same,high,Distinctive name.
+p0272,same,high,CORPAC is the acronym of the same PAC.
+p0273,same,high,"Same employee fund, name shortened."
+p0274,same,high,Differs only by Va abbreviation.
+p0275,same,high,Distinctive name.
+p0276,different,medium,A services company run by the association vs the association.
+p0277,different,high,Very common name; likely two people.
+p0278,same,high,The association and its own PAC.
+p0279,same,high,Foward is a typo of Forward.
+p0280,same,high,Abbreviation and Associate typo; association and its PAC.
+p0281,unsure,medium,For Virginia may mark a separate state account of the PAC.
+p0282,same,medium,Same PAC with Virginia added.
+p0283,different,medium,Common name; likely two people.
+p0284,same,high,PAC spelled out with a typo.
+p0285,different,high,Common name; likely two people.
+p0286,different,high,Duncan and Dunn are two real surnames.
+p0287,same,medium,Society of CPAs PAC with Society dropped.
+p0288,same,high,Same acronym in brackets.
+p0289,same,high,Plainly a typo of one hyphenated surname.
+p0290,same,high,Plan added and VA abbreviation.
+p0291,different,high,Common name; likely two people.
+p0292,same,high,PAC spelled out with a typo.
+p0293,unsure,low,Name in between in commonness.
+p0294,same,high,Distinctive name.
+p0295,different,medium,Fairly common name; likely two people.
+p0296,same,high,Ready Mixed vs Ready Mix is a spelling variant.
+p0297,same,high,Distinctive name.
+p0298,same,medium,"Same Virginia PAC of the institute, worded differently."
+p0299,same,high,Fund added.
+p0300,same,medium,Distinctive first name.
+p0301,same,high,Differs only by VA abbreviation.
+p0302,same,high,Association and its PAC with typos and abbreviations.
+p0303,same,medium,Same PAC with VA added.
+p0304,unsure,low,Name in between in commonness.
+p0305,different,high,Virginia Future PAC and Virginia Free are different groups.
+p0306,different,high,Robins and Robinson are two real surnames.
+p0307,different,high,Common name; likely two people.
+p0308,same,high,Company and its political account.
+p0309,same,high,Plainly a typo of one surname.
+p0310,different,high,Schuster and Schulte are two real surnames.
+p0311,same,high,Abbreviations and a typo of the same association PAC.
+p0312,same,medium,Institute and its Virginia PAC.
+p0313,different,medium,Common name; likely two people.
+p0314,same,high,"Same association PAC, abbreviated."
+p0315,different,high,Harris and Harrison are two real surnames.
+p0316,different,high,Common name; likely two people.
+p0317,same,high,Point vs Points and punctuation.
+p0318,same,high,Diagnostice is a typo.
+p0319,same,high,Distinctive name.
+p0320,same,high,Distinctive name.
+p0321,same,high,"Same Walmart PAC, punctuation differs."
+p0322,same,high,Acronym added.
+p0323,different,high,Very common name; likely two people.
+p0324,same,high,Punctuation and PAC spelled out.
+p0325,different,high,Sports Betting vs Sportsmen's are different groups.
+p0326,same,high,Association added to the same PAC name.
+p0327,same,medium,The company and its employee PAC.
+p0328,same,medium,Both PACs of the same pharmacists association.
+p0329,same,high,Assoc abbreviation.
+p0330,same,medium,Shortened name of the same company.
+p0331,same,high,Insures is a typo of Insurers.
+p0332,same,high,Acronym added.
+p0333,same,medium,Credit union PAC likely the league's own PAC; name does not say so.
+p0334,same,medium,Fairly distinctive name.
+p0335,same,high,Distinctive name.
+p0336,same,high,"Association and its PAC, abbreviated."
+p0337,same,high,Darlymple is plainly a typo of Dalrymple.
+p0338,same,high,Typo and abbreviation of Association.
+p0339,same,high,Abbreviations only.
+p0340,same,high,"Same candidate committee, District added."
+p0341,same,high,Abbreviations and a typo.
+p0342,same,medium,Fund added; could be a sister entity.
+p0343,same,high,Association and its PAC.
+p0344,unsure,medium,Short name may or may not be the same Associates LLC.
+p0345,different,high,A union vs its Local 147.
+p0346,same,high,"Same employee fund, typo and Corp added."
+p0347,same,high,Abbreviations of the same association.
+p0348,same,high,The dropped.
+p0349,unsure,low,Name in between in commonness.
+p0350,same,medium,Holding vs Holdings and Inc vs LLC.
+p0351,unsure,low,"Name in between: common first name, less common surname."
+p0352,same,high,Prosperity is a typo of Property.
+p0353,unsure,low,Fairly common name; middle name on one only.
+p0354,different,high,Common name; likely two people.
+p0355,different,high,Optometric vs Apartment are different trades.
+p0356,same,high,Abbreviations of the same association.
+p0357,same,medium,Fairly distinctive name.
+p0358,same,medium,The company and its employee PAC.
+p0359,same,high,PAC spelled out with registration number.
+p0360,unsure,medium,Apartment Management Association vs Apartment Association may be different groups.
+p0361,same,high,Committee of Virginia completes the same name.
+p0362,different,medium,Fairly common name; likely two people.
+p0363,same,high,Abbreviation and capitalisation.
+p0364,same,high,Ass. abbreviation.
+p0365,same,high,Abbreviations of the same association.
+p0366,different,high,Common name; likely two people.
+p0367,different,medium,Peete and Peele are two real surnames.
+p0368,same,medium,COPE is the union's own political fund.
+p0369,same,high,Institute and its PAC.
+p0370,same,high,Abbreviations of the same association.
+p0371,same,high,Plural only.
+p0372,same,high,VA abbreviation.
+p0373,same,high,Institute and its PAC.
+p0374,same,high,Company and its state campaign fund.
+p0375,same,high,VA abbreviation.
+p0376,same,high,Abbreviations of the same PAC.
+p0377,same,high,"Same association PAC, abbreviated."
+p0378,unsure,low,Name in between in commonness.
+p0379,same,high,Typos only.
+p0380,same,medium,Virginia society of the institute and its PAC.
+p0381,different,high,Beer vs Wine wholesalers are different trades.
+p0382,same,medium,Location and Inc added; could be a separate branch company.
+p0383,same,high,American is a typo of America.
+p0384,same,high,Distinctive name.
+p0385,same,high,Distinctive names.
+p0386,different,high,Common name; likely two people.
+p0387,different,high,Common name; likely two people.
+p0388,same,high,Coaltition is a typo.
+p0389,different,high,Common name; likely two people.
+p0390,unsure,low,Name in between in commonness.
+p0391,same,high,"Association and its PAC, abbreviated."
+p0392,same,high,Distinctive name.
+p0393,unsure,medium,Educators vs Education Association could name a different group.
+p0394,unsure,medium,Universal Leaf Tobacco and Universal Tobacco Corporation may be different companies in one family.
+p0395,unsure,low,Name in between in commonness.
+p0396,same,high,Abbreviations of the same union.
+p0397,same,high,Typos and abbreviation.
+p0398,unsure,low,Name in between; middle initial on one only.
+p0399,same,high,Typos only.
+p0400,same,high,Cooperative and its PAC.
+p0401,different,medium,Common name; likely two people.
+p0402,different,high,A beverage company vs a beverage association.
+p0403,different,medium,"Separate H and S accounts, likely House and Senate."
+p0404,same,high,Fraylin is plainly a typo of Fralin.
+p0405,different,high,Beer vs Beer and Wine wholesalers is a wider group.
+p0406,different,high,Common name; likely two people.
+p0407,same,medium,Fairly distinctive surname.
+p0408,same,high,Company and its political contributions account.
+p0409,same,high,Associate is a typo.
+p0410,same,high,Spacing and punctuation only.
+p0411,same,high,Acronym in brackets added.
+p0412,same,high,"Same LLC, bracket wording differs."
+p0413,same,high,Mortage is a typo.
+p0414,same,medium,Fairly distinctive name.
+p0415,same,high,PAC spelled out.
+p0416,same,high,Association PAC and its political account.
+p0417,different,medium,Common name; likely two people.
+p0418,different,high,Law firm vs its consulting company.
+p0419,same,high,Assn abbreviation.
+p0420,same,medium,United States looks like a slip for United Services (USAA).
+p0421,same,high,VA abbreviation and registration number.
+p0422,same,high,Same committee with sponsor named.
+p0423,same,high,Both are typos of the same surname.
+p0424,same,medium,Abbreviation of Behavioral Health; Improvement added.
+p0425,same,high,Spacing and capitalisation only.
+p0426,same,high,Company and its PAC.
+p0427,same,medium,Association and its PAC.
+p0428,same,high,"Name shortened, abbreviation."
+p0429,unsure,low,Fairly common name.
+p0430,unsure,low,Name in between; middle initial on both.
+p0431,same,high,VA abbreviation.
+p0432,different,medium,Common name; likely two people.
+p0433,same,medium,Fairly distinctive name.
+p0434,different,high,Mark Miller and Jackson Miller are different candidates.
+p0435,unsure,low,Name in between in commonness.
+p0436,same,high,VA abbreviation.
+p0437,same,high,State added to the same association PAC.
+p0438,same,medium,Action Fund added.
+p0439,same,high,Company and its state campaign account.
+p0440,same,high,Distinctive name.
+p0441,same,medium,Association with its council named.
+p0442,same,high,Automobile vs Auto and association vs its PAC.
+p0443,different,medium,Fairly common name; likely two people.
+p0444,unsure,low,Name in between; middle name on one only.
+p0445,same,high,Punctuation and Co vs Company.
+p0446,different,medium,Common name; likely two people.
+p0447,unsure,medium,Group may be a different company in the family.
+p0448,different,high,Coe and Cole are two real surnames.
+p0449,same,medium,Full company name with Paving and Inc.
+p0450,different,high,A company vs a club run by the company.
+p0451,same,medium,State dropped from the same candidate committee.
+p0452,same,medium,"Chiropractic vs Chiropractors PAC, same state PAC."
+p0453,same,high,Association and its own PAC.
+p0454,same,high,Inc and former brand added.
+p0455,different,high,Common name; likely two people.
+p0456,same,high,Distinctive name.
+p0457,different,medium,Common name; likely two people.
+p0458,same,high,"Association and its PAC, typo."
+p0459,same,high,Registration number added.
+p0460,same,high,Association PAC and its political account.

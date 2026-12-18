@@ -1,0 +1,231 @@
+row,suggestion,confidence,reason
+p0921,different,medium,Common name; Navdeep Singh is shared by many people in the US.
+p0922,same,high,BEH is an abbreviation of Behavioral; same PAC.
+p0923,same,high,Typo (Managment); same PAC.
+p0924,same,high,Same trial lawyers group; one name adds Association.
+p0925,different,medium,Common name; Chris Petersen is shared by many people.
+p0926,same,high,Same organisation; one name is its own PAC or political account.
+p0927,same,high,Same committee name entered once as a committee and once as an individual.
+p0928,different,high,Common name; Christopher Lewis is shared by many people.
+p0929,same,high,Typo (Caroline for Carolina); same company.
+p0930,different,medium,Common name; Eric Schmidt is shared by many people.
+p0931,unsure,medium,UnitedHealth Group and UnitedHealthcare are a parent and a subsidiary; unclear which is meant.
+p0932,unsure,low,Manufacturers and Manufactured may name different associations (manufacturing vs manufactured housing).
+p0933,same,high,Typo (Fullfillment); same company.
+p0934,unsure,low,In-between name; Sandra Brandt is not rare but not very common.
+p0935,unsure,low,In-between name; Patrice is uncommon but Lewis is very common.
+p0936,different,high,Common name; Michael Smith is among the most common US names.
+p0937,same,medium,Same MetLife PAC; one name adds Insurance.
+p0938,same,high,Same mortgage bankers PAC; one name spells out the association.
+p0939,same,high,Same League of Conservation Voters PAC; Voters dropped in one entry.
+p0940,same,medium,Distinctive name; Bezik is a rare surname.
+p0941,same,high,Same company; one name adds Agency Corporation (typo Corporartion).
+p0942,same,high,Same company; one name adds Group.
+p0943,same,medium,"Both appear to be the committee of Angelia Williams Graves, with spelling and a dropped surname."
+p0944,unsure,low,"VA Forest PAC may be a shortened form of Virginia Forest Resources PAC, but this is not certain."
+p0945,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p0946,same,high,Same PAC; one name adds the acronym GM PAC.
+p0947,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p0948,same,medium,Same chiropractic PAC; one entry is truncated.
+p0949,same,high,Same VADPAC exempt account; one name adds Functions.
+p0950,different,high,Different associations: health care vs realtors.
+p0951,same,high,Same county party; one name adds Co.
+p0952,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p0953,unsure,low,In-between name; Gauthier is uncommon but Mary is very common.
+p0954,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p0955,different,medium,Henke and Henle are both real surnames.
+p0956,same,medium,Distinctive name; Burcher is a rare surname.
+p0957,same,medium,Same company; Allied Waste is part of Republic Services and named as care-of.
+p0958,same,medium,Same company; Vantage Data is a shortened form.
+p0959,same,high,Same union; Intl abbreviation and AFL-CIO affiliation added.
+p0960,different,medium,Common name; Michael Pace is shared by many people.
+p0961,different,high,Different associations: sheriffs vs spirits.
+p0962,different,high,Different surnames: Bergner vs Bernert.
+p0963,same,high,Same PAC account; one name adds Inc.
+p0964,same,high,Same organisation; one name is its own PAC or political account.
+p0965,same,medium,Same wood products PAC; one name adds a date-like code and of Virginia.
+p0966,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p0967,different,high,Different associations: oil and gas vs propane gas.
+p0968,different,high,Different local committees: Franklin County vs Franklin-Southampton.
+p0969,same,high,Same organisation; one name is its own PAC or political account.
+p0970,same,high,"Same company; one name adds Companies, Inc."
+p0971,same,high,Same mortgage bankers PAC; abbreviation and spelled-out form.
+p0972,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p0973,same,medium,Same company; one name adds US.
+p0974,same,medium,Heavy Construction PAC appears to be the Heavy Construction Contractors Association PAC.
+p0975,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p0976,same,high,Same PAC; one name adds the acronym.
+p0977,different,high,Common name; Joe Jackson is shared by many people.
+p0978,same,high,Same organisation; one name is its own PAC or political account.
+p0979,same,medium,Distinctive name; Adamec is a rare surname.
+p0980,unsure,medium,"Wyvill vs Wyville may be a typo, but both are real surnames."
+p0981,same,high,Same PAC; one name adds Assoc.
+p0982,same,medium,Distinctive name; Ressel is a rare surname.
+p0983,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p0984,different,medium,Different company in the family: Reynolds American vs its Services Company.
+p0985,same,medium,Wells Fargo and its Virginia employees' PAC; an organisation and its own PAC.
+p0986,different,high,Different surnames: Bowen vs Brown.
+p0987,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p0988,unsure,low,In-between name; Gavin is less common but Miller is very common.
+p0989,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p0990,same,high,Distinctive name; Laffranchini is a rare surname.
+p0991,unsure,medium,"Ruther vs Reuther may be a typo, but both are real surnames."
+p0992,same,high,Same Community Associations Institute Virginia PAC; acronym vs spelled out.
+p0993,same,high,Same foundation; one name adds the acronym.
+p0994,unsure,low,In-between name; McAuliff is uncommon but John is very common.
+p0995,same,high,Distinctive name; Fleur Fairman is rare.
+p0996,different,high,Different associations: automobile dealers vs independent automobile dealers.
+p0997,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p0998,same,high,Same organisation; one name is its own PAC or political account.
+p0999,same,high,Same local union; one name is its political account.
+p1000,same,high,Typo (Bower for Bowers); same hyphenated name.
+p1001,same,high,Distinctive name; Ahkinyala Muata Abdullah is rare.
+p1002,same,medium,Same union; one name is its PAC voluntary fund.
+p1003,same,high,Same association; one name adds its committee registration number.
+p1004,same,high,The Fund for Children and Public Education is the Virginia Education Association's own PAC.
+p1005,different,high,Different associations: maritime vs apartment.
+p1006,same,high,Same organisation; one name is its own PAC or political account.
+p1007,same,medium,"Petroleum and Convenience Marketers appears to be the earlier name of the Petroleum, Convenience and Grocery Association."
+p1008,same,high,Same organisation; one name is its own PAC or political account.
+p1009,same,high,Distinctive name; Schewel is a rare surname.
+p1010,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1011,different,high,Different surnames: Shryock vs Shamrock.
+p1012,same,high,Clean Virginia and its Clean Virginia Fund; an organisation and its own fund.
+p1013,different,high,Common name; Gary Jones is shared by many people.
+p1014,same,medium,American Electric Power and its Committee for Responsible Government PAC.
+p1015,same,high,Same organisation; one name is its own PAC or political account.
+p1016,same,medium,Distinctive name; Wassmer is a rare surname.
+p1017,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1018,different,high,Common name; James Rogers is shared by many people.
+p1019,different,high,Common name; John Berry is shared by many people.
+p1020,different,medium,Different company in the family: NextEra Energy vs NextEra Energy Transmission.
+p1021,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1022,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1023,same,medium,Same Baltimore Washington laborers council PAC; one entry is truncated.
+p1024,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1025,different,high,Narrower group: bankers vs mortgage bankers.
+p1026,same,medium,"Same company; one name adds US, Inc."
+p1027,same,high,Distinctive name; Schewel is a rare surname.
+p1028,same,high,Same PAC; one name spells out Political Action Committee and adds CORPAC.
+p1029,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1030,different,high,Common name; Mark Miller is shared by many people.
+p1031,same,high,Same union; CLC vs acronym UFCW.
+p1032,same,high,Same trial lawyers group; association and its PAC.
+p1033,different,high,Common name; Christopher Brown is shared by many people.
+p1034,unsure,low,In-between name; Dena is uncommon but Dickinson is fairly common.
+p1035,same,medium,National Coalition of Associations looks like a truncated form of the 7-Eleven franchisees coalition.
+p1036,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1037,same,high,Same organisation; one name is its own PAC or political account.
+p1038,same,medium,Wallance looks like a typo of Wallace.
+p1039,same,medium,Distinctive name; Hayes Humphreys is uncommon.
+p1040,same,high,Typo (Wreaker); same company.
+p1041,different,high,Common name; John Walker is shared by many people.
+p1042,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1043,same,high,Same organisation; one name is its own PAC or political account.
+p1044,same,high,Same firm; one name adds Group LLC.
+p1045,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1046,same,high,Distinctive name; Scotto-Lavino is rare.
+p1047,same,high,Same association; one name adds its committee registration number.
+p1048,same,medium,Distinctive name; Helmich is a rare surname.
+p1049,same,high,Typo (Senat); same committee.
+p1050,unsure,low,In-between name; Rigby is uncommon but Robert is very common.
+p1051,different,medium,Common name; Jimmy Rogers is shared by many people.
+p1052,same,high,Same organisation; one name is its own PAC or political account.
+p1053,same,medium,Same Metro Virginia PAC; one name adds an account code.
+p1054,unsure,low,In-between name; William is very common and Robins moderately so.
+p1055,different,high,Different associations: health plans vs realtors.
+p1056,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1057,same,high,Same organisation; one name is its own PAC or political account.
+p1058,same,high,Typo (Womans); same club.
+p1059,same,high,Same organisation; one name is its own PAC or political account.
+p1060,different,high,"National institute vs its Virginia society, a state chapter."
+p1061,same,high,Distinctive name; Babur Mian is rare.
+p1062,same,high,Typo (Commitee); same committee.
+p1063,same,high,Typo (Procurment) and The; same alliance.
+p1064,same,high,Same union; one name adds the acronym.
+p1065,same,high,Typo (Associate); same PAC.
+p1066,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1067,same,high,Distinctive name; Shekar Narasimhan is rare.
+p1068,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1069,unsure,low,In-between name; Myra is uncommon but Levy is fairly common.
+p1070,same,high,Same PAC; one name adds the.
+p1071,same,high,Same organisation; one name is its own PAC or political account.
+p1072,same,high,Same company; one name adds its trade name.
+p1073,unsure,low,In-between name; Susan is very common and Rowland moderately so.
+p1074,unsure,low,In-between name; Nicole and Zambrano are both fairly common.
+p1075,unsure,low,Emily Spence is fairly common; the longer name may or may not be the same person.
+p1076,same,high,Same bankers PAC; one name adds Association.
+p1077,different,high,Common name; John Wilson is shared by many people.
+p1078,same,high,Same organisation; one name is its own PAC or political account.
+p1079,same,high,Same group; one name is its non-federal account.
+p1080,same,high,Same State Farm PAC; Agents dropped in one entry.
+p1081,different,medium,Barley and Bailey are both real surnames.
+p1082,same,high,Same union; COPE is its political arm.
+p1083,same,high,Same organisation; one name is its own PAC or political account.
+p1084,same,medium,Same company; one name adds Holdings Inc.
+p1085,same,medium,Distinctive name; Alice Hirata is uncommon.
+p1086,unsure,low,"Hoffman vs Hoffmann may be a typo, but both are real surnames."
+p1087,same,medium,Distinctive name; the double surname Vasquez Luna is uncommon.
+p1088,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1089,same,medium,Accounts of the same VADPAC; one adds a letter suffix.
+p1090,unsure,low,In-between name; Bryan Slaughter is not rare but not very common.
+p1091,unsure,low,CO-OP PAC may or may not be the same cooperative PAC as Co-Op Power PAC.
+p1092,same,high,Typo (Resoort); same PAC.
+p1093,same,high,Manufacturing vs Manufactured appears to be a typo; same housing association PAC.
+p1094,different,medium,Common name; Emily McCoy is shared by many people.
+p1095,same,high,Same organisation; garbled version of National Conference of State Legislatures.
+p1096,unsure,low,"In-between name; Troy W Morgan with the same middle initial, but Morgan is common."
+p1097,same,high,Same organisation; one name is its own PAC or political account.
+p1098,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1099,same,high,Same organisation; one name is its own PAC or political account.
+p1100,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1101,same,high,Same union; one name is its Committee on Political Education.
+p1102,same,high,Same organisation; one name is its own PAC or political account.
+p1103,same,medium,Community Associations Institute and its Virginia PAC.
+p1104,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1105,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1106,same,medium,Two accounts (H and S) of the same VADPAC.
+p1107,same,high,Same company; one entry is truncated.
+p1108,same,high,Same association PAC; one entry is truncated.
+p1109,same,medium,Distinctive name; Sanket Acharya is uncommon in the US.
+p1110,different,high,Wider group: beer wholesalers vs beer and wine wholesalers.
+p1111,same,medium,Both look like typos of one surname (Peddibhotla); distinctive name.
+p1112,same,high,Same organisation; one name is its own PAC or political account.
+p1113,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1114,unsure,medium,PPE Casino Resorts Petersburg may be a separate company in the PPE family.
+p1115,same,high,Same organisation; one name is its own PAC or political account.
+p1116,different,high,National union vs its Local 32BJ.
+p1117,different,high,Different chamber: House vs Senate caucus.
+p1118,different,high,Different surnames: Brightman vs Bright.
+p1119,different,high,Common name; John Lynch is shared by many people.
+p1120,different,high,Common name; Douglas Brown is shared by many people.
+p1121,different,high,Common name; Michael Moore is shared by many people.
+p1122,unsure,low,In-between name; Wein is uncommon but Nancy is very common.
+p1123,different,high,Common name; David Smith is among the most common US names.
+p1124,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1125,different,high,Common name; Jennifer Smith is very common.
+p1126,same,high,Same organisation; one name is its own PAC or political account.
+p1127,different,high,Different surnames: Brown vs Bowen.
+p1128,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1129,same,high,Same law firm; punctuation and Attorneys at Law added.
+p1130,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1131,same,medium,Virginia State Police PAC appears to be the association's PAC.
+p1132,same,high,Typo (Middles); same committee.
+p1133,same,high,Same PAC; one name adds of Virginia.
+p1134,different,medium,Regional branch: United Steelworkers District 8 vs the national union.
+p1135,same,high,Same law firm; punctuation and Law Firm added.
+p1136,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1137,same,medium,Rx Care and Pharmacist Care appear to be the same pharmacists PAC.
+p1138,same,medium,Distinctive name; Rees Shearer is uncommon.
+p1139,same,high,Same organisation; one name is its own PAC or political account.
+p1140,same,medium,Accounts of the same VADPAC; one adds the S suffix.
+p1141,different,high,Different middle names: Mary Bessie vs Mary Catherine Smith.
+p1142,same,high,Same company; one entry has a truncated suffix.
+p1143,same,high,Distinctive name; Hicks-Thomas with and without the hyphen.
+p1144,different,medium,Common name; John Hastings is shared by many people.
+p1145,same,high,"Same organisation; the names differ only in spelling, abbreviation or punctuation."
+p1146,same,high,Same organisation; one name is its own PAC or political account.
+p1147,different,high,Common name; Margaret Williams is shared by many people.
+p1148,same,high,Same PAC; one name adds the acronym.
+p1149,same,high,Same PAC; one name adds CORPAC.
+p1150,same,medium,Distinctive name; Borgard is a rare surname.

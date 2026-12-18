@@ -1,0 +1,231 @@
+row,suggestion,confidence,reason
+p1151,different,medium,"Common name; one adds a middle name, probably two people."
+p1152,unsure,low,Fairly uncommon surname with a common first name; in between.
+p1153,same,medium,AgPAC is the Farm Bureau PAC; organisation and its own PAC.
+p1154,same,high,Typo in Convenience and PAC/Association added; same association.
+p1155,same,medium,Distinctive name; one adds a middle initial.
+p1156,same,high,Abbreviation and registration number only.
+p1157,same,high,Only Fund added.
+p1158,unsure,low,Associates may name a specific firm or be the full name of a truncated entry.
+p1159,same,high,Only VA abbreviated.
+p1160,same,medium,Distinctive name.
+p1161,different,high,Hospital association vs spirits association.
+p1162,same,high,Only VA abbreviated and apostrophe.
+p1163,same,medium,"Same law firm, one with PLLC and one with its trade description."
+p1164,same,medium,Truncated name of the same VADPAC exempt account.
+p1165,different,high,Spirits association vs sheriffs association.
+p1166,same,high,Typo in Healthcare.
+p1167,same,medium,Company and its own employee political fund.
+p1168,different,high,Common name.
+p1169,different,high,Common name.
+p1170,different,medium,Public affairs firm vs a PAC with a generic shared name.
+p1171,same,high,Distinctive name; only capitalisation differs.
+p1172,different,medium,Common name.
+p1173,different,high,Walker and Waller are both real surnames.
+p1174,same,high,Typo in Women's.
+p1175,same,high,Organisation and its own PAC.
+p1176,same,medium,Fairly distinctive name.
+p1177,same,high,Transposed letters in Azlan.
+p1178,different,high,Greer and Green are both real surnames.
+p1179,unsure,low,Common surname with a less common first name; in between.
+p1180,different,high,Common name.
+p1181,different,high,Spirits association vs sheriffs association.
+p1182,same,high,Spacing only.
+p1183,same,high,Only VA abbreviated.
+p1184,same,high,Distinctive name.
+p1185,same,high,Distinctive name.
+p1186,same,high,Abbreviations only.
+p1187,same,high,One word dropped from the same insurer name.
+p1188,same,high,Typo in Services.
+p1189,different,medium,Health plans company vs the wider health system; different company in the family.
+p1190,different,high,Common name.
+p1191,different,high,Common name.
+p1192,different,medium,Common name.
+p1193,different,medium,Common name.
+p1194,different,medium,Common name.
+p1195,unsure,low,Moderately uncommon name; in between.
+p1196,same,high,Acronym in brackets only.
+p1197,same,high,Typo in Federation.
+p1198,different,high,Amazon Services vs Amazon Web Services; different companies in the family.
+p1199,same,high,Apostrophe and abbreviation only.
+p1200,same,medium,Kukle looks like a typo of the distinctive surname Kukla.
+p1201,different,medium,Fairly common name.
+p1202,different,high,Common name.
+p1203,different,medium,County vs county Democratic committee; different bodies.
+p1204,unsure,low,Distinctive surname but a family with several members of this name.
+p1205,unsure,low,Moderately common name in some communities; in between.
+p1206,same,high,"Typo, Inc and PAC added."
+p1207,same,high,Transposed letters in a distinctive surname.
+p1208,same,medium,Holding LLC added to the same company name.
+p1209,different,high,Sheriffs association vs spirits association.
+p1210,different,high,Statewide association vs Central Virginia regional association.
+p1211,same,high,Abbreviation only.
+p1212,different,high,Dental association vs hospital association.
+p1213,different,medium,Pease and Peace are both real surnames.
+p1214,same,high,PAC spelled out and Fund added.
+p1215,different,high,Common name.
+p1216,same,medium,"Vision Care, Inc. added to the same company name."
+p1217,different,high,Bowes and Bowers are both real surnames.
+p1218,unsure,low,Moderately common name; in between.
+p1219,same,high,Same name entered once as a person and once as a committee.
+p1220,same,high,Abbreviations only.
+p1221,same,high,"Abbreviations, Inc and PAC added."
+p1222,same,high,Non-Federal account label added.
+p1223,same,high,"Typo, abbreviation and PAC added."
+p1224,unsure,low,Moderately common name; in between.
+p1225,different,high,Carron and Carson are both real surnames.
+p1226,same,high,Company vs Co. only.
+p1227,same,medium,Subsidiaries added to the same company name.
+p1228,same,medium,Fairly distinctive name; one adds a middle name.
+p1229,different,high,Amazon.com Services vs Amazon.com Web Services; different companies in the family.
+p1230,different,medium,Different lettered accounts (N vs S) of the same party PAC.
+p1231,unsure,low,National institute vs its Virginia PAC; may be a state-level body.
+p1232,same,high,Abbreviations only.
+p1233,different,medium,Common name.
+p1234,unsure,low,Moderately uncommon name; in between.
+p1235,same,medium,Association of dropped from the same association name.
+p1236,same,high,Surname dropped from the same candidate committee name.
+p1237,same,high,Typo in Association.
+p1238,same,high,Distinctive name; initials added.
+p1239,same,high,Shortened form of the same association fund name.
+p1240,same,medium,Shortened form of the same association PAC.
+p1241,same,medium,Company and its own employee political fund.
+p1242,same,high,Typo in Society.
+p1243,unsure,low,Moderately common name; in between.
+p1244,unsure,low,Less common first name spelling with a common surname; in between.
+p1245,same,medium,Fairly distinctive name.
+p1246,unsure,low,Moderately common name; in between.
+p1247,same,medium,Operating subsidiary name added to the same company.
+p1248,same,high,Distinctive name.
+p1249,same,high,Account added only.
+p1250,same,high,Holdings vs Holding and punctuation only.
+p1251,same,high,P.C. added only.
+p1252,same,high,PAC spelled out and acronym added.
+p1253,different,low,"Common name, though both carry the same middle initial."
+p1254,different,high,Wilson and Wilkinson are different surnames.
+p1255,same,medium,Distinctive name.
+p1256,same,medium,Distinctive surname; one adds a middle initial.
+p1257,same,high,Acronym in brackets only.
+p1258,same,high,Distinctive name.
+p1259,different,high,Common name.
+p1260,unsure,low,Moderately uncommon name; in between.
+p1261,same,high,Services vs Service only.
+p1262,unsure,low,Moderately common name; in between.
+p1263,same,high,Distinctive name; middle initial and capitalisation differ.
+p1264,unsure,low,Moderately uncommon name; in between.
+p1265,same,medium,Fairly distinctive name.
+p1266,different,high,McCandlish and McClish are different surnames.
+p1267,same,high,Typos in Fulfillment.
+p1268,same,high,"Abbreviations, typo, Inc and PAC only."
+p1269,unsure,low,Moderately uncommon name; in between.
+p1270,same,high,PAC spelled out.
+p1271,same,high,Only VA abbreviated.
+p1272,same,high,Acronym in brackets only.
+p1273,same,high,Of dropped only.
+p1274,same,high,Plural and brackets only.
+p1275,unsure,low,Moderately uncommon name; in between.
+p1276,same,high,Only VA abbreviated.
+p1277,different,high,Common name.
+p1278,same,high,Abbreviation and acronym only.
+p1279,same,medium,Distributing vs Distribution looks like a spelling variant.
+p1280,different,high,Common name.
+p1281,same,high,PAC spelled out with a typo.
+p1282,unsure,low,Moderately common name; in between.
+p1283,different,high,Harris and Harrison are different surnames.
+p1284,same,high,Political Fund vs PAC of the same company.
+p1285,unsure,low,Moderately uncommon name; in between.
+p1286,same,medium,Cooperative and its own PAC.
+p1287,different,high,Coe and Cole are both real surnames.
+p1288,different,high,Common name.
+p1289,unsure,low,Moderately common name; in between.
+p1290,same,high,Abbreviations and PAC only.
+p1291,different,high,Common name.
+p1292,same,high,Association and acronym dropped only.
+p1293,same,high,Abbreviation only.
+p1294,different,high,Health care association vs realtors association.
+p1295,same,high,Abbreviation and spacing only.
+p1296,different,medium,Association vs a services company run under it.
+p1297,different,high,Spirits association vs hospital association.
+p1298,same,medium,FBO label added to the same company name.
+p1299,unsure,low,Fairly common surname with a less common first name; in between.
+p1300,same,high,Company vs GM only.
+p1301,same,high,Association added with a typo.
+p1302,same,high,Abbreviations only.
+p1303,unsure,low,Moderately common name; in between.
+p1304,same,high,Typo variants of the same distinctive surname.
+p1305,same,high,Organisation and its own PAC.
+p1306,same,medium,Association and its own PAC.
+p1307,different,high,CPAs society vs architects society.
+p1308,same,medium,Action Fund added to the same organisation name.
+p1309,different,medium,Common name.
+p1310,same,high,Association and its own PAC.
+p1311,different,high,Cable PAC vs Chamber PAC.
+p1312,unsure,low,National institute vs its Virginia PAC; may be a state-level body.
+p1313,same,high,Distinctive name.
+p1314,different,high,Realtors association vs educators association.
+p1315,same,high,Plural and PAC spelled out only.
+p1316,same,high,Employee vs Employees only.
+p1317,same,high,Account vs Accounts only.
+p1318,same,medium,Of dropped and AC added to the same chapter name.
+p1319,same,high,Acronym in brackets only.
+p1320,different,high,Common name.
+p1321,unsure,low,Moderately uncommon name; in between.
+p1322,same,high,Abbreviation and PAC only.
+p1323,different,high,Radiology vs urology.
+p1324,same,high,Abbreviation and PAC only.
+p1325,same,high,Distinctive name.
+p1326,same,high,Distinctive name; middle initial and capitalisation differ.
+p1327,same,high,Division name spelled out only.
+p1328,same,high,Abbreviation and of only.
+p1329,unsure,low,Common surname with a less common first name; in between.
+p1330,unsure,low,Moderately uncommon name; in between.
+p1331,different,low,Fairly common name.
+p1332,same,high,Abbreviations only.
+p1333,same,medium,& Storage added to the same company name.
+p1334,same,high,Bottling Co. added to the same company name.
+p1335,same,high,Distinctive name with the same suffix; one adds a middle name.
+p1336,same,high,"Abbreviations, Inc and PAC only."
+p1337,unsure,low,Moderately common name; in between.
+p1338,different,medium,Common name.
+p1339,different,high,Common name.
+p1340,same,high,Only VA abbreviated.
+p1341,same,high,Distinctive name with the same suffix; middle name abbreviated.
+p1342,unsure,low,Moderately common name; in between.
+p1343,same,high,PAC spelled out only.
+p1344,same,high,Abbreviation and PAC only.
+p1345,same,medium,Abbreviation and AC added only.
+p1346,different,high,Common name.
+p1347,unsure,low,National institute vs its Virginia PAC; may be a state-level body.
+p1348,unsure,medium,Grocery vs Marketers in the name; may be a rename or a different association.
+p1349,different,medium,Common name.
+p1350,same,high,Only VA abbreviated.
+p1351,unsure,low,Moderately uncommon name; in between.
+p1352,different,medium,Common name.
+p1353,unsure,medium,Generic bottler name could be a different Coca-Cola bottling company.
+p1354,same,high,Middle initial added only.
+p1355,same,high,Only VA abbreviated.
+p1356,unsure,low,Moderately uncommon name; in between.
+p1357,same,medium,Fairly distinctive name.
+p1358,same,medium,Shortened form of the same association.
+p1359,unsure,low,Government label may name a separate government affairs arm of the firm.
+p1360,different,high,Templeton and Temple are different surnames.
+p1361,same,high,Spacing and typo only.
+p1362,different,medium,National association vs its Virginia chapter.
+p1363,same,high,Typo in Association.
+p1364,same,high,"Abbreviations, Inc and PAC only."
+p1365,different,high,International union vs its Local 400.
+p1366,unsure,low,Apartment Association vs Apartment Management Association may be different bodies.
+p1367,different,high,Common name.
+p1368,same,high,Abbreviation and acronym only.
+p1369,different,high,Keeler and Keefer are both real surnames.
+p1370,same,high,Abbreviation and typo only.
+p1371,same,high,Acronym in brackets only.
+p1372,same,medium,Companies LLC added to the same company name.
+p1373,unsure,low,Moderately uncommon name; in between.
+p1374,same,high,Only VA abbreviated.
+p1375,unsure,low,Moderately uncommon name; in between.
+p1376,different,high,Apartment association vs optometric association.
+p1377,unsure,low,Lettered account H vs an unlettered entry of the party PAC.
+p1378,different,medium,Common name.
+p1379,same,high,Abbreviation and former-name note only.
+p1380,different,high,Common name.

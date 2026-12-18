@@ -225,3 +225,18 @@ twice). Rulings already made stay in the file and keep applying. A filter that a
 shared start to look alike was tried and dropped: at every setting it lost more pairs ruled the same than pairs
 ruled different. Timed on 17,500 made-up names: 13 seconds. The number of pairs on the real data is not known until
 the user's rebuild.
+
+2026-12-18, first read of the 1,714 pairs listed by the wider search: one model rater per batch, eight batches,
+by the user's choice ("one model rater"). Prompt: `pair_rater/method/rater_prompt.md`; inputs, the key and each
+rater's helper script: `pair_rater/work/`; outputs: `pair_rater/rater/`; built by `scripts/funder_pairs.py`.
+Same-name people under different ZIP codes were judged by how common the name is, by the user's rule ("If it is a
+unique looking name then no [not separate]. If it's David Frederick, yes they are separate, probably"). How common
+a name is was judged from the model's general knowledge, with no name-frequency data.
+Blind test: 122 pairs the user had already ruled were mixed in unmarked. The rater agreed on 113 (73 of 80 ruled
+same, 40 of 42 ruled different). Of the 9 disagreements, 6 were "unsure" and 2 followed the user's new name rule
+over an older ruling (David Frederick, now "common name"). 1 was a confident disagreement: Virginia Beverage
+Association and its own PAC, rated same, where the earlier ruling (made by the agent's web search, not by the
+user) said different.
+Suggestions for the 1,714 (`pair_rater/pair_suggestions.csv`, unsure and low confidence first): same 1,105,
+different 388, unsure 221. Every suggestion is "one rater, unchecked"; nothing is written to
+`possible_same_funder.csv` until the user rules.
