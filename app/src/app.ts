@@ -7,10 +7,12 @@ type Cell = 'A' | 'B' | 'y' | 'n' | '-' | ''; // counted toward an end; vote on 
 type Motion = 'report' | 'kill' | 'other'; // what a committee voted on; only report and kill have a direction
 interface Topic { id: string; question: string; end_a: string; end_b: string }
 interface TopicCard extends Topic { subject_id: string; bills: Record<End, number>; contested: Record<End, number> }
-interface Tally { yeas: number; nays: number; contested: boolean; date: string; history_raw: string; lis_url: string }
+type Division = 'near-unanimous' | 'party-line' | 'cross-party' | ''; // '' = cannot be said (a voter's party unknown)
+interface Tally { yeas: number; nays: number; contested: boolean; division: Division; date: string; history_raw: string; lis_url: string }
 interface Member { id: string; body: BodyName; party: string; district: string; name: string }
-interface CommitteeVote { body: BodyName; stage: string; name: string; motion: Motion; failed?: boolean; yeas: number; nays: number; contested: boolean; date: string; history_raw: string }
-interface Bill { id: string; number: string; title: string; lis_url: string; end: End; centrality: 'main' | 'secondary'; reason: string; votes: Partial<Record<BodyName, Tally>>; committee: CommitteeVote[] }
+interface CommitteeVote { body: BodyName; stage: string; name: string; motion: Motion; failed?: boolean; yeas: number; nays: number; contested: boolean; division: Division; date: string; history_raw: string }
+interface Bill { id: string; number: string; title: string; lis_url: string; end: End; centrality: 'main' | 'secondary'; reason: string; votes: Partial<Record<BodyName, Tally>>; committee: CommitteeVote[];
+  outcome: string | null; outcome_chamber: string | null; outcome_place: string | null; outcome_date: string | null; outcome_raw: string | null }
 // cbills: bills with no final passage vote in the chamber and a committee vote with a direction; ccells are their cells.
 interface Chamber { bills: string[]; cbills: string[]; members: (Member & { cells: Cell[]; ccells: Cell[] })[] }
 interface TopicPage { topic: Topic; bills: Bill[]; chambers: Record<BodyName, Chamber> }
@@ -103,13 +105,29 @@ function endsLegend(topic: Topic): HTMLElement {
 function tallyLink(t: Tally | undefined): Kid {
   if (!t) return h('span', { class: 'small' }, 'no final passage vote');
   return [h('a', { class: 'data', href: t.lis_url, title: t.history_raw + ' (' + t.date + ')' }, t.yeas + '-' + t.nays),
-    t.contested ? '' : h('span', { class: 'small' }, ' uncontested')];
+    divisionNote(t.division)];
+}
+
+const DIVISION_SAYS: Record<string, string> = { 'near-unanimous': 'near-unanimous', 'party-line': 'party-line', 'cross-party': 'split across parties' };
+const DIVISION_TITLE = 'Near-unanimous: the smaller side is under 10% of Yes plus No. Party-line: in each party at least 90% voted one way, the two parties opposite. Split across parties: any other vote.';
+
+function divisionNote(d: Division): Kid {
+  return d ? h('span', { class: 'small', title: DIVISION_TITLE }, ' ' + DIVISION_SAYS[d]) : null;
+}
+
+const CHAMBER: Record<string, string> = { H: 'House', S: 'Senate' };
+
+function outcomeLine(b: Bill): Kid {
+  if (!b.outcome) return h('div', { class: 'small' }, 'Outcome not found by us');
+  const where = [b.outcome_chamber ? CHAMBER[b.outcome_chamber] : '', b.outcome_place].filter(Boolean).join(', ');
+  return h('div', { class: 'small', title: (b.outcome_raw || '') + ' (' + (b.outcome_date || '') + ')' },
+    'Outcome: ' + b.outcome + (where ? ' (' + where + ')' : ''));
 }
 
 function committeeVotes(b: Bill): Kid {
   if (!b.committee.length) return h('span', { class: 'small' }, 'no committee vote with names');
   return b.committee.map(c => h('div', { title: c.history_raw + ' (' + c.date + ')' },
-    c.name + ': ', h('span', { class: 'data' }, c.yeas + '-' + c.nays), ', ' + c.motion + (c.failed ? ' (failed)' : '')));
+    c.name + ': ', h('span', { class: 'data' }, c.yeas + '-' + c.nays), ', ' + c.motion + (c.failed ? ' (failed)' : ''), divisionNote(c.division)));
 }
 
 function summary(topic: Topic, a: number, n: number): string {
@@ -208,7 +226,7 @@ async function topicView(id: string): Promise<View> {
           'yeas-nays and the motion voted on (report the bill, kill it, or other). Bill numbers link to the bill on LIS.'),
         h('thead', null, h('tr', null, ['Bill', 'Moves toward', 'Why', 'House', 'Senate', 'Committee'].map(t => h('th', { scope: 'col' }, t)))),
         h('tbody', null, d.bills.map(b => h('tr', null,
-          h('th', { scope: 'row' }, h('a', { class: 'data', href: b.lis_url }, b.number), h('div', { class: 'small' }, b.title)),
+          h('th', { scope: 'row' }, h('a', { class: 'data', href: b.lis_url }, b.number), h('div', { class: 'small' }, b.title), outcomeLine(b)),
           h('td', null, endWords(d.topic, b.end), b.centrality === 'secondary' ? h('div', { class: 'small' }, 'Side provision of this bill: listed, not counted.') : null),
           h('td', null, b.reason),
           h('td', null, tallyLink(b.votes.House)),

@@ -1,0 +1,79 @@
+topic_id,direction_id,end_a_side,reason
+local-land-use-03,D04,2,"End A expands local authority to exclude manufactured homes, while end B makes localities allow them."
+local-land-use-04,D04,2,End A expands which localities may set affordable-unit requirements.
+local-land-use-04,D01,1,End A widens requirements for affordable units or payments placed on developers.
+local-land-use-05,D04,2,End A authorizes localities to decide rent limits.
+local-land-use-05,D01,1,End A allows a limit on how much landlords may raise rent.
+local-land-use-05,D12,2,"End A caps rent increases, moving rent cost risk from tenant toward landlord."
+local-land-use-06,D04,2,End A expands which localities may charge impact fees.
+local-land-use-06,D07,1,End A widens a fee on development that works as a tax.
+local-land-use-07,D03,1,End A sets or shortens deadlines localities must meet.
+local-land-use-08,D04,2,End A expands local grounds to disapprove wireless structures; end B limits them or requires localities to allow them.
+local-land-use-09,D04,2,End A expands what noise sources localities may regulate.
+local-land-use-10,D15,1,End A expands when a landowner's right to develop is fixed against later zoning.
+local-land-use-11,D04,2,End A adds housing finance powers for localities and their authorities.
+local-land-use-11,D06,1,"End A adds powers to grant, lend or bond public money for housing."
+local-land-use-12,none,,District versus at-large election does not fall along any listed direction.
+local-land-use-13,D04,2,End A expands where a locality may decide to prohibit firearms.
+local-land-use-14,D03,1,End A adds subjects a locality must address in its plan.
+local-land-use-15,D07,1,End A raises or keeps the vehicle tax; end B lowers or eliminates it.
+police-prisons-01,D03,1,End A prohibits or conditions state and local agencies' help to federal immigration authorities.
+police-prisons-02,D03,1,End A places face-covering and identification rules on officers.
+police-prisons-02,D09,1,End A requires officers to display identification.
+police-prisons-03,D13,1,End A permits camera enforcement in more places and for more violations.
+police-prisons-04,D03,1,"End A requires policies, training and inventories of law enforcement."
+police-prisons-04,D09,1,End A requires public inventories and disclosure of police AI use.
+police-prisons-05,D03,1,End A requires public bodies to get a warrant in more situations.
+police-prisons-05,D13,2,End A holds back public drone use pending a warrant.
+police-prisons-06,D03,2,"End A widens the grounds on which officers may stop or search, loosening limits on police."
+police-prisons-07,D03,1,End A requires prisons to allow more visits and limits suspensions.
+police-prisons-08,D03,1,End A adds standards jails must meet for attorney access.
+police-prisons-09,D03,1,End A limits isolated confinement and adds reviews by facilities.
+police-prisons-10,D03,1,End A requires custody facilities to provide more education and program hours.
+police-prisons-11,D03,1,End A adds reporting duties and outside oversight for prisons and jails.
+police-prisons-11,D09,1,End A adds reports prisons and jails must make.
+police-prisons-12,D03,1,End A adds hearings and cause requirements before public employers discipline officers.
+police-prisons-13,D06,1,End A raises pay or extends paid benefits to more officers.
+police-prisons-14,D11,1,End A requires officers in schools; end B removes that requirement.
+police-prisons-15,D08,1,End A adds offenses that bar a prisoner from seeking release.
+police-prisons-15,D10,2,End A narrows which prisoners may petition for release.
+professions-01,D16,1,End A requires a Virginia-issued license rather than accepting other states' licenses.
+professions-01,D10,2,End A narrows who may practice in Virginia on another state's license.
+professions-02,D16,1,End A adds conditions for applicants licensed elsewhere to enter.
+professions-02,D10,2,End A adds conditions that fewer out-of-state applicants will meet for a license.
+professions-03,D16,1,End A narrows the scope of practice of non-physician practitioners.
+professions-04,D16,1,End A requires a practice agreement with a physician before practicing.
+professions-05,D02,1,End A adds a required training course for license holders.
+professions-06,D02,1,End A adds checks and disqualifying conditions on license applicants and holders.
+professions-07,D16,1,End A requires a license for work that does not need one now.
+professions-07,D02,1,End A places a license requirement on workers not now required to hold one.
+professions-08,D16,1,"End A adds an exam, education or experience requirement for entry."
+professions-09,D03,1,End A caps the fees licensing bodies may charge and requires refunds.
+professions-09,D07,2,End A caps or lowers fees charged to license holders.
+professions-10,D02,1,"End A adds identity, training and recordkeeping duties on notaries."
+professions-11,D01,1,End A prohibits or adds liability for chatbot operators.
+professions-11,D13,2,End A restricts chatbots from giving licensed-practice advice.
+professions-11,D16,1,End A keeps licensed-practice advice to licensed professionals.
+professions-12,D01,1,End A adds supervision requirements and penalties on such clinics.
+reproductive-01,D02,1,End A narrows when an abortion may lawfully be performed.
+reproductive-01,D10,2,End A removes or narrows a legal right to an abortion.
+reproductive-02,D01,1,End A adds duties and penalties on abortion providers.
+reproductive-03,D02,1,End A limits who may obtain or use contraceptives.
+reproductive-03,D10,2,End A narrows or removes a legal right to contraceptives.
+reproductive-04,D01,1,End A requires health plans to cover more services.
+reproductive-04,D12,2,End A lowers what the patient pays and moves cost to the insurer.
+reproductive-05,D09,2,End A limits the collection and disclosure of identifiable information.
+reproductive-06,D01,1,"End A adds supervision, disclosure or penalty requirements on clinics."
+reproductive-07,D06,1,End A adds or expands state-paid services and coverage.
+reproductive-08,D03,1,End A prohibits Virginia officers and courts from assisting other states.
+state-government-01,none,,Choosing a year-round clock does not fall along any listed direction.
+state-government-02,D10,2,End A narrows when retirees may return to work and keep a pension.
+state-government-03,D06,1,End A adds job categories to enhanced retirement plans or raises service credit.
+state-government-04,D06,1,End A adds covered positions or benefits paid under the Act.
+state-government-05,D06,1,End A adds coverage and raises state health insurance credits.
+state-government-06,D03,1,End A requires public employers to negotiate.
+state-government-06,D10,1,End A gives public employees the right to bargain collectively.
+state-government-07,D03,1,End A adds set-asides and spending goals that bind public purchasing.
+state-government-08,D03,1,End A adds bid preferences and purchase goals that bind public purchasing.
+state-government-09,D01,1,End A adds wage and labor conditions on contractors and incentive recipients.
+state-government-10,D03,1,End A limits public bodies' use of cooperative procurement.

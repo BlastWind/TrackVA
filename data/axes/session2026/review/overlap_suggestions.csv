@@ -1,0 +1,199 @@
+pair,suggestion,home_subject,ends,reason
+P001,same,housing,aligned,Both ask whether the state makes localities allow housing by right; the housing topic holds most bills and also covers approval-time limits.
+P002,same,criminal,aligned,"Both ask how criminal cases treat defendants with mental illness or intellectual or developmental disability, with nearly the same ends."
+P003,same,labor,aligned,Both ask what wage and workforce conditions attach to public contracts and state incentives; labor holds more bills.
+P004,same,local-land-use,aligned,Identical question on local authority to require affordable units in new development.
+P005,overlap,,,Where manufactured homes may go is a narrower housing-placement question inside the broader by-right housing topic.
+P006,same,taxes,aligned,Both ask whether regional taxes and fees dedicated to transportation are imposed or raised.
+P007,same,professions,aligned,Both ask what non-physician practitioners may do; the professions wording is the more general statement and holds more bills.
+P008,same,housing,aligned,All first-time homebuyer tax bills sit in the broader homebuyer-assistance topic along the same axis.
+P009,same,police-prisons,aligned,Same question on rules for law-enforcement use of artificial intelligence.
+P010,same,police-prisons,aligned,Both ask how far state and local agencies may assist federal immigration enforcement.
+P011,overlap,,,"Reproductive and fertility coverage is a subset of insurance coverage mandates, and the reproductive topic also covers patient cost."
+P012,same,taxes,flipped,"Both ask how much military and federal-service retirement income is subtracted from state taxable income, with ends in opposite order."
+P013,same,taxes,aligned,"Same question on a tax specific to firearms, ammunition and accessories."
+P014,overlap,,,"Both cover immigration enforcement at schools, but the civil-rights topic adds other places and the k12 topic adds enrolment by immigration status."
+P015,same,criminal,aligned,"The collection-period bills fit within the broader topic on court fines and costs and how they are collected, along the same axis."
+P016,same,k12,aligned,"The local school-construction sales tax is one of the funding tools covered by the k12 topic, and all its bills are shared."
+P017,overlap,,,"Tax relief for owners of below-market rentals partly overlaps public money for building lower-cost housing, but concerns operating rentals rather than development."
+P018,same,transportation,aligned,Identical question on conditions for operating autonomous vehicles on public roads.
+P019,same,taxes,aligned,Same question on property tax relief for surviving spouses of service members and disabled veterans.
+P020,same,alcohol-cannabis-gaming,aligned,Same question on where and how patients may obtain and use medical cannabis.
+P021,overlap,,,"The behavioral-social topic combines Medicaid services and eligibility, while the health-care topic covers services only."
+P022,overlap,,,Speed-camera locations are a narrower part of the broader question on where traffic cameras may be used.
+P023,same,veterans-emergency,aligned,Same question on whether a fee may be charged for help with a veterans' benefits claim.
+P024,same,k12,aligned,Same question on designating sports teams by biological sex; most bills concern school teams.
+P025,same,business-consumer,aligned,"Home-insurance factors are a case of the general question on factors any insurer may use, along the same axis."
+P026,same,labor,aligned,Filing time and employer coverage for discrimination complaints sit within the reach of employment discrimination law.
+P027,overlap,,,"Schools' use of immigration status is one half of the k12 topic, which also covers enforcement access to schools."
+P028,same,labor,aligned,Same question on minimum pay and disclosure owed by ride-hailing companies to drivers.
+P029,same,courts-civil,flipped,Both ask how much of a debtor's money creditors can reach; the ends run in opposite order.
+P030,overlap,,,Veteran suicide-prevention programs are a narrower group within general suicide-prevention and mental-health programs.
+P031,overlap,,,Where cameras may be used and what rules camera programs must follow are related but distinct questions about traffic cameras.
+P032,overlap,,,Employment discrimination is one setting within the general question of what anti-discrimination law covers.
+P033,same,housing,aligned,Both ask whether rent increases may be capped; the housing topic also covers state caps.
+P034,overlap,,,Civil arrests at courthouses are one of the places covered by the broader topic on immigration enforcement at named places.
+P035,same,agriculture-animals,aligned,Both ask which acts toward animals are crimes and how severely they are punished.
+P036,overlap,,,Which convictions and orders bar firearm possession is a narrower question inside general firearm possession and transfer restrictions.
+P037,overlap,,,Local parking minimums are a distinct zoning question that some by-right housing bills also address.
+P038,overlap,,,State housing subsidies and the financing powers of local housing authorities are different questions that share some bills.
+P039,overlap,,,"AI disclosure in political ads is one use covered by the broader voice-and-likeness topic, which also reaches non-political uses."
+P040,different,,,Help for homebuyers and the financing powers of local housing authorities are separate questions that a few bills touch together.
+P041,overlap,,,Teacher licensure requirements are one occupation within the general question of entry requirements for licensed occupations.
+P042,overlap,,,Freight-train crew size is one working-condition standard within the broader workplace-standards topic.
+P043,same,civil-rights,aligned,Identical question on the constitutional definition of marriage.
+P044,same,elections,aligned,Identical question on when a person convicted of a felony regains the right to vote.
+P045,same,local-land-use,aligned,Identical question on local authority to deny wireless facilities.
+P046,same,taxes,aligned,Same question on the local tax on personal vehicles.
+P047,same,elections,aligned,Same question on electing local governing bodies by district or at large.
+P048,overlap,,,Farm-worker coverage is a narrower part of the question on the minimum wage and which workers it covers.
+P049,same,firearms,aligned,Same question on conduct standards and civil liability for firearm businesses.
+P050,same,police-prisons,aligned,Both ask when government may use drones without a warrant; the police-prisons wording covers all public bodies.
+P051,overlap,,,Vehicle fees for veterans are one of the fee exemptions in the broader veterans fee topic.
+P052,same,behavioral-social,aligned,Same question on public funding and eligibility for child care and early education.
+P053,same,k12,aligned,Same question on what schools must do about student mental health.
+P054,overlap,,,"AI use in instruction is one part of the broader question on student use of phones, screens and AI at school."
+P055,overlap,,,"The right to sue over a likeness is one remedy within the broader voice-and-likeness topic, which also covers consent and labelling."
+P056,same,technology-privacy,aligned,"Both ask what restrictions apply to AI chatbot operators, including toward minors."
+P057,overlap,,,Algorithmic rent pricing is one part of the broader topic on prices and rents set from personal data or algorithms.
+P058,same,labor,aligned,Same question on collective bargaining by public employees.
+P059,overlap,,,The preference for Virginia-grown food is one case of the broader preference for Virginia products and firms in purchasing.
+P060,same,health-care,aligned,Same question on rules for pharmacy benefits managers.
+P061,overlap,,,Military-family tuition eligibility is one group within the general question of who qualifies for state tuition aid.
+P062,overlap,,,Non-speed camera enforcement is a narrower part of the general traffic-camera topic.
+P063,same,business-consumer,aligned,Same question on what a creditor must file and disclose in a consumer debt suit.
+P064,overlap,,,College credit in high school is one part of the broader topic on career training and college-credit courses in high school.
+P065,overlap,,,Geriatric conditional release is a narrower part of the question on who is eligible for parole or conditional release.
+P066,different,,,Restoring voting rights after a felony and losing them for mental incapacity are separate questions that a bill touched together.
+P067,overlap,,,State park entry for veterans is one of the fee exemptions in the broader veterans fee topic.
+P068,overlap,,,Menhaden reduction fishing is one fishery within the broader question on limits on commercial fishing in the Bay.
+P069,overlap,,,Removing officials' home addresses from records is one kind of public-records exemption.
+P070,overlap,,,Patient cost-sharing limits and reproductive coverage are different questions that meet in bills on cost-sharing for reproductive care.
+P071,overlap,,,"Firearm surrender under protective orders sits in both topics, but protective-order relief and firearm prohibitions are different questions."
+P072,same,agriculture-animals,aligned,Same question on pesticide prohibitions and applicator certification.
+P073,overlap,,,"Rehiring prior workers is one of the job terms in the transit-contractor topic, but successor retention reaches other employers."
+P074,overlap,,,Release of driver and crash records is one case of the broader question on agencies releasing personal information.
+P075,different,,,Treatment of defendants with mental illness and expungement are separate questions that a few bills touch together.
+P076,overlap,,,Labels for manufactured-protein meat are one case of the broader food and product labelling topic.
+P077,overlap,,,"Rights kept under guardianship and voting disqualification for incapacity overlap where guardianship affects voting, but are different questions."
+P078,overlap,,,Unserialized and undetectable firearms are a narrower part of general firearm possession and transfer restrictions.
+P079,different,,,Requirements on behavioral health providers and AI delivering licensed services are separate questions that meet in AI therapy bills.
+P080,different,,,Treatment of defendants with mental illness and added penalties for assaults on public employees are separate questions that a bill touches together.
+P081,different,,,Tribal recognition and who may hold a conservation easement are separate questions that meet in bills naming tribes as holders.
+P082,different,,,Tribal recognition and Medicaid services are separate questions that meet in bills on tribal health providers.
+P083,overlap,,,Environmental justice in comprehensive plans is one subject within the question of what comprehensive plans must address.
+P084,overlap,,,Loans-for-service for health professionals are one kind of state scholarship and loan program.
+P085,overlap,,,Deadlines for local decisions are a narrower question that partly overlaps the approval-time limits in the by-right housing topic.
+P086,different,,,Required school subjects and driver education requirements are separate questions that meet in bills on driver education in schools.
+P087,overlap,,,Transit contractor pay terms are one case of the labor conditions attached to public contracts.
+P088,overlap,,,Hiring bars for driver-training instructors overlap the broader question on criminal history checks for licensed occupations.
+P089,overlap,,,Cancer-related line-of-duty benefits for responders are one part of the question on who the Line of Duty Act covers.
+P090,different,,,Taxing services and digital products and regional transportation taxes are separate questions that a bill touches together.
+P091,same,civil-rights,aligned,Identical question on local penalties for sleeping in public by people without housing.
+P092,same,reproductive,aligned,Same question on medical supervision and penalties for unlicensed pregnancy clinics.
+P093,same,reproductive,aligned,Same question on cooperating with other states' legal actions over health care lawful in Virginia.
+P094,same,health-care,aligned,Same question on fluoride in public drinking water.
+P095,same,reproductive,flipped,Same question on a legal right to contraception; the ends run in opposite order.
+P096,overlap,,,"The civil-rights topic covers facilities as well as sports teams, so school team designation is only part of it."
+P097,same,civil-rights,aligned,Same question on gender transition treatment for minors.
+P098,same,business-consumer,aligned,Farm-equipment repair is one case of the general right-to-repair question along the same axis.
+P099,overlap,,,"Student phone use is one part of the broader topic on phones, screens and AI at school."
+P100,same,k12,aligned,Both ask how far parents may opt children out of lessons on sexuality and gender; the k12 topic holds more bills.
+P101,overlap,,,"Suing officials for rights violations is part of the broader question on when government can be sued, which also covers injuries."
+P102,same,k12,aligned,Requiring the Ten Commandments in classrooms is the case covered by the broader question on religious displays in classrooms.
+P103,overlap,,,"Pricing from personal data is one part of the broader topic, which also covers algorithmic rent setting."
+P104,overlap,,,"The behavioral-social Medicaid topic includes eligibility, which the health-care eligibility topic covers alone."
+P105,same,firearms,aligned,Same question on who may petition for a substantial risk order and which courts may issue one.
+P106,different,,,Officers in schools and officer pay are separate questions that a bill touches together.
+P107,same,k12,aligned,Same question on whether schools must have law-enforcement officers.
+P108,same,ethics-transparency,aligned,Same question on whether corporations and other entities may spend on elections; the ethics wording also covers foreign-linked donors.
+P109,overlap,,,"A premium tax credit is one way to fund lower premiums, but direct state spending and tax credits are different tools."
+P110,same,elections,aligned,Same question on private funding of election administration.
+P111,overlap,,,Military-family in-state tuition is one group within the general question of who qualifies for in-state tuition.
+P112,overlap,,,Who certifies camera violations is a narrower question about how traffic cameras are used.
+P113,overlap,,,PFAS in land-applied sludge is a narrower part of the topic on contaminants in sludge and wastewater.
+P114,different,,,Schools' mental-health duties and requirements for students with disabilities are separate questions that a bill touches together.
+P115,overlap,,,Local authority to ban firearms and the places where firearms are banned are related but distinct questions.
+P116,overlap,,,Nursing home requirements are one part of the broader adult care facility topic.
+P117,overlap,,,Parental notice about gender requests is one part of the broader k12 topic on gender identity outside sports.
+P118,overlap,,,Whether lawful substance use counts as neglect is a narrower question within the definition of child abuse or neglect.
+P119,different,,,Schools' mental-health duties and required subjects are separate questions that a bill on mental-health instruction touches together.
+P120,same,technology-privacy,aligned,Same question on AI or chatbots giving services that require a professional license.
+P121,overlap,,,Notice of assumable loans is one of the disclosures owed to home buyers and owners.
+P122,overlap,,,"Release of benefit applicants' records is one case of agencies releasing personal information, but the first topic also covers proof of eligibility."
+P123,different,,,By-right housing and local housing finance powers are separate questions that a bill touches together.
+P124,overlap,,,Marijuana-based stops are one case of the grounds on which an officer may stop or search a vehicle.
+P125,overlap,,,"Both cover school facilities by biological sex, but one also covers sports and the other covers parental notice."
+P126,overlap,,,Workers' compensation coverage and officer benefits overlap in bills extending workers' compensation to officers.
+P127,same,health-care,aligned,Same question on limits on recovery for medical malpractice; the health-care wording also covers birth injury.
+P128,overlap,,,Public disclosure of judicial complaints overlaps the broader public-records question.
+P129,different,,,Conduct at voting locations and places where firearms are banned are separate questions that meet in a bill on firearms at polling places.
+P130,overlap,,,"Marijuana penalties are a narrower part of the question on drug penalties, though the first topic also covers underage alcohol."
+P131,overlap,,,Disability rights in schools are one setting of the broader question on required accommodations for people with disabilities.
+P132,overlap,,,Line of Duty Act benefits for officers are one of the benefits in the officer pay and benefits topic.
+P133,overlap,,,Fishing gear rules partly overlap the gear requirements in the Bay commercial fishing topic.
+P134,different,,,Disability program eligibility and tuition aid eligibility are separate questions that a bill touches together.
+P135,overlap,,,State employee health benefits include coverage mandates that also appear in the insurance coverage topic.
+P136,different,,,Medicaid services and grants to fire and EMS agencies are separate questions that meet in a bill on EMS payment.
+P137,different,,,Public-employee bargaining and transit contractor job terms are separate questions that a bill touches together.
+P138,different,,,Parental notice of a student's gender request and transition procedures for minors are separate questions that a bill touches together.
+P139,overlap,,,Firearm storage is a narrower part of general firearm possession and storage restrictions.
+P140,overlap,,,Toll exemptions for veterans overlap both the toll topic and the veterans fee topic.
+P141,overlap,,,Pharmacy benefits managers' rules and patient cost-sharing overlap where bills limit what patients pay at the pharmacy.
+P142,overlap,,,Criminal drug penalties and access to drugs overlap where a bill adds a prohibition or penalty on a substance.
+P143,overlap,,,Military experience as a substitute credential overlaps the question of what non-physician practitioners may do.
+P144,same,business-consumer,aligned,Electronics repair is one case of the general right-to-repair question along the same axis.
+P145,overlap,,,Automated claims decisions overlap prior authorization rules where insurers use automated systems.
+P146,overlap,,,Appeal bonds in eviction cases are part of both the general appeal-bond topic and the tenant payment-into-court topic.
+P147,different,,,Animal cruelty offenses and court fines and costs are separate questions that a bill touches together.
+P148,overlap,,,A public list of people convicted of animal cruelty is one consequence after conviction and also one public conviction list.
+P149,different,,,Marijuana-based searches and drug penalties are separate questions that a bill touches together.
+P150,different,,,The definition of child abuse and gender transition treatment for minors are separate questions that meet in one bill.
+P151,different,,,The definition of child abuse and immunity for trafficking victims are separate questions that a bill touches together.
+P152,different,,,Benefits for foster youth and tuition aid eligibility are separate questions that meet in a foster-youth tuition bill.
+P153,different,,,Appeals of benefit decisions and Medicaid eligibility are separate questions that a bill touches together.
+P154,different,,,Medicaid coverage and insurers' prior authorization rules are separate questions that a bill touches together.
+P155,overlap,,,Medicaid coverage and private insurance coverage mandates overlap in bills that require a service under both.
+P156,overlap,,,Mental-health training programs overlap required training subjects for license holders.
+P157,overlap,,,Kratom sale rules overlap drug penalties where a bill makes a kratom product a controlled substance.
+P158,overlap,,,Limits on insurer use of personal factors overlap anti-discrimination coverage in insurance.
+P159,different,,,Insurer pricing factors and tenant screening criteria are separate questions that a bill touches together.
+P160,overlap,,,Restaurant allergen and nutrition notices are one case of required product and menu labelling.
+P161,overlap,,,Licensing of insurance adjusters is one case of which occupations must hold a license.
+P162,different,,,Immigration enforcement at polling places and conduct rules at voting locations are separate questions that a bill touches together.
+P163,different,,,Language access and licensing entry requirements are separate questions that a bill touches together.
+P164,different,,,Anti-discrimination coverage and public money for private education are separate questions that a bill touches together.
+P165,overlap,,,Salary history bans are one hiring practice that can also be framed as anti-discrimination coverage.
+P166,different,,,Anti-discrimination coverage and workplace safety standards are separate questions that a bill touches together.
+P167,overlap,,,"Rules on automated decisions overlap anti-discrimination law where they require bias testing in hiring, credit or housing."
+P168,overlap,,,Government diversity programs and minority-history instruction overlap in school curriculum and materials.
+P169,different,,,Suits against officials for rights violations and transition procedures for minors are separate questions that a bill touches together.
+P170,different,,,Suits against officials and the reach of employment discrimination law are separate questions that a bill touches together.
+P171,different,,,Suits against officials and immigration enforcement cooperation are separate questions that a bill touches together.
+P172,different,,,Disability accommodations and jury service exemptions are separate questions that meet in a bill on jury service.
+P173,different,,,Personal injury liability and landlords' repair duties are separate questions that a bill touches together.
+P174,overlap,,,Sealing court records and limits on agencies releasing personal information overlap where court records hold personal data.
+P175,overlap,,,Concealed handgun permits are a narrower part of general firearm carrying restrictions.
+P176,different,,,Penalties for crimes against the person and school discipline are separate questions that a bill touches together.
+P177,overlap,,,Licence suspension for unpaid child support is one enforcement step in both topics.
+P178,overlap,,,Medicaid pregnancy and postpartum coverage is a narrower part of the question on which services Medicaid pays for.
+P179,different,,,College scholarships and teacher pay are separate questions that meet in a teacher scholarship bill.
+P180,different,,,Landlords' repair duties and occupational licensing are separate questions that a bill touches together.
+P181,overlap,,,Retirement credit for school staff overlaps the question on which public employees earn enhanced retirement benefits.
+P182,overlap,,,Teacher licensure requirements and interstate licensure compacts overlap where a compact covers teachers.
+P183,different,,,Local noise regulation and traffic camera enforcement are separate questions that meet in a bill on noise cameras.
+P184,different,,,Officer pay and retirees returning to work are separate questions that a bill touches together.
+P185,overlap,,,Military experience as a credential overlaps the practice-agreement question for nurses and physician assistants.
+P186,overlap,,,Reproductive health data is one kind of personal data covered by the broader consumer data topic.
+P187,overlap,,,"Both cover sports team designation by sex, but one adds facilities and the other adds colleges."
+P188,different,,,Requiring solar on new development and requiring affordable units are separate questions with no shared bills.
+P189,different,,,Requiring solar on new development and requiring affordable units are separate questions with no shared bills.
+P190,overlap,,,Substantial risk orders are one kind of court order that bars a person from having firearms.
+P191,different,,,Police use of AI and AI in school instruction are separate questions with no shared bills.
+P192,different,,,Student device use and police use of AI are separate questions with no shared bills.
+P193,different,,,Student device use and police use of AI are separate questions with no shared bills.
+P194,different,,,Tree preservation and affordable-unit requirements are separate questions with no shared bills.
+P195,different,,,Tree preservation and affordable-unit requirements are separate questions with no shared bills.
+P196,overlap,,,"Affordable-unit requirements and impact fees are both developer exactions but ask different questions, with no shared bills."
+P197,different,,,Solar requirements and tree preservation are separate questions with no shared bills.
+P198,different,,,Solar requirements and impact fees are separate questions with no shared bills.

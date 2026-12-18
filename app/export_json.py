@@ -59,8 +59,10 @@ def plain(x):
 
 MEMBER_SQL = ("SELECT m.id, m.body, m.party, m.district, n.name FROM member m "
               "JOIN names n ON n.id = m.id AND n.valid_to IS NULL ")
-BILL_SQL = ("SELECT b.id, n.name AS number, b.title_raw AS title, b.lis_url, a.topic_id, a.end, a.reason, a.basis, a.centrality "
-            "FROM assignment a JOIN bill b ON b.id = a.bill_id JOIN names n ON n.id = b.id AND n.valid_to IS NULL ")
+BILL_SQL = ("SELECT b.id, n.name AS number, b.title_raw AS title, b.lis_url, a.topic_id, a.end, a.reason, a.basis, a.centrality, "
+            "o.outcome, o.chamber AS outcome_chamber, o.place AS outcome_place, o.date_raw AS outcome_date, o.outcome_raw "
+            "FROM assignment a JOIN bill b ON b.id = a.bill_id JOIN names n ON n.id = b.id AND n.valid_to IS NULL "
+            "LEFT JOIN outcome o ON o.bill_id = b.id ")
 
 
 def last_name(m):
@@ -73,8 +75,8 @@ def bill_sort(b):
 
 
 def tally(r):
-    return {"yeas": r["yeas"], "nays": r["nays"], "contested": contested(r["yeas"], r["nays"]), "date": r["date_raw"],
-            "history_raw": r["history_raw"], "lis_url": r["lis_url"]}
+    return {"yeas": r["yeas"], "nays": r["nays"], "contested": contested(r["yeas"], r["nays"]), "division": r["division"],
+            "date": r["date_raw"], "history_raw": r["history_raw"], "lis_url": r["lis_url"]}
 
 
 def committee_tally(r):
@@ -147,7 +149,7 @@ def api_member(con, q):
     topics = {}
     for r in con.execute(
             "SELECT t.id AS topic_id, t.question, t.end_a, t.end_b, n.name AS number, b.lis_url AS bill_url, a.end, a.centrality, "
-            "a.reason, r.yeas, r.nays, r.date_raw, r.history_raw, r.lis_url, r.stage, r.committee, r.motion, v.vote "
+            "a.reason, r.yeas, r.nays, r.division, r.date_raw, r.history_raw, r.lis_url, r.stage, r.committee, r.motion, v.vote "
             "FROM member_vote v JOIN roll_call r ON r.id = v.roll_call_id JOIN bill b ON b.id = r.bill_id "
             "JOIN names n ON n.id = b.id AND n.valid_to IS NULL JOIN assignment a ON a.bill_id = b.id "
             "JOIN topic t ON t.id = a.topic_id WHERE v.member_id = ? ORDER BY t.id, r.rowid", (member["id"],)):

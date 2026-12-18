@@ -1,0 +1,71 @@
+topic_id,direction_id,end_a_side,reason
+housing-04,D06,1,End A creates a public program to divert evictions.
+housing-04,D10,1,End A widens who may take part in the program.
+housing-05,D01,1,End A prohibits or caps landlord fees and requires landlords to accept more payment methods.
+housing-05,D12,2,End A moves fee costs off the tenant and onto the landlord.
+housing-06,D01,1,End A adds duties on landlords about the unit's condition and ways to enforce them.
+housing-07,D01,1,End A adds limits and notice or refund duties on landlords screening applicants.
+housing-08,D01,1,End A adds limits on when a landlord may terminate or retaliate.
+housing-09,D01,1,End A prohibits or requires disclosure of landlords' use of pricing tools.
+housing-10,D01,1,End A limits or prohibits acquisitions by investment entities.
+housing-11,D04,1,End A has state law set what localities must permit by right.
+housing-11,D03,1,End A places requirements and limits on local zoning approval.
+housing-11,D15,1,End A requires localities to permit more housing types and density.
+housing-12,D04,2,End A expands local authority to require affordable units.
+housing-13,none,,"End A mixes spending (grants, loans) and tax breaks, so neither direction covers the whole end."
+housing-14,none,,"End A mixes grants and tax credits or tax-favored savings, so neither direction covers the whole end."
+housing-15,D10,1,"End A creates or widens a right of first refusal for residents, localities or housing groups."
+housing-16,D09,1,End A adds required disclosures and notices to buyers or owners.
+housing-17,D01,1,End A prohibits insurers from using a stated factor.
+k12-01,D03,1,End A requires schools to designate teams by biological sex.
+k12-01,D10,2,End A bars some students from teams designated for females.
+k12-02,none,,"Both ends can add duties on schools (parental notice versus following gender identity), so no direction runs cleanly."
+k12-03,D03,1,End A adds notice and opt-out duties on schools.
+k12-04,D03,1,End A limits schools' power to remove library books.
+k12-05,D03,1,End A requires schools and standards to include this instruction.
+k12-06,none,,"End A both requires and permits displays, and end B prohibits them, so no direction runs cleanly."
+k12-07,D03,1,"End A limits immigration-enforcement access to schools and staff's part in it, and bars different treatment by status."
+k12-08,none,,"End A both limits funding and adds conditions on private schools, so neither spending nor business rules covers the whole end."
+k12-09,D06,1,End A raises state funding owed to school divisions.
+k12-10,D06,1,End A raises or adds state-funded pay and awards.
+k12-11,D04,2,"End A expands the taxes, bonds and grant uses localities may choose for school construction."
+k12-12,D06,1,End A expands the meal costs schools or the state must cover.
+k12-12,D03,1,End A requires schools or the state to provide or pay for more meals.
+k12-13,D02,1,"End A adds test-based conditions on a student's grade, promotion or diploma."
+k12-14,D02,1,End A adds a task students must complete to graduate.
+k12-15,D03,1,End A adds instruction that public schools must provide.
+k12-16,D02,1,"End A limits or prohibits student use of phones, screens or AI tools."
+k12-17,D02,1,End A adds or raises penalties for student misconduct.
+k12-18,D06,1,End A requires or adds police officers in schools.
+k12-19,D16,1,End A raises licensure requirements to enter teaching.
+k12-20,D03,1,End A adds required checks on school employees.
+k12-20,D10,2,End A adds disqualifying offences and automatic licence revocation.
+k12-21,D03,1,End A adds procedural requirements on school boards.
+k12-22,D03,1,"End A adds required mental health screening, training or services in schools."
+k12-23,D03,1,"End A adds rights, procedures and limits that schools must follow."
+k12-24,D06,1,"End A expands slots, eligibility or the funding basis of state-supported child care."
+k12-25,D06,1,End A adds career and college-credit programs and staff in high schools.
+labor-01,D01,1,End A raises the minimum wage or extends wage and overtime requirements on employers.
+labor-01,D12,2,End A moves more wage cost onto employers.
+labor-02,D01,1,End A requires more employers to provide paid sick leave.
+labor-02,D12,2,End A moves the cost of sick days onto employers.
+labor-03,D06,1,End A establishes or expands a state program that pays leave benefits.
+labor-04,D01,1,End A prohibits or limits enforcement of employer non-compete agreements.
+labor-05,none,,"End A mixes letting more employees bargain with requiring employers to bargain, so no direction covers the whole end."
+labor-06,D01,1,End A prohibits agreements making union membership a condition of employment.
+labor-07,D06,1,End A raises or lengthens unemployment benefit payments.
+labor-08,D01,1,End A adds conditions and payments employers must cover under workers' compensation.
+labor-08,D12,2,End A moves more injury cost onto employers and insurers.
+labor-09,D01,1,End A adds wage and training requirements on public contractors.
+labor-10,D01,1,End A adds damages and penalties on employers who do not pay wages.
+labor-11,D01,1,End A widens the ban on employer retaliation and raises damages.
+labor-12,D01,1,"End A adds covered grounds, employers and duties under discrimination law."
+labor-13,D01,1,End A prohibits employers from using pay history or requires pay ranges in postings.
+labor-14,D01,1,End A requires employers to meet new safety and working-condition standards.
+labor-15,D01,1,End A prohibits or restricts more kinds of employment of minors.
+labor-16,D01,1,End A requires ride-hailing companies to pay minimum rates or disclose earnings.
+labor-17,none,,"End A mixes a state requirement with letting localities require retention, so no direction covers the whole end."
+local-land-use-01,D04,1,End A has state law require localities to permit more housing by right.
+local-land-use-01,D03,1,End A places requirements on local zoning.
+local-land-use-01,D15,1,End A requires localities to permit more kinds of housing.
+local-land-use-02,D04,2,End A expands or keeps local authority over parking minimums.

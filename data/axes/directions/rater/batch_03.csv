@@ -1,0 +1,73 @@
+topic_id,direction_id,end_a_side,reason
+criminal-11,D02,1,"End A adds a prohibition or requirement on people possessing, carrying, storing or transferring firearms."
+criminal-12,D08,1,End A adds substances to the criminal law or raises drug penalties.
+criminal-12,D02,1,End A adds criminal prohibitions on individuals possessing or distributing drugs.
+criminal-13,D08,1,End A adds an offense or raises a penalty.
+criminal-13,D02,1,End A adds offenses and restrictions on convicted persons.
+criminal-14,D09,1,End A creates or enlarges a public list of convictions.
+criminal-15,D02,1,End A makes emergency protective orders last longer or easier to issue against a person.
+criminal-16,D08,1,"End A limits diversion, dismissal and defenses for defendants."
+criminal-16,D10,2,"End A narrows who may use a defense, diversion or dismissal."
+criminal-17,D09,1,End A requires more material to be given to the accused or given sooner.
+criminal-17,D03,1,End A places added disclosure duties on prosecutors and police.
+criminal-18,D08,1,End A adds an impersonation offense or raises its penalty.
+criminal-18,D02,1,End A adds a prohibited act for individuals.
+criminal-19,D08,1,End A adds an offense against animals or raises its penalty.
+criminal-19,D02,1,End A adds a prohibited act for individuals.
+criminal-20,D08,1,"End A limits immunity and vacatur, which are forms of relief from prosecution or a record."
+criminal-20,D10,2,End A narrows which trafficking victims qualify for immunity or vacatur.
+criminal-21,D08,1,End A creates an offense against the person or raises its penalty.
+criminal-21,D02,1,End A adds a prohibited act for individuals.
+criminal-22,D04,2,End A allows localities to set penalties that end B has the state prohibit.
+criminal-22,D02,1,End A allows or adds penalties on people sleeping or resting in public.
+criminal-23,D10,2,End A adds conditions or delays before a person regains the vote.
+criminal-24,D02,1,End A adds or widens restrictions on people near health care facility entrances.
+elections-01,D03,1,End A adds days or hours that election offices must offer.
+elections-02,D02,1,End A requires more identification from voters.
+elections-03,D10,2,End A limits who may receive an absentee ballot.
+elections-04,D02,1,End A shortens the time voters have to return a ballot or fix an error.
+elections-05,D03,1,End A adds limits and required steps on officials before cancelling a registration.
+elections-06,none,,"Both ends bind the state, one to join ERIC and one to leave it; no direction separates them."
+elections-07,D10,2,End A limits who may bring a challenge to a voter's eligibility.
+elections-08,D04,1,End A gives the state power to act in place of local election officials.
+elections-08,D03,1,End A adds penalties and removal grounds for local election officials.
+elections-09,D10,2,End A lengthens the time or adds conditions before a person convicted of a felony may vote.
+elections-10,D10,2,End A broadens the findings that disqualify a person from voting.
+elections-11,D02,2,"End A registers people automatically, while end B requires the person to choose registration first."
+elections-12,D10,2,End A allows primaries limited to a party's registered voters.
+elections-13,none,,Expanding or limiting ranked choice voting does not on its face fit any direction.
+elections-14,none,,National popular vote against statewide vote does not fit any direction.
+elections-15,none,,District against at-large seats does not fit any direction.
+elections-16,D11,1,End A requires shared election dates where end B leaves separate dates allowed.
+elections-17,D02,1,End A adds prohibited conduct around voting locations.
+elections-18,D09,1,End A requires home addresses in more public records.
+elections-19,D03,1,End A prohibits or limits election offices from accepting private money or services.
+elections-20,D01,1,End A prohibits or limits election activity by corporations and other business entities.
+elections-21,D09,1,End A requires disclosure of artificially generated or altered media in political advertisements.
+environment-01,D01,1,"End A adds testing, reporting and land-application limits on sludge and industrial wastewater."
+environment-02,D01,1,"End A adds caps, gear and observer requirements on commercial fishing."
+environment-02,D15,2,End A limits a fishing harvest.
+environment-03,D06,1,End A creates or expands funds and grants for flood protection.
+environment-04,D03,1,End A requires localities and permitting to consider effects on environmental justice communities.
+environment-05,none,,End A mixes duties and new powers for government with planting bans on private parties; no single direction fits the whole end.
+environment-06,D15,2,"End A raises incentives, goals and compensation for permanently conserving land."
+environment-07,D16,1,"End A adds requirements an organization must meet to hold an easement, against end B adding kinds of holders."
+environment-07,D10,2,End A narrows which organizations may hold a conservation easement.
+environment-08,D04,2,End A expands what localities may require.
+environment-08,D15,2,End A expands tree preservation requirements on development sites.
+environment-09,D10,1,End A expands who receives free entry or discounts.
+environment-10,D15,2,End A tightens limits on development affecting wetlands and shoreline protection areas.
+environment-11,none,,"Permit requirements fall on a mix of homeowners, haulers and reviewing agencies; no single direction fits the whole end."
+environment-12,D08,1,End A raises fines and adds criminal penalties for violations.
+environment-13,none,,Prohibiting against permitting fluoridation by waterworks does not on its face fit any direction.
+environment-14,D01,1,End A adds limits or review on water withdrawals by industrial and commercial users.
+environment-14,D15,2,End A limits expansion of water withdrawals and use.
+environment-15,D01,1,End A prohibits products and requires producers and sellers to join recycling programs.
+environment-16,D01,1,End A prohibits pesticides and adds certification requirements for applicators.
+environment-17,D15,2,End A adds funding and duties to conserve wildlife corridors.
+environment-18,D10,2,End A limits who may buy or use nutrient credits.
+ethics-transparency-01,D09,1,End A adds campaign finance reporting requirements or shortens the time to report.
+ethics-transparency-02,none,,"Contribution limits fall on individual and business donors alike, and the local option is only part of end A."
+ethics-transparency-03,D06,1,End A authorizes or requires public funds for campaigns.
+ethics-transparency-04,D01,1,End A prohibits corporations and other business entities from election spending.
+ethics-transparency-05,D03,1,End A prohibits or limits election offices from accepting private money or services.

@@ -52,9 +52,14 @@ CREATE TABLE assignment (bill_id TEXT, topic_id TEXT, jurisdiction TEXT, body TE
                          basis TEXT, centrality TEXT);
 CREATE TABLE roll_call (id TEXT, bill_id TEXT, jurisdiction TEXT, body TEXT, stage TEXT, history_raw TEXT,
                         date_raw TEXT, yeas INTEGER, nays INTEGER, printed_yeas INTEGER, printed_nays INTEGER,
-                        lis_url TEXT, committee TEXT, motion TEXT, motion_raw TEXT, PRIMARY KEY (id, bill_id));
+                        lis_url TEXT, committee TEXT, motion TEXT, motion_raw TEXT, division TEXT,
+                        PRIMARY KEY (id, bill_id));
 -- stage: 'final passage', 'committee' or 'subcommittee'. committee, motion (report, kill, other) and motion_raw
--- are filled for the last two only.
+-- are filled for the last two only. division: near-unanimous, party-line, cross-party or '' (see division()).
+-- How each bill ended: outcome is one of OUTCOMES or '' (not found by us); chamber and place say where, if the
+-- line names it; outcome_raw is the history line that decided it.
+CREATE TABLE outcome (bill_id TEXT PRIMARY KEY, jurisdiction TEXT, outcome TEXT, chamber TEXT, place TEXT,
+                      date_raw TEXT, outcome_raw TEXT);
 CREATE TABLE member_vote (roll_call_id TEXT, member_id TEXT, jurisdiction TEXT, body TEXT, vote TEXT,
                           PRIMARY KEY (roll_call_id, member_id));
 """
@@ -111,6 +116,68 @@ def motion_kind(desc):
     if re.search(r"pass(ed|ing) by indefinitely|tabled in|laying on the table|continu", d):
         return "kill"
     return "other"
+
+
+# How a bill ended, from its history lines. Each pattern is tried on every line, and the last line that matches
+# any of them decides (a bill continued, then left in committee, ended "left in committee"; a vetoed bill whose
+# veto was overridden ended "became law"). The patterns come from the line shapes in
+# data/samples/04_bill_history/2026_history_shapes.txt and data/findings/legislation.md.
+OUTCOME_LINES = [
+    (r"approved by governor\s*-\s*chapter", "became law"),
+    (r"without (the )?governor'?s signature|notwithstanding the objections", "became law"),
+    (r"vetoed by (the )?governor", "vetoed"),
+    (r"^(left in committee|passed by indefinitely in|failed to report|tabled in|failed to recommend reporting)", "died in committee"),
+    (r"^continued to (next session|20\d\d) in", "continued to next session"),
+    (r"^stricken at (the )?request of (the )?patron", "withdrawn by its patron"),
+    (r"^stricken from (the )?docket", "stricken from the docket"),
+    (r"^incorporated (into|by)", "incorporated into another bill"),
+    (r"failed to pass from conference|conference report rejected", "died in conference"),
+    (r"^(defeated by|failed to pass in|failed to pass house|failed to pass senate)", "defeated on the floor"),
+]
+OUTCOMES = [o for _, o in OUTCOME_LINES]
+
+
+def bill_outcome(lines):
+    """lines: [(date, history line)] in History.csv order. Returns (outcome, chamber letter, place, date, raw line):
+    the last line matching one of OUTCOME_LINES. place is the committee named after " in " or " by ", if any.
+    ("", "", "", "", "") when no line matches: shown as "outcome not found by us", never guessed."""
+    got = ("", "", "", "", "")
+    for date, raw in lines:
+        m = re.match(r"([HS]) (.*)", raw)
+        ch, text = (m.group(1), m.group(2)) if m else ("", raw)
+        for pattern, outcome in OUTCOME_LINES:
+            if re.search(pattern, text.strip().lower()):
+                place = re.search(r"\b(?:in|by) ((?:[A-Z][\w,']*\s?(?:and |of |for )?)+)", text)
+                where = place.group(1).strip(" ,") if place and outcome not in ("became law", "vetoed") else ""
+                if outcome == "died in committee" and text.lower().startswith("left in committee"):
+                    where = text[len("left in committee"):].strip()
+                got = (outcome, ch, re.sub(r"\s*\(.*$", "", where), date, raw)
+                break
+    return got
+
+
+def division(cast):
+    """How divided one roll call was. cast: [(party letter, vote)]; only Y and N count.
+    near-unanimous: not contested (the smaller side is under 10% of Yes plus No, the rule export_json.py uses);
+    party-line: contested, and in each of the two parties at least 90% voted one way, the two ways opposite;
+    cross-party: any other contested vote. "" when it cannot be said: under two voters in a party, or a Yes or No
+    from a member with no party known (independents included: they are not a party for this rule)."""
+    yn = [(p, v) for p, v in cast if v in ("Y", "N")]
+    y, n = sum(v == "Y" for _, v in yn), sum(v == "N" for _, v in yn)
+    if y + n == 0:
+        return ""
+    if min(y, n) * 10 < y + n:
+        return "near-unanimous"
+    if any(p not in ("D", "R") for p, _ in yn):
+        return ""
+    way = {}
+    for party in ("D", "R"):
+        votes = [v for p, v in yn if p == party]
+        if len(votes) < 2:
+            return ""
+        share = sum(v == "Y" for v in votes) / len(votes)
+        way[party] = "Y" if share >= 0.9 else "N" if share <= 0.1 else ""
+    return "party-line" if way["D"] and way["R"] and way["D"] != way["R"] else "cross-party"
 
 
 def committee_names():
@@ -251,7 +318,7 @@ def build():
                         (rc, f"{JUR}-member-{v['member_id']}", JUR, BODY[v["chamber"]], v["vote"]))
     for (rc, b), (v, cast) in calls.items():
         printed = TALLY.search(v["history_line"])
-        con.execute("INSERT INTO roll_call VALUES (?,?,?,?,?,?,?,?,?,?,?,?,'','','')",
+        con.execute("INSERT INTO roll_call VALUES (?,?,?,?,?,?,?,?,?,?,?,?,'','','','')",
                     (rc, bill_id[b], JUR, BODY[v["chamber"]], "final passage", v["history_line"], v["history_date"],
                      cast.count("Y"), cast.count("N"), *(map(int, printed.groups()) if printed else (None, None)),
                      # shortcut: the roll call link assumes History_refid is the id LIS uses in its vote-details
@@ -272,17 +339,31 @@ def build():
                 con.execute("INSERT INTO member_vote VALUES (?,?,?,?,?)", (rc, f"{JUR}-member-{member}", JUR, BODY[ch], vote))
         votes_cast = [v for _, v in cast]
         printed = TALLY.search(desc)
-        con.execute("INSERT INTO roll_call VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+        con.execute("INSERT INTO roll_call VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,'')",
                     (rc, bill_id[b], JUR, BODY[ch], stage, desc, date, votes_cast.count("Y"), votes_cast.count("N"),
                      *(map(int, printed.groups()) if printed else (None, None)), "", committee, motion_kind(desc),
                      re.sub(r"^[HS] |\s*\(\d+-Y.*$", "", desc)))
+
+    # How divided each roll call was, from the members' parties. Done after all votes are stored.
+    party = dict(con.execute("SELECT id, party FROM member"))
+    for (rc,) in con.execute("SELECT DISTINCT id FROM roll_call").fetchall():
+        cast = [(party.get(m, ""), v) for m, v in con.execute("SELECT member_id, vote FROM member_vote WHERE roll_call_id = ?", (rc,))]
+        con.execute("UPDATE roll_call SET division = ? WHERE id = ?", (division(cast), rc))
+
+    history = {}
+    for r in read_csv(LIS / "History.csv"):
+        b = norm(r["Bill_id"])
+        if b in bill_id:
+            history.setdefault(b, []).append((r["History_date"], clean(r["History_description"])))
+    for b in numbers:
+        con.execute("INSERT INTO outcome VALUES (?,?,?,?,?,?,?)", (bill_id[b], JUR, *bill_outcome(history.get(b, []))))
 
     con.executemany("INSERT INTO meta VALUES (?,?)", [
         ("session", SESSION_NAME), ("retrieved", RETRIEVED), ("source_name", "Virginia Legislative Information System (LIS)"),
         ("source_url", "https://lis.virginia.gov/")])
     con.commit()
 
-    for table in ("names", "member", "bill", "topic", "assignment", "roll_call", "member_vote"):
+    for table in ("names", "member", "bill", "topic", "assignment", "roll_call", "member_vote", "outcome"):
         print(f"{table}: {con.execute(f'SELECT COUNT(*) FROM {table}').fetchone()[0]} rows")  # table names are constants
     for body in BODY.values():
         n, = con.execute("SELECT COUNT(DISTINCT a.topic_id) FROM assignment a JOIN roll_call r ON r.bill_id = a.bill_id "
@@ -291,6 +372,10 @@ def build():
     for row in con.execute("SELECT body, stage, motion, COUNT(*) FROM roll_call WHERE stage != 'final passage' "
                            "GROUP BY body, stage, motion ORDER BY body, stage, motion"):
         print("%s %s roll calls, motion %s: %d" % tuple(row))
+    for row in con.execute("SELECT outcome, COUNT(*) FROM outcome GROUP BY outcome ORDER BY COUNT(*) DESC"):
+        print("outcome %s: %d" % (row[0] or "(not found)", row[1]))
+    for row in con.execute("SELECT stage, division, COUNT(*) FROM roll_call GROUP BY stage, division ORDER BY stage, division"):
+        print("%s roll calls, %s: %d" % (row[0], row[1] or "(cannot say)", row[2]))
     for body in BODY.values():
         got, with_d, total = con.execute("SELECT SUM(party != ''), SUM(district != ''), COUNT(*) FROM member WHERE body = ?",
                                          (body,)).fetchone()

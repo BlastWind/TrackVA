@@ -1,0 +1,79 @@
+topic_id,direction_id,end_a_side,reason
+transportation-15,D02,1,"End A adds inspection, plate or decal requirements on vehicle owners."
+transportation-16,D02,1,End A adds prohibited uses of devices for drivers.
+transportation-16,D08,1,"End A raises penalties, while end B lowers them and adds alternatives to conviction."
+transportation-17,D02,1,"End A removes exceptions, so cyclists, motorcyclists and pedestrians must follow more general traffic rules."
+transportation-18,D01,1,"End A adds hiring, identification and discipline requirements on driver training schools."
+transportation-18,D09,1,End A adds disclosure requirements for schools and instructors.
+transportation-19,D02,1,End A adds required instruction or a longer permit period for learner drivers.
+transportation-20,D03,1,"End A removes exemptions, so police and emergency personnel are held to more traffic rules."
+transportation-21,none,,Repealing or keeping named special plates does not move along any listed direction.
+transportation-22,D03,2,"End A adds powers and exemptions for a state authority, removing requirements on it."
+transportation-23,D09,2,"End A limits release of driver, owner and crash information or adds consent requirements."
+veterans-emergency-01,D07,1,End A raises an assessment on premiums and a vehicle fee that work as taxes.
+veterans-emergency-02,D03,1,End A limits how localities may spend the funds and adds conditions on them.
+veterans-emergency-02,D04,1,End A has the state set the purposes and conditions for local spending.
+veterans-emergency-03,D06,1,End A creates or enlarges state grants and payments.
+veterans-emergency-04,D06,1,End A adds state funding for screening and care.
+veterans-emergency-04,D10,1,End A lengthens the period in which a cancer death qualifies for line-of-duty benefits.
+veterans-emergency-05,D07,2,End A raises an income tax subtraction.
+veterans-emergency-05,D10,1,End A adds groups of retirees who may take the subtraction.
+veterans-emergency-06,D07,2,End A expands a property tax exemption or credit.
+veterans-emergency-06,D10,1,End A adds surviving spouses who qualify.
+veterans-emergency-07,D10,1,End A adds veterans or family members excused from fees.
+veterans-emergency-08,D10,1,End A expands which family members qualify for tuition waivers or in-state tuition.
+veterans-emergency-09,D01,1,End A prohibits or restricts charging fees for help with benefits claims.
+veterans-emergency-10,D03,1,"End A adds conditions, approvals or prohibitions on calling up the Guard or militia."
+veterans-emergency-11,D06,1,End A adds state programs and funding.
+veterans-emergency-11,D03,1,End A adds duties and data collection for the state.
+veterans-emergency-12,D16,1,"End A requires the usual degree, supervision or practice agreement before practice."
+veterans-emergency-12,D10,2,End A narrows who may practice on the strength of military experience.
+veterans-emergency-13,D01,1,End A requires employers to give paid leave or bars penalising absent workers.
+veterans-emergency-13,D12,2,End A has the employer bear the cost of the worker's paid leave.
+veterans-emergency-14,D06,1,End A creates or enlarges state funds and grants.
+T01,D01,1,End A raises the amounts of renewable energy and storage utilities must procure.
+T02,none,,"Changing which sources count for the standard does not, on its face, add or remove a rule or move a listed direction."
+T03,D01,1,End A adds conditions or limits on power plants or requires their retirement.
+T04,D01,1,End A requires participation in an allowance program covering power plants.
+T05,D01,1,End A limits or conditions what a utility may recover.
+T05,D12,2,End A shifts costs from customers to the utility.
+T06,D15,1,End A makes solar and storage projects easier to approve and build.
+T06,D01,2,"End A limits the steps and grounds a project must clear, while end B adds conditions on projects."
+T07,D15,1,End A speeds decisions and limits grounds for refusing new lines.
+T07,D01,2,"End A limits grounds for refusal, while end B adds routing restrictions on applicants."
+T08,D01,1,End A adds conditions before a data center may be approved.
+T08,D15,2,End A adds assessments and zoning limits on building data centers.
+T09,D01,1,End A adds certificates and demand-flexibility duties on serving large users.
+T10,none,,Shifting costs between customer classes does not match a listed direction.
+T11,D07,1,End A narrows or ends an exemption or adds a tax.
+T12,D01,1,"End A adds limits, standards and monitoring on data centers."
+T12,D09,1,End A adds reporting.
+T12,D15,2,End A adds limits on air emissions and water use.
+T13,D10,1,End A expands eligibility for net metering and shared solar.
+T13,D12,2,End A removes charges on customers.
+T14,D16,2,"End A expands what customers and third parties may buy, sell or produce outside the incumbent utility."
+T15,D06,1,"End A creates or increases grants, funds or financing."
+T15,D07,2,End A creates or increases tax credits.
+T16,D01,1,End A limits when utilities may disconnect service or charge fees.
+T16,D12,2,End A limits disconnections and fees charged to residential customers.
+T18,D06,1,End A adds funding for electric vehicles or charging.
+T18,D07,2,End A adds tax relief for electric vehicles or charging.
+T19,none,,Authorizing or requiring programs against prohibiting them does not cleanly match a listed direction.
+T20,D01,1,End A requires prevailing wages or apprenticeship hours on energy construction.
+T21,D01,1,End A sets or raises efficiency standards for appliances and buildings.
+T22,none,,"End A grants restricting authority to either localities or the state, so neither a state-local nor a clear rule direction is fixed by the wording."
+T23,none,,Authorizing or requiring undergrounding against limiting it does not match a listed direction.
+T24,D01,1,End A imposes payments or liability on fossil fuel producers.
+T25,D01,1,End A adds contract and licensing requirements on solar sellers.
+T25,D09,1,End A adds disclosure requirements.
+T25,D16,1,End A adds licensing requirements that sellers must meet to enter.
+T26,D01,1,End A prohibits utility contributions.
+T26,D09,1,End A adds disclosure of contributions and lobbying.
+T27,D06,1,End A creates or increases state grants and programs.
+T28,D01,1,End A adds required analyses and extends the plans to more utilities.
+T28,D09,1,End A adds stakeholder access to the plans.
+T29,D01,1,End A requires additional recurring reports from utilities and plant owners.
+T29,D09,1,End A requires more public data and itemized bill information.
+T30,D01,1,End A requires utilities to adopt grid utilization metrics or programs.
+T31,none,,Requiring or authorizing on-bill upgrade programs against prohibiting them does not cleanly match a listed direction.
+T32,D04,2,End A grants or widens local authority to require solar installations.

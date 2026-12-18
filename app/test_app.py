@@ -45,6 +45,30 @@ assert m("S2V1869").groups() == ("S", "2", None) and not m("SV77") and not m("26
 assert server.contested(90, 10) and server.contested(10, 90) and server.contested(21, 19)
 assert not server.contested(91, 9) and not server.contested(40, 0) and not server.contested(0, 0)
 
+# How a bill ended: the last deciding line wins; nothing is guessed.
+out = lambda *lines: build_db.bill_outcome([("1/1/2026", x) for x in lines])
+assert out("H Left in Committee Public Safety")[:3] == ("died in committee", "H", "Public Safety")
+assert out("H Passed by indefinitely in Public Safety (12-Y 9-N)")[:3] == ("died in committee", "H", "Public Safety")
+assert out("S Failed to report (defeated) in Courts of Justice (6-Y 8-N 1-A)")[:3] == ("died in committee", "S", "Courts of Justice")
+assert out("S Continued to next session in Finance and Appropriations (12-Y 3-N)", "S Left in Committee Finance and Appropriations")[0] == "died in committee"
+assert out("S Continued to next session in Rules (12-Y 3-N)")[:3] == ("continued to next session", "S", "Rules")
+assert out("H Read third time and passed House (98-Y 0-N)", " Approved by Governor-Chapter 12 (effective 7/1/26)", " Acts of Assembly Chapter text (CHAP0012)")[0] == "became law"
+assert out(" Approved by Governor - Chapter 401 (effective 7/1/26)")[0] == "became law"
+assert out(" Vetoed by Governor")[:3] == ("vetoed", "", "")
+assert out("H Stricken at request of Patron in General Laws (21-Y 0-N)")[0] == "withdrawn by its patron"
+assert out("H Incorporated by Finance (HB1)")[0] == "incorporated into another bill"
+assert out("H Read first time", "H Fiscal Impact Statement from Department of Planning and Budget (HB5)") == ("", "", "", "", "")
+assert set(build_db.OUTCOMES) >= {"became law", "vetoed", "died in committee"}
+
+# How divided a roll call was.
+dv = build_db.division
+assert dv([("D", "Y")] * 50 + [("R", "Y")] * 45 + [("R", "N")] * 3) == "near-unanimous"
+assert dv([("D", "Y")] * 51 + [("R", "N")] * 46 + [("R", "Y")] * 2) == "party-line"
+assert dv([("D", "Y")] * 30 + [("D", "N")] * 21 + [("R", "N")] * 49) == "cross-party"
+assert dv([("D", "Y")] * 51 + [("R", "N")] * 46 + [("", "N")]) == ""  # a voter with no party known
+assert dv([("D", "Y")] * 5 + [("R", "N")] * 5 + [("R", "X")] * 3) == "party-line"  # did not vote: ignored
+assert dv([]) == "" and dv([("D", "X")]) == ""
+
 # Party matching never guesses.
 key = build_db.person_key
 assert key("R. Creigh Deeds") == ("deeds", {"creigh"}) and key("Mr. Thomas Cole Wright Jr") == ("wright", {"thomas", "cole"})
