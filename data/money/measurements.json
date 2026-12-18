@@ -66,5 +66,7 @@
  "report_versions_of_matched_committees": 4501,
  "reports_kept_latest_version": 3973,
  "schedule_a_rows_read": 1685542,
- "schedule_g_check": "skipped: ScheduleG.csv for 2025_07 not on disk"
+ "schedule_g_check_reports": 129,
+ "schedule_g_check_reports_equal": 129,
+ "schedule_g_check_reports_same_line_count": 92
 }
