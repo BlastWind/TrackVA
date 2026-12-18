@@ -33,6 +33,8 @@ CONTACT = re.compile(r"\S+@\S+\.\w+|\(?\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b")  # an 
 
 SCHEMA = """
 CREATE TABLE funder (id TEXT PRIMARY KEY, kind TEXT, detail TEXT, kind_basis TEXT, status TEXT);
+-- A funder id merged into another by the user's "same funder" ruling: the old id points to the one kept.
+CREATE TABLE funder_merge (from_id TEXT PRIMARY KEY, into_id TEXT, ruling TEXT);
 CREATE TABLE campaign_committee (id TEXT PRIMARY KEY, member_id TEXT, jurisdiction TEXT, code TEXT, name_raw TEXT,
                                  evidence TEXT, status TEXT);
 CREATE TABLE contribution (funder_id TEXT, committee_id TEXT, member_id TEXT, jurisdiction TEXT, body TEXT,
@@ -174,6 +176,45 @@ def assign_ids(groups):
     assert len(set(ids.values())) == len(ids), "funder id collision"
     assert all(SAFE_ID.fullmatch(i) for i in ids.values())
     return ids
+
+
+def rulings(path):
+    """The user's answers in possible_same_funder.csv: (same pairs, different pairs), each a list of (id, id, answer)."""
+    same, diff = [], []
+    if path.exists():
+        with open(path, encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                ans = r["same_funder_your_decision"].strip()
+                pair = (r["funder_a_id"], r["funder_b_id"], ans)
+                (same if ans.lower().startswith("same") else diff if ans.lower().startswith("different") else []).append(pair)
+    return same, diff
+
+
+def merge_plan(same, diff, totals):
+    """same, diff: [(id, id, answer)]. totals: {id: dollars} for the funders in this build. Returns {id: (id kept,
+    answer)} for every id merged into another. The id kept in a group is the one with the most dollars (ties: the
+    smaller id). Pairs naming an id not in this build are skipped. Fails if two ids ruled different would end up
+    in one group: that is a contradiction for the user to settle, never guessed."""
+    parent = {}
+    def find(x):
+        while parent.get(x, x) != x:
+            x = parent[x]
+        return x
+    why = {}
+    for a, b, ans in same:
+        if a in totals and b in totals:
+            parent[find(a)] = find(b)
+            why[a] = why[b] = ans
+    clash = [(a, b) for a, b, _ in diff if a in totals and b in totals and find(a) == find(b)]
+    assert not clash, f"ruled different but joined by 'same' rulings: {clash}"
+    groups = defaultdict(list)
+    for x in why:  # every id named in a "same" pair of this build
+        groups[find(x)].append(x)
+    plan = {}
+    for members in groups.values():
+        keep = min(set(members), key=lambda x: (-totals[x], x))
+        plan.update({x: (keep, why[x]) for x in set(members) if x != keep})
+    return plan
 
 
 def near_matches(funders, top_n=300):
@@ -318,6 +359,17 @@ def build():
         funders[ids[key]] = {"id": ids[key], "key": key, "norm": key[1], "kind": kind, "detail": detail, "basis": basis,
                              "spellings": spell, "name": spell.most_common(1)[0][0], "rows": rows,
                              "total": sum(a["amount"] for a in rows), "small": False}
+    # the user's "same funder" rulings: fold each merged funder into the one kept
+    merged = merge_plan(*rulings(OUT / "possible_same_funder.csv"), {i: f["total"] for i, f in funders.items()})
+    for old, (keep, _) in merged.items():
+        f, g = funders.pop(old), funders[keep]
+        g["rows"] += f["rows"]
+        g["spellings"] += f["spellings"]
+        g["total"] += f["total"]
+    for f in funders.values():
+        f["name"] = f["spellings"].most_common(1)[0][0]
+    m["funders_merged_by_user_ruling"] = len(merged)
+    m["funder_groups_after_merges"] = len(funders)
     for f in funders.values():
         f["small"] = f["kind"] == "individual" and f["total"] < FLOOR
     m["raw_spellings"] = len({(a["raw"], a["key"][0], a["key"][2]) for a in lines})
@@ -353,11 +405,12 @@ def build():
 
     # ---- step 6: database
     con.executescript("DROP TABLE IF EXISTS funder; DROP TABLE IF EXISTS campaign_committee; "
-                      "DROP TABLE IF EXISTS contribution; DELETE FROM names WHERE kind = 'funder';" + SCHEMA)
+                      "DROP TABLE IF EXISTS contribution; DROP TABLE IF EXISTS funder_merge; DELETE FROM names WHERE kind = 'funder';" + SCHEMA)
     for x in matches:
         con.execute("INSERT INTO campaign_committee VALUES (?,?,?,?,?,?,?)",
                     (f"{JUR}-cf-{x['committee_code']}", mid(x["lis_id"]), JUR, x["committee_code"], x["committee_name"],
                      x["evidence"], STATUS))
+    con.executemany("INSERT INTO funder_merge VALUES (?,?,?)", [(old, keep, ans) for old, (keep, ans) in sorted(merged.items())])
     con.execute("INSERT INTO funder VALUES (?,?,?,?,?)", (SMALL, "individual", "", "IsIndividual flag in Schedule A",
                                                          "aggregate of individuals whose gifts total under $100"))
     con.execute("INSERT INTO names VALUES (?,?,?,?,NULL,?,?)", (SMALL, "funder", SMALL_NAME, PERIOD_FROM, JUR, "app/build_money.py"))

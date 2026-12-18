@@ -246,7 +246,7 @@ Done on 2026-12-18, waiting on the user:
 
 Next, in order. Items marked (ask) need the user's answer before they start.
 1. Act on the two rulings above once given.
-2. Funder merges: make the loader act on "same funder" rulings in `data/money/possible_same_funder.csv`. 17 pairs are ruled different; 502 are undecided in the file. (ask: the user's decisions on the rest; also how to fetch the Elections files given the 403)
+2. Funder merges: done in code (2026-12-18). The user ruled the undecided pairs the same; the agent held back 27 that looked different (`data/money/held_back_pairs_2026-12-18.csv`, waiting on the user). The money build merges 416 ids into 148 funders; it runs on the user's machine, since the Elections site refuses the cloud session.
 3. Use outcome and division in the views: hide near-unanimous votes by default (the "contested votes only" feature) and the "where bills die" view.
 4. Later: bill size, stages inside the subjects that have them, lobbying data, the redesign (GitHub as inspiration).
 

@@ -172,3 +172,18 @@ Congress / Virginia ...", "Friends of", "to elect": candidate; "PAC", a word end
     python3 -I app/build_db.py
     python3 -I app/build_money.py
     python3 -I app/test_money.py
+
+## Merging funders the user ruled the same (added 2026-12-18)
+
+- Ruling: on 2026-12-18 the user said the undecided pairs in `possible_same_funder.csv` are all the same funder.
+  Before applying it, the agent read all 507 and held back 27 that looked different or unclear (for example beer
+  and wine wholesalers, Land Title and Maritime associations, two people with different surnames, a Jr.). They
+  are in `held_back_pairs_2026-12-18.csv` with the reason and an empty column; they stay undecided until the user
+  answers. That reading was one model's judgment, not checked. The other 480 are marked "same (user, 2026-12-18)".
+- `app/build_money.py` reads the rulings (`rulings`, `merge_plan`). "Same" pairs are joined in groups (if A is
+  B and B is C, all three are one funder). The id kept is the one with the most dollars; its kind is kept. Every
+  other id in the group is recorded in the `funder_merge` table (from, into, ruling), and its spellings become
+  names of the kept funder. A pair ruled "different" that would end up inside one group stops the build.
+- Checked before running (the raw files are on the user's machine): the 480 rulings join 416 ids into 148
+  funders, and no "different" pair lands in one group. The effect on totals is measured when the user reruns the
+  build (`funders_merged_by_user_ruling`, `funder_groups_after_merges` in `measurements.json`).

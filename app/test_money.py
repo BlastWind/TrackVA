@@ -8,6 +8,17 @@ sys.path.insert(0, str(W / "scripts"))
 sys.path.insert(0, str(W / "app"))
 import money_load as L, build_money as B  # noqa: E402
 
+# Merging funders the user ruled the same: the group keeps the id with the most dollars; contradictions fail.
+plan = B.merge_plan([("a", "b", "same (user)"), ("b", "c", "same (user)"), ("x", "gone", "same (user)")], [],
+                    {"a": 5.0, "b": 50.0, "c": 1.0, "x": 9.0})
+assert plan == {"a": ("b", "same (user)"), "c": ("b", "same (user)")}, plan  # "gone" is not in this build: skipped
+assert B.merge_plan([("a", "b", "same")], [], {"a": 3.0, "b": 3.0}) == {"b": ("a", "same")}  # tie: smaller id kept
+try:
+    B.merge_plan([("a", "b", "same"), ("b", "c", "same")], [("a", "c", "different")], {"a": 1.0, "b": 1.0, "c": 1.0})
+    raise SystemExit("a 'different' ruling inside a merged group must fail")
+except AssertionError:
+    pass
+
 # Name normalisation.
 org = L.norm_org
 assert org("The Dominion Energy, Inc. PAC") == org("DOMINION ENERGY INC") == "dominion energy"
