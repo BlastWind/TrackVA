@@ -1,0 +1,137 @@
+{
+ "topics": [
+  {
+   "id": "behavioral-social-01",
+   "question": "What counts as child abuse or neglect",
+   "end_a": "Adds conduct or circumstances to the legal definition of an abused or neglected child, or to the grounds for suspecting abuse or neglect",
+   "end_b": "Removes conduct or circumstances from the legal definition of an abused or neglected child, or from the grounds for suspecting abuse or neglect",
+   "scope": "In: bills changing what a parent's or caretaker's conduct or situation (substance use, prescribed drugs, poverty, a child's gender transition, trafficking) makes a child legally abused or neglected, including effects on custody. Out: who must report, and how agencies investigate."
+  },
+  {
+   "id": "behavioral-social-02",
+   "question": "Who must report suspected child abuse, and the penalty for not reporting",
+   "end_a": "Adds people or offenses to mandatory reporting, or raises the penalty for failing to report",
+   "end_b": "Removes people or offenses from mandatory reporting, or lowers the penalty for failing to report",
+   "scope": "In: the list of mandated reporters, the offenses they must report, deadlines and penalties for failure to report. Out: what counts as abuse, and how reports are handled once made."
+  },
+  {
+   "id": "behavioral-social-03",
+   "question": "State versus local control of social services and child-abuse intake",
+   "end_a": "Moves duties or control from local departments of social services to the state Department of Social Services",
+   "end_b": "Keeps or moves duties or control with local departments and boards of social services",
+   "scope": "In: centralized state intake of abuse reports, state corrective action plans and takeover of local departments. Out: rules on how an investigation is conducted, and board membership or term limits."
+  },
+  {
+   "id": "behavioral-social-04",
+   "question": "Procedures child protective services must follow when investigating a report",
+   "end_a": "Adds procedural requirements for investigations: shortens response deadlines, requires recording, or widens the right to record",
+   "end_b": "Removes procedural requirements for investigations: lengthens response deadlines or makes recording optional",
+   "scope": "In: deadlines for responding to or interviewing after a report, recording of interviews, who may record contact with caseworkers. Out: which agency receives reports, and the definition of abuse."
+  },
+  {
+   "id": "behavioral-social-05",
+   "question": "Criminal-record bars on approving foster, adoptive and kinship homes",
+   "end_a": "Adds barrier crimes or removes exceptions and waivers, so fewer people with convictions can be approved",
+   "end_b": "Adds exceptions or waivers to barrier crimes, so more people with convictions can be approved",
+   "scope": "In: barrier crime lists, exceptions and waiver processes for foster, adoptive and kinship homes. Out: hiring rules for other jobs, and court procedure for placing a child with relatives."
+  },
+  {
+   "id": "behavioral-social-06",
+   "question": "What the state must provide to children in, or formerly in, foster care or adoption",
+   "end_a": "Adds or raises benefits, allowances or duties owed to these children",
+   "end_b": "Removes or lowers benefits, allowances or duties owed to these children",
+   "scope": "In: clothing allowances, handling of a foster child's federal benefits, luggage, tuition grants for former foster or adopted youth. Out: who may be a foster parent, and court placement procedure."
+  },
+  {
+   "id": "behavioral-social-07",
+   "question": "Public funding and eligibility for child care and early education assistance",
+   "end_a": "Expands eligibility or adds state funding or programs for child care and early education",
+   "end_b": "Narrows eligibility or removes state funding or programs for child care and early education",
+   "scope": "In: Child Care Subsidy eligibility and phase-out, employer-match and start-up grant programs, Head Start access plans, funding calculations. Out: licensing rules for providers."
+  },
+  {
+   "id": "behavioral-social-08",
+   "question": "Which home-based child care providers must hold a state license",
+   "end_a": "Requires more home-based providers to be licensed",
+   "end_b": "Exempts more home-based providers from licensure",
+   "scope": "In: thresholds and exemptions for licensing family day homes. Out: grants or subsidies to providers."
+  },
+  {
+   "id": "behavioral-social-09",
+   "question": "Requirements on nursing homes, assisted living and other adult care homes",
+   "end_a": "Adds requirements for facilities or related businesses: reporting, registration, notice periods, resident rights, disclosures",
+   "end_b": "Removes or loosens such requirements for facilities or related businesses",
+   "scope": "In: incident reporting, in-room monitoring rights, discharge notice, referral agency rules, registration of unlicensed care homes, continuing care resident meetings. Out: studies of facility quality, and providers licensed by the behavioral health department."
+  },
+  {
+   "id": "behavioral-social-10",
+   "question": "Requirements on providers of behavioral health, recovery and developmental disability services",
+   "end_a": "Adds requirements, prohibitions or sanctions for providers",
+   "end_b": "Removes or loosens requirements, prohibitions or sanctions for providers",
+   "scope": "In: certification standards for recovery residences, emergency drills and sanctions for developmental disability providers, limits on AI use in therapy, rights of people in department facilities. Out: nursing homes and assisted living, billing rules, studies."
+  },
+  {
+   "id": "behavioral-social-11",
+   "question": "Who may hold, transport or evaluate a person under emergency custody or temporary detention",
+   "end_a": "Narrows who may hold, transport or evaluate the person, or the circumstances in which they may",
+   "end_b": "Widens who may hold, transport or evaluate the person, or the circumstances in which they may",
+   "scope": "In: transport providers and destinations, certified evaluators, retired officers, keeping a person at a facility while an order is sought, related liability. Out: fees paid to hearing officers, and criminal-case competency."
+  },
+  {
+   "id": "behavioral-social-12",
+   "question": "How criminal cases treat defendants with mental illness or intellectual or developmental disabilities",
+   "end_a": "Limits or removes defenses, deferred dispositions, dismissals or evidence rules based on the defendant's condition",
+   "end_b": "Adds or widens defenses, deferred dispositions, dismissals or evidence rules based on the defendant's condition",
+   "scope": "In: affirmative defenses, deferred disposition and expungement, admissibility of statements, competency treatment or dismissal in misdemeanors, behavioral health dockets. Out: civil commitment and emergency custody."
+  },
+  {
+   "id": "behavioral-social-13",
+   "question": "What public schools must do about students' mental health",
+   "end_a": "Adds duties for schools or the Department of Education: screening, policies, or receipt of treatment information",
+   "end_b": "Removes such duties or makes them optional",
+   "scope": "In: student mental health screening, guidance on mental health services, sharing of inpatient discharge plans with schools, bullying-related IEP guidelines. Out: special education funding and placement studies."
+  },
+  {
+   "id": "behavioral-social-14",
+   "question": "How far a person can contest a public-benefits decision",
+   "end_a": "Limits appeals of benefit decisions: shortens deadlines or narrows what a court may review",
+   "end_b": "Widens appeals of benefit decisions: lengthens deadlines or broadens what a court may review",
+   "scope": "In: appeal time limits, mailing-time allowances and scope of court review for Medicaid, SNAP, TANF and similar benefits. Out: who is eligible and what is covered."
+  },
+  {
+   "id": "behavioral-social-15",
+   "question": "What Medicaid pays for and who qualifies",
+   "end_a": "Adds covered services, billable providers or eligible people",
+   "end_b": "Removes covered services, billable providers or eligible people",
+   "scope": "In: new Medicaid benefits, waiver eligibility and program rules, who may bill or be paid for services. Out: appeals, and agency technology."
+  },
+  {
+   "id": "behavioral-social-16",
+   "question": "How much applicant information public-benefit programs must collect or may release",
+   "end_a": "Requires more proof of eligibility from applicants, or allows wider release of applicant and recipient records",
+   "end_b": "Prohibits requiring proof of eligibility in more cases, or adds limits or notice requirements on release of records",
+   "scope": "In: eligibility verification by organizations delivering federal benefits, and requests for records on applicants and recipients. Out: appeal rights, and benefit amounts."
+  },
+  {
+   "id": "behavioral-social-17",
+   "question": "Eligibility for state programs and aid for people with disabilities",
+   "end_a": "Expands who can receive disability programs, aid or savings accounts",
+   "end_b": "Narrows who can receive disability programs, aid or savings accounts",
+   "scope": "In: age limits for early intervention, transition programs, financial aid for students with intellectual disabilities, disability savings accounts. Out: Medicaid waiver rules, advisory bodies, and criminal procedure."
+  },
+  {
+   "id": "behavioral-social-18",
+   "question": "State suicide-prevention and mental-health programs and training",
+   "end_a": "Establishes or requires suicide-prevention or mental-health programs or training",
+   "end_b": "Removes or makes optional suicide-prevention or mental-health programs or training",
+   "scope": "In: new prevention programs and funds, required training for health professionals, review of suicide deaths. Out: work groups and plans only, school duties, and addiction treatment."
+  },
+  {
+   "id": "behavioral-social-19",
+   "question": "State programs for addiction treatment and recovery",
+   "end_a": "Establishes, requires or adds conditions to state addiction treatment and recovery programs",
+   "end_b": "Removes or repeals state addiction treatment and recovery programs or their requirements",
+   "scope": "In: opioid overdose response duties, jail-based treatment grants and model programs, hiring of peer recovery specialists. Out: recovery residence certification, and whether substance use counts as child neglect."
+  }
+ ]
+}

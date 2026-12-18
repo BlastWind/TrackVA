@@ -1,0 +1,289 @@
+{
+ "topics": [
+  {
+   "id": "health-care-01",
+   "question": "Rules health insurers must follow when deciding prior authorization requests and claims",
+   "end_a": "Adds requirements or prohibitions on how carriers review, time, deny or reduce prior authorization requests and claims",
+   "end_b": "Removes such requirements or prohibitions, or lengthens the time carriers have to decide",
+   "scope": "In: response deadlines, who must review a denial, downcoding, retroactive denial, use of artificial intelligence, notice of adverse determinations, for commercial carriers and Medicaid. Out: which services must be covered (02), patient cost-sharing (03), pharmacy benefits manager rules (04).",
+   "example_rows_a": [
+    "B0769",
+    "B1064",
+    "B0203",
+    "B0624",
+    "B1329",
+    "B1065"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "health-care-02",
+   "question": "Which treatments and services health insurance plans are required to cover",
+   "end_a": "Adds a treatment, service, drug or device that plans must cover",
+   "end_b": "Removes a required coverage or prohibits plans from covering a service",
+   "scope": "In: coverage mandates on state-regulated plans, the essential health benefits benchmark and the state employee plan. Out: Medicaid benefits (11), caps on what the patient pays (03), prior authorization process (01).",
+   "example_rows_a": [
+    "B0660",
+    "B0700",
+    "B1099",
+    "B0650",
+    "B1158",
+    "B0026"
+   ],
+   "example_rows_b": [
+    "B1634"
+   ]
+  },
+  {
+   "id": "health-care-03",
+   "question": "How much patients may be charged out of pocket under health insurance plans",
+   "end_a": "Lowers or adds a limit on cost-sharing payments, or extends a cost-sharing prohibition to more cases",
+   "end_b": "Raises or removes a limit on cost-sharing payments, or narrows when a cost-sharing prohibition applies",
+   "scope": "In: caps on copayments and coinsurance for drugs, insulin and supplies, passing rebates through to the patient's price at the counter. Out: premiums (20), whether a service is covered at all (02), provider price disclosure (13).",
+   "example_rows_a": [
+    "B0849",
+    "B1144",
+    "B1609",
+    "B1361"
+   ],
+   "example_rows_b": [
+    "B0838"
+   ]
+  },
+  {
+   "id": "health-care-04",
+   "question": "Rules on how pharmacy benefits managers are paid and how they deal with pharmacies",
+   "end_a": "Adds requirements or prohibitions on pharmacy benefits managers' pricing, fees, reimbursement of pharmacies or pharmacy networks",
+   "end_b": "Removes requirements or prohibitions on pharmacy benefits managers",
+   "scope": "In: pass-through pricing, reimbursement floors, network access for pharmacies, steering to mail-order or affiliated pharmacies, reporting, in commercial plans and Medicaid. Out: caps on patient cost-sharing that do not regulate the manager (03).",
+   "example_rows_a": [
+    "B1301",
+    "B0953",
+    "B1673",
+    "B0048",
+    "B1338",
+    "B0678"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "health-care-05",
+   "question": "Which health care facility projects need a state certificate of public need",
+   "end_a": "Adds projects that require a certificate of public need or lengthens the review",
+   "end_b": "Exempts projects from the certificate of public need requirement or shortens the review",
+   "scope": "In: exemptions, expedited review and new requirements under the certificate of public need program. Out: facility licensure and inspection rules.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0713",
+    "B0875",
+    "B0056"
+   ]
+  },
+  {
+   "id": "health-care-06",
+   "question": "Whether a physician may prescribe medication for a terminally ill adult to end their own life",
+   "end_a": "Prohibits or adds conditions on prescribing self-administered life-ending medication",
+   "end_b": "Allows prescribing self-administered life-ending medication or removes conditions on it",
+   "scope": "In: medical aid in dying for terminally ill adults. Out: advance directives, surrogate decision-making, palliative care programs.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0246",
+    "B1512"
+   ]
+  },
+  {
+   "id": "health-care-07",
+   "question": "Whether gender transition procedures may be provided to minors",
+   "end_a": "Prohibits or adds restrictions on providing gender transition procedures to minors, or on public funding for them",
+   "end_b": "Allows or removes restrictions on providing gender transition procedures to minors, or on public funding for them",
+   "scope": "In: bans, limits, funding rules and parental notice or consent rules specific to gender transition care for minors. Out: general parental access to a minor's health records.",
+   "example_rows_a": [
+    "B1326"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "health-care-08",
+   "question": "What nursing homes are required to do on staffing, resident care, ownership and reporting",
+   "end_a": "Adds staffing, care, licensing, insurance, disclosure or reporting requirements for nursing homes, or penalties for not meeting them",
+   "end_b": "Removes or lowers such requirements or penalties for nursing homes",
+   "scope": "In: nursing homes, certified nursing facilities and assisted living facilities. Out: studies and work groups on nursing homes, hospital rules, home care organizations.",
+   "example_rows_a": [
+    "B0760",
+    "B0804",
+    "B1360",
+    "B1137",
+    "B0419",
+    "B1431"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "health-care-09",
+   "question": "What pharmacists, optometrists and nurses may do without a physician's order",
+   "end_a": "Narrows the treatment, prescribing or dispensing a non-physician practitioner may carry out on their own",
+   "end_b": "Expands the treatment, prescribing or dispensing a non-physician practitioner may carry out on their own",
+   "scope": "In: pharmacist-initiated treatment and drug substitution, optometrist dispensing, remote pharmacist supervision, collaborative agreements. Out: licensing paperwork, continuing education, workforce funding (19).",
+   "example_rows_a": [
+    "B1533"
+   ],
+   "example_rows_b": [
+    "B1491",
+    "B0948",
+    "B0271",
+    "B0430",
+    "B1414"
+   ]
+  },
+  {
+   "id": "health-care-10",
+   "question": "Who qualifies for Medicaid or other state-funded health coverage",
+   "end_a": "Expands who qualifies, or adds ways to keep or gain enrollment",
+   "end_b": "Narrows who qualifies, or removes ways to keep or gain enrollment",
+   "scope": "In: income and eligibility standards, new state-funded coverage groups, enrollment kept during administrative lapses, appeal time limits on eligibility. Out: which services Medicaid pays for (11), Medicaid contracts and oversight offices.",
+   "example_rows_a": [
+    "B0752",
+    "B0011",
+    "B0844",
+    "B1166",
+    "B1123"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "health-care-11",
+   "question": "Which services Medicaid pays for",
+   "end_a": "Adds a service, provider type or payment that Medicaid covers",
+   "end_b": "Removes a service, provider type or payment that Medicaid covers",
+   "scope": "In: new or widened Medicaid benefits and supplemental payments to providers. Out: eligibility (10), feasibility studies of a benefit, managed care contract and pharmacy benefits manager rules (04), estate recovery.",
+   "example_rows_a": [
+    "B0942",
+    "B1458",
+    "B1625",
+    "B1113",
+    "B0865",
+    "B0445"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "health-care-12",
+   "question": "Whether the state sets upper limits on prices paid for prescription drugs and outpatient services",
+   "end_a": "Sets or lowers an upper limit on what plans pay or providers may charge",
+   "end_b": "Removes or raises an upper limit on what plans pay or providers may charge",
+   "scope": "In: upper payment limits on drugs set by a state board, rate ceilings tied to Medicare for outpatient services. Out: caps on the patient's own cost-sharing (03), minimum reimbursement rates, price disclosure (13).",
+   "example_rows_a": [
+    "B0913",
+    "B1581"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "health-care-13",
+   "question": "What health care providers must tell patients about prices and charges",
+   "end_a": "Adds requirements to give patients estimates, itemized statements or published prices",
+   "end_b": "Removes requirements to give patients estimates, itemized statements or published prices",
+   "scope": "In: advance estimates, itemized bills, hospital price comparison tools, fee disclosure by medical transport providers. Out: limits on the amount charged (03, 12), claims data disclosure to regulators.",
+   "example_rows_a": [
+    "B0294",
+    "B1759",
+    "B1520",
+    "B0608"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "health-care-14",
+   "question": "Where and how patients may obtain and use medical cannabis",
+   "end_a": "Restricts where medical cannabis may be used, dispensed or delivered",
+   "end_b": "Expands where medical cannabis may be used, dispensed or delivered",
+   "scope": "In: use in medical care facilities, delivery locations. Out: product label content alone, retail (non-medical) cannabis, psilocybin (15).",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0292",
+    "B0023",
+    "B0250"
+   ]
+  },
+  {
+   "id": "health-care-15",
+   "question": "How readily a person may obtain drugs that now need a prescription, are unapproved or are unscheduled",
+   "end_a": "Adds a prescription requirement, a prohibition or a penalty on selling or obtaining a drug",
+   "end_b": "Removes a prescription requirement or a prohibition, or widens who may obtain a drug",
+   "scope": "In: over-the-counter sale of a prescription drug, bans on sale of a named substance, access to investigational drugs, rescheduling of psilocybin for medical use. Out: medical cannabis (14), who may dispense (09), compounding pharmacy rules.",
+   "example_rows_a": [
+    "B1289"
+   ],
+   "example_rows_b": [
+    "B0528",
+    "B1115",
+    "B1134",
+    "B1666"
+   ]
+  },
+  {
+   "id": "health-care-16",
+   "question": "What restaurants must tell customers about allergens and nutrition",
+   "end_a": "Adds a required notice, label or warning in restaurants",
+   "end_b": "Removes a required notice, label or warning in restaurants",
+   "scope": "In: allergy notices, allergen labels on carry-out food, sodium warnings on menus. Out: staff training materials, ingredient labels on packaged products sold in stores.",
+   "example_rows_a": [
+    "B1654",
+    "B1371",
+    "B1212",
+    "B1145"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "health-care-17",
+   "question": "How much may be recovered for injuries from medical care",
+   "end_a": "Raises or removes a limit on the amount recoverable for medical malpractice or birth-related injury",
+   "end_b": "Lowers or adds a limit on the amount recoverable for medical malpractice or birth-related injury",
+   "scope": "In: the medical malpractice cap, award amounts under the birth-related neurological injury program. Out: filing procedure and board membership of that program, facility liability insurance requirements.",
+   "example_rows_a": [
+    "B1563",
+    "B0111",
+    "B1052"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "health-care-18",
+   "question": "Whether public drinking water may be fluoridated",
+   "end_a": "Prohibits or restricts adding fluoride to public water supplies",
+   "end_b": "Allows or requires adding fluoride to public water supplies",
+   "scope": "In: fluoridation of waterworks. Out: other drinking water contaminants, well testing, waterworks receivership.",
+   "example_rows_a": [
+    "B0504"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "health-care-19",
+   "question": "State financial incentives for health professionals to work in underserved areas",
+   "end_a": "Adds or enlarges loans-for-service, scholarships or tax credits tied to practising in underserved areas",
+   "end_b": "Removes or reduces such loans-for-service, scholarships or tax credits",
+   "scope": "In: money paid or forgone by the state to individual practitioners or students in return for service. Out: which agency administers a scholarship, workforce pilot compacts, non-compete agreements.",
+   "example_rows_a": [
+    "B0514",
+    "B1319"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "health-care-20",
+   "question": "State spending to lower what people pay in health insurance premiums",
+   "end_a": "Adds or enlarges state-funded reductions in health insurance premiums",
+   "end_b": "Removes or reduces state-funded reductions in health insurance premiums",
+   "scope": "In: premium tax credits, the state reinsurance program, premium reimbursement funds. Out: rules on how carriers set rates (such as the tobacco surcharge), cost-sharing (03).",
+   "example_rows_a": [
+    "B0723",
+    "B0873",
+    "B0666"
+   ],
+   "example_rows_b": []
+  }
+ ],
+ "notes": "One reader, not checked by a second reader. Read all 207 rows in full on 2026-12-17. WEAK POINTS FIRST. (a) Almost every topic has bills at one end only; rows found at the opposite end are B0838 (03), B1533 (09), B1289 (15) and, doubtfully, B1634 (02: it bars coverage of certain foreign organ transplants). (b) Topic 15 is a grouping of four different drugs under one 'access' axis and may be too loose. Topic 12 joins a drug affordability board (B0913) with a site-neutral payment ceiling (B1581); they share an axis but a voter may see two issues. Topic 01 merges prior authorization with claims handling; split if a narrower topic is wanted. (c) Single-proposal topics kept as plainly live issues: 06 aid in dying (House/Senate pair), 07 gender transition procedures for minors (B1326 only), 18 fluoridation (B0504 only). A person should confirm these. (d) Title and summary disagree on B0760 (title: study; summary: 3.25 staffing hours), B1581 (title: database evaluation; summary: payment ceiling), B1744 (title: cancer drugs; summary: pharmacy choice), B0286 and B0932 (title: work group; summary: reporting rules), B0514. I went by the summary; the rater may not. B1718 and B1063 have no summary text. REJECTED: sickle cell programs (six bills, all create programs or training; no opposing legal direction, mostly administrative); school health training and instruction (B1580, B0995, B0067, B0744, and B0975 on fetal development videos: mixed bag, B0975 is one bill on a different axis); prenatal substance exposure and child abuse reports (B0286/B0932, one proposal); psilocybin alone (one proposal, folded into 15); opioid response (reports, plans, one coverage mandate that fits 02); health care decisions for incapacitated patients (B1611, B0085: technical); balance billing for ambulances (B0189, one bill); Medicaid estate recovery (B0826, one bill); 340B contract pharmacies (B0519, one bill); non-compete agreements (B0385, one bill); visitation policies (B1585, one bill); packaged-product ingredient labels (B1182, B1216: different products, kept out of 16); minimum reimbursement rate for mental health (B0330, one bill); mental health network adequacy (B0163, one bill); studies, work groups, review teams, commissions, funds for first-responder screening and agency reorganisations. LIKELY CHECK ROWS from other subjects (no topic): B0354, B0999, B1062, B0783, B0778, B0612, B0543; possibly B1226, B0892."
+}

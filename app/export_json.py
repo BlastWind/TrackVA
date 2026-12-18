@@ -13,10 +13,11 @@ BODIES = ("House", "Senate")
 SAFE_ID = re.compile(r"[A-Za-z0-9-]+")  # ids become file names
 
 
-def orient(end, vote):
+def orient(end, vote, centrality="main"):
     """Which end a vote moved toward: Yes on an end-A bill is A, No on it is B, the reverse for end-B bills.
-    None for mixed bills and for X and A (did not vote), which are never a position."""
-    if end not in ("A", "B") or vote not in ("Y", "N"):
+    None for mixed bills, for bills where the topic is only a side provision, and for X and A (did not vote),
+    which are never a position."""
+    if end not in ("A", "B") or vote not in ("Y", "N") or centrality != "main":
         return None
     return end if vote == "Y" else "B" if end == "A" else "A"
 
@@ -26,9 +27,10 @@ def contested(yeas, nays):
     return yeas + nays > 0 and min(yeas, nays) * 10 >= yeas + nays
 
 
-def cell(end, vote):
-    """One matrix cell: A or B (counted), y or n (a vote on a mixed bill, not counted), - (did not vote)."""
-    return orient(end, vote) or (vote.lower() if vote in ("Y", "N") else "-")
+def cell(end, vote, centrality="main"):
+    """One matrix cell: A or B (counted), y or n (a vote on a mixed or side-provision bill, not counted),
+    - (did not vote)."""
+    return orient(end, vote, centrality) or (vote.lower() if vote in ("Y", "N") else "-")
 
 
 def db():
@@ -48,7 +50,7 @@ def plain(x):
 
 MEMBER_SQL = ("SELECT m.id, m.body, m.party, m.district, n.name FROM member m "
               "JOIN names n ON n.id = m.id AND n.valid_to IS NULL ")
-BILL_SQL = ("SELECT b.id, n.name AS number, b.title_raw AS title, b.lis_url, a.topic_id, a.end, a.reason, a.basis "
+BILL_SQL = ("SELECT b.id, n.name AS number, b.title_raw AS title, b.lis_url, a.topic_id, a.end, a.reason, a.basis, a.centrality "
             "FROM assignment a JOIN bill b ON b.id = a.bill_id JOIN names n ON n.id = b.id AND n.valid_to IS NULL ")
 
 
@@ -75,12 +77,13 @@ def api_meta(con, q):
 def api_topics(con, q):
     hot = {r["bill_id"] for r in con.execute("SELECT bill_id, yeas, nays FROM roll_call") if contested(r["yeas"], r["nays"])}
     topics = {t["id"]: dict(t, bills={"A": 0, "B": 0, "mixed": 0}, contested={"A": 0, "B": 0, "mixed": 0})
-              for t in con.execute("SELECT id, question, end_a, end_b, status FROM topic ORDER BY id")}
+              for t in con.execute("SELECT id, question, end_a, end_b, status, subject_id FROM topic ORDER BY id")}
     for a in con.execute("SELECT topic_id, bill_id, end FROM assignment"):
         t = topics[a["topic_id"]]
         t["bills"][a["end"]] += 1
         t["contested"][a["end"]] += a["bill_id"] in hot
-    return list(topics.values())
+    return {"subjects": [dict(s) for s in con.execute("SELECT id, name FROM subject WHERE id IN (SELECT subject_id FROM topic) ORDER BY name")],
+            "topics": list(topics.values())}
 
 
 def api_topic(con, q):
@@ -99,7 +102,7 @@ def api_topic(con, q):
     chambers = {}
     for body in BODIES:
         cols = [b for b in bills if body in b["votes"]]
-        rows = [dict(members[mid], cells=[cell(b["end"], votes[b["id"]]) if b["id"] in votes else "" for b in cols])
+        rows = [dict(members[mid], cells=[cell(b["end"], votes[b["id"]], b["centrality"]) if b["id"] in votes else "" for b in cols])
                 for (bd, mid), votes in cast.items() if bd == body]
         chambers[body] = {"bills": [b["id"] for b in cols], "members": sorted(rows, key=last_name)}
     return {"topic": dict(topic), "bills": bills, "chambers": chambers}
@@ -111,16 +114,16 @@ def api_member(con, q):
         return None
     topics = {}
     for r in con.execute(
-            "SELECT t.id AS topic_id, t.question, t.end_a, t.end_b, n.name AS number, b.lis_url AS bill_url, a.end, "
+            "SELECT t.id AS topic_id, t.question, t.end_a, t.end_b, n.name AS number, b.lis_url AS bill_url, a.end, a.centrality, "
             "a.reason, r.yeas, r.nays, r.date_raw, r.history_raw, r.lis_url, v.vote "
             "FROM member_vote v JOIN roll_call r ON r.id = v.roll_call_id JOIN bill b ON b.id = r.bill_id "
             "JOIN names n ON n.id = b.id AND n.valid_to IS NULL JOIN assignment a ON a.bill_id = b.id "
             "JOIN topic t ON t.id = a.topic_id WHERE v.member_id = ? ORDER BY t.id", (member["id"],)):
         t = topics.setdefault(r["topic_id"], {"id": r["topic_id"], "question": r["question"], "end_a": r["end_a"],
                                               "end_b": r["end_b"], "bills": []})
-        t["bills"].append({"number": r["number"], "lis_url": r["bill_url"], "end": r["end"], "reason": r["reason"],
+        t["bills"].append({"number": r["number"], "lis_url": r["bill_url"], "end": r["end"], "centrality": r["centrality"], "reason": r["reason"],
                            "vote": r["vote"] if r["vote"] in ("Y", "N") else "did not vote",
-                           "toward": orient(r["end"], r["vote"]), "tally": tally(r)})
+                           "toward": orient(r["end"], r["vote"], r["centrality"]), "tally": tally(r)})
     for t in topics.values():
         t["bills"].sort(key=bill_sort)
     return {"member": dict(member), "topics": list(topics.values())}
@@ -136,9 +139,10 @@ def export():
     (OUT / "topic").mkdir(parents=True)
     (OUT / "member").mkdir()
     write = lambda path, data: (OUT / path).write_text(json.dumps(plain(data)), encoding="utf-8")
-    topics, members = api_topics(con, {}), api_members(con, {})
+    index, members = api_topics(con, {}), api_members(con, {})
+    topics = index["topics"]
     write("meta.json", api_meta(con, {}))
-    write("topics.json", topics)
+    write("topics.json", index)
     write("members.json", members)
     # For the address lookup: LIS member id to the member's permanent id and current name.
     write("roster.json", {r["lis_id"]: {"id": r["id"], "name": r["name"]}

@@ -1,0 +1,347 @@
+{
+ "topics": [
+  {
+   "id": "k12-01",
+   "question": "Which school sports teams a student may join, by sex",
+   "end_a": "Requires school teams to be designated by biological sex and prohibits students whose biological sex is male from teams designated for females",
+   "end_b": "Removes sex-based designation requirements or permits students to join teams matching their gender identity",
+   "scope": "In: eligibility for school and college athletic teams by sex or gender identity, and enforcement of it. Out: other athletic eligibility rules (residency, physicals for health reasons), bathrooms and other facilities.",
+   "example_rows_a": [
+    "B0816",
+    "B1466",
+    "B0364",
+    "B0403"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-02",
+   "question": "How public schools respond to a student's gender identity outside sports",
+   "end_a": "Requires schools to notify or get permission from parents about a student's gender-related requests, or requires facilities and accommodations to follow biological sex",
+   "end_b": "Removes such notice or biological-sex requirements, or requires schools to follow a student's gender identity",
+   "scope": "In: parental notice or consent on a student's gender-related requests at school; bathrooms, changing rooms and sleeping quarters. Out: sports teams; opting out of lessons.",
+   "example_rows_a": [
+    "B0089",
+    "B0625"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-03",
+   "question": "Parents' notice of, and ability to opt children out of, lessons and materials on sexuality and gender",
+   "end_a": "Adds or expands the lessons and materials for which parents must be notified or may opt their child out",
+   "end_b": "Narrows or removes the lessons and materials covered by parental notice or opt-out",
+   "scope": "In: opt-out and notification rights tied to sexual or gender content in instruction. Out: general course-registration notices; removal of library books; what the curriculum itself must contain.",
+   "example_rows_a": [
+    "B0127",
+    "B0182"
+   ],
+   "example_rows_b": [
+    "B0936"
+   ]
+  },
+  {
+   "id": "k12-04",
+   "question": "When books may be removed from school libraries",
+   "end_a": "Limits or prohibits the removal of books and library materials from schools",
+   "end_b": "Expands the grounds or the authority for removing books and library materials from schools",
+   "scope": "In: rules on selecting, challenging and removing library materials and books in schools. Out: parental notice about assigned instructional material; print versus digital textbooks.",
+   "example_rows_a": [
+    "B0943",
+    "B0936"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-05",
+   "question": "Whether history and social studies must cover the experiences of racial, ethnic and other minority groups",
+   "end_a": "Adds or requires instruction, standards, resources or course credit on the history of racial, ethnic and other minority groups",
+   "end_b": "Removes or limits such instruction, standards, resources or course credit",
+   "scope": "In: required content of history and social science standards, state equity and cultural-competency resources, graduation credit for African American history. Out: advisory boards and website links alone; instruction on other subjects.",
+   "example_rows_a": [
+    "B1357",
+    "B0879",
+    "B0850",
+    "B1085"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-06",
+   "question": "Religious displays in public school classrooms",
+   "end_a": "Requires or permits religious texts to be displayed in public school classrooms",
+   "end_b": "Prohibits or removes religious displays in public school classrooms",
+   "scope": "In: display of religious texts such as the Ten Commandments in public schools and colleges. Out: volunteer counselling programs; curriculum content.",
+   "example_rows_a": [
+    "B0491"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-07",
+   "question": "Immigration enforcement at schools and enrolment regardless of immigration status",
+   "end_a": "Limits immigration-enforcement access to school property and school staff's part in it, or prohibits schools from treating students differently by immigration status",
+   "end_b": "Expands immigration-enforcement access to schools or school cooperation with it, or permits schools to consider immigration status",
+   "scope": "In: entry of immigration agents onto school or campus property, warrants, notice to parents, school staff assistance, denial of schooling by immigration status. Out: language access for parents; funding for English learners.",
+   "example_rows_a": [
+    "B0124",
+    "B1465",
+    "B0548"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-08",
+   "question": "Public money for private school and home education costs",
+   "end_a": "Limits public funding of private or home education, or adds conditions on private schools that receive it",
+   "end_b": "Expands public funding of private or home education, or removes conditions on it",
+   "scope": "In: tax credits, appropriations or per-pupil amounts that pay for nonpublic schooling, and testing or non-discrimination conditions on schools that take such funds. Out: rules on home instruction that involve no public money; lab schools; open enrolment between public schools.",
+   "example_rows_a": [
+    "B0235"
+   ],
+   "example_rows_b": [
+    "B0125",
+    "B1294"
+   ]
+  },
+  {
+   "id": "k12-09",
+   "question": "How much the state pays toward the cost of public schools",
+   "end_a": "Raises state funding owed to school divisions, including added per-pupil amounts for at-risk, special education or English learner students and formula changes that raise the state share",
+   "end_b": "Lowers state funding owed to school divisions or raises the local share",
+   "scope": "In: Standards of Quality funding add-ons, the At-Risk Program, changes to the composite index of local ability-to-pay. Out: teacher pay programs; school construction money; reports on spending only; what a locality must appropriate.",
+   "example_rows_a": [
+    "B1139",
+    "B1195",
+    "B1232",
+    "B0052"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-10",
+   "question": "State-funded pay and financial incentives for teachers and school staff",
+   "end_a": "Raises or adds state-funded pay, supplements, incentive awards or retirement credit for teachers and school staff",
+   "end_b": "Lowers or removes such pay, supplements, awards or credit",
+   "scope": "In: salary targets, supplemental pay, certification incentive awards, extra retirement service credit, scholarships for student teachers. Out: caps on superintendent or board member pay; licensure rules; job-protection procedures.",
+   "example_rows_a": [
+    "B0171",
+    "B1110",
+    "B0972",
+    "B0054"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-11",
+   "question": "How localities may raise money to build and renovate schools",
+   "end_a": "Expands the taxes, bonds or grant uses available to localities for school construction",
+   "end_b": "Limits the taxes, bonds or grant uses available to localities for school construction",
+   "scope": "In: local sales tax for school capital projects, school bonds, eligibility and permitted uses of School Construction Program grants. Out: the commission that studies construction needs; operating funds.",
+   "example_rows_a": [
+    "B0129",
+    "B0267",
+    "B0609",
+    "B0997"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-12",
+   "question": "School meals at no cost to students",
+   "end_a": "Expands the meals schools must provide free of charge or the meal costs that schools or the state must cover",
+   "end_b": "Limits free meals or shifts meal costs to students and families",
+   "scope": "In: free breakfast or lunch requirements, state meal reimbursement, payment of unpaid meal debt. Out: reports on meal debt only; what foods and drinks may be sold; farm-to-school task forces.",
+   "example_rows_a": [
+    "B0646",
+    "B0231",
+    "B0974"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-13",
+   "question": "How much Standards of Learning test results count toward grades, promotion and graduation",
+   "end_a": "Adds or raises the consequences of state test results for a student's course grade, promotion or diploma",
+   "end_b": "Removes or lowers the consequences of state test results for a student's course grade, promotion or diploma",
+   "scope": "In: test scores as a share of course grades, promotion tied to test or screener results, diploma routes that do not need a passing SOL score. Out: how schools are rated; which test format the state uses; non-test graduation requirements.",
+   "example_rows_a": [
+    "B0157"
+   ],
+   "example_rows_b": [
+    "B0080",
+    "B1118",
+    "B0284",
+    "B1773"
+   ]
+  },
+  {
+   "id": "k12-14",
+   "question": "What students must complete, apart from tests, to graduate from high school",
+   "end_a": "Adds a course, training or task that students must complete to graduate",
+   "end_b": "Removes a graduation requirement or permits a substitute or waiver for one",
+   "scope": "In: added graduation requirements (for example financial aid forms, bleeding-control training), course substitutions and waivers. Out: the weight of SOL tests; diploma seals; delaying when changes take effect.",
+   "example_rows_a": [
+    "B0744",
+    "B0418"
+   ],
+   "example_rows_b": [
+    "B0649",
+    "B1355"
+   ]
+  },
+  {
+   "id": "k12-15",
+   "question": "Subjects the state requires public schools to teach",
+   "end_a": "Adds a topic or amount of instruction that public schools must provide",
+   "end_b": "Removes a required topic or amount of instruction",
+   "scope": "In: state mandates to teach a named topic or to provide a minimum amount of an activity (for example health-care literacy, water safety, device use, fetal development, physical activity time). Out: optional courses a school board may offer; graduation requirements; history content on minority groups.",
+   "example_rows_a": [
+    "B0362",
+    "B0480",
+    "B0923",
+    "B0975",
+    "B0024"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-16",
+   "question": "Student use of phones, screens and artificial intelligence at school",
+   "end_a": "Limits or prohibits student use of phones, screens, digital materials or AI tools at school",
+   "end_b": "Expands or permits student use of phones, screens, digital materials or AI tools at school",
+   "scope": "In: cell phone rules, limits on instructional screen time, print versus digital textbooks, AI chatbots in instruction. Out: lessons about internet safety; social media company duties; student data privacy.",
+   "example_rows_a": [
+    "B1288",
+    "B1500",
+    "B1028",
+    "B0592"
+   ],
+   "example_rows_b": [
+    "B1443"
+   ]
+  },
+  {
+   "id": "k12-17",
+   "question": "Consequences for student misconduct, including bullying",
+   "end_a": "Adds or raises penalties and required discipline for student misconduct",
+   "end_b": "Limits when students may be suspended, expelled or otherwise punished",
+   "scope": "In: suspension and expulsion rules, required disciplinary steps for bullying, criminal penalties for bullying. Out: tip lines, definitions and awareness programs with no change in consequences; police staffing; seclusion and restraint rules.",
+   "example_rows_a": [
+    "B1650",
+    "B0715"
+   ],
+   "example_rows_b": [
+    "B1248"
+   ]
+  },
+  {
+   "id": "k12-18",
+   "question": "Law-enforcement officers stationed in schools",
+   "end_a": "Requires or adds police or school resource officers in schools",
+   "end_b": "Removes or limits police or school resource officers in schools",
+   "scope": "In: requirements to employ school resource officers, authority to create school police. Out: training content for security officers; panic alarms; threat assessment teams; immigration enforcement.",
+   "example_rows_a": [
+    "B1169",
+    "B0338"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-19",
+   "question": "Qualifications required to teach in public schools",
+   "end_a": "Adds or raises the licensure requirements for teaching",
+   "end_b": "Adds alternative routes to teach or lowers licensure requirements",
+   "scope": "In: new license types, locally awarded credentials, where required coursework may be taken, recognising out-of-state licences. Out: studies of licensure; criminal-record screening; pay credit for work experience; who may evaluate home instruction.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0780",
+    "B0941",
+    "B1464",
+    "B0677"
+   ]
+  },
+  {
+   "id": "k12-20",
+   "question": "Screening of school employees for past crimes and misconduct",
+   "end_a": "Adds disqualifying offences, required checks or automatic licence revocation for school employees",
+   "end_b": "Removes disqualifications or checks, or adds exceptions to them",
+   "scope": "In: barrier crimes for school hiring, employment-history review for abuse or misconduct, licence revocation on conviction. Out: licensure qualifications; grievance and dismissal procedure.",
+   "example_rows_a": [
+    "B0872",
+    "B0168",
+    "B0511"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-21",
+   "question": "Steps a school board must take before suspending, disciplining or not renewing an employee",
+   "end_a": "Adds notice, hearing, pay or other procedural requirements before a school board acts against an employee",
+   "end_b": "Removes or shortens such procedural requirements",
+   "scope": "In: notice of non-renewal of a teacher contract, grievance timing, hearings and pay during suspension. Out: licence revocation for crimes; salary levels; leave for employee association officers.",
+   "example_rows_a": [
+    "B1209",
+    "B1073",
+    "B1462"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-22",
+   "question": "Schools' duties regarding student mental health",
+   "end_a": "Adds required mental health screening, training or services in schools",
+   "end_b": "Removes or limits required mental health screening, training or services in schools",
+   "scope": "In: mental health screening of students, mental health training for staff, sharing of treatment discharge information with schools. Out: optional guidance and work groups; physical health conditions (diabetes, sickle cell); bullying discipline.",
+   "example_rows_a": [
+    "B1026",
+    "B1529",
+    "B1060"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-23",
+   "question": "State requirements on schools for students with disabilities",
+   "end_a": "Adds state-law rights, procedures or limits that schools must follow for students with disabilities",
+   "end_b": "Removes or loosens state-law rights, procedures or limits for students with disabilities",
+   "scope": "In: special education rights written into state law, dispute resolution, placement rules, required reporting of denied or unmet services. Out: per-pupil special education funding; exemptions from test rules; feasibility studies and model documents.",
+   "example_rows_a": [
+    "B0702",
+    "B0763",
+    "B1555",
+    "B1074"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-24",
+   "question": "State support for child care and early education",
+   "end_a": "Expands eligibility, slots or the funding basis for state-supported child care and early education",
+   "end_b": "Limits eligibility, slots or the funding basis for state-supported child care and early education",
+   "scope": "In: Child Care Subsidy Program eligibility, formulas for the number of funded slots, plans for universal Head Start access. Out: mental health consultation pilots; K-12 funding.",
+   "example_rows_a": [
+    "B1461",
+    "B0668",
+    "B0980"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "k12-25",
+   "question": "Career training and college-credit courses offered in high school",
+   "end_a": "Adds or requires career-training, work-based learning or college-credit programs and staff in high schools",
+   "end_b": "Removes or limits such programs and staff",
+   "scope": "In: programs leading to job certifications, work-based learning coordinators and career coaches, associate degrees and concurrent enrolment during high school. Out: reviews and return-on-investment reports; teacher licences for these courses; child labour rules outside school.",
+   "example_rows_a": [
+    "B0373",
+    "B1358",
+    "B0234",
+    "B1401",
+    "B0770"
+   ],
+   "example_rows_b": []
+  }
+ ],
+ "notes": "One reader, not checked by a second reader. Rows judged unrelated to K-12 and given no topic: B1569 (substantial risk order reports), B1199 (short-term rental trafficking training), B0279 (police chiefs), B1631 (suppressor tax), B0777 (title insurance), B1154 (misbranded food), B0153 (voter ID). Borderline for the subject: B1439 (social media and AI company duties, with one school clause), B0142 (apprenticeships at 16), B0258 (prison education). Considered and rejected: (1) school accountability framework (B0733, B1677, B0662, B0800): real bills but no common direction I could word as two ends. (2) Through-year growth assessment (B0545, B1302, part of B0434): a test-format question, not a voter-level axis; B1302's title says 'eliminated' but its summary only extends alternatives. (3) Instruction on January 6 (B0366): one bill, limits what may be taught; left out, a person may want it as its own topic. (4) Safe-storage notices to parents (B1125, B1540 pair): one proposal; it is a firearms question more than a schools one. (5) Local governing body must fund the school board's needs-based budget (B1562): one bill. (6) Excused absences (B0597, B1708), school start date (B0664), superintendent and board pay (B0465, B0377), data on staff exits by race (B0106, B1668), language access for parents (B1103), diabetes care (B1580, B0208): too narrow or one proposal. (7) Studies, work groups, commissions, pilots tied to one division, charters and the Bath/Augusta bills: excluded by rule. Things to check: k12-02 joins parental notice (B0089) and facilities (B0625), which may be two axes; k12-08 joins 'how much money' and 'what conditions', and which end is A is a judgment call; k12-09 includes composite-index bills (B1232, B0052) that move money between localities more than they raise the state total; k12-15 and k12-25 are broad groupings with all bills at one end; k12-06 rests on one bill (B0491); B0936 is an example in both k12-03 (end b) and k12-04 (end a); B0850/B1085 fit both k12-05 and k12-14; k12-13 end a rests on one clause of B0157 (third-grade promotion); B0592 only permits boards to limit screen time, and B1443 (AI guidance plus pilot) is a weak end-b example for k12-16."
+}

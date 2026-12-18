@@ -1,0 +1,235 @@
+{
+ "topics": [
+  {
+   "id": "labor-01",
+   "question": "The state minimum wage and overtime pay: the rate and which workers are covered",
+   "end_a": "Raises the minimum wage or extends minimum wage or overtime requirements to more workers",
+   "end_b": "Lowers the minimum wage or exempts more workers from minimum wage or overtime requirements",
+   "scope": "In: bills changing the hourly rate, its indexing, or which occupations are covered by minimum wage or overtime law. Out: enforcement and remedies for unpaid wages, pay floors for ride-hailing drivers, wage conditions on public contracts.",
+   "example_rows_a": [
+    "B0454",
+    "B0334",
+    "B0158"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "labor-02",
+   "question": "Whether employers must provide paid sick leave",
+   "end_a": "Requires more employers to provide paid sick leave or adds permitted uses of it",
+   "end_b": "Removes or narrows the requirement that employers provide paid sick leave",
+   "scope": "In: bills on employer-provided accrued paid sick leave. Out: the state paid family and medical leave insurance program, military leave, unpaid job protection for absences.",
+   "example_rows_a": [
+    "B0806",
+    "B1147"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "labor-03",
+   "question": "Whether the state runs a paid family and medical leave insurance program",
+   "end_a": "Establishes or expands a state insurance program, funded by premiums on employers and employees, that pays benefits during family and medical leave",
+   "end_b": "Removes, shrinks or makes optional a state paid family and medical leave insurance program",
+   "scope": "In: bills creating or changing a state-run paid family and medical leave benefit and its premiums. Out: employer-provided sick leave, leave for one occupation only.",
+   "example_rows_a": [
+    "B0297",
+    "B0851"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "labor-04",
+   "question": "Contracts that restrict an employee from leaving for or working in another job",
+   "end_a": "Prohibits or limits enforcement of non-compete, stay-or-pay or similar agreements for more employees or situations",
+   "end_b": "Permits non-compete, stay-or-pay or similar agreements for more employees or situations",
+   "scope": "In: covenants not to compete (by occupation, by pay level, after discharge) and contracts requiring repayment for leaving. Out: non-solicitation of customers alone, trade secrets.",
+   "example_rows_a": [
+    "B0385",
+    "B1456",
+    "B1148",
+    "B1375",
+    "B1071",
+    "B1448"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "labor-05",
+   "question": "Collective bargaining by public employees",
+   "end_a": "Expands which public employees may bargain collectively or requires public employers to bargain",
+   "end_b": "Prohibits or narrows collective bargaining by public employees",
+   "scope": "In: bills on whether state, local or constitutional-officer employees may organize and bargain, and the machinery for it. Out: union membership as a condition of employment (separate topic), private-sector labor relations.",
+   "example_rows_a": [
+    "B1264",
+    "B1057"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "labor-06",
+   "question": "Whether union membership may be made a condition of employment",
+   "end_a": "Prohibits agreements that make union membership or payments a condition of employment",
+   "end_b": "Repeals or narrows the prohibition, permitting agreements that make union membership a condition of employment",
+   "scope": "In: the right-to-work provisions of the Code. Out: public-employee bargaining authority, secret-ballot rules.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B1227"
+   ]
+  },
+  {
+   "id": "labor-07",
+   "question": "Unemployment benefits: the amount, the duration and who qualifies",
+   "end_a": "Raises the weekly amount, lengthens the duration or widens eligibility for unemployment benefits",
+   "end_b": "Lowers the weekly amount, shortens the duration or narrows eligibility for unemployment benefits",
+   "scope": "In: benefit levels, weeks payable, disqualification rules. Out: employer tax administration, workforce training programs.",
+   "example_rows_a": [
+    "B0467",
+    "B1217",
+    "B0183"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "labor-08",
+   "question": "What workers' compensation covers and pays",
+   "end_a": "Adds conditions, occupations or payments covered by workers' compensation, or raises amounts payable",
+   "end_b": "Removes conditions, occupations or payments covered by workers' compensation, or lowers amounts payable",
+   "scope": "In: presumptions of compensability, compensable conditions, benefit amounts, employer offsets against benefits. Out: administration and funding of the Commission and its funds.",
+   "example_rows_a": [
+    "B1295",
+    "B0772",
+    "B0472",
+    "B1309",
+    "B0404",
+    "B1151"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "labor-09",
+   "question": "Wage and workforce conditions on companies that receive public contracts or state incentives",
+   "end_a": "Adds or raises wage, benefit, training or apprenticeship requirements for public contractors or recipients of state incentives",
+   "end_b": "Removes or lowers wage, benefit, training or apprenticeship requirements for public contractors or recipients of state incentives",
+   "scope": "In: prevailing wage on public works, apprenticeship and safety-training conditions on capital projects, pay conditions on transit contractors, wage thresholds or labor-agreement review for economic development incentives. Out: rules that apply to all employers; retention of a prior contractor's workers alone.",
+   "example_rows_a": [
+    "B1058",
+    "B0388",
+    "B0199",
+    "B1203",
+    "B0020",
+    "B1133"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "labor-10",
+   "question": "Remedies and penalties when an employer does not pay wages owed",
+   "end_a": "Adds or increases damages, penalties or rights to sue for unpaid wages, or widens what counts as wages owed",
+   "end_b": "Removes or reduces damages, penalties or rights to sue for unpaid wages, or narrows what counts as wages owed",
+   "scope": "In: civil actions, damages multipliers, civil and criminal penalties for nonpayment of wages, minimum wage, overtime or misclassification; the definition of wages; coercion to commit wage violations. Out: the wage rate itself.",
+   "example_rows_a": [
+    "B0470",
+    "B1372",
+    "B0440",
+    "B0862"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "labor-11",
+   "question": "The ban on retaliating against employees who report violations of law",
+   "end_a": "Widens the reports or employees covered by the retaliation ban, lengthens the time to sue or raises damages",
+   "end_b": "Narrows the reports or employees covered by the retaliation ban, shortens the time to sue or lowers damages",
+   "scope": "In: the general whistleblower retaliation statute for employees: what reports are covered, filing period, remedies. Out: retaliation clauses that are only an enforcement detail of another bill (sick leave, warehouse, scheduling).",
+   "example_rows_a": [
+    "B0535",
+    "B1425"
+   ],
+   "example_rows_b": [
+    "B1746"
+   ]
+  },
+  {
+   "id": "labor-12",
+   "question": "The reach of employment discrimination law",
+   "end_a": "Adds covered grounds or employers, lengthens the time to file or adds employer duties under employment discrimination law",
+   "end_b": "Removes covered grounds or employers, shortens the time to file or removes employer duties under employment discrimination law",
+   "scope": "In: Virginia Human Rights Act employment provisions: covered characteristics and accommodations, employer size thresholds, sovereign immunity, filing deadlines, required notices. Out: salary-history and pay-range rules (separate topic), housing or public-accommodation-only bills.",
+   "example_rows_a": [
+    "B0030",
+    "B0706",
+    "B0315",
+    "B1156",
+    "B1097"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "labor-13",
+   "question": "Salary history questions and pay range disclosure in hiring",
+   "end_a": "Prohibits employers from asking for or using pay history, or requires pay ranges in job postings",
+   "end_b": "Permits employers to ask for or use pay history, or removes a requirement to post pay ranges",
+   "scope": "In: bills on what an employer may ask or must disclose about pay when hiring or promoting. Out: other discrimination grounds, scheduling rules.",
+   "example_rows_a": [
+    "B0423",
+    "B1211"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "labor-14",
+   "question": "Workplace safety and working-condition standards employers must meet",
+   "end_a": "Requires employers to meet new safety or working-condition standards (heat, violence prevention, crew size, quotas, scheduling)",
+   "end_b": "Removes or loosens safety or working-condition standards employers must meet",
+   "scope": "In: mandatory standards with penalties on heat illness, workplace violence policies, minimum train crews, warehouse quota disclosure and bathroom access, advance schedule notice. Out: bills that only encourage a practice; workers' compensation after injury; conditions tied only to public contracts.",
+   "example_rows_a": [
+    "B0527",
+    "B1616",
+    "B0341",
+    "B0998",
+    "B1523"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "labor-15",
+   "question": "The work that minors may be employed to do",
+   "end_a": "Prohibits or restricts more kinds of employment for minors",
+   "end_b": "Permits minors to be employed in more kinds of work or at younger ages",
+   "scope": "In: exceptions to and limits on employment of children under 18 (apprenticeships, summer camps, hours, hazardous work). Out: career and technical education programs, school curricula.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0142",
+    "B1672",
+    "B1402"
+   ]
+  },
+  {
+   "id": "labor-16",
+   "question": "Pay and disclosure rules for ride-hailing drivers",
+   "end_a": "Requires ride-hailing companies to pay drivers minimum rates or disclose fare and earnings information",
+   "end_b": "Removes or lowers minimum pay or disclosure requirements for ride-hailing companies toward drivers",
+   "scope": "In: transportation network company duties toward their drivers: compensation floors, tips, earnings statements, deactivation disclosure. Out: passenger safety, insurance, vehicle and licensing rules.",
+   "example_rows_a": [
+    "B1143",
+    "B0424"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "labor-17",
+   "question": "Whether a new contractor must keep the previous contractor's workers",
+   "end_a": "Requires, or lets localities require, a successor employer to retain or offer jobs to the prior employer's workers",
+   "end_b": "Removes or prohibits requirements that a successor employer retain the prior employer's workers",
+   "scope": "In: worker-retention rules when a service contract or transit operation changes hands. Out: pay levels required of contractors (separate topic), carry-over of accrued leave.",
+   "example_rows_a": [
+    "B1385",
+    "B1624",
+    "B1388",
+    "B1133"
+   ],
+   "example_rows_b": []
+  }
+ ],
+ "notes": "One reader, unchecked. Rows read as unrelated check bills and given no topic: B1391 (judicial commission), B0241 (AI verification organizations), B0855 (literacy screeners), B0510 (presidential visit expenses), B1499 (guardians ad litem), B0822 (investment advisor advertising), B1228 (contraception), B0487 (EMS advisory board). Considered and rejected as single proposals not plainly a live issue, or administrative: automated decision systems in public hiring (B0094; a person may want this as a topic, and B0998 touches algorithmic monitoring); state telework (B0110); hiring preference for former federal employees (B0300); corporate welfare tax (B1736); state IRA program (B1024); police chief removal (B0279); legislators' job protection (B1511); volunteer responder job protection (B1599); paid military leave for officers (B0348); child care match (B1610); workforce agency and funding bills (B1382, B0307, B0138, B1243, B0332); B0178, B0607, B0391, B0460 (encourages only), B0008 (no summary). To check: (1) labor-07 direction of B0183: the summary says a 26-week maximum without stating current law, so it may lengthen or cap. (2) labor-11 B1746 is given as end_b because it excludes safety-and-health discrimination from the statute, but it also defines the covered laws and may be read as clarifying. (3) labor-14 joins several different standards (heat, violence, rail crews, warehouse quotas, scheduling); warehouse quotas (B0998, B1523) could stand alone. (4) labor-17 overlaps labor-09 on the transit contractor bills (B1388, B1133), which do both things. (5) labor-01 joins rate and coverage and overtime; they pull the same way this session. (6) B1211 is an omnibus touching labor-12, labor-13 and labor-14. (7) B1264 also repeals the secret-ballot guarantee; that was not made a topic."
+}

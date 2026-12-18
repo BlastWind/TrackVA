@@ -1,0 +1,46 @@
+{
+ "topics": [
+  {
+   "id": "family-01",
+   "question": "Whether an adult adoptee can obtain their original birth certificate on request",
+   "end_a": "Requires or allows the State Registrar to release the original birth certificate to an adult adoptee on request",
+   "end_b": "Limits release of the original birth certificate, for example by requiring a court order or a birth parent's consent",
+   "scope": "In: bills changing when an adult adopted person can get their own original birth record, including contact preference forms tied to release. Out: other vital records rules and adoption procedure."
+  },
+  {
+   "id": "family-02",
+   "question": "What penalties and enforcement steps apply to a parent who does not pay child support",
+   "end_a": "Adds or extends penalties or enforcement steps for nonpayment of child support",
+   "end_b": "Removes penalties or enforcement steps for nonpayment, or allows services to be used in their place",
+   "scope": "In: licence suspension and other collection remedies, and programs offered in lieu of enforcement. Out: how the amount of support is set, and how paternity is established."
+  },
+  {
+   "id": "family-03",
+   "question": "What a spouse must show, and how long they must have lived in Virginia, to obtain a divorce",
+   "end_a": "Adds grounds, waiting periods or residency requirements that must be met before a divorce is granted, or narrows an existing ground",
+   "end_b": "Removes or shortens waiting periods or residency requirements, or adds a ground on which a divorce may be granted",
+   "scope": "In: grounds for divorce (fault and separation), waiting periods, and domicile or residency requirements for filing. Out: property, records and paperwork after a divorce, and Virginia courts' powers over divorces granted elsewhere."
+  },
+  {
+   "id": "family-04",
+   "question": "Whether the Virginia Constitution limits marriage to one man and one woman",
+   "end_a": "Keeps or adds a constitutional definition of marriage as only between one man and one woman",
+   "end_b": "Removes that definition and requires equal treatment of marriages between two adults regardless of sex, gender or race",
+   "scope": "In: constitutional amendments and referendums on which couples may marry and how their marriages are treated. Out: who may perform a marriage ceremony, licences and other marriage paperwork."
+  },
+  {
+   "id": "family-05",
+   "question": "What a court may order, and what restrictions apply to the respondent, under a family abuse protective order",
+   "end_a": "Adds relief a court may award to the petitioner, or adds restrictions or duties on the person subject to the order",
+   "end_b": "Removes relief a court may award, or removes restrictions or duties on the person subject to the order",
+   "scope": "In: remedies in family abuse protective orders and the rules on firearms held by a person subject to one or convicted of assault on a family or household member. Out: custody procedure and studies of how courts treat abuse victims."
+  },
+  {
+   "id": "family-06",
+   "question": "Whether a parent's lawful use of a substance can count against them in custody, visitation or child neglect decisions",
+   "end_a": "Allows or requires courts and social services to weigh a parent's possession or use of a legally authorized substance",
+   "end_b": "Prohibits denying custody or visitation, or finding abuse or neglect, based only on possession or use of a legally authorized substance",
+   "scope": "In: rules on whether lawful possession or use of a substance by a parent or caregiver may be the sole basis for a custody, visitation or neglect decision. Out: custody evaluations, guardians ad litem and other custody procedure."
+  }
+ ]
+}

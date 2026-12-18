@@ -1,0 +1,244 @@
+{
+ "topics": [
+  {
+   "id": "housing-01",
+   "question": "Limits on how much a landlord may raise rent",
+   "end_a": "Authorizes or imposes a cap or a bar on rent increases",
+   "end_b": "Removes or prohibits caps on rent increases",
+   "scope": "In: local rent stabilization or rent-increase-cap authority, and bars on raising rent or lot rent in stated circumstances. Out: notice periods for an increase, tax credits tied to voluntary rent limits, and rent-setting software.",
+   "example_rows_a": [
+    "B1377",
+    "B1353",
+    "B0727"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "housing-02",
+   "question": "Steps and waiting time required of a landlord before ending a lease or filing for eviction over unpaid rent",
+   "end_a": "Lengthens the waiting period or adds notices or offers the landlord must make first",
+   "end_b": "Shortens the waiting period or removes steps the landlord must take first",
+   "scope": "In: the pay-or-quit waiting period, required payment plans, and what a termination notice must contain before an unlawful detainer may be filed. Out: what happens in court after filing, and terminations for reasons other than unpaid rent.",
+   "example_rows_a": [
+    "B1090",
+    "B0787",
+    "B1770"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "housing-03",
+   "question": "What a tenant must pay into court to raise a defense, sue over conditions or appeal in a rent or eviction case",
+   "end_a": "Requires or raises payments into court, escrow or bond as a condition of being heard",
+   "end_b": "Removes or lowers payments into court, escrow or bond as a condition of being heard",
+   "scope": "In: rent escrow before relief, paying rent into court before asserting a defense, and appeal bonds in unlawful detainer cases. Out: attorney fee amounts, how the hearing is scheduled or split, and diversion programs.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0151",
+    "B0395",
+    "B0622"
+   ]
+  },
+  {
+   "id": "housing-04",
+   "question": "Availability of court eviction diversion and state eviction reduction programs",
+   "end_a": "Creates such a program or widens who may take part",
+   "end_b": "Ends such a program or narrows who may take part",
+   "scope": "In: eligibility for the Eviction Diversion Program and creation of state programs meant to divert eviction filings. Out: information sheets attached to a summons with no change in eligibility, and rules on notices or waiting periods.",
+   "example_rows_a": [
+    "B1267",
+    "B0784",
+    "B1340"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "housing-05",
+   "question": "Which fees a landlord may charge a tenant and how rent may be paid",
+   "end_a": "Prohibits or caps fees, or requires the landlord to accept more ways of paying",
+   "end_b": "Allows more fees, or lets the landlord restrict the ways of paying",
+   "scope": "In: maintenance and payment-processing fees, required payment methods and receipts, fee itemization in rental agreements (including manufactured home lots), and caps on attorney fees charged to a tenant. Out: the amount of rent itself.",
+   "example_rows_a": [
+    "B0712",
+    "B1023",
+    "B1705",
+    "B0727"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "housing-06",
+   "question": "The condition a landlord must keep a rental unit in, and how that duty is enforced",
+   "end_a": "Adds duties about the unit's condition or adds ways to enforce them",
+   "end_b": "Removes duties about the unit's condition or removes ways to enforce them",
+   "scope": "In: mold remediation standards and liability, what counts as an essential service, and enforcement suits by localities. Out: the rent-escrow payment condition (see the pay-into-court topic) and building-code study groups.",
+   "example_rows_a": [
+    "B1031",
+    "B0885",
+    "B0979",
+    "B0899"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "housing-07",
+   "question": "What a landlord may consider, and must tell applicants, when screening for a rental",
+   "end_a": "Adds limits on screening criteria or adds notices and refunds owed to applicants",
+   "end_b": "Removes limits on screening criteria or removes notices owed to applicants",
+   "scope": "In: use of dismissed or expungeable eviction filings, application-fee and adverse-action notices, and required disclosure of rental terms at application. Out: fair housing protected classes and pricing software.",
+   "example_rows_a": [
+    "B1138",
+    "B0740"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "housing-08",
+   "question": "Reasons for which a landlord may end a tenancy or act against a tenant",
+   "end_a": "Adds limits on when a landlord may terminate or adds conduct counted as prohibited retaliation",
+   "end_b": "Removes limits on when a landlord may terminate or narrows what counts as retaliation",
+   "scope": "In: retaliation rules, termination after family abuse by a barred person, and termination after fire or casualty damage. Out: termination for unpaid rent (see the waiting-time topic) and tenants' own rights to leave early.",
+   "example_rows_a": [
+    "B0324",
+    "B1428",
+    "B1707"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "housing-09",
+   "question": "Use of pricing software to set rents",
+   "end_a": "Prohibits, or requires disclosure of, landlords' use of algorithmic pricing tools",
+   "end_b": "Allows landlords to use algorithmic pricing tools without disclosure or limits",
+   "scope": "In: bans on coordinated rent-setting through shared software and required disclosure or human review of algorithm-set rents. Out: rent caps.",
+   "example_rows_a": [
+    "B0044",
+    "B1518"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "housing-10",
+   "question": "Purchases of single-family homes by investment firms",
+   "end_a": "Limits or prohibits acquisitions of single-family homes by investment entities",
+   "end_b": "Removes limits on acquisitions of single-family homes by investment entities",
+   "scope": "In: caps on how many single-family homes (or manufactured home parks counted as such) a pooled-investment entity may acquire, and required marketing periods before sale to such an entity. Out: rights of first refusal for residents or localities.",
+   "example_rows_a": [
+    "B1430",
+    "B1234",
+    "B1177"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "housing-11",
+   "question": "State requirements that localities allow housing without discretionary approval",
+   "end_a": "Requires localities to permit more housing types or density by right, or sets limits on local zoning conditions and approval time",
+   "end_b": "Leaves or returns those decisions to each locality's discretionary zoning approval",
+   "scope": "In: mandatory by-right multifamily, transit-area, small-lot, accessory-unit, manufactured-home and faith-or-nonprofit-land housing; statewide housing targets; caps on parking minimums; deadlines for acting on residential applications. Out: bills that only allow a locality to streamline approval or that pay localities to change zoning.",
+   "example_rows_a": [
+    "B1643",
+    "B0150",
+    "B0939",
+    "B0272",
+    "B0220",
+    "B0562",
+    "B0188",
+    "B0762"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "housing-12",
+   "question": "Local authority to require affordable units in new development",
+   "end_a": "Expands which localities may require affordable units or payments from developers, or what they may require",
+   "end_b": "Narrows which localities may require affordable units or payments from developers, or what they may require",
+   "scope": "In: affordable dwelling unit program authority (statewide or added localities), in-lieu cash contributions, and affordable-unit conditions on permits. Out: grants, loans and tax credits for affordable housing.",
+   "example_rows_a": [
+    "B0908",
+    "B0842",
+    "B1596",
+    "B0165",
+    "B1395"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "housing-13",
+   "question": "Public money and tax relief for building or keeping lower-cost housing",
+   "end_a": "Creates or increases grants, loans, bond allocations, tax credits or tax exemptions for housing development",
+   "end_b": "Reduces or ends grants, loans, bond allocations, tax credits or tax exemptions for housing development",
+   "scope": "In: state funds and programs, housing trust fund loans, private activity bond shares, landlord or developer tax credits, and local tax exemptions or grants for affordable housing. Out: help paid to individual homebuyers and zoning rules.",
+   "example_rows_a": [
+    "B1691",
+    "B0895",
+    "B0771",
+    "B0229",
+    "B0793",
+    "B0901",
+    "B0869",
+    "B1197",
+    "B0582"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "housing-14",
+   "question": "Public financial help for people buying a home",
+   "end_a": "Creates or increases credits, grants or tax-favored savings for homebuyers",
+   "end_b": "Reduces or ends credits, grants or tax-favored savings for homebuyers",
+   "scope": "In: first-time homebuyer tax credits and savings accounts, employer down-payment assistance grants, and local grants to public employees for buying a home. Out: subsidies to developers or landlords and tax treatment of home sellers.",
+   "example_rows_a": [
+    "B0987",
+    "B0583",
+    "B0758",
+    "B1141",
+    "B0663",
+    "B0049"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "housing-15",
+   "question": "First chance for residents, localities or housing groups to buy housing property before other buyers",
+   "end_a": "Creates or widens a right of first refusal or exclusive offer period",
+   "end_b": "Removes or narrows a right of first refusal or exclusive offer period",
+   "scope": "In: right of first refusal on manufactured home parks and on publicly supported affordable housing, and exclusive offer periods for surplus public land for affordable housing. Out: limits on investor purchases of single-family homes.",
+   "example_rows_a": [
+    "B1174",
+    "B0575",
+    "B1413"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "housing-16",
+   "question": "What a seller, lender or settlement agent must tell a home buyer or owner",
+   "end_a": "Adds required disclosures or notices",
+   "end_b": "Removes required disclosures or notices",
+   "scope": "In: additions to the residential property disclosure rules (permits, military zones, association control), settlement-agent notices, and lender notices to owners. Out: landlord-to-tenant disclosures and study-only bills.",
+   "example_rows_a": [
+    "B1124",
+    "B0719",
+    "B1690",
+    "B0353",
+    "B1574",
+    "B0262"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "housing-17",
+   "question": "Factors a home insurer may use to refuse, cancel or price a policy",
+   "end_a": "Prohibits insurers from using a stated factor",
+   "end_b": "Allows insurers to use a stated factor",
+   "scope": "In: bars on using roof age or condition, or dog breed, in homeowner's insurance decisions. Out: contractor regulation and landlord pet policies in the same bills.",
+   "example_rows_a": [
+    "B0748",
+    "B0442"
+   ],
+   "example_rows_b": []
+  }
+ ],
+ "notes": "One reader, not checked by a second. Every bill this session sits at one end of each topic; the other end is worded as the reverse change. Rows judged unrelated to housing (no topic): B0951, B0704 (elections), B1310 (nursing home portal), B1128 (license tax), B0923, B0366, B1439 (schools), B1660 (probation). Considered and rejected: manufactured home parks as a topic (a population, not one axis; its bills fall under fees, rent limits, retaliation, first refusal and zoning); industrial development authorities' housing powers (B1557, B0578: one proposal plus a named-locality version, administrative); easements (B0101, B1374, B0091), mechanics' liens (B0711, B1398), notary and land-record fraud (B0160), subdivision legality (B1233): technical property law; building code process (B1072, B1602), work groups, task forces and councils (B1235, B0682, B1210, B1256, B0444, B1051), reports and databases (B0015, B0097, B0832, B0045): studies or administrative; fair housing harassment (B0323), military early termination (B0096), renewal notice window (B0335), vacant building registration (B0057), short-term rental training (B1438), capital gains on home sales (B0867), unlawful detainer bifurcation (B0422), summons information (B1498), pets in VHDA housing: one proposal each. To check: (1) housing-04: summaries of B1267/B0784 say eligibility is 'altered' without a direction; the bill text must be read before placing them at an end. (2) housing-11 is broad and could be split (by-right density; parking minimums; approval deadlines); B0824 and B0217 only permit or pay for local changes and are scoped out. (3) housing-08 groups three different grounds for termination; housing-15 mixes private-sale first refusal with surplus public land; housing-17 rests on two multi-part bills. (4) B1234's title (housing needs assessment) does not match its summary (investor acquisition limit); the summary was used. (5) B0002 (tax credit conditioned on rent-increase limits) could sit under housing-13 or housing-01; scoped to housing-13. (6) B0908/B0842 and B0939/B1497 are House/Senate pairs; B0712 and B1023 overlap but differ."
+}

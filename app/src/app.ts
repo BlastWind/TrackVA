@@ -5,13 +5,13 @@ type BodyName = 'House' | 'Senate';
 type End = 'A' | 'B' | 'mixed';
 type Cell = 'A' | 'B' | 'y' | 'n' | '-' | ''; // counted toward an end; vote on a mixed bill; did not vote; no vote recorded
 interface Topic { id: string; question: string; end_a: string; end_b: string }
-interface TopicCard extends Topic { bills: Record<End, number>; contested: Record<End, number> }
+interface TopicCard extends Topic { subject_id: string; bills: Record<End, number>; contested: Record<End, number> }
 interface Tally { yeas: number; nays: number; contested: boolean; date: string; history_raw: string; lis_url: string }
 interface Member { id: string; body: BodyName; party: string; district: string; name: string }
-interface Bill { id: string; number: string; title: string; lis_url: string; end: End; reason: string; votes: Partial<Record<BodyName, Tally>> }
+interface Bill { id: string; number: string; title: string; lis_url: string; end: End; centrality: 'main' | 'secondary'; reason: string; votes: Partial<Record<BodyName, Tally>> }
 interface Chamber { bills: string[]; members: (Member & { cells: Cell[] })[] }
 interface TopicPage { topic: Topic; bills: Bill[]; chambers: Record<BodyName, Chamber> }
-interface MemberBill { number: string; lis_url: string; end: End; reason: string; vote: string; toward: 'A' | 'B' | null; tally: Tally }
+interface MemberBill { number: string; lis_url: string; end: End; centrality: 'main' | 'secondary'; reason: string; vote: string; toward: 'A' | 'B' | null; tally: Tally }
 interface MemberPage { member: Member; topics: (Topic & { bills: MemberBill[] })[] }
 interface Meta { basis: string[]; source_url: string; source_name: string; session: string; retrieved: string }
 interface Person { id: string; name: string }
@@ -99,15 +99,19 @@ function summary(topic: Topic, a: number, n: number): string {
 // ---- views ----
 
 async function topicsView(): Promise<View> {
-  const topics = await api<TopicCard[]>('topics');
+  const { subjects, topics } = await api<{ subjects: { id: string; name: string }[]; topics: TopicCard[] }>('topics');
   const line = (t: TopicCard, end: End, words: string) => h('li', null, endChip(end), words, ' ',
     h('span', { class: 'small' }, count(t.bills[end], 'bill') + ', ' + t.contested[end] + ' with a contested floor vote'));
   return ['Topics', [
     h('p', null, 'Each topic is a neutral question with two named ends. Pick a topic to see its bills and how each member voted on them.'),
-    h('ul', { class: 'stack' }, topics.map(t => h('li', { class: 'card' },
-      h('h2', null, h('a', { href: topicHref(t.id) }, t.question)),
-      h('ul', null, line(t, 'A', t.end_a), line(t, 'B', t.end_b),
-        t.bills.mixed ? line(t, 'mixed', 'parts move toward each end') : null))))]];
+    subjects.map(s => {
+      const mine = topics.filter(t => t.subject_id === s.id);
+      return h('details', { class: 'card' }, h('summary', null, h('strong', null, s.name), ' ', h('span', { class: 'small' }, count(mine.length, 'topic'))),
+        h('ul', { class: 'stack' }, mine.map(t => h('li', null,
+          h('h2', null, h('a', { href: topicHref(t.id) }, t.question)),
+          h('ul', null, line(t, 'A', t.end_a), line(t, 'B', t.end_b),
+            t.bills.mixed ? line(t, 'mixed', 'parts move toward each end') : null)))));
+    })]];
 }
 
 function matrix(topic: Topic, body: BodyName, chamber: Chamber, bills: Bill[], rerender: () => void): HTMLElement {
@@ -124,12 +128,12 @@ function matrix(topic: Topic, body: BodyName, chamber: Chamber, bills: Bill[], r
   const toggle = h('label', null, h('input', { type: 'checkbox', checked: showAll, onchange: (e: Event) => { showAll = (e.target as HTMLInputElement).checked; rerender(); } }),
     ' Show uncontested bills' + (showAll ? '' : ' (' + hidden + ' hidden)'));
   const cellText: Record<Cell, string> = { A: 'A', B: 'B', y: 'Y', n: 'N', '-': '–', '': '' };
-  const cellSays: Record<Cell, string> = { A: 'voted toward end A', B: 'voted toward end B', y: 'voted yes on a mixed bill, not counted',
-    n: 'voted no on a mixed bill, not counted', '-': 'did not vote', '': 'no vote recorded' };
+  const cellSays: Record<Cell, string> = { A: 'voted toward end A', B: 'voted toward end B', y: 'voted yes on a mixed or side-provision bill, not counted',
+    n: 'voted no on a mixed or side-provision bill, not counted', '-': 'did not vote', '': 'no vote recorded' };
   const cellClass: Partial<Record<Cell, string>> = { A: 'cell end-a', B: 'cell end-b' };
   const head = [h('h2', null, 'How ' + body + ' members voted on this topic'),
     h('p', { class: 'small' }, 'Final passage votes in the ' + body + '. A bill counts as contested when the smaller of yeas and nays is at least 10% of their sum. ' +
-      'A = voted toward end A, B = voted toward end B, Y or N = vote on a mixed bill (not counted), – = did not vote.'),
+      'A = voted toward end A, B = voted toward end B, Y or N = vote on a bill that is mixed or touches this topic only in a side provision (not counted), – = did not vote.'),
     toggle];
   if (!all.length) return h('section', { class: 'stack' }, head[0], h('p', null, 'None of this topic\'s bills had a final passage vote in the ' + body + '.'));
   if (!cols.length) return h('section', { class: 'stack' }, head, h('p', null, 'No contested final passage votes in the ' + body + ' on this topic.'));
@@ -141,7 +145,7 @@ function matrix(topic: Topic, body: BodyName, chamber: Chamber, bills: Bill[], r
         h('thead', null, h('tr', null,
           h('th', { scope: 'col', 'aria-sort': sort === 'name' ? 'ascending' : null }, sortButton('Member', 'name')),
           cols.map(c => h('th', { scope: 'col', class: 'bill' },
-            h('a', { class: 'data', href: c.bill.lis_url, title: c.bill.title }, c.bill.number), h('br', null), endChip(c.bill.end))),
+            h('a', { class: 'data', href: c.bill.lis_url, title: c.bill.title }, c.bill.number), h('br', null), endChip(c.bill.end), c.bill.centrality === 'secondary' ? h('span', { class: 'small', title: 'side provision: not counted' }, '*') : null)),
           h('th', { scope: 'col', 'aria-sort': sort === 'most' ? 'descending' : sort === 'least' ? 'ascending' : null },
             sortButton('Share toward end A' + (sort === 'most' ? ' (largest first)' : sort === 'least' ? ' (smallest first)' : ''), sort === 'most' ? 'least' : 'most')))),
         h('tbody', null, ordered.map(r => h('tr', { class: pinned(r.m.id) ? 'pinned' : null },
@@ -164,7 +168,7 @@ async function topicView(id: string): Promise<View> {
         h('thead', null, h('tr', null, ['Bill', 'Moves toward', 'Why', 'House', 'Senate'].map(t => h('th', { scope: 'col' }, t)))),
         h('tbody', null, d.bills.map(b => h('tr', null,
           h('th', { scope: 'row' }, h('a', { class: 'data', href: b.lis_url }, b.number), h('div', { class: 'small' }, b.title)),
-          h('td', null, endWords(d.topic, b.end)),
+          h('td', null, endWords(d.topic, b.end), b.centrality === 'secondary' ? h('div', { class: 'small' }, 'Side provision of this bill: listed, not counted.') : null),
           h('td', null, b.reason),
           h('td', null, tallyLink(b.votes.House)),
           h('td', null, tallyLink(b.votes.Senate)))))))),
@@ -192,7 +196,7 @@ async function memberView(id: string): Promise<View> {
             h('th', { scope: 'row' }, h('a', { class: 'data', href: b.lis_url }, b.number)),
             h('td', null, endWords(t, b.end), h('div', { class: 'small' }, b.reason)),
             h('td', null, voteWords[b.vote] || 'did not vote'),
-            h('td', null, b.toward ? endWords(t, b.toward) : b.end === 'mixed' && voteWords[b.vote] ? 'not counted (mixed bill)' : 'no position'),
+            h('td', null, b.toward ? endWords(t, b.toward) : !voteWords[b.vote] ? 'no position' : b.end === 'mixed' ? 'not counted (mixed bill)' : 'not counted (side provision of the bill)'),
             h('td', null, tallyLink(b.tally))))))));
     })]];
 }

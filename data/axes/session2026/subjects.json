@@ -1,0 +1,144 @@
+{
+ "subjects": [
+  {
+   "slug": "courts-civil",
+   "name": "Courts, civil procedure and civil liability",
+   "covers": "court organisation, judges, civil suits, damages, wills, guardianship procedure"
+  },
+  {
+   "slug": "criminal",
+   "name": "Criminal offences, sentencing and criminal procedure",
+   "covers": "what is a crime, penalties, bail, trials, expungement, parole, juvenile justice"
+  },
+  {
+   "slug": "police-prisons",
+   "name": "Policing, jails and prisons",
+   "covers": "law enforcement powers and oversight, corrections, conditions of confinement"
+  },
+  {
+   "slug": "firearms",
+   "name": "Firearms and weapons",
+   "covers": "purchase, possession, carrying, storage, dealers, manufacturers"
+  },
+  {
+   "slug": "elections",
+   "name": "Elections and voting",
+   "covers": "registration, voting methods, election administration, redistricting, primaries"
+  },
+  {
+   "slug": "ethics-transparency",
+   "name": "Campaign finance, ethics, lobbying and open government",
+   "covers": "contribution rules, conflicts of interest, public records and meetings"
+  },
+  {
+   "slug": "taxes",
+   "name": "Taxes",
+   "covers": "income, sales, property and other taxes; credits, exemptions and rates"
+  },
+  {
+   "slug": "state-government",
+   "name": "State agencies, budget, procurement and public workforce",
+   "covers": "agency structure, procurement, state employees, retirement system, administrative process"
+  },
+  {
+   "slug": "health-care",
+   "name": "Health care, insurance coverage and public health",
+   "covers": "providers, hospitals, health insurance, Medicaid, drugs, public health rules"
+  },
+  {
+   "slug": "reproductive",
+   "name": "Reproduction, pregnancy and contraception",
+   "covers": "abortion, contraception, fertility treatment, maternal care rules"
+  },
+  {
+   "slug": "behavioral-social",
+   "name": "Mental health, disability and social services",
+   "covers": "behavioural health, developmental services, child welfare, foster care, public assistance, aging"
+  },
+  {
+   "slug": "family",
+   "name": "Family law",
+   "covers": "marriage, divorce, custody, child support, adoption, domestic relations"
+  },
+  {
+   "slug": "k12",
+   "name": "Schools (kindergarten to grade 12)",
+   "covers": "curriculum, teachers, school boards, discipline, school funding, school choice"
+  },
+  {
+   "slug": "higher-ed",
+   "name": "Colleges and universities",
+   "covers": "public institutions, governance, tuition, financial aid, student rules"
+  },
+  {
+   "slug": "housing",
+   "name": "Housing and landlord-tenant law",
+   "covers": "rental rules, evictions, affordable housing, homeowner associations, real estate transactions"
+  },
+  {
+   "slug": "local-land-use",
+   "name": "Local government powers, zoning and land use",
+   "covers": "what localities may do, charters, zoning, development, local finance"
+  },
+  {
+   "slug": "labor",
+   "name": "Work, wages and employment",
+   "covers": "wages, leave, workplace rules, unions, workers' compensation, unemployment"
+  },
+  {
+   "slug": "business-consumer",
+   "name": "Business regulation, banking, insurance and consumer protection",
+   "covers": "corporations, lending, non-health insurance, consumer rights, trade practices"
+  },
+  {
+   "slug": "professions",
+   "name": "Occupational licensing and regulated professions",
+   "covers": "who may practise a profession, boards, scope of practice (health professions included)"
+  },
+  {
+   "slug": "alcohol-cannabis-gaming",
+   "name": "Alcohol, cannabis, tobacco and gambling",
+   "covers": "sale and regulation of alcohol, marijuana, hemp, tobacco, vapes, casinos, lottery, betting"
+  },
+  {
+   "slug": "transportation",
+   "name": "Roads, transit and motor vehicles",
+   "covers": "highways, transit, driving rules, licences, vehicle regulation, traffic enforcement"
+  },
+  {
+   "slug": "environment",
+   "name": "Environment, water and natural resources",
+   "covers": "pollution, water quality, waste, conservation, parks, coastal and flood rules"
+  },
+  {
+   "slug": "agriculture-animals",
+   "name": "Farming, food, animals and wildlife",
+   "covers": "agriculture, food safety, animal welfare, hunting and fishing"
+  },
+  {
+   "slug": "technology-privacy",
+   "name": "Technology, data privacy and artificial intelligence",
+   "covers": "personal data, online platforms, AI, cybersecurity, broadband"
+  },
+  {
+   "slug": "civil-rights",
+   "name": "Civil rights and discrimination",
+   "covers": "anti-discrimination law, religious liberty, immigration status, language access, human rights"
+  },
+  {
+   "slug": "veterans-emergency",
+   "name": "Veterans, military and emergency management",
+   "covers": "veterans' benefits, National Guard, disasters, emergency services, fire"
+  },
+  {
+   "slug": "energy-utilities",
+   "name": "Energy and utilities",
+   "covers": "electric and gas utilities, generation, fuels, utility rates"
+  },
+  {
+   "slug": "other",
+   "name": "None of the above, or purely ceremonial or technical",
+   "covers": "commending bills, conveyances of a single parcel, technical corrections with no policy content"
+  }
+ ]
+}

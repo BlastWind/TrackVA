@@ -1,0 +1,275 @@
+{
+ "topics": [
+  {
+   "id": "behavioral-social-01",
+   "question": "What counts as child abuse or neglect",
+   "end_a": "Adds conduct or circumstances to the legal definition of an abused or neglected child, or to the grounds for suspecting abuse or neglect",
+   "end_b": "Removes conduct or circumstances from the legal definition of an abused or neglected child, or from the grounds for suspecting abuse or neglect",
+   "scope": "In: bills changing what a parent's or caretaker's conduct or situation (substance use, prescribed drugs, poverty, a child's gender transition, trafficking) makes a child legally abused or neglected, including effects on custody. Out: who must report, and how agencies investigate.",
+   "example_rows_a": [
+    "B1551",
+    "B0731"
+   ],
+   "example_rows_b": [
+    "B0286",
+    "B0368",
+    "B1620",
+    "B0447"
+   ]
+  },
+  {
+   "id": "behavioral-social-02",
+   "question": "Who must report suspected child abuse, and the penalty for not reporting",
+   "end_a": "Adds people or offenses to mandatory reporting, or raises the penalty for failing to report",
+   "end_b": "Removes people or offenses from mandatory reporting, or lowers the penalty for failing to report",
+   "scope": "In: the list of mandated reporters, the offenses they must report, deadlines and penalties for failure to report. Out: what counts as abuse, and how reports are handled once made.",
+   "example_rows_a": [
+    "B1275",
+    "B1426"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "behavioral-social-03",
+   "question": "State versus local control of social services and child-abuse intake",
+   "end_a": "Moves duties or control from local departments of social services to the state Department of Social Services",
+   "end_b": "Keeps or moves duties or control with local departments and boards of social services",
+   "scope": "In: centralized state intake of abuse reports, state corrective action plans and takeover of local departments. Out: rules on how an investigation is conducted, and board membership or term limits.",
+   "example_rows_a": [
+    "B0576",
+    "B1219",
+    "B1479",
+    "B1041"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "behavioral-social-04",
+   "question": "Procedures child protective services must follow when investigating a report",
+   "end_a": "Adds procedural requirements for investigations: shortens response deadlines, requires recording, or widens the right to record",
+   "end_b": "Removes procedural requirements for investigations: lengthens response deadlines or makes recording optional",
+   "scope": "In: deadlines for responding to or interviewing after a report, recording of interviews, who may record contact with caseworkers. Out: which agency receives reports, and the definition of abuse.",
+   "example_rows_a": [
+    "B0122",
+    "B1742",
+    "B1041"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "behavioral-social-05",
+   "question": "Criminal-record bars on approving foster, adoptive and kinship homes",
+   "end_a": "Adds barrier crimes or removes exceptions and waivers, so fewer people with convictions can be approved",
+   "end_b": "Adds exceptions or waivers to barrier crimes, so more people with convictions can be approved",
+   "scope": "In: barrier crime lists, exceptions and waiver processes for foster, adoptive and kinship homes. Out: hiring rules for other jobs, and court procedure for placing a child with relatives.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B1472",
+    "B0643"
+   ]
+  },
+  {
+   "id": "behavioral-social-06",
+   "question": "What the state must provide to children in, or formerly in, foster care or adoption",
+   "end_a": "Adds or raises benefits, allowances or duties owed to these children",
+   "end_b": "Removes or lowers benefits, allowances or duties owed to these children",
+   "scope": "In: clothing allowances, handling of a foster child's federal benefits, luggage, tuition grants for former foster or adopted youth. Out: who may be a foster parent, and court placement procedure.",
+   "example_rows_a": [
+    "B0190",
+    "B1345",
+    "B0521"
+   ],
+   "example_rows_b": [
+    "B0785"
+   ]
+  },
+  {
+   "id": "behavioral-social-07",
+   "question": "Public funding and eligibility for child care and early education assistance",
+   "end_a": "Expands eligibility or adds state funding or programs for child care and early education",
+   "end_b": "Narrows eligibility or removes state funding or programs for child care and early education",
+   "scope": "In: Child Care Subsidy eligibility and phase-out, employer-match and start-up grant programs, Head Start access plans, funding calculations. Out: licensing rules for providers.",
+   "example_rows_a": [
+    "B1461",
+    "B1610",
+    "B1415",
+    "B0007",
+    "B0668"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "behavioral-social-08",
+   "question": "Which home-based child care providers must hold a state license",
+   "end_a": "Requires more home-based providers to be licensed",
+   "end_b": "Exempts more home-based providers from licensure",
+   "scope": "In: thresholds and exemptions for licensing family day homes. Out: grants or subsidies to providers.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0253"
+   ]
+  },
+  {
+   "id": "behavioral-social-09",
+   "question": "Requirements on nursing homes, assisted living and other adult care homes",
+   "end_a": "Adds requirements for facilities or related businesses: reporting, registration, notice periods, resident rights, disclosures",
+   "end_b": "Removes or loosens such requirements for facilities or related businesses",
+   "scope": "In: incident reporting, in-room monitoring rights, discharge notice, referral agency rules, registration of unlicensed care homes, continuing care resident meetings. Out: studies of facility quality, and providers licensed by the behavioral health department.",
+   "example_rows_a": [
+    "B1310",
+    "B0836",
+    "B1016",
+    "B0004",
+    "B0412",
+    "B0280"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "behavioral-social-10",
+   "question": "Requirements on providers of behavioral health, recovery and developmental disability services",
+   "end_a": "Adds requirements, prohibitions or sanctions for providers",
+   "end_b": "Removes or loosens requirements, prohibitions or sanctions for providers",
+   "scope": "In: certification standards for recovery residences, emergency drills and sanctions for developmental disability providers, limits on AI use in therapy, rights of people in department facilities. Out: nursing homes and assisted living, billing rules, studies.",
+   "example_rows_a": [
+    "B1370",
+    "B1193",
+    "B0406",
+    "B1224",
+    "B0993"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "behavioral-social-11",
+   "question": "Who may hold, transport or evaluate a person under emergency custody or temporary detention",
+   "end_a": "Narrows who may hold, transport or evaluate the person, or the circumstances in which they may",
+   "end_b": "Widens who may hold, transport or evaluate the person, or the circumstances in which they may",
+   "scope": "In: transport providers and destinations, certified evaluators, retired officers, keeping a person at a facility while an order is sought, related liability. Out: fees paid to hearing officers, and criminal-case competency.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0788",
+    "B1096",
+    "B0627",
+    "B0632",
+    "B0350"
+   ]
+  },
+  {
+   "id": "behavioral-social-12",
+   "question": "How criminal cases treat defendants with mental illness or intellectual or developmental disabilities",
+   "end_a": "Limits or removes defenses, deferred dispositions, dismissals or evidence rules based on the defendant's condition",
+   "end_b": "Adds or widens defenses, deferred dispositions, dismissals or evidence rules based on the defendant's condition",
+   "scope": "In: affirmative defenses, deferred disposition and expungement, admissibility of statements, competency treatment or dismissal in misdemeanors, behavioral health dockets. Out: civil commitment and emergency custody.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0499",
+    "B1678",
+    "B0357",
+    "B1346",
+    "B0451",
+    "B1728"
+   ]
+  },
+  {
+   "id": "behavioral-social-13",
+   "question": "What public schools must do about students' mental health",
+   "end_a": "Adds duties for schools or the Department of Education: screening, policies, or receipt of treatment information",
+   "end_b": "Removes such duties or makes them optional",
+   "scope": "In: student mental health screening, guidance on mental health services, sharing of inpatient discharge plans with schools, bullying-related IEP guidelines. Out: special education funding and placement studies.",
+   "example_rows_a": [
+    "B1026",
+    "B0590",
+    "B0257",
+    "B0814"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "behavioral-social-14",
+   "question": "How far a person can contest a public-benefits decision",
+   "end_a": "Limits appeals of benefit decisions: shortens deadlines or narrows what a court may review",
+   "end_b": "Widens appeals of benefit decisions: lengthens deadlines or broadens what a court may review",
+   "scope": "In: appeal time limits, mailing-time allowances and scope of court review for Medicaid, SNAP, TANF and similar benefits. Out: who is eligible and what is covered.",
+   "example_rows_a": [
+    "B1198"
+   ],
+   "example_rows_b": [
+    "B1123"
+   ]
+  },
+  {
+   "id": "behavioral-social-15",
+   "question": "What Medicaid pays for and who qualifies",
+   "end_a": "Adds covered services, billable providers or eligible people",
+   "end_b": "Removes covered services, billable providers or eligible people",
+   "scope": "In: new Medicaid benefits, waiver eligibility and program rules, who may bill or be paid for services. Out: appeals, and agency technology.",
+   "example_rows_a": [
+    "B1625",
+    "B0844",
+    "B0445",
+    "B0534",
+    "B0929"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "behavioral-social-16",
+   "question": "How much applicant information public-benefit programs must collect or may release",
+   "end_a": "Requires more proof of eligibility from applicants, or allows wider release of applicant and recipient records",
+   "end_b": "Prohibits requiring proof of eligibility in more cases, or adds limits or notice requirements on release of records",
+   "scope": "In: eligibility verification by organizations delivering federal benefits, and requests for records on applicants and recipients. Out: appeal rights, and benefit amounts.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0693",
+    "B0346"
+   ]
+  },
+  {
+   "id": "behavioral-social-17",
+   "question": "Eligibility for state programs and aid for people with disabilities",
+   "end_a": "Expands who can receive disability programs, aid or savings accounts",
+   "end_b": "Narrows who can receive disability programs, aid or savings accounts",
+   "scope": "In: age limits for early intervention, transition programs, financial aid for students with intellectual disabilities, disability savings accounts. Out: Medicaid waiver rules, advisory bodies, and criminal procedure.",
+   "example_rows_a": [
+    "B0540",
+    "B0935",
+    "B1292",
+    "B1577",
+    "B0192"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "behavioral-social-18",
+   "question": "State suicide-prevention and mental-health programs and training",
+   "end_a": "Establishes or requires suicide-prevention or mental-health programs or training",
+   "end_b": "Removes or makes optional suicide-prevention or mental-health programs or training",
+   "scope": "In: new prevention programs and funds, required training for health professionals, review of suicide deaths. Out: work groups and plans only, school duties, and addiction treatment.",
+   "example_rows_a": [
+    "B1251",
+    "B0569",
+    "B1306",
+    "B0435",
+    "B0441"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "behavioral-social-19",
+   "question": "State programs for addiction treatment and recovery",
+   "end_a": "Establishes, requires or adds conditions to state addiction treatment and recovery programs",
+   "end_b": "Removes or repeals state addiction treatment and recovery programs or their requirements",
+   "scope": "In: opioid overdose response duties, jail-based treatment grants and model programs, hiring of peer recovery specialists. Out: recovery residence certification, and whether substance use counts as child neglect.",
+   "example_rows_a": [
+    "B1034",
+    "B1434",
+    "B0437"
+   ],
+   "example_rows_b": [
+    "B0775"
+   ]
+  }
+ ],
+ "notes": "One reader, unchecked. Rows I took to be from unrelated subjects and gave no topic: B0414 (zoning), B1518 (landlord pricing algorithms), B0593 (dental assistants), B0207 (fire insurance fees), B0888 (septic inspectors), B1150 (firearm storage), B0124 (immigration status and schools), B1594 (training study); a person should confirm. Considered and rejected: Marcus alert and crisis response (B0384, B0790, B0640, B0059: task force, clarification and plan amendments, no opposing direction); food security (B1380 is the only substantive bill; B0055, B0339, B1494 are data, a work group and membership); fatherhood and noncustodial-parent programs (B1418, B1165: two programs but no clear axis); homelessness (B0444: one bill, mostly a council); adult abuse registry (B0530: one bill); disability accommodations in public places and traffic stops (B1260, B0479, B1323); kinship placement procedure (B0116); commissions, councils, ombudsman, sunsets, fees and studies (B0914, B1710, B0857, B0589, B1477, B0278, B0363, B1584, B1607, B1638, B1547, B0149, B1775, B0518, B1009, B0152, B0108, B0120, B1337). Check: topic 01 puts B1551 (child's gender transition as abuse) on the same axis as the substance-use and poverty bills; a person may prefer it as its own topic. B0731 is listed at end A of topic 01 only because it presumes a trafficked minor is abused or neglected; its main effect is criminal immunity. B1041 and B1479 each fit topics 03 and 04. B0540 and B0935 are House and Senate bills on the same program with different age limits. Topic 08 rests on one bill. Topics 09, 10, 15, 17, 18 are 'more requirements or programs versus fewer' axes with all bills at one end."
+}

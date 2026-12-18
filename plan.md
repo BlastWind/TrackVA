@@ -191,6 +191,12 @@ First test, 2026 energy bills (270 bills plus 20 controls; files in `data/axes/e
 - Not tested: grouping all bills into subjects automatically (the subject was picked by keyword), and labelling from bill text where a summary says only that a figure is "amended".
 - Known faults in the merged list: one catch-all topic (utility planning and reporting duties), and bill groups left without a topic (solar canopies over parking, agrivoltaics, on-bill upgrade programs, landlord utility billing).
 
+Whole session, 2026 (run 2026-12-17/18, one reader and one rater per subject by the user's choice, nothing checked by a person):
+- 2,076 bills beyond energy were sorted into 26 subjects, read and rated. With energy: 460 draft topics in 27 subjects, 1,940 assignments on 1,479 bills.
+- Every assignment now says whether the topic is the bill's main purpose or a side provision. Side provisions (82) are listed and never counted in a member's score.
+- 79 topics have bills at both ends; 259 have a contested floor vote on a counted bill. The plan's keep rule (step 3) has not yet been applied to prune the rest.
+- Method, prompts, outputs and the weak points are in `data/axes/session2026/method/RUN.md`.
+
 **Names and IDs.** Every Legislator, Funder, Bill, Topic, Committee and district has a permanent ID. Names are labels in one table: ID, kind, name, in use from, in use to, jurisdiction, source. A rename adds a row and changes nothing else. This covers PAC versus sponsoring organization (the Funder is the organization), donor spellings, members who change chamber, renumbered committees and districts, and topic vocabulary that shifts ("data center", "high-load facility"). Deciding whether a new term is a rename or a change in meaning is a recorded, disputable ruling, not an automatic step.
 
 Decided by the user:

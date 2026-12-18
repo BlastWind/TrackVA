@@ -1,0 +1,313 @@
+{
+ "topics": [
+  {
+   "id": "transportation-01",
+   "question": "Where speed cameras may be used",
+   "end_a": "Adds places or times where speed cameras may be operated",
+   "end_b": "Removes places or times where speed cameras may be operated, or repeals their use",
+   "scope": "In: bills changing where, when or by whom photo speed monitoring devices may be placed (new zone types, wider school-zone definitions or hours, work zones only when workers are present, repeal). Out: procedure for running a camera program (see -03), who certifies violations (-04), cameras for other violations (-02).",
+   "example_rows_a": [
+    "B0815",
+    "B1278",
+    "B0087",
+    "B0383",
+    "B0473",
+    "B1683",
+    "B1039"
+   ],
+   "example_rows_b": [
+    "B1381",
+    "B1086"
+   ]
+  },
+  {
+   "id": "transportation-02",
+   "question": "Use of cameras and sensors to enforce traffic rules other than speed",
+   "end_a": "Adds violations or places that may be enforced by automated monitoring systems",
+   "end_b": "Removes violations or places that may be enforced by automated monitoring systems",
+   "scope": "In: red-light, stop-sign, pedestrian-crossing, bus-lane, parking and exhaust-noise monitoring systems. Out: speed cameras (-01); school-bus camera certificates (-04).",
+   "example_rows_a": [
+    "B0107",
+    "B0238",
+    "B1322",
+    "B0410",
+    "B1683"
+   ],
+   "example_rows_b": [
+    "B1720"
+   ]
+  },
+  {
+   "id": "transportation-03",
+   "question": "Requirements on agencies and vendors that run traffic camera programs",
+   "end_a": "Adds requirements for notice, signage, calibration, data handling, reporting or use of penalty money, or voids summonses when they are not met",
+   "end_b": "Removes such requirements",
+   "scope": "In: rules a camera program must follow and what a mailed summons must say. Out: where cameras may be placed (-01, -02) and who may certify violations (-04).",
+   "example_rows_a": [
+    "B0407",
+    "B0427",
+    "B0172",
+    "B1092"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "transportation-04",
+   "question": "Who may certify a violation recorded by a traffic camera",
+   "end_a": "Limits certification to sworn law-enforcement officers, or adds training they must complete",
+   "end_b": "Adds categories of people other than sworn law-enforcement officers who may certify violations",
+   "scope": "In: bills on who swears to or affirms the certificate for speed, red-light or school-bus camera violations (retired officers, special conservators of the peace, locality technicians). Out: everything else about cameras.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0013",
+    "B1335",
+    "B1176"
+   ]
+  },
+  {
+   "id": "transportation-05",
+   "question": "How much drivers pay in tolls and who is exempt",
+   "end_a": "Raises tolls, lengthens the period of approved toll increases, or removes toll exemptions",
+   "end_b": "Caps toll charges or adds groups that may use toll facilities without paying",
+   "scope": "In: toll caps, toll-rate approval, free passage for named groups. Out: taxes and fees that are not tolls (-12).",
+   "example_rows_a": [
+    "B0571"
+   ],
+   "example_rows_b": [
+    "B1712",
+    "B0623",
+    "B1265"
+   ]
+  },
+  {
+   "id": "transportation-06",
+   "question": "Vehicle registration and plate fees for disabled veterans and military families",
+   "end_a": "Requires these fees from more veterans or family members",
+   "end_b": "Exempts more veterans or family members from these fees",
+   "scope": "In: registration-fee and special-plate-fee exemptions tied to military service or disability. Out: toll exemptions (-05); new special plate designs.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B1054",
+    "B1740"
+   ]
+  },
+  {
+   "id": "transportation-07",
+   "question": "Conditions for operating autonomous vehicles on public roads",
+   "end_a": "Adds licences, human-operator requirements or other conditions before an autonomous vehicle may operate",
+   "end_b": "Removes such conditions or allows operation without them",
+   "scope": "In: licensing, human-operator and federal-compliance requirements for self-driving vehicles, including whether localities may ban them. Out: pilot programs for highway work-zone equipment.",
+   "example_rows_a": [
+    "B1218",
+    "B0539",
+    "B0214"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "transportation-08",
+   "question": "Screening and safety requirements for rideshare drivers and companies",
+   "end_a": "Adds background-check, identity, disqualification or safety-equipment requirements",
+   "end_b": "Removes such requirements",
+   "scope": "In: who may drive for a transportation network company and safety duties of the company. Out: driver pay and disclosures to drivers (-09); taxes on rides (-12).",
+   "example_rows_a": [
+    "B1515",
+    "B0380"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "transportation-09",
+   "question": "What rideshare companies must pay and disclose to their drivers",
+   "end_a": "Requires minimum pay, or requires companies to disclose fares, earnings or deactivation rules",
+   "end_b": "Removes pay minimums or disclosure requirements",
+   "scope": "In: minimum compensation, tips, earnings statements, receipts, deactivation information, company reports on fares and earnings. Out: driver screening and passenger safety (-08).",
+   "example_rows_a": [
+    "B1143",
+    "B0424",
+    "B1409"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "transportation-10",
+   "question": "Pay and job terms private transit contractors must give their employees",
+   "end_a": "Requires localities to hold transit contractors to set pay, benefit and rehiring terms",
+   "end_b": "Removes such requirements on transit contracts",
+   "scope": "In: compensation, benefits, successor-employment and bargaining terms for employees of private companies running public transit under contract. Out: transit funding.",
+   "example_rows_a": [
+    "B1133",
+    "B1388"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "transportation-11",
+   "question": "Minimum crew size on freight trains",
+   "end_a": "Requires a minimum number of crew members on freight trains",
+   "end_b": "Removes or lowers a minimum crew requirement",
+   "scope": "In: crew-size requirements for trains moving freight. Out: passenger rail authority powers (-22).",
+   "example_rows_a": [
+    "B0341"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "transportation-12",
+   "question": "Taxes and fees levied to fund regional transportation and transit",
+   "end_a": "Imposes or raises regional taxes or fees dedicated to transportation",
+   "end_b": "Lowers or repeals regional taxes or fees dedicated to transportation",
+   "scope": "In: regional sales taxes, delivery fees, highway use fees, parking, lodging and recordation taxes earmarked for transportation or transit. Out: reallocating existing funds without a tax or fee change; tolls (-05).",
+   "example_rows_a": [
+    "B0591",
+    "B0176",
+    "B1405"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "transportation-13",
+   "question": "Loss of a driver's licence or vehicle registration for unpaid debts or non-driving conduct",
+   "end_a": "Adds or requires suspension or refusal of a licence or registration for unpaid amounts or non-driving conduct",
+   "end_b": "Removes such suspensions, narrows them, or makes them discretionary",
+   "scope": "In: suspension or withholding of licences and registrations for child support, judgments, unpaid taxes, fees, tickets or camera penalties, or truancy. Out: suspensions for driving offences such as DWI.",
+   "example_rows_a": [
+    "B1092"
+   ],
+   "example_rows_b": [
+    "B0327",
+    "B0736",
+    "B0742"
+   ]
+  },
+  {
+   "id": "transportation-14",
+   "question": "Driver privilege cards and limited-duration licences",
+   "end_a": "Discontinues these documents or shortens how long they are valid",
+   "end_b": "Lengthens how long these documents are valid or adds people eligible for them",
+   "scope": "In: issuance and validity periods of driver privilege cards, identification privilege cards and limited-duration licences. Out: standard licence renewal rules; proof-of-address rules.",
+   "example_rows_a": [
+    "B1089"
+   ],
+   "example_rows_b": [
+    "B1271"
+   ]
+  },
+  {
+   "id": "transportation-15",
+   "question": "Inspection, plate and decal requirements for registered vehicles",
+   "end_a": "Adds inspection, plate or decal requirements, or makes inspections more frequent",
+   "end_b": "Removes inspection, plate or decal requirements, or makes inspections less frequent",
+   "scope": "In: how often vehicles must pass safety inspection, front plates, registration decals. Out: fees (-06), temporary use of plates on loaner vehicles, equipment rules such as windshield film.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0709",
+    "B0698",
+    "B1682"
+   ]
+  },
+  {
+   "id": "transportation-16",
+   "question": "Use of phones and electronic devices while driving",
+   "end_a": "Adds prohibited uses of devices while driving or raises penalties",
+   "end_b": "Removes prohibited uses or lowers penalties, including alternatives to conviction",
+   "scope": "In: handheld phone, texting and live-streaming rules and their penalties. Out: collecting phone records after a crash; alcohol offences.",
+   "example_rows_a": [
+    "B1617"
+   ],
+   "example_rows_b": [
+    "B0884"
+   ]
+  },
+  {
+   "id": "transportation-17",
+   "question": "Exceptions to traffic rules for bicycle riders, motorcyclists and pedestrians",
+   "end_a": "Removes or narrows exceptions that let these road users depart from general traffic rules",
+   "end_b": "Adds exceptions, such as treating stop signs as yield signs or passing stopped traffic within a lane",
+   "scope": "In: stop-as-yield for bicycles, motorcycle lane filtering, which side of the road pedestrians walk on. Out: all-terrain vehicles on named counties' highways; new vehicle classes.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B1252",
+    "B0037",
+    "B0743"
+   ]
+  },
+  {
+   "id": "transportation-18",
+   "question": "Requirements on driver training schools and instructors",
+   "end_a": "Adds hiring bars, identification, discipline or disclosure requirements for schools and instructors",
+   "end_b": "Removes such requirements",
+   "scope": "In: who may be an instructor, discipline and its publication, instructor identification. Out: what students must be taught or complete (-19).",
+   "example_rows_a": [
+    "B1554",
+    "B1366"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "transportation-19",
+   "question": "What new drivers must be taught or complete before getting a licence",
+   "end_a": "Adds required instruction, or lengthens the time a learner's permit must be held",
+   "end_b": "Removes required instruction, or shortens the time a learner's permit must be held",
+   "scope": "In: permit holding periods, required courses and required content of driver education. Out: rules on schools and instructors (-18); training of police and EMS staff.",
+   "example_rows_a": [
+    "B1155",
+    "B1463",
+    "B1564"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "transportation-20",
+   "question": "Exemptions from traffic and safety-belt rules for emergency and law-enforcement personnel",
+   "end_a": "Removes or narrows exemptions",
+   "end_b": "Adds exemptions or adds vehicles and personnel covered by them",
+   "scope": "In: when police, military-affairs and EMS vehicles or crews may disregard speed, parking, warning-light or safety-belt rules. Out: free toll use by officers (-05).",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0933",
+    "B0141",
+    "B0749",
+    "B0531"
+   ]
+  },
+  {
+   "id": "transportation-21",
+   "question": "Special licence plates for Sons of Confederate Veterans and Robert E. Lee",
+   "end_a": "Repeals authorization to issue these plates",
+   "end_b": "Authorizes or keeps issuing these plates",
+   "scope": "In: bills on issuing or repealing these named plates. Out: all other special plate designs and their fees.",
+   "example_rows_a": [
+    "B0134"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "transportation-22",
+   "question": "Powers of the Virginia Passenger Rail Authority",
+   "end_a": "Adds powers or exemptions for the Authority, including eminent domain",
+   "end_b": "Removes powers or exemptions from the Authority",
+   "scope": "In: eminent domain authority and exemptions from state procurement and other requirements for the Authority. Out: freight rail safety (-11); transit funding.",
+   "example_rows_a": [
+    "B0734",
+    "B1175"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "transportation-23",
+   "question": "Who may obtain driver, vehicle-owner and crash-report information",
+   "end_a": "Limits release of this information or adds consent requirements",
+   "end_b": "Adds recipients or purposes for which this information may be released",
+   "scope": "In: release of DMV records and crash reports to colleges, towing operators, title databases and lienholders. Out: phone-record preservation in civil suits; camera data retention (-03).",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0082",
+    "B0542",
+    "B0506",
+    "B1665"
+   ]
+  }
+ ],
+ "notes": "One reader, not checked by a second reader. Rows given no topic as unrelated to transportation: B0395, B1023 (landlord-tenant), B0267 (school sales tax), B1387 (EMS at events), B0021 (estate administrators), B1489 (wireless zoning), B0152 (youth mentoring), B0463 (court date reminders). Considered and rejected: (1) state transportation spending and allocations (B1378, B0667, B0393, B0216, B0469, B0493, B1327, B1296): each moves a different pot of money, no single axis. (2) Mandates on VDOT facilities (guardrails B0255/B1657, rest areas B1260/B0645, invasive plants B1693, snow removal B1201): administrative, no opposing end in sight. (3) Driver communication program for autism (B1323, B0479; B1564 placed in -19 instead): program expansion, not a contested rule. (4) ATVs on highways (B0367, B0642): locality-specific. (5) Enforcement of federal traffic infractions in Northern Virginia (B0773, B0473): one region; B0473's camera part is in -01. (6) Open containers in vehicles (B1636): a recognisable issue but the summary is a bare caption, so the direction cannot be read from this file; a person should check the bill text and decide on a topic. (7) DWI restricted licences (B0710), punitive damages for hit and run (B1646), motor-carrier enforcement (B1445), commercial vehicle definition (B1394), motorized mobility vehicles (B1314), towing (B1184, B1559), signs (B1027, B0227), plate loans (B0098, B0863): single proposals or technical. (8) Studies, work groups, pilots, single-locality bills and new special plates were skipped by rule. To check: -10 has two bills (B1133, B1388) that may be a House/Senate pair of one proposal; -11 and -21 rest on one bill each, kept as plainly live issues; -15 bundles three different owner requirements and could be split or dropped; -19 mixes a permit-holding rule with curriculum content; -04 bills B0013 also adds officer training, so it pulls both ways. Several camera bills (B0407, B0427, B0107, B1092, B1683) touch more than one of -01 to -04 and -13. B1727 has no summary and was not placed."
+}

@@ -1,0 +1,130 @@
+{
+ "topics": [
+  {
+   "id": "civil-rights-01",
+   "question": "How far state and local agencies may assist federal immigration enforcement",
+   "end_a": "Prohibits or limits state and local agencies and officers from assisting federal immigration enforcement, entering enforcement agreements, asking about immigration status, or notifying federal authorities of a release from custody",
+   "end_b": "Permits or requires state and local agencies and officers to assist federal immigration enforcement, enter enforcement agreements, or notify federal authorities",
+   "scope": "In: agreements with federal immigration authorities, officer assistance, status inquiries, release notifications, data collection on such activity. Out: rules about specific places such as schools or courthouses (next topic)."
+  },
+  {
+   "id": "civil-rights-02",
+   "question": "Whether immigration enforcement may take place at schools, courthouses, hospitals and polling places",
+   "end_a": "Prohibits or adds conditions (such as a judicial warrant or notice to parents) on immigration enforcement activity at named places",
+   "end_b": "Removes such conditions or permits immigration enforcement at those places without them",
+   "scope": "In: civil arrests at courthouses, access to nonpublic areas of schools, campuses, hospitals and other public facilities, activity near polling places. Out: general police cooperation with federal authorities away from these places."
+  },
+  {
+   "id": "civil-rights-03",
+   "question": "Whether public schools may take a child's immigration status into account",
+   "end_a": "Prohibits public schools from denying or limiting education based on the immigration or citizenship status of a child or parent, and adds a right to sue",
+   "end_b": "Permits or requires public schools to ask about, record or act on immigration or citizenship status",
+   "scope": "In: enrollment and participation rules tied to immigration status. Out: law-enforcement entry to school property (previous topic), language services."
+  },
+  {
+   "id": "civil-rights-04",
+   "question": "How much government bodies must provide services in languages other than English",
+   "end_a": "Requires more translation, interpretation or language access planning, or lowers the threshold at which it is required",
+   "end_b": "Removes or narrows language access requirements, or raises the threshold at which they apply",
+   "scope": "In: language access duties of state agencies, school boards, prisons, licensing boards and election officials. Out: other provisions of the same bills (for example who may sue under the voting rights law)."
+  },
+  {
+   "id": "civil-rights-05",
+   "question": "Whether minors may receive gender transition treatment",
+   "end_a": "Prohibits or penalizes providing gender transition treatment to a minor, or treats a parent's pursuit of it as abuse or neglect",
+   "end_b": "Permits gender transition treatment for minors, or removes penalties and restrictions on it",
+   "scope": "In: medical and mental health treatment of minors for gender transition, public funding of it, abuse and neglect definitions tied to it. Out: what schools must tell parents (next topic), sports and facilities."
+  },
+  {
+   "id": "civil-rights-06",
+   "question": "Whether schools must tell parents when a student asks to be treated as a different gender",
+   "end_a": "Requires schools or government employees to notify parents, or to get parental permission, when a minor asks to be treated as a gender different from the minor's sex",
+   "end_b": "Prohibits or does not require such notification, or lets the school keep the request confidential",
+   "scope": "In: parental notification and consent duties on schools and government employees about a minor's gender identity. Out: medical treatment rules, curriculum opt-outs."
+  },
+  {
+   "id": "civil-rights-07",
+   "question": "Whether school sports teams and facilities are assigned by biological sex",
+   "end_a": "Requires school sports teams, bathrooms, changing rooms or sleeping quarters to be designated by biological sex, or adds a right to sue over shared use",
+   "end_b": "Permits or requires access to school teams and facilities according to gender identity",
+   "scope": "In: K-12 and school-league athletics, multi-occupancy school bathrooms, changing facilities and overnight quarters. Out: parental notification, medical treatment."
+  },
+  {
+   "id": "civil-rights-08",
+   "question": "Whether parents may opt children out of school content on gender identity and sexual orientation",
+   "end_a": "Adds a right for parents or adult students to opt out of instruction or activities with gender identity or sexual orientation content",
+   "end_b": "Removes or limits opt-outs from such instruction or activities",
+   "scope": "In: opt-out rights tied to gender identity or sexual orientation content in public schools. Out: notification about an individual student's gender identity."
+  },
+  {
+   "id": "civil-rights-09",
+   "question": "Which characteristics and practices state anti-discrimination law covers",
+   "end_a": "Adds a characteristic, a covered practice or a covered setting to state anti-discrimination law (employment, housing, credit, insurance, publicly funded schools)",
+   "end_b": "Removes a characteristic, practice or setting from state anti-discrimination law",
+   "scope": "In: new protected grounds (menopause, HIV prevention medication), new prohibited practices (name or address as proxy, quid pro quo harassment, automated decision systems), new covered entities. Out: deadlines and procedure for claims (next topic); limits on race- or sex-conscious programs."
+  },
+  {
+   "id": "civil-rights-10",
+   "question": "How much time and which employers a discrimination complaint can reach",
+   "end_a": "Lengthens the time to file a discrimination complaint, covers smaller employers, or requires employers to tell employees about filing deadlines",
+   "end_b": "Shortens the time to file, exempts more employers, or removes notice requirements",
+   "scope": "In: filing deadlines, employer-size thresholds, routes into court and notice duties under the Virginia Human Rights Act. Out: what counts as discrimination (previous topic)."
+  },
+  {
+   "id": "civil-rights-11",
+   "question": "Whether government may run programs that take race, sex or ethnicity into account",
+   "end_a": "Prohibits state agencies, localities or schools from running programs that give or deny a benefit based on race, sex or ethnicity, or ends diversity and equity programs",
+   "end_b": "Permits, requires or restores government and school programs and materials on diversity, equity, inclusion or cultural competency",
+   "scope": "In: bans on race-, sex- or ethnicity-based government programs; restoring or rescinding state education equity resources. Out: ordinary anti-discrimination coverage for individuals."
+  },
+  {
+   "id": "civil-rights-12",
+   "question": "Whether people can sue government officials and agencies under state law for rights violations",
+   "end_a": "Creates a state right to sue officials or agencies for violating rights, or waives governmental immunity from such suits",
+   "end_b": "Limits or removes the right to sue officials or agencies, or adds immunity",
+   "scope": "In: state civil causes of action against persons acting under color of law, supervisor liability, waivers of sovereign immunity. Out: suits against private employers or businesses."
+  },
+  {
+   "id": "civil-rights-13",
+   "question": "How far state law recognizes federally recognized tribes and requires agencies to consult them",
+   "end_a": "Requires state agencies to consult or obtain consent from federally recognized tribes, or extends to tribes a legal status or role that other governments or organizations hold",
+   "end_b": "Removes or narrows consultation requirements or the legal status given to tribes",
+   "scope": "In: tribal consultation and consent on permits, Medicaid, emergency services; sovereignty acknowledgment; tribes as easement holders. Out: bills that only study the matter."
+  },
+  {
+   "id": "civil-rights-14",
+   "question": "What accommodations for people with disabilities are required of businesses and public bodies",
+   "end_a": "Requires more accommodation or access for people with disabilities (for example captioning, service-dog entry, jury service, special education rights)",
+   "end_b": "Removes or narrows required accommodations or access for people with disabilities",
+   "scope": "In: accommodation and access duties in public places, courts and schools. Out: employment accommodation for conditions that are not disabilities (covered under anti-discrimination coverage)."
+  },
+  {
+   "id": "civil-rights-15",
+   "question": "Whether the Virginia Constitution limits marriage to one man and one woman",
+   "end_a": "Keeps or adds a constitutional definition of marriage as only a union of one man and one woman",
+   "end_b": "Removes that definition and requires equal treatment of marriages between two adults regardless of sex, gender or race",
+   "scope": "In: constitutional and statutory definitions of who may marry. Out: other family law."
+  },
+  {
+   "id": "civil-rights-16",
+   "question": "Whether state law sets out a right to obtain and use contraception",
+   "end_a": "Establishes a right to obtain and use contraceptives and a right to sue anyone who infringes it",
+   "end_b": "Limits access to contraceptives or removes such a right",
+   "scope": "In: legal rights to contraception and their enforcement. Out: regulation of pregnancy clinics, abortion."
+  },
+  {
+   "id": "civil-rights-17",
+   "question": "Whether localities may penalize sleeping or resting in public places by people without housing",
+   "end_a": "Permits or imposes civil or criminal penalties for sleeping, resting or sheltering in public places",
+   "end_b": "Prohibits localities from penalizing people without housing for sleeping, resting or sheltering in public places",
+   "scope": "In: local penalties for life-sustaining activities in public by unhoused persons. Out: housing programs, noise or other local ordinances."
+  },
+  {
+   "id": "civil-rights-18",
+   "question": "How easily a voting rights claim can be brought under state law",
+   "end_a": "Expands who may sue over vote suppression or vote dilution, or sets standards that make such claims easier to prove",
+   "end_b": "Narrows who may sue, or sets standards that make such claims harder to prove",
+   "scope": "In: standing and legal standards under the Voting Rights Act of Virginia. Out: language thresholds for election materials (language access topic), conduct at polling places."
+  }
+ ]
+}

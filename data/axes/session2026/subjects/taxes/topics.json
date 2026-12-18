@@ -1,0 +1,293 @@
+{
+ "topics": [
+  {
+   "id": "taxes-01",
+   "question": "The local personal property tax on personal vehicles (the car tax)",
+   "end_a": "Raises the tax a locality may charge on personal vehicles, or reduces the share the state pays for",
+   "end_b": "Lowers or removes the tax a locality may charge on personal vehicles, or increases the share the state pays for",
+   "scope": "In: the local tax rate on personal cars and trucks and the state reimbursement for it. Out: valuation of business equipment, payment extensions, vehicle fees.",
+   "example_rows_a": [
+    "B0260",
+    "B1283"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-02",
+   "question": "The size of the state income tax standard deduction",
+   "end_a": "Raises the standard deduction, or keeps the current higher amounts in place past their expiration date",
+   "end_b": "Lowers the standard deduction, or lets the current higher amounts expire",
+   "scope": "In: the dollar amount of the standard deduction, its sunset, and indexing it to inflation. Out: other deductions, subtractions and credits.",
+   "example_rows_a": [
+    "B0420",
+    "B0351",
+    "B0439",
+    "B1136"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-03",
+   "question": "State income tax on high incomes",
+   "end_a": "Adds a higher tax rate or a new tax on income above a high threshold",
+   "end_b": "Lowers the tax rate on income above a high threshold, or removes such a tax",
+   "scope": "In: new top brackets and added taxes that apply only above a high income threshold ($500,000 or more in this session's bills). Out: changes that apply to all incomes, corporate income tax.",
+   "example_rows_a": [
+    "B1757",
+    "B0239",
+    "B1136",
+    "B0956"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-04",
+   "question": "The size of the state's refundable earned income tax credit",
+   "end_a": "Raises the refundable credit's share of the federal credit, or keeps the current higher share in place past its expiration date",
+   "end_b": "Lowers the refundable credit's share of the federal credit, or lets the current higher share expire",
+   "scope": "In: the percentage, refundability and sunset of Virginia's earned income tax credit. Out: other credits for low-income households.",
+   "example_rows_a": [
+    "B0619",
+    "B0351",
+    "B0439",
+    "B0239"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-05",
+   "question": "A state income tax credit for households with children",
+   "end_a": "Creates or enlarges an income tax credit paid per child",
+   "end_b": "Removes or shrinks an income tax credit paid per child",
+   "scope": "In: credits claimed per child or per birth by the household. Out: credits for child care costs, credits to employers, school-expense credits.",
+   "example_rows_a": [
+    "B1474",
+    "B1274",
+    "B0239",
+    "B1247"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-06",
+   "question": "Sales tax on groceries and household essentials",
+   "end_a": "Adds or raises sales tax on food, personal hygiene products or baby products",
+   "end_b": "Lowers or removes sales tax on food, personal hygiene products or baby products",
+   "scope": "In: the state or local sales tax rate on food for home consumption, essential hygiene products and baby products, including an exemption for them. Out: sales tax on other goods or on services.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0657",
+    "B0462",
+    "B1129",
+    "B1745"
+   ]
+  },
+  {
+   "id": "taxes-07",
+   "question": "Whether sales tax applies to services and digital products",
+   "end_a": "Extends the sales tax to services or to digital products that are not taxed now",
+   "end_b": "Removes services or digital products from the sales tax",
+   "scope": "In: making services (repairs, personal services, delivery, software and streaming) or downloaded products subject to the general sales tax. Out: exemptions for particular goods, changes to the rate alone.",
+   "example_rows_a": [
+    "B0591",
+    "B0721"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-08",
+   "question": "Which localities may ask voters to approve an added local sales tax for school construction",
+   "end_a": "Allows more localities to impose the added sales tax after a referendum, or removes limits on how long it may last",
+   "end_b": "Allows fewer localities to impose the added sales tax, or adds limits on how long it may last",
+   "scope": "In: the local-option sales tax of up to one percent dedicated to school capital projects. Out: other local or regional sales taxes, school funding formulas.",
+   "example_rows_a": [
+    "B0267",
+    "B0129",
+    "B1284",
+    "B1732"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-09",
+   "question": "A special state tax on sales of firearms, ammunition and firearm accessories",
+   "end_a": "Imposes or raises a tax that applies specifically to firearms, ammunition or firearm accessories",
+   "end_b": "Removes or lowers a tax that applies specifically to firearms, ammunition or firearm accessories",
+   "scope": "In: excise or added sales taxes on firearms, ammunition and suppressors, whether charged to manufacturers or at retail. Out: rules on who may buy or carry firearms.",
+   "example_rows_a": [
+    "B0293",
+    "B0737",
+    "B1631"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-10",
+   "question": "How much retirement income from military and federal government service is taxed by the state",
+   "end_a": "Reduces the amount of military or federal-service retirement income that may be subtracted from taxable income",
+   "end_b": "Increases the amount of military or federal-service retirement income that may be subtracted from taxable income, or adds groups of retirees who may subtract it",
+   "scope": "In: income tax subtractions for retirement pay from the armed forces, other uniformed services, the Foreign Service and the federal civil service. Out: subtractions for other income, property tax exemptions for veterans.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0676",
+    "B0564",
+    "B0074",
+    "B0500",
+    "B1277"
+   ]
+  },
+  {
+   "id": "taxes-11",
+   "question": "State income tax on tips and overtime pay",
+   "end_a": "Keeps tips or overtime pay fully taxable, or removes a subtraction for them",
+   "end_b": "Allows tips or overtime pay to be subtracted from taxable income",
+   "scope": "In: subtractions for tip income and overtime pay. Out: other subtractions, minimum wage and overtime rules.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0782",
+    "B0754"
+   ]
+  },
+  {
+   "id": "taxes-12",
+   "question": "Which localities may tax buildings at a different rate from the land under them",
+   "end_a": "Allows more localities to set separate property tax rates for land and for improvements, or removes limits on the improvement rate",
+   "end_b": "Allows fewer localities to set separate rates, or adds limits on the improvement rate",
+   "scope": "In: authority to classify improvements separately from land for the real property tax rate. Out: exemptions, assessments and limits on overall property tax growth.",
+   "example_rows_a": [
+    "B0672",
+    "B1036",
+    "B0917",
+    "B1348"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-13",
+   "question": "Limits on collecting overdue taxes from a person's wages and property",
+   "end_a": "Adds limits or waiting periods on tax liens and wage garnishment for overdue taxes",
+   "end_b": "Removes limits or waiting periods on tax liens and wage garnishment for overdue taxes",
+   "scope": "In: caps on the share of wages taken for state or local tax debt and required waits before a lien is filed. Out: sale of tax-delinquent real estate, penalties and interest, rewards for reporting underpayment.",
+   "example_rows_a": [
+    "B0354",
+    "B0488",
+    "B1238"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-14",
+   "question": "Tax incentives for film and television production",
+   "end_a": "Extends, enlarges or adds tax credits, exemptions or local tax reductions for film production",
+   "end_b": "Ends, shrinks or lets expire tax credits, exemptions or local tax reductions for film production",
+   "scope": "In: the motion picture production tax credit, its cap and sunset, film-related sales tax exemptions and local film zones. Out: incentives for other industries.",
+   "example_rows_a": [
+    "B1451",
+    "B0100",
+    "B0090"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-15",
+   "question": "How far Virginia's income tax automatically follows changes in federal tax law",
+   "end_a": "Limits automatic adoption of federal tax changes, so more of them take effect in Virginia only if the General Assembly adopts them",
+   "end_b": "Expands automatic adoption of federal tax changes without a vote of the General Assembly",
+   "scope": "In: fixed-date versus rolling conformity to the Internal Revenue Code and lists of federal provisions Virginia does not follow. Out: a single subtraction tied to one federal deduction.",
+   "example_rows_a": [
+    "B1648",
+    "B1325"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-16",
+   "question": "The corporate income tax rate",
+   "end_a": "Raises the corporate income tax rate",
+   "end_b": "Lowers the corporate income tax rate",
+   "scope": "In: the rate of the state corporate income tax. Out: how corporate income is measured or apportioned, credits, taxes on particular employers.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0143"
+   ]
+  },
+  {
+   "id": "taxes-17",
+   "question": "State tax benefits for first-time homebuyers",
+   "end_a": "Creates or enlarges an income tax credit or a tax-favored savings account for first-time homebuyers",
+   "end_b": "Removes or shrinks an income tax credit or a tax-favored savings account for first-time homebuyers",
+   "scope": "In: credits for a first home purchase and the first-time home buyer savings plan limits. Out: tax breaks for landlords or developers, capital gains on selling a home.",
+   "example_rows_a": [
+    "B0987",
+    "B0583",
+    "B0758"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-18",
+   "question": "Tax credits and exemptions for owners of below-market rental housing",
+   "end_a": "Creates or enlarges tax credits or property tax exemptions for owners who rent units at limited rents or to lower-income tenants",
+   "end_b": "Removes or shrinks tax credits or property tax exemptions for owners who rent units at limited rents or to lower-income tenants",
+   "scope": "In: income tax credits and local property tax exemptions conditioned on affordable or rent-limited units. Out: benefits to homebuyers, rent rules without a tax component.",
+   "example_rows_a": [
+    "B0793",
+    "B0901",
+    "B0002",
+    "B1691"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-19",
+   "question": "Tax credits for employers that pay for employees' child care",
+   "end_a": "Creates or enlarges tax credits for employers' child care spending or child care facilities",
+   "end_b": "Removes or shrinks tax credits for employers' child care spending or child care facilities",
+   "scope": "In: credits to businesses for child care facilities or for paying or reimbursing employees' child care costs. Out: credits paid to households per child.",
+   "example_rows_a": [
+    "B1107",
+    "B1685"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-20",
+   "question": "A state tax credit toward health insurance premiums on the exchange",
+   "end_a": "Creates or enlarges a state income tax credit toward individual health insurance premiums",
+   "end_b": "Removes or shrinks a state income tax credit toward individual health insurance premiums",
+   "scope": "In: refundable credits tied to marketplace premiums or to the federal premium tax credit. Out: credits to health care providers, insurance regulation.",
+   "example_rows_a": [
+    "B0723",
+    "B0239"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-21",
+   "question": "Regional taxes and fees to fund transportation and transit",
+   "end_a": "Imposes or raises regional sales taxes, delivery fees or other regional charges dedicated to transportation",
+   "end_b": "Removes or lowers regional sales taxes, delivery fees or other regional charges dedicated to transportation",
+   "scope": "In: taxes and fees levied in a named region (Northern Virginia, Potomac-Rappahannock, Planning District 16) with proceeds for roads or transit. Out: statewide rate changes, local school sales taxes.",
+   "example_rows_a": [
+    "B0176",
+    "B0591",
+    "B1405"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "taxes-22",
+   "question": "Property tax exemptions for surviving spouses of service members and of disabled veterans",
+   "end_a": "Widens the exemption or credit: covers more spouses or more of a home's value",
+   "end_b": "Narrows the exemption or credit: covers fewer spouses or less of a home's value",
+   "scope": "In: real property tax exemptions, and income tax credits for property tax paid, for surviving spouses of members killed in the line of duty or of fully disabled veterans. Out: income tax on military pay, school funding adjustments for exempt property.",
+   "example_rows_a": [
+    "B1108",
+    "B0919",
+    "B1542"
+   ],
+   "example_rows_b": []
+  }
+ ],
+ "notes": "One reader, not checked by a second reader. End A is the end that makes the quantity named in the question larger or the rule stricter; in a tax subject that is not the same as 'more tax' (taxes-02 A is a larger deduction, taxes-03 A is a higher rate), so do not read A/B as one direction across topics. Thin topics, kept as plainly live issues: taxes-01 (two different car-tax bills, SB799 and HB566; HB1281 has a title-only summary and could not be read) and taxes-16 (corporate rate, one bill, SB696). Check: taxes-10 joins military, uniformed-service, Foreign Service and federal civil-service retirement subtractions on one axis; a person may prefer military alone. taxes-12 leans on three single-city bills plus one statewide bill (HB10); single-locality bills are normally excluded. taxes-15 (federal conformity) has two bills at the same end and may be too technical for a voter. taxes-06 includes baby products (SB187) and vending-machine food (HB1362) beside the grocery tax. Omnibus bills HB1074, HB979 and HB978 sit on several topics at once. Rejected: local nicotine vapor tax (SB712/HB1449 look like one House/Senate proposal; SB712 has no summary); new taxes on particular products or activities (marijuana, adult websites, fantasy contests, skill games) are four different questions with one bill each; fire insurance assessment (HB394, SB775), a fee increase for a fund; semiconductor credits (HB1461/SB786, one proposal); one-off credits and subtractions (small business, health providers in underserved areas, volunteer firefighters, braille labels, AmeriCorps, broadband grants, stock options, home-sale gains, land preservation cap, nonpublic school credit limited to one planning district); corporate tax base changes (market sourcing, net operating loss) and the corporate welfare tax, each a single different question; property tax levy growth and inflation (HB68, one bill); pass-through entity tax sunset; inflation indexing of brackets (SB702, placed nowhere by itself, a rater may put it on taxes-02); work groups, charter and single-locality bills, administrative and penalty changes. Bills that look unrelated to taxes and get no topic: B1556, B1333, B0206, B1045, B0946, B1390, B1578. Title-only summaries (could not be judged beyond the title): B1304, B1738, B0169, B0358, B1727."
+}

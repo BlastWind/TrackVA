@@ -1,0 +1,130 @@
+{
+ "topics": [
+  {
+   "id": "environment-01",
+   "question": "Testing, reporting and limits for PFAS and other contaminants in sewage sludge and wastewater",
+   "end_a": "Adds testing or reporting requirements for, or prohibits or limits the land application of, sewage sludge or wastewater containing PFAS or other contaminants",
+   "end_b": "Removes or reduces testing, reporting or land-application limits for sewage sludge or wastewater",
+   "scope": "In: testing, self-reporting, local monitoring and land-application limits for sludge (biosolids) and industrial wastewater. Out: drinking-water treatment grants, firefighting foam at one airport, criminal penalties for sewage discharge."
+  },
+  {
+   "id": "environment-02",
+   "question": "Limits on commercial fishing in the Chesapeake Bay",
+   "end_a": "Prohibits, caps or adds gear and observer requirements to commercial fishing in the Bay",
+   "end_b": "Removes or raises caps, or removes gear and observer requirements, on commercial fishing in the Bay",
+   "scope": "In: menhaden reduction fishery closures and quota periods, required bycatch devices on crab pots. Out: stock assessments, who sits on fisheries commissions, work groups."
+  },
+  {
+   "id": "environment-03",
+   "question": "State and local financial aid for flood protection projects",
+   "end_a": "Creates or expands funds, grants or loan terms that pay for flood protection projects",
+   "end_b": "Reduces or removes funds, grants or loan terms that pay for flood protection projects",
+   "scope": "In: new flood funds, match assistance, deferred loan repayment, household assistance programs, who gets priority in the Resilient Virginia Revolving Fund. Out: guidance documents, mapping, advisory committees, easements for one project."
+  },
+  {
+   "id": "environment-04",
+   "question": "Environmental justice requirements in local planning and state permitting",
+   "end_a": "Requires localities or permit applicants to consider or address effects on environmental justice communities",
+   "end_b": "Removes or narrows requirements to consider or address effects on environmental justice communities",
+   "scope": "In: comprehensive-plan strategies, permit hearings, notices, mitigation plans and denials tied to environmental justice communities. Out: consultation with tribes, demographic reporting on easement owners."
+  },
+  {
+   "id": "environment-05",
+   "question": "Government duties and powers to control invasive plants",
+   "end_a": "Adds duties or powers for state or local bodies to remove or control invasive plants, or prohibits planting them",
+   "end_b": "Removes duties or powers of state or local bodies to remove or control invasive plants, or lifts planting prohibitions",
+   "scope": "In: highway right-of-way removal policy, service-district powers. Out: pesticide applicator certification (see the pesticide topic), fungi task force."
+  },
+  {
+   "id": "environment-06",
+   "question": "State incentives and goals for permanently conserving land",
+   "end_a": "Raises tax credits, statewide acreage goals or compensation owed when conserved land is taken",
+   "end_b": "Lowers tax credits, statewide acreage goals or compensation owed when conserved land is taken",
+   "scope": "In: land preservation tax credit cap, statewide conservation percentage goals, payments when eased land is condemned. Out: who may hold an easement, single state-park acquisitions, reports on easement owners."
+  },
+  {
+   "id": "environment-07",
+   "question": "Who may hold a conservation easement",
+   "end_a": "Adds requirements an organization must meet to hold a conservation easement",
+   "end_b": "Removes requirements, or adds kinds of holders, so that more organizations may hold a conservation easement",
+   "scope": "In: office-location, years-in-existence and co-holder requirements; adding tribes as holders. Out: tax credits and conservation goals."
+  },
+  {
+   "id": "environment-08",
+   "question": "Local authority to require trees be kept or replaced on development sites",
+   "end_a": "Expands what localities may require of developers for tree canopy or preservation",
+   "end_b": "Limits what localities may require of developers for tree canopy or preservation",
+   "scope": "In: tree canopy percentages, the years allowed to reach them, preservation of significant trees. Out: invasive plant control, forestry funds."
+  },
+  {
+   "id": "environment-09",
+   "question": "Free or discounted state park entry for veterans and their families",
+   "end_a": "Expands who receives free entry or discounts at state parks",
+   "end_b": "Narrows who receives free entry or discounts at state parks",
+   "scope": "In: veteran and family passports for state parks. Out: creating or acquiring parks, trails plans."
+  },
+  {
+   "id": "environment-10",
+   "question": "Limits on building in and altering wetlands and Chesapeake Bay shoreline protection areas",
+   "end_a": "Adds or tightens limits or compensation requirements for development affecting wetlands or Resource Protection Areas",
+   "end_b": "Removes or loosens limits, or adds exemptions, for development affecting wetlands or Resource Protection Areas",
+   "scope": "In: no-net-loss wetland permit standards, Chesapeake Bay Preservation Act lot and buffer rules, disclosure of protection areas. Out: mapping layers, advisory committees, dredged-material policy, credit sales by one authority."
+  },
+  {
+   "id": "environment-11",
+   "question": "Permit and approval requirements for septic and other onsite sewage systems",
+   "end_a": "Adds permit, review or supervision requirements for onsite sewage systems and sewage hauling",
+   "end_b": "Removes or shortens permit, review or supervision requirements for onsite sewage systems and sewage hauling",
+   "scope": "In: by-right pre-certified designs, approval deadlines, pump-and-haul exemptions. Out: what a private septic inspection covers, sludge land application, public sewer commissions."
+  },
+  {
+   "id": "environment-12",
+   "question": "Penalties for water pollution, erosion and stormwater violations",
+   "end_a": "Raises fines or adds criminal penalties or enforcement powers for pollution, erosion or stormwater violations",
+   "end_b": "Lowers fines or removes criminal penalties or enforcement powers for pollution, erosion or stormwater violations",
+   "scope": "In: maximum civil penalties, new crimes for sewage discharge, conditions on an authority's entry to fix violations. Out: penalties attached to a new program created by the same bill (count under that program's topic)."
+  },
+  {
+   "id": "environment-13",
+   "question": "Fluoride in public drinking water",
+   "end_a": "Prohibits waterworks from adding fluoride to drinking water",
+   "end_b": "Permits or requires waterworks to add fluoride to drinking water",
+   "scope": "In: state rules on fluoridation by waterworks. Out: other drinking-water contaminants, lead line inspections, well testing."
+  },
+  {
+   "id": "environment-14",
+   "question": "Limits on large water withdrawals and water use by industrial and commercial facilities",
+   "end_a": "Adds limits or review of water withdrawals or water consumption by large users",
+   "end_b": "Removes limits or review of water withdrawals or water consumption by large users",
+   "scope": "In: permit conditions and prohibitions on withdrawals or diversions, local power to weigh water consumption in zoning decisions, injection-well prohibitions in groundwater management areas. Out: studies of groundwater supply, drinking-water quality rules."
+  },
+  {
+   "id": "environment-15",
+   "question": "Restrictions and recycling duties on products that become waste",
+   "end_a": "Prohibits certain single-use products or requires producers and sellers to take part in recycling programs",
+   "end_b": "Repeals prohibitions on single-use products or removes producer and seller recycling duties",
+   "scope": "In: polystyrene food container prohibition, producer stewardship programs with penalties. Out: voluntary recycling centers and funds, educational webpages."
+  },
+  {
+   "id": "environment-16",
+   "question": "Restrictions on the sale and use of pesticides",
+   "end_a": "Prohibits pesticides or adds certification requirements for those who apply them",
+   "end_b": "Lifts pesticide prohibitions or exempts more applicators from certification",
+   "scope": "In: bans on named pesticides, who must be certified to apply pesticides. Out: geoengineering, invasive plant duties that do not change pesticide rules."
+  },
+  {
+   "id": "environment-17",
+   "question": "State support for wildlife corridors and crossings",
+   "end_a": "Adds funding or agency duties to conserve wildlife corridors and build wildlife crossings",
+   "end_b": "Removes funding or agency duties to conserve wildlife corridors and build wildlife crossings",
+   "scope": "In: Wildlife Corridor Grant Fund, agency duties to carry out the Wildlife Corridor Action Plan. Out: fishing rules, land conservation tax credits."
+  },
+  {
+   "id": "environment-18",
+   "question": "Use of nutrient credit trading to meet Chesapeake Bay pollution limits",
+   "end_a": "Limits who may buy or use nutrient credits in place of reducing their own discharges",
+   "end_b": "Expands who may buy or use nutrient credits in place of reducing their own discharges",
+   "scope": "In: which permit holders may acquire, use or transfer nitrogen and phosphorus credits, and sunsets on such use. Out: grant and cost-share funds for pollution reduction, report consolidation."
+  }
+ ]
+}

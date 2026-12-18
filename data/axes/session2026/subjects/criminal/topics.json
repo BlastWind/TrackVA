@@ -1,0 +1,339 @@
+{
+ "topics": [
+  {
+   "id": "criminal-01",
+   "question": "Mandatory minimum prison or jail terms",
+   "end_a": "Adds a mandatory minimum term or lengthens one",
+   "end_b": "Removes a mandatory minimum term or shortens one",
+   "scope": "Bills that set, lengthen, shorten or remove a term of confinement a judge cannot go below. Out: changes to maximum penalties or offense class with no mandatory minimum.",
+   "example_rows_a": [
+    "B1635",
+    "B0159",
+    "B1767",
+    "B1615"
+   ],
+   "example_rows_b": [
+    "B1404"
+   ]
+  },
+  {
+   "id": "criminal-02",
+   "question": "Who is eligible to be considered for parole or conditional release",
+   "end_a": "Narrows the group of prisoners eligible for parole or conditional release",
+   "end_b": "Expands the group of prisoners eligible for parole or conditional release",
+   "scope": "Eligibility rules for discretionary, juvenile/youthful-offender and geriatric release. Out: how the Parole Board runs its reviews; court modification of sentences.",
+   "example_rows_a": [
+    "B0135"
+   ],
+   "example_rows_b": [
+    "B1006",
+    "B0886",
+    "B0729"
+   ]
+  },
+  {
+   "id": "criminal-03",
+   "question": "What the Parole Board must give a prisoner when it reviews and decides a case",
+   "end_a": "Adds requirements that the Board share its file, state reasons, or list steps toward release",
+   "end_b": "Removes requirements that the Board share its file, state reasons, or list steps toward release",
+   "scope": "Procedural duties the Board owes the prisoner (file disclosure, written reasons, rehabilitation steps, guidelines, review frequency). Out: who is eligible; Board size and appointments; input from prosecutors.",
+   "example_rows_a": [
+    "B0001",
+    "B0237",
+    "B1231",
+    "B1307"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "criminal-04",
+   "question": "Whether a court may later shorten a sentence already being served",
+   "end_a": "Limits or removes court hearings to modify a sentence being served",
+   "end_b": "Creates or expands court hearings to modify a sentence being served",
+   "scope": "Petitions or automatic hearings for a judge to reduce or suspend the rest of a sentence. Out: parole, sentence credits.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0268",
+    "B0538"
+   ]
+  },
+  {
+   "id": "criminal-05",
+   "question": "When a person charged with a crime is released before trial",
+   "end_a": "Adds presumptions against bail, secured-bond requirements, or requirements to issue a warrant instead of a summons",
+   "end_b": "Removes presumptions against bail or secured-bond requirements, or requires release to home monitoring",
+   "scope": "Bail, bond and arrest-versus-summons rules before trial. Out: counsel at bail hearings, pretrial services staffing, court date reminders.",
+   "example_rows_a": [
+    "B0638",
+    "B1316"
+   ],
+   "example_rows_b": [
+    "B1442",
+    "B1049"
+   ]
+  },
+  {
+   "id": "criminal-06",
+   "question": "Court fines, fees and costs owed by defendants and how they are collected",
+   "end_a": "Adds a fee or cost, or lengthens or widens collection",
+   "end_b": "Removes, waives or defers a fee or cost, or shortens or limits collection",
+   "scope": "Fees, costs and fines assessed in criminal cases, payment plans, community-service credit, collection periods. Out: restitution to victims; whether non-payment is a probation violation.",
+   "example_rows_a": [
+    "B0167"
+   ],
+   "example_rows_b": [
+    "B0587",
+    "B1354",
+    "B1207",
+    "B0805",
+    "B0218"
+   ]
+  },
+  {
+   "id": "criminal-07",
+   "question": "How long probation lasts and what counts as a violation that can bring jail time",
+   "end_a": "Lengthens probation or expands the conduct that can lead to revocation and confinement",
+   "end_b": "Shortens probation or limits the conduct that can lead to revocation and confinement",
+   "scope": "Length of supervised probation, technical violations, non-payment as a violation, limits on confinement for violations. Out: parole.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0084",
+    "B0340",
+    "B1660"
+   ]
+  },
+  {
+   "id": "criminal-08",
+   "question": "Which criminal charges and records can be expunged or vacated",
+   "end_a": "Narrows the charges or records that can be expunged or vacated",
+   "end_b": "Expands the charges or records that can be expunged or vacated",
+   "scope": "Expungement, sealing of a person's criminal history, and vacatur. Out: temporary sealing of warrants or affidavits during a case.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0073",
+    "B0357",
+    "B1527",
+    "B0882"
+   ]
+  },
+  {
+   "id": "criminal-09",
+   "question": "When a child goes through formal delinquency proceedings and how long commitment lasts",
+   "end_a": "Expands formal delinquency proceedings or lengthens commitment of juveniles",
+   "end_b": "Limits formal delinquency proceedings, expands informal handling, or shortens commitment of juveniles",
+   "scope": "Minimum age of delinquency, diversion to informal proceedings, length of commitment to the Department of Juvenile Justice. Out: juvenile parole eligibility, agency reorganization.",
+   "example_rows_a": [
+    "B1419"
+   ],
+   "example_rows_b": [
+    "B0387",
+    "B0818",
+    "B0786"
+   ]
+  },
+  {
+   "id": "criminal-10",
+   "question": "Added penalties for assaults and threats against public employees and officials",
+   "end_a": "Adds a group of employees to the enhanced penalties or raises those penalties",
+   "end_b": "Removes a group from the enhanced penalties, lowers them, or adds a defense to them",
+   "scope": "Offenses whose penalty depends on the victim being a judge, correctional officer, social services worker, election official or similar. Out: general assault penalties.",
+   "example_rows_a": [
+    "B1324",
+    "B1767",
+    "B1615",
+    "B1303",
+    "B1508"
+   ],
+   "example_rows_b": [
+    "B0499"
+   ]
+  },
+  {
+   "id": "criminal-11",
+   "question": "Restrictions on possessing, carrying, storing and transferring firearms",
+   "end_a": "Adds a prohibition or requirement on possessing, carrying, storing or transferring firearms",
+   "end_b": "Removes a prohibition or requirement on possessing, carrying, storing or transferring firearms",
+   "scope": "Who may not possess firearms, unserialized or undetectable firearms, storage in vehicles. Out: sentence length for crimes committed with a firearm.",
+   "example_rows_a": [
+    "B0574",
+    "B0245",
+    "B0874",
+    "B1719"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "criminal-12",
+   "question": "Criminal penalties for possessing or distributing drugs",
+   "end_a": "Adds a substance to the criminal law or raises a drug penalty",
+   "end_b": "Removes a drug penalty or lowers one",
+   "scope": "Scheduling of substances, new drug offenses, penalty levels for possession and distribution, including marijuana and alcohol possession by minors. Out: studies; resentencing for past convictions.",
+   "example_rows_a": [
+    "B0558",
+    "B0994",
+    "B0577",
+    "B1289",
+    "B0671"
+   ],
+   "example_rows_b": [
+    "B0261",
+    "B1513"
+   ]
+  },
+  {
+   "id": "criminal-13",
+   "question": "Penalties and restrictions for sex offenses involving children",
+   "end_a": "Adds an offense, raises a penalty, or adds a restriction on persons convicted",
+   "end_b": "Narrows an offense, lowers a penalty, or removes a restriction on persons convicted",
+   "scope": "Sex offenses against minors, obscene material shown to minors, places convicted persons may not go, forfeiture of equipment. Out: mandatory reporting duties, civil statutes of limitations.",
+   "example_rows_a": [
+    "B0302",
+    "B0635",
+    "B1764",
+    "B0695"
+   ],
+   "example_rows_b": [
+    "B1429"
+   ]
+  },
+  {
+   "id": "criminal-14",
+   "question": "Public lists of people convicted of certain offenses",
+   "end_a": "Creates a public conviction list or adds offenses to one",
+   "end_b": "Removes a public conviction list or removes offenses from one",
+   "scope": "State-run, publicly searchable lists of convicted persons (for example domestic assault, animal cruelty). Out: expungement of the underlying record.",
+   "example_rows_a": [
+    "B1255",
+    "B0398"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "criminal-15",
+   "question": "How long an emergency protective order lasts and what is required to issue one",
+   "end_a": "Lengthens emergency protective orders or lowers what is required to issue one",
+   "end_b": "Shortens emergency protective orders or adds to what is required to issue one",
+   "scope": "Duration, extension and the sworn showing behind emergency protective orders. Out: firearm consequences of protective orders or convictions.",
+   "example_rows_a": [
+    "B1510"
+   ],
+   "example_rows_b": [
+    "B1684"
+   ]
+  },
+  {
+   "id": "criminal-16",
+   "question": "How criminal courts treat defendants with mental illness or an intellectual or developmental disability",
+   "end_a": "Limits defenses, evidence, diversion or dismissal based on the defendant's mental condition or disability",
+   "end_b": "Expands defenses, evidence, diversion or dismissal based on the defendant's mental condition or disability",
+   "scope": "Affirmative defenses, admissibility of mental-condition evidence and of statements to police, deferred disposition, competency dismissal, behavioral health dockets. Out: civil commitment, juvenile evaluations.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0499",
+    "B1346",
+    "B0123",
+    "B0451",
+    "B1678"
+   ]
+  },
+  {
+   "id": "criminal-17",
+   "question": "What the prosecution and police must disclose to the accused during a case",
+   "end_a": "Requires more material to be given to the accused or given sooner",
+   "end_b": "Allows more material to be sealed or withheld from the accused",
+   "scope": "Discovery, copies of police reports, sealing of complaints and search-warrant affidavits. Out: sealing or expungement of a person's own record after a case.",
+   "example_rows_a": [
+    "B0707"
+   ],
+   "example_rows_b": [
+    "B0958",
+    "B1167"
+   ]
+  },
+  {
+   "id": "criminal-18",
+   "question": "Penalties for impersonating a law-enforcement officer or public official",
+   "end_a": "Adds an impersonation offense or raises the penalty",
+   "end_b": "Removes an impersonation offense or lowers the penalty",
+   "scope": "Impersonation of federal, state or local officers and elected officials.",
+   "example_rows_a": [
+    "B1298",
+    "B1253",
+    "B0846"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "criminal-19",
+   "question": "Criminal penalties for acts against animals",
+   "end_a": "Adds an offense against animals or raises the penalty",
+   "end_b": "Removes an offense against animals or lowers the penalty",
+   "scope": "Cruelty, killing and surgical alteration of companion animals. Out: hunting-dog and licensing rules, conviction lists.",
+   "example_rows_a": [
+    "B1287",
+    "B0187"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "criminal-20",
+   "question": "Whether trafficking victims can be prosecuted or keep a record for offenses tied to being trafficked",
+   "end_a": "Limits immunity or vacatur for trafficking victims",
+   "end_b": "Expands immunity or vacatur for trafficking victims",
+   "scope": "Immunity from prosecution and writs of vacatur for victims of human trafficking. Out: training and reporting programs, penalties for traffickers.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0731",
+    "B1527"
+   ]
+  },
+  {
+   "id": "criminal-21",
+   "question": "How severely assault, homicide, stalking and threats are punished",
+   "end_a": "Creates an offense against the person or raises its penalty",
+   "end_b": "Removes an offense against the person or lowers its penalty",
+   "scope": "General violent and threatening offenses regardless of who the victim is. Out: penalties that depend on the victim's job, sex offenses, mandatory minimums as such.",
+   "example_rows_a": [
+    "B0520",
+    "B1701",
+    "B0175",
+    "B1032"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "criminal-22",
+   "question": "Whether localities may penalize sleeping or resting in public places by people without housing",
+   "end_a": "Allows or adds local penalties for sleeping or resting in public places",
+   "end_b": "Prohibits local penalties for sleeping or resting in public places",
+   "scope": "Local civil or criminal penalties applied to unhoused people for life-sustaining activities in public.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B1548"
+   ]
+  },
+  {
+   "id": "criminal-23",
+   "question": "When a person convicted of a felony regains the right to vote",
+   "end_a": "Adds conditions or delays before voting rights are restored",
+   "end_b": "Restores voting rights sooner or with fewer conditions",
+   "scope": "Restoration of political rights after a felony conviction. Out: other election administration.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0871"
+   ]
+  },
+  {
+   "id": "criminal-24",
+   "question": "Restrictions on blocking or approaching people at health care facility entrances",
+   "end_a": "Adds or widens restrictions near health care facility entrances",
+   "end_b": "Removes or narrows restrictions near health care facility entrances",
+   "scope": "Obstruction offenses and approach-distance zones around health care facilities.",
+   "example_rows_a": [
+    "B1202"
+   ],
+   "example_rows_b": []
+  }
+ ],
+ "notes": "One reader, not checked by a second. Rejected or left without a topic: hate-crime bills (SB624 definition, HB459 victim privacy, HB1015 firearms) pull along three different lines; HB1015 sits under firearms only. Failure to appear (SB283) and court date reminders (SB442): one proposal each, not plainly a live voter issue. Sentence credit for pretrial time (HB361, HB726): two bills, same direction, technical; left out, a person may want it as a topic. Parole Board membership and prosecutor input (HB318, HB739, SB538): administrative or a different line from topic 03. Victim funds and reimbursement (HB475, HB1464, HB1233 except as a fee), mandatory child-abuse reporting (SB556, HB1414), gambling (SB579), gift cards (HB662), sewage (SB453), bullying (SB265), suicide (HB43), jury and venue procedure, wrongful-incarceration relief, studies and work groups: no topic. Treated as unrelated check bills: HB169, HB1199, HB203, HB952, SB10, and probably SB171 and HB667. To check: (a) HB964 voting rights may be a check bill from elections, yet it has topic 23; (b) topics 22, 23, 24 rest on one bill each, kept as plainly live public issues; (c) topic 15 joins two bills that may be two axes (duration vs proof to issue); (d) topics 01, 10 and 21 overlap: a bill adding a mandatory minimum for assaulting a correctional officer fits 01 and 10; (e) end A is always the end that adds penalty, restriction or duty on the accused or regulated person, except topic 17 where A is more required of the prosecution; (f) SB496, SB323/HB40 may belong to a separate firearms subject; (g) HB1453 has no summary text and was not placed."
+}

@@ -1,0 +1,147 @@
+{
+ "topics": [
+  {
+   "id": "ethics-transparency-01",
+   "question": "What campaign money must be reported, and how quickly",
+   "end_a": "Adds reporting requirements for campaign contributions or spending, or shortens the time to report",
+   "end_b": "Removes reporting requirements for campaign contributions or spending, or lengthens the time to report",
+   "scope": "In: who must file campaign finance reports, what they must list, and filing deadlines. Out: how the state publishes or reviews the reports (database features, agency review deadlines) and limits on the money itself.",
+   "example_rows_a": [
+    "B1342"
+   ],
+   "example_rows_b": [
+    "B0683"
+   ]
+  },
+  {
+   "id": "ethics-transparency-02",
+   "question": "Limits on the size of campaign contributions",
+   "end_a": "Sets or lowers limits on how much may be contributed to a candidate or committee, or lets localities set them",
+   "end_b": "Removes or raises limits on how much may be contributed to a candidate or committee",
+   "scope": "In: dollar caps on contributions, statewide or by local ordinance, and penalties for exceeding them. Out: bans on particular kinds of donors and reporting rules.",
+   "example_rows_a": [
+    "B0532",
+    "B0969",
+    "B0940"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "ethics-transparency-03",
+   "question": "Public financing of election campaigns",
+   "end_a": "Authorizes or requires public funds for candidates' campaigns",
+   "end_b": "Prohibits or removes public funds for candidates' campaigns",
+   "scope": "In: state or local programs that pay public money to candidates' campaigns. Out: contribution limits that do not involve public funds.",
+   "example_rows_a": [
+    "B0791",
+    "B0940"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "ethics-transparency-04",
+   "question": "Which organizations may spend money on elections and ballot measures",
+   "end_a": "Prohibits corporations, other business entities or foreign-linked donors from contributing or spending on elections or ballot measures",
+   "end_b": "Permits corporations, other business entities or foreign-linked donors to contribute or spend on elections or ballot measures",
+   "scope": "In: bans on election or ballot-measure contributions and spending by a class of donor (corporations, LLCs, foreign nationals, foreign-influenced corporations). Out: dollar caps that apply to all donors.",
+   "example_rows_a": [
+    "B0397",
+    "B0532"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "ethics-transparency-05",
+   "question": "Private funding of election administration",
+   "end_a": "Prohibits or limits election offices accepting money, property or services from private persons or groups",
+   "end_b": "Permits election offices to accept money, property or services from private persons or groups",
+   "scope": "In: whether and on what conditions state or local election officials may accept private gifts or grants to run elections, voter registration or voter education. Out: campaign contributions.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B1095"
+   ]
+  },
+  {
+   "id": "ethics-transparency-06",
+   "question": "Which government records the public may obtain",
+   "end_a": "Expands the records open to the public or the persons who may request them, or removes an exemption from release",
+   "end_b": "Adds an exemption from public release or narrows the persons who may request records",
+   "scope": "In: Freedom of Information Act exemptions and other rules on whether a kind of record or report is released, and who has the right to request. Out: fees, enforcement procedure and open-meeting rules.",
+   "example_rows_a": [
+    "B0779",
+    "B0298"
+   ],
+   "example_rows_b": [
+    "B1723",
+    "B0093",
+    "B0656",
+    "B0866"
+   ]
+  },
+  {
+   "id": "ethics-transparency-07",
+   "question": "What a public body may charge for producing public records",
+   "end_a": "Lowers or caps the fees a public body may charge a requester",
+   "end_b": "Raises or removes limits on the fees a public body may charge a requester",
+   "scope": "In: fee limits for Freedom of Information Act requests. Out: response deadlines and which records are exempt.",
+   "example_rows_a": [
+    "B0708"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "ethics-transparency-08",
+   "question": "Enforcement of the Freedom of Information Act against public bodies and officials",
+   "end_a": "Adds penalties for violations or removes steps a requester must take to enforce the Act in court",
+   "end_b": "Limits penalties for violations or adds defenses or steps before the Act can be enforced in court",
+   "scope": "In: court procedure for enforcement petitions, civil penalties on officials, and defenses or mitigating factors. Out: which records or meetings are covered in the first place.",
+   "example_rows_a": [
+    "B1356"
+   ],
+   "example_rows_b": [
+    "B0263"
+   ]
+  },
+  {
+   "id": "ethics-transparency-09",
+   "question": "What public bodies must do in the open when they meet",
+   "end_a": "Adds open-meeting requirements (advance agendas, livestreams, recordings) or widens which gatherings count as public meetings",
+   "end_b": "Adds grounds for closed meetings or narrows which gatherings count as public meetings",
+   "scope": "In: notice, agenda, broadcast and recording duties, the definition of a meeting, and closed-session exemptions. Out: access to records.",
+   "example_rows_a": [
+    "B0598",
+    "B1741"
+   ],
+   "example_rows_b": [
+    "B0732",
+    "B1290"
+   ]
+  },
+  {
+   "id": "ethics-transparency-10",
+   "question": "Conflict-of-interest and gift rules for public officials and employees",
+   "end_a": "Adds prohibitions on officials' outside employment, personal interests in contracts or acceptance of gifts",
+   "end_b": "Adds exceptions to prohibitions on officials' outside employment, personal interests in contracts or acceptance of gifts",
+   "scope": "In: what officials and public employees may not hold, vote on or accept under the conflict of interests acts. Out: how disclosure statements are filed (paper or electronic).",
+   "example_rows_a": [
+    "B0081"
+   ],
+   "example_rows_b": [
+    "B0195",
+    "B1667"
+   ]
+  },
+  {
+   "id": "ethics-transparency-11",
+   "question": "Who must register as a lobbyist",
+   "end_a": "Expands the activity that requires lobbyist registration and reporting",
+   "end_b": "Narrows the activity that requires lobbyist registration and reporting",
+   "scope": "In: the definition of lobbying and who must register, including lobbying of local governments. Out: gift rules for officials.",
+   "example_rows_a": [
+    "B0586"
+   ],
+   "example_rows_b": []
+  }
+ ],
+ "notes": "One reader, unchecked. 38 rows read in full. Rows given no topic as apparently unrelated to the subject: B1393 (deer), B0582 (housing grants), B0608 (medical transport fees), B0362 (school instruction), B0931 (aircraft tax), B1223 (surveillance pricing), B0768 (semiconductor credits), B0198 (Tazewell charter). Rejected groups: (1) how the state publishes or reviews campaign finance data (B0453 searchable database, the database part of B0532, B1579 review deadline, B1606 more than one depository): administrative, no bill pulls the other way. (2) Electronic filing of local disclosure statements (B0484): administrative. (3) Whistleblower reporting to the Auditor of Public Accounts (B1225): one proposal, not plainly a live voter issue. To check: B0532 (SB584) is an omnibus that touches topics 02 and 04 and the rejected database group. Topics 05, 07 and 11 rest on a single proposal each, kept as plainly recognisable public issues; a person should confirm. Topic 06 puts 'who may request' (B0779) and 'when a report is released' (B0298) on the same axis as record exemptions; split if that reads as two lines. The B-end examples in topic 06 are all exemptions for personal contact or identity information, which could be a narrower topic of its own. B1290 is mixed: it adds a closed-meeting ground (topic 09, end B) and also gives oversight bodies access to records, which is not public release. B0732 both narrows the definition of a meeting and counts remote members toward a quorum. B0195 in topic 10 is an exception for employees of a single institution. For topics 06 to 09 end_a is the end that requires more of the public body."
+}

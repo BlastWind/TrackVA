@@ -1,0 +1,267 @@
+{
+ "topics": [
+  {
+   "id": "elections-01",
+   "question": "How many days and hours in-person absentee (early) voting is offered",
+   "end_a": "Adds days or hours when in-person absentee voting must be offered",
+   "end_b": "Removes days or hours when in-person absentee voting is offered",
+   "scope": "In: the length of the in-person absentee period and required weekday, Saturday and Sunday hours. Out: absentee voting by mail, and who decides the hours of satellite offices.",
+   "example_rows_a": [
+    "B0063",
+    "B1236"
+   ],
+   "example_rows_b": [
+    "B0717",
+    "B1242"
+   ]
+  },
+  {
+   "id": "elections-02",
+   "question": "What identification a voter must show to cast a regular ballot",
+   "end_a": "Requires more identification or identifying information from a voter",
+   "end_b": "Lowers the identification or identifying information required from a voter",
+   "scope": "In: photo identification, the signed statement in place of identification, and added information on that statement. Out: checks of citizenship in registration records.",
+   "example_rows_a": [
+    "B0916",
+    "B0153",
+    "B1075"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "elections-03",
+   "question": "Who may vote absentee other than in person, and by what means",
+   "end_a": "Limits who may receive an absentee ballot or requires a reason for one",
+   "end_b": "Expands who may receive an absentee ballot or adds ways to receive and return one",
+   "scope": "In: excuse requirements, the permanent absentee list, emergency absentee ballots, electronic return, eligibility of overseas voters. Out: in-person absentee days and hours; deadlines and error correction.",
+   "example_rows_a": [
+    "B0916"
+   ],
+   "example_rows_b": [
+    "B1715",
+    "B0193",
+    "B0934"
+   ]
+  },
+  {
+   "id": "elections-04",
+   "question": "How long a voter has to return an absentee ballot or correct an error on an absentee or provisional ballot",
+   "end_a": "Shortens the time, or removes the opportunity, to return a ballot or correct an error",
+   "end_b": "Lengthens the time, or adds an opportunity, to return a ballot or correct an error",
+   "scope": "In: receipt deadlines, cure deadlines, notice to the voter of an error, cure of provisional ballots. Out: when officials may begin counting absentee ballots.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0596",
+    "B0431",
+    "B0951",
+    "B0626"
+   ]
+  },
+  {
+   "id": "elections-05",
+   "question": "What the state must do before cancelling a voter's registration",
+   "end_a": "Adds limits, required steps or waiting periods before a registration may be cancelled",
+   "end_b": "Removes limits, required steps or waiting periods before a registration may be cancelled",
+   "scope": "In: quiet periods before elections, data sources and match standards for removals, notice and response time, use of the federal SAVE citizenship check. Out: membership in ERIC; challenges brought by other voters.",
+   "example_rows_a": [
+    "B0783",
+    "B0452",
+    "B1749",
+    "B0647",
+    "B0464"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "elections-06",
+   "question": "Whether Virginia belongs to the Electronic Registration Information Center (ERIC)",
+   "end_a": "Requires the state to join and stay in ERIC",
+   "end_b": "Prohibits or ends the state's membership in ERIC",
+   "scope": "In: bills that require, end or condition ERIC membership or similar interstate voter-data exchanges. Out: other list-maintenance rules.",
+   "example_rows_a": [
+    "B0485",
+    "B0329"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "elections-07",
+   "question": "Who may challenge another person's eligibility to vote",
+   "end_a": "Limits who may challenge a voter's eligibility or registration, or where a challenge may be made",
+   "end_b": "Expands who may challenge a voter's eligibility or registration, or where a challenge may be made",
+   "scope": "In: challenges at the polling place and challenges to a registration before the registrar or a court. Out: challenges to a candidate's qualifications.",
+   "example_rows_a": [
+    "B1590",
+    "B1521"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "elections-08",
+   "question": "State authority over local electoral boards and registrars who do not carry out election duties",
+   "end_a": "Adds penalties, grounds for removal or state power to act in place of local election officials",
+   "end_b": "Removes penalties, grounds for removal or state power to act in place of local election officials",
+   "scope": "In: certification of results as a required duty, civil penalties, removal procedures, State Board stepping in. Out: threats against election officials; identification badges.",
+   "example_rows_a": [
+    "B0549",
+    "B1521",
+    "B0572"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "elections-09",
+   "question": "When a person convicted of a felony regains the right to vote",
+   "end_a": "Lengthens the time, or adds conditions, before a person convicted of a felony may vote",
+   "end_b": "Shortens the time, or removes conditions, before a person convicted of a felony may vote",
+   "scope": "In: restoration on release from incarceration, by statute or constitutional amendment, and the registration steps tied to release. Out: loss of the vote for mental incapacity.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0871",
+    "B0247"
+   ]
+  },
+  {
+   "id": "elections-10",
+   "question": "What court finding takes away a person's right to vote for mental incapacity",
+   "end_a": "Broadens the court findings that disqualify a person from voting",
+   "end_b": "Narrows the court findings that disqualify a person from voting",
+   "scope": "In: whether a guardianship or incapacity finding disqualifies a voter, or only a specific finding that the person cannot understand the act of voting. Out: felony convictions.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0704",
+    "B0871",
+    "B0247"
+   ]
+  },
+  {
+   "id": "elections-11",
+   "question": "Whether eligible people are registered to vote automatically from motor-vehicle records",
+   "end_a": "Registers an eligible person automatically unless the person declines afterward",
+   "end_b": "Requires a person to choose registration before being registered",
+   "scope": "In: bills that change how a Department of Motor Vehicles transaction leads to voter registration. Out: bills that only set up a study or work group.",
+   "example_rows_a": [
+    "B1600"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "elections-12",
+   "question": "Whether voters register by party and primaries may be limited to party members",
+   "end_a": "Adds party registration or allows a primary to be limited to a party's registered voters",
+   "end_b": "Removes party registration or requires primaries to be open to all registered voters",
+   "scope": "In: party affiliation on registration records and party rules on who may vote in a primary. Out: primary dates and candidate filing deadlines.",
+   "example_rows_a": [
+    "B1246"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "elections-13",
+   "question": "Which offices may be elected by ranked choice voting",
+   "end_a": "Expands the offices or the period for which ranked choice voting may be used",
+   "end_b": "Limits or ends the use of ranked choice voting",
+   "scope": "In: which elections may use ranked choice voting and whether the option expires. Out: general voting-equipment approval.",
+   "example_rows_a": [
+    "B0697"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "elections-14",
+   "question": "How Virginia awards its presidential electoral votes",
+   "end_a": "Awards the state's electoral votes to the winner of the national popular vote",
+   "end_b": "Awards the state's electoral votes to the winner of the vote in Virginia",
+   "scope": "In: the National Popular Vote compact and other changes to how electors are appointed. Out: presidential primary dates.",
+   "example_rows_a": [
+    "B0254"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "elections-15",
+   "question": "Whether local governing bodies are elected from single-member districts or at large",
+   "end_a": "Requires or allows more seats to be elected from single-member districts",
+   "end_b": "Requires or allows more seats to be elected at large",
+   "scope": "In: general-law rules on district or at-large seats for local governing bodies. Out: one locality's charter; how populations are counted for redistricting.",
+   "example_rows_a": [
+    "B0811",
+    "B1015",
+    "B1517"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "elections-16",
+   "question": "Whether elections must be held on the same date as other elections",
+   "end_a": "Requires more elections to be held on one shared date",
+   "end_b": "Allows more elections to be held on separate dates",
+   "scope": "In: local elections at the November general election, and primaries held with the presidential primary. Out: special elections to fill vacancies; charter changes for one locality.",
+   "example_rows_a": [
+    "B0516"
+   ],
+   "example_rows_b": [
+    "B0496"
+   ]
+  },
+  {
+   "id": "elections-17",
+   "question": "What conduct is prohibited at and around voting locations",
+   "end_a": "Adds prohibited conduct or enlarges the area around a voting location where it is prohibited",
+   "end_b": "Removes prohibited conduct or shrinks the area around a voting location where it is prohibited",
+   "scope": "In: campaigning, firearms and immigration-enforcement activity near polling places, early-voting sites, curbside voting, canvass and recount sites. Out: threats against election officials away from those places.",
+   "example_rows_a": [
+    "B0906",
+    "B1694",
+    "B1383"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "elections-18",
+   "question": "Whether a candidate's or elected official's home address appears in public election records",
+   "end_a": "Requires a candidate's or official's home address in more filings or public records",
+   "end_b": "Removes a candidate's or official's home address from filings or public records",
+   "scope": "In: addresses on petitions, candidate filings, voter lists and records released on request. Out: electronic filing of candidate forms.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0656",
+    "B0438"
+   ]
+  },
+  {
+   "id": "elections-19",
+   "question": "Whether election offices may accept private money or services",
+   "end_a": "Prohibits or limits election offices from accepting private money, property or services",
+   "end_b": "Allows election offices to accept private money, property or services",
+   "scope": "In: gifts and grants from individuals or non-government groups for running elections, voter education or registration. Out: campaign contributions to candidates.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B1095"
+   ]
+  },
+  {
+   "id": "elections-20",
+   "question": "Whether corporations and other business entities may spend on elections and ballot questions",
+   "end_a": "Prohibits or limits election and ballot-question activity by corporations and other entities",
+   "end_b": "Allows or expands election and ballot-question activity by corporations and other entities",
+   "scope": "In: the legal authority of corporations, LLCs, partnerships and associations to engage in election or ballot-issue activity. Out: campaign finance report reviews.",
+   "example_rows_a": [
+    "B0397"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "elections-21",
+   "question": "Whether political advertisements must disclose artificially generated or altered media",
+   "end_a": "Requires disclosure of, or prohibits, artificially generated or altered media in political advertisements",
+   "end_b": "Removes disclosure requirements or prohibitions on such media in political advertisements",
+   "scope": "In: labels, penalties and court orders for synthetic media in electioneering communications. Out: impersonating an official in person.",
+   "example_rows_a": [
+    "B0684"
+   ],
+   "example_rows_b": []
+  }
+ ],
+ "notes": "One reader, not checked by a second reader. SINGLE-PROPOSAL TOPICS kept because the question looked like a live public issue; a person should confirm each: automatic registration (11; HB319 is only a work group and gets no topic), party registration and closed primaries (12), ranked choice voting (13), National Popular Vote (14), private money for election offices (19), corporate election activity (20), synthetic media in ads (21). Topics 20 and 21 may belong to a campaign-finance subject instead. CHECK: topic 01, SB298 (B1242) shortens the period to 10 days but requires longer daily hours; placed at end B on the period. HB71 (B0536, local governing body sets satellite office days and hours) changes who decides, not how much; left out. Topic 03 gathers different mechanisms (excuse, emergency ballot, electronic return, overseas eligibility) and may be too broad. Topic 06: HB215 (B0329) also requires State Board approval of data-exchange agreements; whether requiring ERIC is a list-maintenance bill pulling against topic 05's end A is a judgment call, so it is kept separate. Topic 16 joins two different proposals (local elections in November, primaries with the presidential primary) into one axis. HB1131 (B0916) sits on topics 01, 02 and 03; SB831 (B1521) on 07 and 08; HB964 and SB6 on 09 and 10. End A is the stricter/larger/more-required end by rule; for 14 neither end is stricter and the order is arbitrary. REJECTED: hand counting vs machine counting (HB968 only); when absentee ballots may be processed and counted (SB350 only); Voting Rights Act of Virginia revisions (HB967 only, several axes in one bill); filling vacancies (SB202 appointment vs special election, HB1528 nomination deadline: one proposal each); candidate qualification challenges (SB169), incumbent filing extension (SB126), electronic candidate filing and petitions (HB89), super precinct pilot (HB235): one proposal each, administrative or pilot; threats to election officials (HB212), voter-registration bribery (HB113), impersonating a local official (HB1150), badges (HB234): single offences; redistricting amendment (HB1384, empty summary) and population reallocation (SB88); statewide ballot-question wording (HB1419, commission); charters (SB581, HB187); HB1321 and HB1496 technical. Looked unrelated to elections (no topic): B1280, B0454, B0278, B0253, B1575, B0618, B1508, B1777, and B0211 (reproductive-rights amendment; a referendum but not an elections question). B0312 (National Guard) has one voter-intimidation clause; no topic."
+}

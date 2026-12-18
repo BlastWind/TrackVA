@@ -15,7 +15,8 @@ from build_partB import clean, norm, read_csv  # noqa: E402
 
 LIS = W / "data/samples/06_bill_text/2026_csv"
 ROSTER = W / "data/samples/08_rosters/2026_csv/Members.csv"
-AXES = W / "data/axes/energy/final"
+AXES = W / "data/axes/session2026/final"  # every subject, energy included
+MONEY_PARTY = W / "data/money/member_party.csv"  # optional: party and district found from more months of filings
 REPORTS = [W / "data/samples/01_contributions/raw" / m / "Report.csv" for m in ("2025_07", "2025_10")]
 TOKENS = W / "design-system/project/tokens.json"
 CSS = W / "app/static/style.css"
@@ -36,10 +37,15 @@ CREATE TABLE member (id TEXT PRIMARY KEY, jurisdiction TEXT, body TEXT, lis_id T
                      party TEXT, district TEXT, party_source_raw TEXT);
 CREATE TABLE bill (id TEXT PRIMARY KEY, jurisdiction TEXT, body TEXT, session TEXT, number TEXT, title_raw TEXT,
                    lis_url TEXT);
+-- shortcut: subjects are the top level of the topic tree, kept as a flat table, fold into one tree when a
+-- second level is needed.
+CREATE TABLE subject (id TEXT PRIMARY KEY, name TEXT);
 CREATE TABLE topic (id TEXT PRIMARY KEY, jurisdiction TEXT, body TEXT, question TEXT, end_a TEXT, end_b TEXT,
-                    status TEXT);
+                    status TEXT, subject_id TEXT);
+-- centrality: 'main' if the topic is what the bill is mainly about, 'secondary' for a side provision (shown,
+-- never counted in a member's score).
 CREATE TABLE assignment (bill_id TEXT, topic_id TEXT, jurisdiction TEXT, body TEXT, end TEXT, reason TEXT,
-                         basis TEXT);
+                         basis TEXT, centrality TEXT);
 CREATE TABLE roll_call (id TEXT, bill_id TEXT, jurisdiction TEXT, body TEXT, stage TEXT, history_raw TEXT,
                         date_raw TEXT, yeas INTEGER, nays INTEGER, printed_yeas INTEGER, printed_nays INTEGER,
                         lis_url TEXT, PRIMARY KEY (id, bill_id));
@@ -110,7 +116,8 @@ def write_tokens_css():
 
 
 def build():
-    topics = json.loads((AXES / "topics.json").read_text())["topics"]
+    final = json.loads((AXES / "topics.json").read_text())
+    topics, subjects = final["topics"], final["subjects"]
     with open(AXES / "assignments.csv", encoding="utf-8", newline="") as f:
         assigns = list(csv.DictReader(f))
     titles = {norm(r["Bill_id"]): r["Bill_description"] for r in read_csv(LIS / "Bills.csv")}
@@ -126,6 +133,9 @@ def build():
     assert not missing, f"assigned bills not in Bills.csv: {missing}"
     bad = sorted({a["end"] for a in assigns} - {"A", "B", "mixed"})
     assert not bad, f"assignments.csv has ends other than A, B, mixed: {bad}"
+    bad = sorted({a["centrality"] for a in assigns} - {"main", "secondary"})
+    assert not bad, f"assignments.csv has centrality other than main, secondary: {bad}"
+    assert {t["subject"] for t in topics} <= {s["slug"] for s in subjects}, "topic with an unknown subject"
     unknown = sorted({a["topic_id"] for a in assigns} - {t["id"] for t in topics})
     assert not unknown, f"assignments name topics not in topics.json: {unknown}"
 
@@ -138,6 +148,11 @@ def build():
     # shortcut: a member who changes chamber gets a new LIS id and so two ids here (H0334 and S0135 are one
     # person), upgrade when the user rules on merging people and the names table can carry both under one id.
     parties = match_parties([(i, clean(n)) for i, n in roster], reports)
+    if MONEY_PARTY.exists():  # fills blanks only; never overrides a match made here
+        with open(MONEY_PARTY, encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                if r["party"]:
+                    parties.setdefault(r["member_id"].split("-")[-1], (r["party"], r["district"], "data/money/member_party.csv"))
     for lis_id, raw in roster:
         party, district, source_raw = parties.get(lis_id, ("", "", ""))
         mid = f"{JUR}-member-{lis_id}"
@@ -147,10 +162,11 @@ def build():
 
     # Topics are shared across jurisdictions (plan.md), so their id carries no jurisdiction; the row records
     # the jurisdiction whose bills these drafts were made from, and no body.
+    con.executemany("INSERT INTO subject VALUES (?,?)", [(s["slug"], s["name"]) for s in subjects])
     for t in topics:
-        con.execute("INSERT INTO topic VALUES (?,?,?,?,?,?,?)",
-                    (t["id"], JUR, "", t["question"], t["end_a"], t["end_b"], t["status"]))
-        name(t["id"], "topic", t["question"], "data/axes/energy/final/topics.json")
+        con.execute("INSERT INTO topic VALUES (?,?,?,?,?,?,?,?)",
+                    (t["id"], JUR, "", t["question"], t["end_a"], t["end_b"], t["status"], t["subject"]))
+        name(t["id"], "topic", t["question"], "data/axes/session2026/final/topics.json")
 
     bill_id = {b: f"{JUR}-{SESSION_CODE}-{b}" for b in numbers}
     for b in numbers:
@@ -161,8 +177,8 @@ def build():
         name(bill_id[b], "bill", f"{prefix} {digits}", LIS_FILES + "BILLS.CSV")
     for a in assigns:
         b = bill_id[norm(a["bill_number"])]
-        con.execute("INSERT INTO assignment VALUES (?,?,?,?,?,?,?)",
-                    (b, a["topic_id"], JUR, BODY[b.split("-")[-1][0]], a["end"].strip(), a["reason"], a["basis"]))
+        con.execute("INSERT INTO assignment VALUES (?,?,?,?,?,?,?,?)",
+                    (b, a["topic_id"], JUR, BODY[b.split("-")[-1][0]], a["end"].strip(), a["reason"], a["basis"], a["centrality"]))
 
     # shortcut: final passage floor votes only (the last "passed" or "defeated by" line in each chamber, as
     # scripts/build_axes_energy.py finds it), add committee, subcommittee and other floor votes when a view

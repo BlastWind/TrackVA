@@ -1,0 +1,157 @@
+{
+ "topics": [
+  {
+   "id": "firearms-01",
+   "question": "Who may ask a court for a substantial risk order and which courts may issue one",
+   "end_a": "Adds eligible petitioners, courts or grounds for a substantial risk order",
+   "end_b": "Removes eligible petitioners, courts or grounds for a substantial risk order",
+   "scope": "In: bills changing who may petition, which courts hear petitions, or what a judge weighs in issuing an order that removes firearms from a person found to pose a risk. Out: bills that only set up training on, or reporting of, such orders.",
+   "example_rows_a": [
+    "B0428",
+    "B1487"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "firearms-02",
+   "question": "Whether firearms must be locked up when stored in a home or left in a vehicle",
+   "end_a": "Requires locked or out-of-sight storage of firearms, or adds a penalty for not doing so",
+   "end_b": "Removes a firearm storage requirement or its penalty",
+   "scope": "In: storage rules for firearms in residences and unattended vehicles, with their penalties. Out: bills that only require schools to notify parents about storage; security rules for dealers' premises (see dealers and manufacturers).",
+   "example_rows_a": [
+    "B1412",
+    "B1150",
+    "B0860",
+    "B1719"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "firearms-03",
+   "question": "Taxes on sales of firearms, ammunition and suppressors",
+   "end_a": "Imposes or raises a tax specific to firearms, ammunition or suppressors",
+   "end_b": "Lowers or removes a tax specific to firearms, ammunition or suppressors",
+   "scope": "In: taxes that apply to firearms, ammunition or firearm accessories as such, whether collected from dealers or manufacturers. Out: general sales tax changes; permit fees.",
+   "example_rows_a": [
+    "B1631",
+    "B0737",
+    "B0293",
+    "B1637"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "firearms-04",
+   "question": "Which convictions and court orders bar a person from having a firearm",
+   "end_a": "Adds convictions, relationships or orders that prohibit a person from possessing firearms, or adds conditions on how a prohibited person gives them up",
+   "end_b": "Removes convictions, relationships or orders that prohibit a person from possessing firearms, or removes such conditions",
+   "scope": "In: bills changing the list of offences or protective orders that bar possession, and the rules for a barred person transferring firearms. Out: age limits; substantial risk orders; sentences for crimes committed with a firearm.",
+   "example_rows_a": [
+    "B0245",
+    "B0574",
+    "B0834"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "firearms-05",
+   "question": "Minimum age to buy or possess handguns and assault firearms",
+   "end_a": "Raises the minimum age to purchase, possess or transport a handgun or assault firearm",
+   "end_b": "Lowers the minimum age to purchase, possess or transport a handgun or assault firearm",
+   "scope": "In: bills whose main change is the age at which a person may buy, possess or transport these firearms. Out: bills where an age limit is one part of a wider sales ban or licence scheme.",
+   "example_rows_a": [
+    "B0828"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "firearms-06",
+   "question": "Whether firearms and frames without serial numbers, or not detectable by security screening, are allowed",
+   "end_a": "Prohibits making, selling or possessing unserialized or undetectable firearms and unfinished frames or receivers",
+   "end_b": "Removes prohibitions on making, selling or possessing unserialized or undetectable firearms and unfinished frames or receivers",
+   "scope": "In: serial-number and detectability requirements for firearms, frames and receivers. Out: restrictions defined by a firearm's type or magazine size.",
+   "example_rows_a": [
+    "B1106",
+    "B0874"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "firearms-07",
+   "question": "Restrictions on assault firearms and large-capacity magazines",
+   "end_a": "Prohibits or limits the sale, possession or public carrying of assault firearms or large-capacity magazines",
+   "end_b": "Removes or narrows limits on the sale, possession or public carrying of assault firearms or large-capacity magazines",
+   "scope": "In: bills restricting firearms by type (assault firearms as the bill defines them) or magazines by capacity, including carrying them in public places. Out: bans on carrying any firearm in a named kind of place.",
+   "example_rows_a": [
+    "B1679",
+    "B1612",
+    "B1550",
+    "B1313"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "firearms-08",
+   "question": "Places where carrying a firearm is prohibited",
+   "end_a": "Adds places where carrying a firearm is prohibited, or narrows an exemption from such a prohibition",
+   "end_b": "Removes places where carrying a firearm is prohibited, or adds an exemption from such a prohibition",
+   "scope": "In: bills about named kinds of places (hospitals, polling places, state buildings, rest areas, campuses, local parks) and who is exempt there, including whether localities may ban firearms in their parks. Out: public-carry limits defined by type of firearm; concealed carry permit rules.",
+   "example_rows_a": [
+    "B0071",
+    "B1694",
+    "B1699"
+   ],
+   "example_rows_b": [
+    "B1102",
+    "B0060",
+    "B0690",
+    "B1717"
+   ]
+  },
+  {
+   "id": "firearms-09",
+   "question": "What is required to carry a concealed handgun",
+   "end_a": "Adds requirements for carrying a concealed handgun, or narrows which permits Virginia recognizes",
+   "end_b": "Removes or eases requirements for carrying a concealed handgun, including fees, application steps and the permit itself",
+   "scope": "In: whether a permit is needed, what it costs, how to apply and qualify, how fast it must be issued, and recognition of other states' permits. Out: where firearms may be carried once a person may lawfully carry.",
+   "example_rows_a": [
+    "B0248",
+    "B0401"
+   ],
+   "example_rows_b": [
+    "B0079",
+    "B0233",
+    "B0309",
+    "B0252"
+   ]
+  },
+  {
+   "id": "firearms-10",
+   "question": "Steps a buyer must complete before purchasing a firearm",
+   "end_a": "Adds a waiting period, licence, check or quantity limit on firearm purchases",
+   "end_b": "Removes a waiting period, licence, check or quantity limit on firearm purchases",
+   "scope": "In: conditions on the act of buying: waiting periods, purchaser licences, background verification, limits on how many may be bought in a period. Out: who is barred from possessing; bans on a type of firearm; taxes.",
+   "example_rows_a": [
+    "B0033",
+    "B1146"
+   ],
+   "example_rows_b": [
+    "B1641"
+   ]
+  },
+  {
+   "id": "firearms-11",
+   "question": "Legal duties and civil liability of firearm dealers and manufacturers",
+   "end_a": "Adds conduct or security requirements for firearm businesses, or allows them to be sued for violations",
+   "end_b": "Removes conduct or security requirements for firearm businesses, or limits suits against them",
+   "scope": "In: standards of conduct, premises security rules and civil causes of action aimed at dealers, manufacturers and other firearm businesses. Out: taxes on them; rules aimed at buyers.",
+   "example_rows_a": [
+    "B1524",
+    "B0985",
+    "B0852"
+   ],
+   "example_rows_b": []
+  }
+ ],
+ "notes": "One reader, not checked by a second reader. Rejected groups: (1) Mandatory minimum sentence for using a firearm in a felony (B0159): one bill, a sentencing question that may belong under a criminal-sentencing subject; a person should decide whether it deserves a topic. (2) Gun violence prevention center (B0741, B1200) and firearm give-back program (B0669): new state programs with no opposing legal change in the file; treated as administrative. (3) Substantial risk order training and reporting (B1488, B1569): administrative. (4) School notices to parents about safe storage (B1540, B1125): a notice duty on school boards, not a storage rule; left out of firearms-02. (5) Local ordinance on outdoor shooting (B1142), return of forfeited weapons (B1077), killing deer damaging property (B1393): single proposals, not plainly live issues. Rows read as unrelated to firearms and given no topic: B0757, B1212, B0454, B1214, B1148, B1298, B1757. Things to check: firearms-05 (age) and firearms-06 (serial numbers) each rest on one proposal, kept as plainly recognisable issues; B1679/B1612 and B1146 also contain under-21 limits but are placed by their main change. B1717 (removes localities' option to ban firearms in parks and at permitted events) is placed at end B of firearms-08 by its effect; it could instead be read as a separate local-authority question. B1550/B1313 (public carrying of assault firearms) are in firearms-07, not firearms-08; B1313's summary speaks of 'loaded firearms, described in the bill' and is less clear than its title. B1719 both sets a vehicle storage rule (firearms-02) and removes a concealed-carry exception for vehicles (firearms-09, end A). B1011 (permit training courses) both adds an accepted course type and removes a named-provider requirement; its end on firearms-09 is unclear. B0834 mostly tightens how a prohibited person transfers firearms; its fit in firearms-04 is loose. In firearms-09 one topic covers both permit access and reciprocity; these could be split."
+}

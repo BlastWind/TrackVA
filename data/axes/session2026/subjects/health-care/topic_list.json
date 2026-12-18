@@ -1,0 +1,144 @@
+{
+ "topics": [
+  {
+   "id": "health-care-01",
+   "question": "Rules health insurers must follow when deciding prior authorization requests and claims",
+   "end_a": "Adds requirements or prohibitions on how carriers review, time, deny or reduce prior authorization requests and claims",
+   "end_b": "Removes such requirements or prohibitions, or lengthens the time carriers have to decide",
+   "scope": "In: response deadlines, who must review a denial, downcoding, retroactive denial, use of artificial intelligence, notice of adverse determinations, for commercial carriers and Medicaid. Out: which services must be covered (02), patient cost-sharing (03), pharmacy benefits manager rules (04)."
+  },
+  {
+   "id": "health-care-02",
+   "question": "Which treatments and services health insurance plans are required to cover",
+   "end_a": "Adds a treatment, service, drug or device that plans must cover",
+   "end_b": "Removes a required coverage or prohibits plans from covering a service",
+   "scope": "In: coverage mandates on state-regulated plans, the essential health benefits benchmark and the state employee plan. Out: Medicaid benefits (11), caps on what the patient pays (03), prior authorization process (01)."
+  },
+  {
+   "id": "health-care-03",
+   "question": "How much patients may be charged out of pocket under health insurance plans",
+   "end_a": "Lowers or adds a limit on cost-sharing payments, or extends a cost-sharing prohibition to more cases",
+   "end_b": "Raises or removes a limit on cost-sharing payments, or narrows when a cost-sharing prohibition applies",
+   "scope": "In: caps on copayments and coinsurance for drugs, insulin and supplies, passing rebates through to the patient's price at the counter. Out: premiums (20), whether a service is covered at all (02), provider price disclosure (13)."
+  },
+  {
+   "id": "health-care-04",
+   "question": "Rules on how pharmacy benefits managers are paid and how they deal with pharmacies",
+   "end_a": "Adds requirements or prohibitions on pharmacy benefits managers' pricing, fees, reimbursement of pharmacies or pharmacy networks",
+   "end_b": "Removes requirements or prohibitions on pharmacy benefits managers",
+   "scope": "In: pass-through pricing, reimbursement floors, network access for pharmacies, steering to mail-order or affiliated pharmacies, reporting, in commercial plans and Medicaid. Out: caps on patient cost-sharing that do not regulate the manager (03)."
+  },
+  {
+   "id": "health-care-05",
+   "question": "Which health care facility projects need a state certificate of public need",
+   "end_a": "Adds projects that require a certificate of public need or lengthens the review",
+   "end_b": "Exempts projects from the certificate of public need requirement or shortens the review",
+   "scope": "In: exemptions, expedited review and new requirements under the certificate of public need program. Out: facility licensure and inspection rules."
+  },
+  {
+   "id": "health-care-06",
+   "question": "Whether a physician may prescribe medication for a terminally ill adult to end their own life",
+   "end_a": "Prohibits or adds conditions on prescribing self-administered life-ending medication",
+   "end_b": "Allows prescribing self-administered life-ending medication or removes conditions on it",
+   "scope": "In: medical aid in dying for terminally ill adults. Out: advance directives, surrogate decision-making, palliative care programs."
+  },
+  {
+   "id": "health-care-07",
+   "question": "Whether gender transition procedures may be provided to minors",
+   "end_a": "Prohibits or adds restrictions on providing gender transition procedures to minors, or on public funding for them",
+   "end_b": "Allows or removes restrictions on providing gender transition procedures to minors, or on public funding for them",
+   "scope": "In: bans, limits, funding rules and parental notice or consent rules specific to gender transition care for minors. Out: general parental access to a minor's health records."
+  },
+  {
+   "id": "health-care-08",
+   "question": "What nursing homes are required to do on staffing, resident care, ownership and reporting",
+   "end_a": "Adds staffing, care, licensing, insurance, disclosure or reporting requirements for nursing homes, or penalties for not meeting them",
+   "end_b": "Removes or lowers such requirements or penalties for nursing homes",
+   "scope": "In: nursing homes, certified nursing facilities and assisted living facilities. Out: studies and work groups on nursing homes, hospital rules, home care organizations."
+  },
+  {
+   "id": "health-care-09",
+   "question": "What pharmacists, optometrists and nurses may do without a physician's order",
+   "end_a": "Narrows the treatment, prescribing or dispensing a non-physician practitioner may carry out on their own",
+   "end_b": "Expands the treatment, prescribing or dispensing a non-physician practitioner may carry out on their own",
+   "scope": "In: pharmacist-initiated treatment and drug substitution, optometrist dispensing, remote pharmacist supervision, collaborative agreements. Out: licensing paperwork, continuing education, workforce funding (19)."
+  },
+  {
+   "id": "health-care-10",
+   "question": "Who qualifies for Medicaid or other state-funded health coverage",
+   "end_a": "Expands who qualifies, or adds ways to keep or gain enrollment",
+   "end_b": "Narrows who qualifies, or removes ways to keep or gain enrollment",
+   "scope": "In: income and eligibility standards, new state-funded coverage groups, enrollment kept during administrative lapses, appeal time limits on eligibility. Out: which services Medicaid pays for (11), Medicaid contracts and oversight offices."
+  },
+  {
+   "id": "health-care-11",
+   "question": "Which services Medicaid pays for",
+   "end_a": "Adds a service, provider type or payment that Medicaid covers",
+   "end_b": "Removes a service, provider type or payment that Medicaid covers",
+   "scope": "In: new or widened Medicaid benefits and supplemental payments to providers. Out: eligibility (10), feasibility studies of a benefit, managed care contract and pharmacy benefits manager rules (04), estate recovery."
+  },
+  {
+   "id": "health-care-12",
+   "question": "Whether the state sets upper limits on prices paid for prescription drugs and outpatient services",
+   "end_a": "Sets or lowers an upper limit on what plans pay or providers may charge",
+   "end_b": "Removes or raises an upper limit on what plans pay or providers may charge",
+   "scope": "In: upper payment limits on drugs set by a state board, rate ceilings tied to Medicare for outpatient services. Out: caps on the patient's own cost-sharing (03), minimum reimbursement rates, price disclosure (13)."
+  },
+  {
+   "id": "health-care-13",
+   "question": "What health care providers must tell patients about prices and charges",
+   "end_a": "Adds requirements to give patients estimates, itemized statements or published prices",
+   "end_b": "Removes requirements to give patients estimates, itemized statements or published prices",
+   "scope": "In: advance estimates, itemized bills, hospital price comparison tools, fee disclosure by medical transport providers. Out: limits on the amount charged (03, 12), claims data disclosure to regulators."
+  },
+  {
+   "id": "health-care-14",
+   "question": "Where and how patients may obtain and use medical cannabis",
+   "end_a": "Restricts where medical cannabis may be used, dispensed or delivered",
+   "end_b": "Expands where medical cannabis may be used, dispensed or delivered",
+   "scope": "In: use in medical care facilities, delivery locations. Out: product label content alone, retail (non-medical) cannabis, psilocybin (15)."
+  },
+  {
+   "id": "health-care-15",
+   "question": "How readily a person may obtain drugs that now need a prescription, are unapproved or are unscheduled",
+   "end_a": "Adds a prescription requirement, a prohibition or a penalty on selling or obtaining a drug",
+   "end_b": "Removes a prescription requirement or a prohibition, or widens who may obtain a drug",
+   "scope": "In: over-the-counter sale of a prescription drug, bans on sale of a named substance, access to investigational drugs, rescheduling of psilocybin for medical use. Out: medical cannabis (14), who may dispense (09), compounding pharmacy rules."
+  },
+  {
+   "id": "health-care-16",
+   "question": "What restaurants must tell customers about allergens and nutrition",
+   "end_a": "Adds a required notice, label or warning in restaurants",
+   "end_b": "Removes a required notice, label or warning in restaurants",
+   "scope": "In: allergy notices, allergen labels on carry-out food, sodium warnings on menus. Out: staff training materials, ingredient labels on packaged products sold in stores."
+  },
+  {
+   "id": "health-care-17",
+   "question": "How much may be recovered for injuries from medical care",
+   "end_a": "Raises or removes a limit on the amount recoverable for medical malpractice or birth-related injury",
+   "end_b": "Lowers or adds a limit on the amount recoverable for medical malpractice or birth-related injury",
+   "scope": "In: the medical malpractice cap, award amounts under the birth-related neurological injury program. Out: filing procedure and board membership of that program, facility liability insurance requirements."
+  },
+  {
+   "id": "health-care-18",
+   "question": "Whether public drinking water may be fluoridated",
+   "end_a": "Prohibits or restricts adding fluoride to public water supplies",
+   "end_b": "Allows or requires adding fluoride to public water supplies",
+   "scope": "In: fluoridation of waterworks. Out: other drinking water contaminants, well testing, waterworks receivership."
+  },
+  {
+   "id": "health-care-19",
+   "question": "State financial incentives for health professionals to work in underserved areas",
+   "end_a": "Adds or enlarges loans-for-service, scholarships or tax credits tied to practising in underserved areas",
+   "end_b": "Removes or reduces such loans-for-service, scholarships or tax credits",
+   "scope": "In: money paid or forgone by the state to individual practitioners or students in return for service. Out: which agency administers a scholarship, workforce pilot compacts, non-compete agreements."
+  },
+  {
+   "id": "health-care-20",
+   "question": "State spending to lower what people pay in health insurance premiums",
+   "end_a": "Adds or enlarges state-funded reductions in health insurance premiums",
+   "end_b": "Removes or reduces state-funded reductions in health insurance premiums",
+   "scope": "In: premium tax credits, the state reinsurance program, premium reimbursement funds. Out: rules on how carriers set rates (such as the tobacco surcharge), cost-sharing (03)."
+  }
+ ]
+}

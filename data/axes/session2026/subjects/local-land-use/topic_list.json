@@ -1,0 +1,109 @@
+{
+ "topics": [
+  {
+   "id": "local-land-use-01",
+   "question": "Whether state law makes localities allow housing without a case-by-case hearing",
+   "end_a": "Requires localities to permit more kinds of housing by right or by administrative approval",
+   "end_b": "Removes such requirements, or expands local authority to decide housing proposals case by case",
+   "scope": "In: state mandates that zoning allow accessory units, small lots, multifamily in commercial zones, transit-area housing, housing on nonprofit or religious land, or housing targets. Out: manufactured homes, parking minimums, decision deadlines, and bills that only let a locality choose to streamline."
+  },
+  {
+   "id": "local-land-use-02",
+   "question": "How much off-street parking a locality may require of new buildings",
+   "end_a": "Expands or keeps local authority to require a minimum number of parking spaces",
+   "end_b": "Limits or prohibits local minimum parking requirements",
+   "scope": "In: caps on or bans of parking minimums in zoning. Out: parking enforcement, parking authorities."
+  },
+  {
+   "id": "local-land-use-03",
+   "question": "Where manufactured homes may be placed",
+   "end_a": "Limits the zones or lots where manufactured homes may be placed, or expands local authority to exclude them",
+   "end_b": "Expands the zones or lots where localities must allow manufactured homes",
+   "scope": "In: zoning treatment of manufactured and mobile homes, including nonconforming parks. Out: other housing types."
+  },
+  {
+   "id": "local-land-use-04",
+   "question": "Local authority to require affordable units in new development",
+   "end_a": "Expands which localities may require affordable units or payments from developers, or what developments are covered",
+   "end_b": "Limits which localities may require affordable units or payments from developers, or what developments are covered",
+   "scope": "In: affordable dwelling unit (inclusionary zoning) programs set by zoning ordinance. Out: grants, loans, and by-right approval for affordable housing."
+  },
+  {
+   "id": "local-land-use-05",
+   "question": "Local authority to cap rent increases",
+   "end_a": "Authorizes localities to limit how much a landlord may raise rent in a year",
+   "end_b": "Prohibits or removes local limits on rent increases",
+   "scope": "In: local ordinances capping annual rent increases. Out: other landlord-tenant rules."
+  },
+  {
+   "id": "local-land-use-06",
+   "question": "Local authority to charge impact fees on new residential development",
+   "end_a": "Expands which localities may charge impact fees, or the public facilities the fees may pay for",
+   "end_b": "Limits which localities may charge impact fees, or the public facilities the fees may pay for",
+   "scope": "In: impact fees on residential development. Out: permit fee caps, proffers, denying rezonings for inadequate facilities."
+  },
+  {
+   "id": "local-land-use-07",
+   "question": "Deadlines for local decisions on development applications",
+   "end_a": "Sets or shortens the time a locality has to act on a land use application",
+   "end_b": "Removes or lengthens the time a locality has to act on a land use application",
+   "scope": "In: time limits, and penalties or incentives tied to them, for local action on rezonings, permits and plans. Out: who reviews the application; court procedure."
+  },
+  {
+   "id": "local-land-use-08",
+   "question": "Local authority to deny wireless towers and facilities",
+   "end_a": "Expands the grounds on which a locality may disapprove wireless structures",
+   "end_b": "Limits the grounds on which a locality may disapprove wireless structures, or requires localities to allow them",
+   "scope": "In: zoning review of wireless support structures, permanent or temporary. Out: broadband funding."
+  },
+  {
+   "id": "local-land-use-09",
+   "question": "Local authority to regulate and penalize noise",
+   "end_a": "Expands the noise sources localities may regulate, or the means and staff they may use to enforce",
+   "end_b": "Limits the noise sources localities may regulate, or the means they may use to enforce",
+   "scope": "In: noise ordinances, decibel measurement, noise cameras, engine brakes. Out: other nuisance rules (grass, clutter)."
+  },
+  {
+   "id": "local-land-use-10",
+   "question": "When a landowner's right to develop is fixed against later zoning changes",
+   "end_a": "Expands the cases in which a landowner's development rights are vested",
+   "end_b": "Narrows the cases in which a landowner's development rights are vested",
+   "scope": "In: the vested rights test and what later ordinances or court rulings can change. Out: appeals procedure, standing."
+  },
+  {
+   "id": "local-land-use-11",
+   "question": "Powers of localities and their development authorities to pay for housing",
+   "end_a": "Adds or expands powers of localities or their authorities to grant, lend, lease or issue bonds for housing",
+   "end_b": "Removes or limits powers of localities or their authorities to grant, lend, lease or issue bonds for housing",
+   "scope": "In: industrial/economic development authority housing powers, local housing grants (including to local employees), leasing surplus public land for housing. Out: state-run funds and pilot programs, zoning rules."
+  },
+  {
+   "id": "local-land-use-12",
+   "question": "Whether local governing bodies are elected by district or at large",
+   "end_a": "Requires or authorizes election of local governing body members from single-member districts",
+   "end_b": "Requires or authorizes election of local governing body members at large",
+   "scope": "In: general-law rules on district versus at-large local elections. Out: one locality's charter; election dates."
+  },
+  {
+   "id": "local-land-use-13",
+   "question": "Local authority to prohibit firearms in public places",
+   "end_a": "Expands the places or occasions where a locality may prohibit firearms",
+   "end_b": "Removes or limits the places or occasions where a locality may prohibit firearms",
+   "scope": "In: local ordinances on carrying firearms in parks, streets, events and temporary zones. Out: state firearm law that does not turn on local authority."
+  },
+  {
+   "id": "local-land-use-14",
+   "question": "What a locality must consider in its comprehensive plan",
+   "end_a": "Adds subjects a locality must or is asked to address when reviewing its comprehensive plan",
+   "end_b": "Removes subjects a locality must or is asked to address when reviewing its comprehensive plan",
+   "scope": "In: new planning elements such as environmental justice or public health. Out: zoning mandates, housing targets."
+  },
+  {
+   "id": "local-land-use-15",
+   "question": "The local tax on personal vehicles (car tax)",
+   "end_a": "Raises, or keeps local authority to set, the tax rate on personal vehicles",
+   "end_b": "Lowers or eliminates the local tax rate on personal vehicles",
+   "scope": "In: the rate localities may levy on qualifying vehicles and state reimbursement for it. Out: real property tax, license taxes."
+  }
+ ]
+}

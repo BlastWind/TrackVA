@@ -1,0 +1,60 @@
+{
+ "topics": [
+  {
+   "id": "reproductive-01",
+   "question": "When abortion is lawful",
+   "end_a": "Narrows the circumstances in which an abortion may lawfully be performed, or removes a legal right to one",
+   "end_b": "Widens the circumstances in which an abortion may lawfully be performed, or adds a legal right to one",
+   "scope": "In: bills and constitutional amendments on whether and when abortion is legal, including gestational limits and a right to reproductive decisions. Out: conditions placed on providers who perform lawful abortions (reproductive-02) and insurance coverage."
+  },
+  {
+   "id": "reproductive-02",
+   "question": "Requirements on providers who perform abortions",
+   "end_a": "Adds duties, required disclosures or penalties for providers who perform abortions",
+   "end_b": "Removes duties, required disclosures or penalties for providers who perform abortions",
+   "scope": "In: consent and information requirements, standards of care, reporting duties and penalties that apply to a provider performing an abortion. Out: whether abortion itself is lawful (reproductive-01) and rules for clinics that do not perform abortions (reproductive-06)."
+  },
+  {
+   "id": "reproductive-03",
+   "question": "Legal right to obtain and use contraception",
+   "end_a": "Limits who may obtain or use contraceptives, or removes a legal right to them",
+   "end_b": "Adds a legal right to obtain and use contraceptives, or a way to enforce it in court",
+   "scope": "In: bills on whether a person may legally obtain and use contraceptives and who may sue over interference. Out: who pays for contraceptives (reproductive-04)."
+  },
+  {
+   "id": "reproductive-04",
+   "question": "Which reproductive and fertility services health insurance must cover",
+   "end_a": "Requires health plans to cover more contraceptive, fertility or pregnancy-related services, or lowers what the patient pays for them",
+   "end_b": "Removes required coverage of contraceptive, fertility or pregnancy-related services, or raises what the patient may be charged",
+   "scope": "In: mandates on private health insurance carriers and the essential health benefits benchmark for contraception, fertility preservation, infertility treatment and pregnancy-related services. Out: Medicaid and state-funded programs (reproductive-07)."
+  },
+  {
+   "id": "reproductive-05",
+   "question": "Privacy of a person's reproductive health information",
+   "end_a": "Limits the collection, reporting or disclosure of identifiable reproductive health information",
+   "end_b": "Allows more collection, reporting or disclosure of identifiable reproductive health information, or adds exemptions to existing limits",
+   "scope": "In: rules on what identifiable information about a person's pregnancy, miscarriage, abortion or sexual health may be collected, reported, sold or disclosed inside Virginia. Out: requests from other states' authorities (reproductive-08) and aggregate statistics."
+  },
+  {
+   "id": "reproductive-06",
+   "question": "Regulation of pregnancy clinics that are not licensed medical facilities",
+   "end_a": "Adds medical supervision, disclosure or penalty requirements for unlicensed pregnancy clinics",
+   "end_b": "Removes medical supervision, disclosure or penalty requirements for unlicensed pregnancy clinics",
+   "scope": "In: requirements on facilities that offer pregnancy-related services without a medical facility licence, and on licensed professionals' statements about care there. Out: requirements on providers who perform abortions (reproductive-02)."
+  },
+  {
+   "id": "reproductive-07",
+   "question": "State payment for care and costs during and after pregnancy",
+   "end_a": "Adds or expands state-paid services, grants or Medicaid coverage for pregnancy, birth and postpartum care",
+   "end_b": "Reduces or ends state-paid services, grants or Medicaid coverage for pregnancy, birth and postpartum care",
+   "scope": "In: Medicaid coverage, state-run programs and grants that pay for care or expenses of pregnant and postpartum people. Out: mandates on private insurers (reproductive-04), and studies, review teams, data dashboards and information websites."
+  },
+  {
+   "id": "reproductive-08",
+   "question": "Virginia's cooperation with other states' legal actions over reproductive health care",
+   "end_a": "Prohibits Virginia officers, courts or the Governor from assisting other states' investigations, extraditions or lawsuits over health care that is lawful in Virginia",
+   "end_b": "Allows or requires Virginia officers, courts or the Governor to assist other states' investigations, extraditions or lawsuits over such care",
+   "scope": "In: limits on extradition, law-enforcement assistance, subpoenas and out-of-state lawsuits concerning care lawful in Virginia. Out: privacy rules that apply inside Virginia regardless of another state's request (reproductive-05)."
+  }
+ ]
+}

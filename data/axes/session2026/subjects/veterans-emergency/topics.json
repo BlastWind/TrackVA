@@ -1,0 +1,191 @@
+{
+ "topics": [
+  {
+   "id": "veterans-emergency-01",
+   "question": "Size of the insurance assessment and vehicle fee that pay for fire and emergency medical services",
+   "end_a": "Raises the assessment on fire insurance premiums or the vehicle registration fee that funds fire and emergency medical services",
+   "end_b": "Lowers the assessment on fire insurance premiums or the vehicle registration fee that funds fire and emergency medical services",
+   "scope": "In: bills that change the rate of the Fire Programs Fund assessment or the per-vehicle EMS fee. Out: bills that only change how the money is divided or spent.",
+   "example_rows_a": [
+    "B1460",
+    "B0680",
+    "B0207"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "veterans-emergency-02",
+   "question": "What localities may spend state fire and emergency medical services funds on",
+   "end_a": "Limits the purposes for which localities may spend state fire or EMS funds, or adds conditions for receiving them",
+   "end_b": "Adds purposes for which localities may spend state fire or EMS funds, or removes conditions for receiving them",
+   "scope": "In: permitted uses, distribution formula and conditions of the Fire Programs Fund and the vehicle-fee EMS funds returned to localities. Out: changes to the size of the assessment or fee; new grant programs.",
+   "example_rows_a": [
+    "B0162"
+   ],
+   "example_rows_b": [
+    "B1603",
+    "B1367",
+    "B1349"
+   ]
+  },
+  {
+   "id": "veterans-emergency-03",
+   "question": "State grants and payments to local fire departments and emergency medical services agencies",
+   "end_a": "Creates or enlarges state grants or payments to local fire departments or EMS agencies for staff, equipment or operating costs",
+   "end_b": "Ends or reduces state grants or payments to local fire departments or EMS agencies for staff, equipment or operating costs",
+   "scope": "In: new or changed state grant programs and supplemental payments for fire and EMS staffing, equipment and transport costs. Out: cancer screening programs; disaster relief funds; radio infrastructure.",
+   "example_rows_a": [
+    "B1173",
+    "B0207",
+    "B0865"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "veterans-emergency-04",
+   "question": "State-paid cancer screening and cancer-related benefits for firefighters and emergency responders",
+   "end_a": "Adds state funding for responders' cancer screening or care, or lengthens the period in which a cancer death qualifies for line-of-duty benefits",
+   "end_b": "Removes state funding for responders' cancer screening or care, or shortens the period in which a cancer death qualifies for line-of-duty benefits",
+   "scope": "In: cancer screening funds, exposure-related health cost grants, and Line of Duty Act cancer coverage for firefighters and emergency responders. Out: mental health training; general equipment grants.",
+   "example_rows_a": [
+    "B1501",
+    "B1674",
+    "B0529"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "veterans-emergency-05",
+   "question": "How much military and uniformed-service retirement income is free of state income tax",
+   "end_a": "Raises the amount of military benefits that may be subtracted from taxable income, or adds groups of retirees who may subtract",
+   "end_b": "Lowers the amount of military benefits that may be subtracted from taxable income, or removes groups of retirees who may subtract",
+   "scope": "In: the cap on the military benefits subtraction and which services' retirement pay qualifies. Out: tax breaks for volunteer responders; property tax.",
+   "example_rows_a": [
+    "B0564",
+    "B0676",
+    "B0500",
+    "B0074"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "veterans-emergency-06",
+   "question": "Property tax relief for surviving spouses of service members and disabled veterans",
+   "end_a": "Expands the property tax exemption or credit for surviving spouses, or adds spouses who qualify",
+   "end_b": "Narrows the property tax exemption or credit for surviving spouses, or removes spouses who qualify",
+   "scope": "In: real property tax exemptions for surviving spouses of members who died in the line of duty or of disabled veterans, and income tax credits for such spouses' property taxes. Out: income tax on retirement pay.",
+   "example_rows_a": [
+    "B0919",
+    "B1108",
+    "B1542"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "veterans-emergency-07",
+   "question": "Which veterans and military family members are excused from state fees for parks, tolls and vehicle registration",
+   "end_a": "Adds veterans or family members who are excused from state park, toll or vehicle registration fees",
+   "end_b": "Removes veterans or family members from those excused from state park, toll or vehicle registration fees",
+   "scope": "In: free or discounted state park entry, free use of toll roads, waived vehicle registration and special plate fees for veterans and their families. Out: tax exemptions; tuition.",
+   "example_rows_a": [
+    "B0276",
+    "B0755",
+    "B0623",
+    "B1054",
+    "B1740"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "veterans-emergency-08",
+   "question": "Who qualifies for tuition waivers and in-state tuition as a military family member",
+   "end_a": "Expands which spouses and children of service members and veterans qualify for tuition waivers or in-state tuition",
+   "end_b": "Narrows which spouses and children of service members and veterans qualify for tuition waivers or in-state tuition",
+   "scope": "In: eligibility for the Virginia Military Survivors and Dependents Education Program and in-state tuition for military children. Out: National Guard members' own tuition assistance; K-12 attendance rules.",
+   "example_rows_a": [
+    "B0634",
+    "B1213",
+    "B1558"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "veterans-emergency-09",
+   "question": "Whether people may charge veterans for help with benefits claims",
+   "end_a": "Prohibits or adds restrictions on charging a fee for help with a veterans' benefits claim",
+   "end_b": "Permits or removes restrictions on charging a fee for help with a veterans' benefits claim",
+   "scope": "In: rules on compensation for preparing, presenting or advising on veterans' benefits matters. Out: the state's own free outreach and benefits portals.",
+   "example_rows_a": [
+    "B0859",
+    "B1568"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "veterans-emergency-10",
+   "question": "When the Virginia National Guard or militia may be called to duty and who must approve",
+   "end_a": "Adds conditions, approvals or prohibitions on calling up or deploying the Virginia National Guard or militia",
+   "end_b": "Adds circumstances in which the Guard or militia may be called up, or removes conditions and approvals",
+   "scope": "In: limits on the Governor's or federal government's use of the Guard, legislative approval of deployments, out-of-state militias entering Virginia, grounds for state active duty. Out: Guard pay, benefits, discipline and training content.",
+   "example_rows_a": [
+    "B0312",
+    "B1676",
+    "B1215"
+   ],
+   "example_rows_b": [
+    "B1688"
+   ]
+  },
+  {
+   "id": "veterans-emergency-11",
+   "question": "State programs to prevent suicide among veterans and service members",
+   "end_a": "Adds state programs, duties, data collection or funding aimed at veteran and service member suicide",
+   "end_b": "Removes state programs, duties, data collection or funding aimed at veteran and service member suicide",
+   "scope": "In: suicide prevention programs, fatality review of veteran suicides, and funding for treatment research framed as veteran suicide prevention. Out: firefighter mental health training; general benefits outreach.",
+   "example_rows_a": [
+    "B0569",
+    "B0120",
+    "B0435"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "veterans-emergency-12",
+   "question": "Whether military health care experience can stand in for civilian credentials",
+   "end_a": "Requires former military health care workers to hold the same degree, supervision or practice agreement as other practitioners",
+   "end_b": "Allows former military health care workers to practice with less supervision or before holding the usual degree or practice agreement",
+   "scope": "In: scope of the military medical personnel program and practice-agreement exemptions based on military or VA service. Out: civilian nurse training programs; EMS personnel rules.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B1469",
+    "B0285"
+   ]
+  },
+  {
+   "id": "veterans-emergency-13",
+   "question": "Job protection and paid leave for workers absent on military or emergency response duty",
+   "end_a": "Requires employers to give paid leave or prohibits penalising workers absent for military duty or volunteer emergency response",
+   "end_b": "Removes paid leave requirements or protections for workers absent for military duty or volunteer emergency response",
+   "scope": "In: paid military leave for public employees and bans on firing or disciplining volunteer emergency responders for answering a call. Out: retirement system membership; work-hour guidance for firefighters; lease termination.",
+   "example_rows_a": [
+    "B1599",
+    "B0348"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "veterans-emergency-14",
+   "question": "State money for local disaster preparedness and recovery",
+   "end_a": "Creates or enlarges state funds or grants for disaster preparedness, relief or recovery",
+   "end_b": "Ends or reduces state funds or grants for disaster preparedness, relief or recovery",
+   "scope": "In: state grant programs and funds for local emergency preparedness, disaster recovery and household disaster aid. Out: fire and EMS operating grants; how often local emergency plans are reviewed.",
+   "example_rows_a": [
+    "B0130",
+    "B0915",
+    "B0058"
+   ],
+   "example_rows_b": []
+  }
+ ],
+ "notes": "One reader, unchecked. end_a is the stricter/larger/more-required end; for benefit and tax-relief topics (05-08) I read 'larger' as the larger benefit, so end_a expands and end_b narrows: a person should confirm that convention. Rows judged unrelated to the subject (given no topic): B0354 wage garnishment, B1726 graduation requirements, B0368 prenatal drug use, B1350 adoptee birth certificates, B0234 nurse aide training, B0069 retainage bonds, B0583 first-time homebuyer credit, B1159 agritourism tents. Rejected groups: (a) veterans outreach portal/program (B0870, B0644) - administrative; (b) public safety radio and 911 authorities (B1098, B1484, B0547) - infrastructure and administrative, no opposing pull; (c) benefits for responders that share no single axis: dispatcher retirement (B0006), volunteer tax subtraction (B1180), Guard TRICARE premiums (B0666), firefighter work hours (B0460, only 'encourages'); (d) single proposals not plainly a live public issue: veteran-owned business procurement share (B0909), EMS drug-use rules (B0394), EMS seat belts (B0531), Guard discipline (B1045, B1503), unlawful-order training (B0264, could arguably sit in topic 10), military lease termination (B0096), student absences (B0597), encroachment and military community grants (B0738, B0631), Guard sexual offense program (B0179); (e) boards, studies, obsolete-language repeals (B0487, B0843, B0628, B0911, B0946). B0008 and B0036 have no summary and could not be judged. Check: B0680 both raises the assessment (01), adds spending purposes and also prohibits some uses (02), and creates a grant (03). B0919/B1108 look like a House/Senate pair; topic 06 relies on B1542 as the second proposal. Topic 09: the two bills differ (regulate vs prohibit) but both sit at end_a. Topic 10: B1688 (cyber support) is at end_b only in the sense of adding a ground for call-up. Topic 12: both bills sit at end_b; end_a describes current law tightened, and no bill does that. Topics 03, 11, 13 and 14 have bills at one end only."
+}

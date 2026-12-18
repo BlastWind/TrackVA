@@ -20,3 +20,6 @@ app/static/data/
 app/static/app.js
 app/dist/
 app/node_modules/
+# Whole-session topic run: files holding LIS summaries in bulk (scripts/build_axes_session.py regenerates them).
+data/axes/session2026/blind/
+data/axes/session2026/subjects/*/bills.csv

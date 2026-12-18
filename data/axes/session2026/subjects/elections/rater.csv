@@ -1,0 +1,82 @@
+row_id,topic_id,end,centrality,reason
+B0063,elections-01,A,main,Requires at least eight hours of in-person absentee voting on the second Sunday before every election.
+B0656,elections-18,B,main,"Bars release of a candidate's address from filings, lets a candidate give a voter identifier in place of a residence address, and lets elected officials list a post office box on voter lists."
+B1246,elections-12,A,main,Adds party affiliation to voter registration and has parties file rules on who may take part in their primaries.
+B0783,elections-05,A,main,Extends the 90-day quiet period for systematic removals to all primary and general elections and lengthens the time a voter has to answer a citizenship cancellation notice.
+B1749,elections-05,A,main,Sets match-score and unique-identifier standards for list-maintenance data and requires notice to the voter before any cancellation.
+B0916,elections-02,A,main,Requires photo identification and the last four digits of the social security number to vote and repeals the signed statement in place of identification.
+B0916,elections-03,A,main,Requires a reason to receive an absentee ballot by mail and repeals the permanent absentee voter list.
+B0516,elections-16,A,main,Requires all primaries for November offices in presidential years to be held on the date of the presidential primary.
+B0438,elections-18,B,main,Bars the State Board from requiring a candidate's residence address on a petition before it is filed.
+B1600,elections-11,A,main,"Has the Department of Motor Vehicles send eligible persons' information for registration automatically, with a mailed notice allowing the person to decline afterward."
+B0751,,none,,
+B0254,elections-14,A,main,"Enters Virginia into the National Popular Vote compact, awarding its electoral votes to the national popular vote winner once the compact takes effect."
+B0906,elections-17,A,main,Adds the 10 feet around a curbside voting area or vehicle to the area where campaigning and certain other activities are prohibited.
+B0452,elections-05,A,main,Extends the 90-day quiet period for systematic removals to all primary and general elections and lengthens the time a voter has to answer a citizenship cancellation notice.
+B0697,elections-13,A,main,Extends the ranked choice voting option to any local governing body and repeals its 2031 expiration.
+B1280,,none,,
+B0846,,none,,
+B0105,,none,,
+B0454,,none,,
+B0464,elections-05,A,main,"Limits use of the federal SAVE check to individual verification, bars bulk uploads of voter lists, and bars using SAVE results as the sole reason to reject an application."
+B0704,elections-10,B,main,Provides that a guardianship incapacity finding does not disqualify a voter; only a specific court finding that the person cannot understand the act of voting does.
+B0871,elections-09,B,main,Restores the right to vote to a person convicted of a felony on release from incarceration and sets up registration steps tied to release.
+B0871,elections-10,B,secondary,Rewords the mental incompetency disqualification to cover only a person adjudicated to lack the capacity to understand the act of voting.
+B1579,,none,,
+B1075,elections-02,A,main,"Requires a voter who signs the statement in place of identification to also give full name, year of birth and last four digits of the social security number."
+B1279,,none,,
+B0278,,none,,
+B0153,elections-02,A,main,"Requires photo identification to vote and repeals the signed statement in place of identification, leaving a provisional ballot."
+B0329,elections-06,A,main,"Requires the Commissioner of Elections to join and maintain membership in ERIC, and requires State Board approval to enter, change or end voter-data exchange agreements."
+B0596,elections-04,B,main,"Adds notice and a chance to correct errors on provisional ballot forms, removes the Friday receipt cutoff for absentee ballot cure, and moves the cure deadline to the Monday after the election."
+B0253,,none,,
+B0312,,none,,
+B0811,elections-15,A,main,"Requires every locality of 400,000 or more people to elect its governing body from single-member districts."
+B1731,,none,,
+B0053,,none,,
+B0466,,none,,
+B0485,elections-06,A,main,Requires the Commissioner of Elections to join and maintain membership in ERIC.
+B0691,,none,,
+B1424,,none,,
+B0496,elections-16,B,main,Removes the requirement that local elections be held at the November general election and lets cities and towns reverse their transition.
+B1575,,none,,
+B0581,,none,,
+B0212,,none,,
+B1047,,none,,
+B0618,,none,,
+B1015,elections-15,A,main,Allows a locality under a voting-rights court order to convert at-large seats to single-member districts by ordinance.
+B1328,,none,,
+B0211,,none,,
+B0193,elections-03,B,main,Repeals the employment requirement for overseas voters who gave up their Virginia home to vote absentee in state and local elections.
+B0224,,none,,
+B1095,elections-19,B,main,"Removes the prohibition on election offices accepting private property and services and allows private money over $1,000 with two-thirds approval."
+B0684,elections-21,A,main,"Requires a disclosure statement on electioneering communications containing synthetic media, with civil and criminal penalties and injunctions."
+B1715,elections-03,B,main,Allows an emergency absentee ballot for a voter whose requested ballot has not arrived within four days of the election and who cannot vote on election day.
+B1236,elections-01,A,main,"Requires in-person absentee voting on fixed weekday hours, the first and second Saturdays and the second Sunday before all elections, where boards now have some discretion."
+B0270,,none,,
+B0934,elections-03,B,main,"Requires a tool letting voters with a visual impairment or print disability and covered voters receive, mark and return an absentee ballot through the internet."
+B0386,,none,,
+B0228,,none,,
+B0431,elections-04,B,main,Removes the Friday receipt cutoff for absentee ballot cure and moves the application cure deadline from the third day after the election to the following Monday.
+B0647,elections-05,A,main,"Bars registrars from cancelling a registration on data from any source but the Department of Elections or an approved state agency, and bars cancelling certain military and overseas voters."
+B0343,,none,,
+B0536,,none,,
+B1383,elections-17,A,main,"Prohibits acts to enforce federal immigration laws within 40 feet of a polling place, canvass meeting place or recount site."
+B1508,,none,,
+B0549,elections-08,A,main,"Makes certification a ministerial duty of local electoral boards, with removal proceedings, a civil penalty and State Board authority to certify in their place."
+B1517,elections-15,A,main,Allows a locality under a voting-rights court order to convert at-large seats to single-member districts by ordinance.
+B1590,elections-07,A,main,"Eliminates voter challenges at the polling place and three-voter challenges before the registrar, leaving only a petition to the circuit court."
+B0572,elections-08,A,main,"Allows the State Board to remove electoral board members and registrars by a two-thirds vote on stated grounds, with no appeal, and lets electoral boards remove registrars."
+B0088,,none,,
+B0951,elections-04,B,main,Adds notice and a chance to correct errors on provisional ballot forms and moves the absentee application cure deadline to the Monday after the election.
+B0717,elections-01,B,main,Shortens the in-person absentee voting period from 45 days to 15 days before an election.
+B0397,elections-20,A,main,"Provides that corporations, limited liability companies, partnerships and unincorporated associations have no authority to engage in election or ballot-issue activity."
+B0247,elections-09,B,main,Proposes a constitutional amendment restoring the right to vote automatically on release from incarceration for a felony.
+B0247,elections-10,B,main,The same amendment narrows the mental incompetency disqualification to persons found to lack the capacity to understand the act of voting.
+B1521,elections-08,A,main,"Makes certification a ministerial duty of local electoral boards, with removal proceedings, a civil penalty and State Board authority to certify in their place."
+B1521,elections-07,A,main,Prohibits challenges to a voter's qualification to vote by anyone who is not an officer of election.
+B0626,elections-04,B,main,"Moves the deadline for receipt of absentee ballots, cure information and provisional-ballot identification from noon to 5:00 p.m. on the third day after the election."
+B1694,elections-17,A,main,Applies polling-place conduct prohibitions to in-person absentee locations and widens the firearm-free area from 40 to 100 feet of voting and canvass sites.
+B1777,,none,,
+B1242,elections-01,mixed,main,"Shortens the in-person absentee period from 45 days to 10 days, and requires voting Monday through Saturday from 7:00 a.m. to 7:00 p.m. within it."
+B0230,,none,,

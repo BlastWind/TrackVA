@@ -1,0 +1,247 @@
+{
+ "topics": [
+  {
+   "id": "business-consumer-01",
+   "question": "What manufacturers must supply so that owners and independent shops can repair equipment",
+   "end_a": "Requires manufacturers to make parts, tools, documentation and lock-reset means available to owners and independent repairers",
+   "end_b": "Removes or narrows a requirement that manufacturers make parts, tools and documentation available",
+   "scope": "In: repair-access duties on makers of farm, digital or other equipment. Out: warranties and service contracts.",
+   "example_rows_a": [
+    "B1706",
+    "B0821"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "business-consumer-02",
+   "question": "Whether and how kratom products may be sold",
+   "end_a": "Prohibits sale of kratom or adds limits on its contents, form, labeling, placement or buyer age",
+   "end_b": "Allows sale of kratom or removes limits on its contents, form, labeling, placement or buyer age",
+   "scope": "In: bans, age limits, content caps and labeling rules for kratom. Out: other substances.",
+   "example_rows_a": [
+    "B0994",
+    "B1704",
+    "B0903"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "business-consumer-03",
+   "question": "What an operator of an AI chatbot must do or may not offer, including to minors",
+   "end_a": "Adds requirements on chatbot operators or prohibits offering certain chatbots or features, including to minors",
+   "end_b": "Removes requirements on chatbot operators or allows offering chatbots and features that were prohibited",
+   "scope": "In: disclosure, self-harm protocols, age checks and feature bans for conversational/companion chatbots. Out: AI used in fraud, government use of AI.",
+   "example_rows_a": [
+    "B0876",
+    "B0890"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "business-consumer-04",
+   "question": "Licensing, transaction limits and fee caps for virtual currency kiosks",
+   "end_a": "Requires a license for kiosk operators, adds or lowers transaction limits, or adds or lowers a cap on charges",
+   "end_b": "Removes the license requirement, removes or raises transaction limits, or removes or raises the cap on charges",
+   "scope": "In: virtual currency (crypto) kiosks/ATMs. Out: other digital-asset law (unclaimed property, DAOs).",
+   "example_rows_a": [
+    "B0148",
+    "B0133"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "business-consumer-05",
+   "question": "What pharmacy benefits managers may do in paying pharmacies and charging patients",
+   "end_a": "Adds prohibitions or requirements on pharmacy benefits managers (reimbursement floors, fee bans, network access, reporting)",
+   "end_b": "Removes prohibitions or requirements on pharmacy benefits managers",
+   "scope": "In: PBM conduct toward pharmacies and covered individuals, PBM reporting. Out: what drugs or services a health plan must cover.",
+   "example_rows_a": [
+    "B1301",
+    "B1673"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "business-consumer-06",
+   "question": "Which facts about a person or property an insurer may use to refuse, cancel, not renew or price a policy",
+   "end_a": "Prohibits or limits an insurer's use of a named factor (such as credit score, roof age, dog breed, aerial imagery, a medication) in issuing, renewing or pricing",
+   "end_b": "Allows an insurer to use a factor in issuing, renewing or pricing, or removes a limit on that use",
+   "scope": "In: underwriting and rating factors for any line of insurance, and automatic additions of drivers that change the premium. Out: caps on rate increases, claims handling, adjusters.",
+   "example_rows_a": [
+    "B0232",
+    "B0748",
+    "B0789",
+    "B0442",
+    "B0600",
+    "B1344"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "business-consumer-07",
+   "question": "How much of a debtor's wages and bank balance creditors cannot take",
+   "end_a": "Expands the money exempt from garnishment or bankruptcy, or makes an exemption automatic",
+   "end_b": "Narrows the money exempt from garnishment or bankruptcy, or requires the debtor to claim an exemption",
+   "scope": "In: exemptions from garnishment and in bankruptcy. Out: court procedure for winning the judgment (see next topic).",
+   "example_rows_a": [
+    "B1214",
+    "B0781"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "business-consumer-08",
+   "question": "What a creditor must file and tell the consumer when suing to collect a consumer debt",
+   "end_a": "Adds statements, notices or contact information a creditor or its attorney must provide before judgment",
+   "end_b": "Removes statements, notices or contact information a creditor or its attorney must provide before judgment",
+   "scope": "In: pleading, notice and default-judgment requirements in consumer debt suits. Out: pleading rules for all civil cases, garnishment exemptions.",
+   "example_rows_a": [
+    "B0508",
+    "B1769"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "business-consumer-09",
+   "question": "Which charges and payment terms consumer lenders may use",
+   "end_a": "Extends interest-rate limits to more lenders or transactions, or adds limits on charges or on how payments are applied",
+   "end_b": "Allows additional charges, or exempts lenders or transactions from limits on rates or payment terms",
+   "scope": "In: usury coverage, permitted add-on charges, balloon/refinance rights, payment allocation on consumer credit. Out: licensing paperwork for lenders, mortgages, debt collection.",
+   "example_rows_a": [
+    "B1117",
+    "B1455"
+   ],
+   "example_rows_b": [
+    "B0827",
+    "B1013"
+   ]
+  },
+  {
+   "id": "business-consumer-10",
+   "question": "What sellers must disclose about price, fees and cancellation",
+   "end_a": "Adds disclosures a seller must give on total price, fees, published rates or how to cancel, or requires an easier way to cancel",
+   "end_b": "Removes disclosures a seller must give on price, fees or cancellation, or adds exemptions from them",
+   "scope": "In: automatic-renewal rules, all-in ticket prices, shipping invoices, required publication of prices or rates. Out: product ingredient labels, limits on the price itself.",
+   "example_rows_a": [
+    "B1760",
+    "B1109",
+    "B0699",
+    "B0777",
+    "B1543"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "business-consumer-11",
+   "question": "Whether a seller may set a price for an individual consumer using that consumer's personal data",
+   "end_a": "Prohibits or limits pricing based on personal data collected about the consumer",
+   "end_b": "Allows pricing based on personal data collected about the consumer",
+   "scope": "In: individualized ('surveillance') pricing. Out: insurance rating factors, general data privacy. One bill this session.",
+   "example_rows_a": [
+    "B1223"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "business-consumer-12",
+   "question": "Whether a retail seller must accept cash",
+   "end_a": "Requires retail sellers to accept cash and prohibits charging more for paying in cash",
+   "end_b": "Allows retail sellers to refuse cash or removes a requirement to accept it",
+   "scope": "In: acceptance of cash at retail. Out: card processing fees. One bill this session.",
+   "example_rows_a": [
+    "B1522"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "business-consumer-13",
+   "question": "What a merchant must do when selling or redeeming a gift certificate",
+   "end_a": "Adds requirements on merchants (activation holds, cash redemption of small balances)",
+   "end_b": "Removes requirements on merchants that sell or redeem gift certificates",
+   "scope": "In: gift certificate/gift card sale and redemption rules. Out: other payment instruments.",
+   "example_rows_a": [
+    "B0840",
+    "B1675"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "business-consumer-14",
+   "question": "What ingredient, warning or identity information must appear on food, supplements and personal products",
+   "end_a": "Requires an added label, warning or qualifying term on a product or menu",
+   "end_b": "Removes a required label, warning or qualifying term",
+   "scope": "In: ingredient lists, allergen/sodium warnings, labeling of manufactured-protein foods, menstrual product labels. Out: bans on ingredients (next topic), kratom, price disclosures.",
+   "example_rows_a": [
+    "B1216",
+    "B1145",
+    "B1154",
+    "B1182"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "business-consumer-15",
+   "question": "Which ingredients are prohibited in cosmetics and personal care products",
+   "end_a": "Prohibits making or selling products that contain listed ingredients, or adds ingredients to the list",
+   "end_b": "Allows products that contain listed ingredients, or removes ingredients from the list",
+   "scope": "In: substance bans in cosmetics and menstrual supplies. Out: label-only requirements, kratom, food.",
+   "example_rows_a": [
+    "B1470",
+    "B1182"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "business-consumer-16",
+   "question": "Whether a person may charge a fee for helping a veteran with a benefits claim",
+   "end_a": "Prohibits compensation for help with veterans' benefits matters except where federal law permits it",
+   "end_b": "Allows compensation for help with veterans' benefits matters, subject to stated conditions",
+   "scope": "In: paid assistance with veterans' benefits claims. Out: other veterans' services and benefits.",
+   "example_rows_a": [
+    "B1568"
+   ],
+   "example_rows_b": [
+    "B0859"
+   ]
+  },
+  {
+   "id": "business-consumer-17",
+   "question": "What a business holding someone's vehicle or belongings for unpaid charges must do before selling or disposing of them",
+   "end_a": "Adds steps (court order, notice, waiting period) or lowers the value above which a court order is needed",
+   "end_b": "Removes steps, creates a faster sale or disposal process, or raises the value above which a court order is needed",
+   "scope": "In: mechanics', storage, towing-keeper, stable and self-storage liens and disposal. Out: DMV data lookups, liens on real estate.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B1263",
+    "B0369",
+    "B0075"
+   ]
+  },
+  {
+   "id": "business-consumer-18",
+   "question": "Licensing and conduct rules for insurance adjusters",
+   "end_a": "Requires a license for more adjusters or adds conduct, advertising or record requirements on adjusters and on changes to loss estimates",
+   "end_b": "Removes license, conduct or record requirements on adjusters",
+   "scope": "In: public, company and all-lines adjusters and the handling of loss estimates. Out: underwriting factors, insurance fraud penalties.",
+   "example_rows_a": [
+    "B1003",
+    "B0375",
+    "B0580"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "business-consumer-19",
+   "question": "Whether a mortgage lender must permit, or tell borrowers about, taking over an existing home loan",
+   "end_a": "Requires lenders to include assumption provisions or to send notice that a loan may be assumable",
+   "end_b": "Removes a requirement that lenders permit assumption or give notice of it",
+   "scope": "In: assumption of residential mortgages. Out: licensing of mortgage lenders and brokers.",
+   "example_rows_a": [
+    "B0854",
+    "B0262"
+   ],
+   "example_rows_b": []
+  }
+ ],
+ "notes": "One reader, unchecked. Rejected or left without a topic: (1) Corporate-law housekeeping (Nonstock and Stock Corporation Act revisions, DAOs, credit-union service of process, bank director interlocks, check-casher registration, mortgage-broker background checks, dealer records/hours, contingent annuities, digital assets as unclaimed property): technical or administrative, no voter-level axis. (2) Studies/work groups/reports (mobile food units, small-business permitting, Bureau of Insurance satisfaction report). (3) Single proposals not clearly live public issues, so no topic: cap on long-term care premium increases (HB997; could instead join a 'limits on insurance rate increases' topic if other subjects have such bills), card-network fee on the sales-tax part of a purchase (SB774), franchise non-compete/governing law (SB240), arbitration-provider rules (SB227), puppy-mill dogs in pet shops (SB792), state IRA program eligibility (SB149), hotel local-guest policies, streaming ad volume, immigration-services advertising, assisted-living referral agencies, rental marketplace guarantees, charity-solicitation private right of action, bank duty to stop known fraud (HB190), AI fraud alert program (HB580), insurance fraud civil penalty, contractor/motor-vehicle recovery funds, retainage bonds, UIM procedure, school caffeine sales, home-care restaurant exemption. A person may want topics for SB774, SB240 or SB792. (4) Considered one broad 'adds a prohibited practice under the Consumer Protection Act' topic: rejected, it is an enforcement hook and not one axis. (5) Bills that look like mixed-in bills from other subjects (given no topic): HB910 (investor purchase of homes), HB837 (eviction diversion), HB927 and SB182 (human trafficking), HB1507 (whistleblowers), SB50 (lobbying), SB154 (retirement), SB455 (tow drivers), HB555 (pleadings), SB369 (business court docket), HB1248 (creative economy grants). Check: HB998 is an example for both the label topic and the ingredient-ban topic because it does both. HB1415 mixes a pet rule for housing with a dog-breed insurance rule; only the insurance part fits topic 06. HB665/SB489 (crypto kiosks) are near-copies with different fee caps (10% vs 18%), so topic 04 may rest on one proposal. Topics 11 and 12 rest on one bill each. Topic 17 has bills at the looser end only; HB1217 (stable liens) was hard to place on it. Topic 09 end_b examples (HB1309, HB1505) are my reading of the summaries as loosening."
+}

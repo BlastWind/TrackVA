@@ -1,0 +1,116 @@
+{
+ "topics": [
+  {
+   "id": "state-government-01",
+   "question": "Which clock Virginia keeps year-round if Congress allows a choice",
+   "end_a": "Sets the clock one hour ahead year-round (permanent Eastern Daylight Time)",
+   "end_b": "Keeps the clock on Eastern Standard Time year-round",
+   "scope": "Bills choosing a permanent year-round time for the state. Out: anything not about the clock."
+  },
+  {
+   "id": "state-government-02",
+   "question": "When a retired public employee may return to work and keep drawing a pension",
+   "end_a": "Lengthens the required break in service or removes jobs a retiree may return to while drawing a pension",
+   "end_b": "Shortens the required break in service or adds jobs a retiree may return to while drawing a pension",
+   "scope": "Virginia Retirement System return-to-work rules. Out: who qualifies for enhanced benefits while still working."
+  },
+  {
+   "id": "state-government-03",
+   "question": "Which public employees earn enhanced retirement benefits or extra service credit",
+   "end_a": "Adds job categories to enhanced retirement plans or increases the service credit a job earns",
+   "end_b": "Removes job categories from enhanced retirement plans or lowers the service credit a job earns",
+   "scope": "Membership in VaLORS/SPORS or hazardous-duty benefits, and multipliers on service credit. Out: return-to-work rules, health benefits, Line of Duty Act."
+  },
+  {
+   "id": "state-government-04",
+   "question": "Who is covered by the Line of Duty Act and what it pays",
+   "end_a": "Adds covered positions, qualifying deaths or required benefits under the Line of Duty Act",
+   "end_b": "Removes covered positions, qualifying deaths or required benefits under the Line of Duty Act",
+   "scope": "Eligibility and benefits under the Line of Duty Act for public safety officers and their families. Out: retirement plan membership."
+  },
+  {
+   "id": "state-government-05",
+   "question": "What health benefits the state provides to its employees and retirees",
+   "end_a": "Adds required coverage, raises health insurance credits or widens who may enroll",
+   "end_b": "Removes required coverage, lowers health insurance credits or narrows who may enroll",
+   "scope": "The state employee and retiree health plans and retiree health insurance credits. Out: Line of Duty Act health plans, private insurance mandates."
+  },
+  {
+   "id": "state-government-06",
+   "question": "Whether public employees may bargain collectively",
+   "end_a": "Allows collective bargaining by public employees and requires public employers to negotiate",
+   "end_b": "Prohibits or limits collective bargaining by public employees",
+   "scope": "Bargaining rights of state and local government employees and the bodies that administer them. Out: private-sector labor law."
+  },
+  {
+   "id": "state-government-07",
+   "question": "How much public purchasing is reserved for small, women-owned, minority-owned or veteran-owned businesses",
+   "end_a": "Adds or raises set-asides, spending goals or direct-award allowances for these businesses",
+   "end_b": "Removes or lowers set-asides, spending goals or direct-award allowances for these businesses",
+   "scope": "Set-asides, utilization goals, certification and exemptions from competitive bidding based on a business's size or ownership. Out: preferences based on where goods are produced."
+  },
+  {
+   "id": "state-government-08",
+   "question": "How much preference Virginia or local products and firms get in public purchasing",
+   "end_a": "Adds or raises bid preferences or purchase goals for Virginia or local products and firms",
+   "end_b": "Removes or lowers bid preferences or purchase goals for Virginia or local products and firms",
+   "scope": "Price preferences and purchase targets tied to where goods are produced or where a firm is based. Out: preferences based on business size or ownership."
+  },
+  {
+   "id": "state-government-09",
+   "question": "What labor conditions a company must meet to receive public contracts or state incentives",
+   "end_a": "Adds wage, training, apprenticeship or labor agreement conditions for contractors or incentive recipients",
+   "end_b": "Removes wage, training, apprenticeship or labor agreement conditions for contractors or incentive recipients",
+   "scope": "Workforce conditions attached to public works contracts and economic development incentives. Out: the size of incentives, general minimum wage law."
+  },
+  {
+   "id": "state-government-10",
+   "question": "Whether a public body may buy construction through another body's contract",
+   "end_a": "Limits the use of cooperative procurement for construction",
+   "end_b": "Allows more construction work to be bought through cooperative procurement",
+   "scope": "Joint and cooperative procurement of construction under the Virginia Public Procurement Act. Out: cooperative procurement of goods and services."
+  },
+  {
+   "id": "state-government-11",
+   "question": "Whether the state pays grants to individual large company projects",
+   "end_a": "Creates or increases a state grant fund for a specific company project",
+   "end_b": "Removes or reduces a state grant fund for a specific company project",
+   "scope": "Custom grant funds tied to one qualified company's capital investment and jobs. Out: general incentive programs and the conditions placed on them."
+  },
+  {
+   "id": "state-government-12",
+   "question": "How much review an agency regulation must pass, and whether agencies must cut regulations",
+   "end_a": "Adds review steps, required analyses or reduction targets for agency regulations",
+   "end_b": "Removes review steps, required analyses or reduction targets for agency regulations",
+   "scope": "Cross-agency rules on how executive agencies make and keep regulations. Out: bills directing one specific regulation, appeals of individual case decisions."
+  },
+  {
+   "id": "state-government-13",
+   "question": "Whether public funds may be invested in cryptocurrency or precious metals",
+   "end_a": "Prohibits or limits investing public funds in cryptocurrency or precious metals",
+   "end_b": "Allows or directs investing public funds in cryptocurrency or precious metals",
+   "scope": "Investment of state and local public funds in virtual currency and precious metal products. Out: other investment restrictions, regulation of private crypto businesses."
+  },
+  {
+   "id": "state-government-14",
+   "question": "How much say the Governor alone has over who runs and staffs state agencies",
+   "end_a": "Limits the Governor's appointments by adding legislative appointees, confirmation requirements or personnel-law coverage",
+   "end_b": "Expands the Governor's power to appoint or remove agency heads and staff",
+   "scope": "Who appoints agency heads, boards and senior staff, and whether those posts are exempt from the Virginia Personnel Act. Out: membership of advisory boards and commissions."
+  },
+  {
+   "id": "state-government-15",
+   "question": "Whether state agencies must let employees telework",
+   "end_a": "Requires agencies to offer or restore telework and alternative schedules and to justify denials",
+   "end_b": "Limits telework or leaves it to each agency's discretion",
+   "scope": "Telecommuting and alternative work schedule rules for state employees. Out: other personnel rules."
+  },
+  {
+   "id": "state-government-16",
+   "question": "Whether Confederate monuments stay on state property",
+   "end_a": "Requires removing Confederate monuments or memorials from state property",
+   "end_b": "Requires keeping or prohibits removing Confederate monuments or memorials on state property",
+   "scope": "Monuments and memorials on Capitol Square and other state-owned sites. Out: local monuments, renamings."
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "topics": [
+  {
+   "id": "courts-civil-01",
+   "question": "When state and local government can be sued for injuries or rights violations",
+   "end_a": "Expands the cases in which the Commonwealth, a locality or a public official can be held liable in a civil suit",
+   "end_b": "Limits the cases in which the Commonwealth, a locality or a public official can be held liable in a civil suit",
+   "scope": "In: sovereign immunity, waivers of it, and new causes of action against persons acting under color of law. Out: suits against private parties; fee awards in criminal cases."
+  },
+  {
+   "id": "courts-civil-02",
+   "question": "How much a patient can recover in a medical malpractice case",
+   "end_a": "Raises or removes the limit on the amount recoverable in a medical malpractice action",
+   "end_b": "Lowers the limit on the amount recoverable in a medical malpractice action or adds items that count against it",
+   "scope": "In: the statutory cap on malpractice recovery and what counts toward it. Out: the birth-injury compensation fund and malpractice procedure."
+  },
+  {
+   "id": "courts-civil-03",
+   "question": "How long a person has to sue over sexual abuse suffered as a child",
+   "end_a": "Lengthens or removes the time limit for filing a civil suit over childhood sexual abuse",
+   "end_b": "Shortens the time limit for filing a civil suit over childhood sexual abuse",
+   "scope": "In: limitation periods and accrual rules for civil actions over sexual abuse during infancy or incapacity. Out: criminal limitation periods; studies of settlement confidentiality."
+  },
+  {
+   "id": "courts-civil-04",
+   "question": "How much of a debtor's money and property a creditor can reach to collect a judgment",
+   "end_a": "Expands what a creditor can garnish or seize, or lengthens the time a judgment can be enforced",
+   "end_b": "Exempts more of a debtor's earnings or account balances from collection, or shortens the time a judgment can be enforced",
+   "scope": "In: garnishment exemptions, protected balances, bankruptcy exemptions, how long a civil judgment stays enforceable. Out: court fines and costs; what a collector must file to get a judgment."
+  },
+  {
+   "id": "courts-civil-05",
+   "question": "What a debt collector must file and disclose to win a consumer debt lawsuit",
+   "end_a": "Adds statements, notices or disclosures required of the plaintiff in a consumer debt collection suit",
+   "end_b": "Removes statements, notices or disclosures required of the plaintiff in a consumer debt collection suit",
+   "scope": "In: pleading, notice and default-judgment requirements in suits to collect consumer debts. Out: what can be garnished after judgment; pleading rules for all civil cases."
+  },
+  {
+   "id": "courts-civil-06",
+   "question": "How long and how soon courts collect unpaid fines and costs",
+   "end_a": "Lengthens the period for collecting court fines and costs or requires earlier payment or collection",
+   "end_b": "Shortens the period for collecting court fines and costs or defers when payment is due",
+   "scope": "In: limitation periods on collecting fines and costs, delinquency timing, deferred payment for incarcerated defendants. Out: clerk payment systems and the amount of filing fees."
+  },
+  {
+   "id": "courts-civil-07",
+   "question": "How many judges the state's courts have",
+   "end_a": "Raises the maximum number of judges authorized for a court, district or circuit",
+   "end_b": "Lowers the maximum number of judges authorized for a court, district or circuit",
+   "scope": "In: authorized judgeships on district, circuit and appellate courts. Out: redrawing of district boundaries alone, judges' fees, judicial discipline."
+  },
+  {
+   "id": "courts-civil-08",
+   "question": "Who is excused from jury service",
+   "end_a": "Removes exemptions from jury service or makes more persons eligible to serve",
+   "end_b": "Adds exemptions from jury service",
+   "scope": "In: automatic and on-request exemptions and competency rules for jurors. Out: juror pay, jury panel lists, the right to a jury trial."
+  },
+  {
+   "id": "courts-civil-09",
+   "question": "Civil liability of firearm manufacturers and sellers",
+   "end_a": "Adds conduct standards for firearm industry members and allows civil suits for violating them",
+   "end_b": "Removes conduct standards for firearm industry members or limits civil suits against them",
+   "scope": "In: civil causes of action and duties aimed at firearm makers, distributors and dealers. Out: rules on who may possess firearms; orders against individuals."
+  },
+  {
+   "id": "courts-civil-10",
+   "question": "Right to sue over use of a person's voice or likeness",
+   "end_a": "Expands the uses of a person's name, voice, likeness or digital replica for which that person can sue, or lengthens the time to sue",
+   "end_b": "Narrows the uses of a person's name, voice, likeness or digital replica for which that person can sue, or shortens the time to sue",
+   "scope": "In: civil suits over unauthorized use of name, picture, voice, likeness or digital replicas. Out: criminal penalties for synthetic media; defamation."
+  },
+  {
+   "id": "courts-civil-11",
+   "question": "When a private party is liable, and for what damages, in a personal injury suit",
+   "end_a": "Adds liability or kinds of damages (such as punitive damages) an injured person can recover from a private defendant",
+   "end_b": "Adds immunity for a private defendant or narrows the liability or damages an injured person can recover",
+   "scope": "In: punitive damages, landowner and employer liability, statutory immunities in injury and wrongful death suits between private parties. Out: medical malpractice cap, suits against government, firearm industry liability, procedure for estates and settlements."
+  },
+  {
+   "id": "courts-civil-12",
+   "question": "Whether lawsuits can be brought as class actions in state court",
+   "end_a": "Allows or expands civil actions brought by representatives on behalf of a class",
+   "end_b": "Prohibits or narrows civil actions brought by representatives on behalf of a class",
+   "scope": "In: authority and procedure for class actions in Virginia courts. Out: joinder of a few parties, specialty business dockets, arbitration."
+  },
+  {
+   "id": "courts-civil-13",
+   "question": "Dollar limit on cases the lower courts (general district and small claims) can hear",
+   "end_a": "Raises the amount in controversy that a general district or small claims court can decide",
+   "end_b": "Lowers the amount in controversy that a general district or small claims court can decide",
+   "scope": "In: jurisdictional dollar limits of general district and small claims courts. Out: which court hears a type of case regardless of amount; appeal routes."
+  },
+  {
+   "id": "courts-civil-14",
+   "question": "Bond a party must post to appeal a civil judgment",
+   "end_a": "Requires an appeal bond in more cases or raises the amount that can be required",
+   "end_b": "Waives the appeal bond for some parties or lowers the amount that can be required",
+   "scope": "In: appeal and suspension bond requirements and caps in civil cases, including eviction appeals. Out: which court hears the appeal; grounds for appeal."
+  },
+  {
+   "id": "courts-civil-15",
+   "question": "Public access to court records and proceedings",
+   "end_a": "Requires sealing of more court records or closes more proceedings",
+   "end_b": "Opens more court records or proceedings, or adds ways to challenge a sealing or closure order",
+   "scope": "In: sealing of case records, closure of proceedings, review of such orders, release of case data. Out: fees for remote access, electronic devices in courthouses, confidentiality of judicial discipline complaints."
+  },
+  {
+   "id": "courts-civil-16",
+   "question": "How complaints against judges are handled and how public the process is",
+   "end_a": "Adds duties, members or public disclosure requirements for the Judicial Inquiry and Review Commission",
+   "end_b": "Removes duties or public disclosure requirements for the Judicial Inquiry and Review Commission",
+   "scope": "In: the commission's membership, procedures, confidentiality rules, reports and complaint forms. Out: number of judges, judicial training, judges' fees."
+  },
+  {
+   "id": "courts-civil-17",
+   "question": "Rights kept by an adult who is under, or facing, guardianship",
+   "end_a": "Adds findings or procedures a court must complete before an adult loses rights in a guardianship or conservatorship case",
+   "end_b": "Removes findings or procedures a court must complete before an adult loses rights in a guardianship or conservatorship case",
+   "scope": "In: counsel, jury trial, voting and other rights of the allegedly incapacitated person. Out: clerk paperwork, reviews of conservator accounts, powers of attorney, health care directives."
+  },
+  {
+   "id": "courts-civil-18",
+   "question": "Civil arrests at courthouses",
+   "end_a": "Prohibits or adds conditions (such as a judicial warrant) on civil arrests of persons attending or travelling to court",
+   "end_b": "Permits civil arrests of persons attending or travelling to court or removes conditions on them",
+   "scope": "In: civil arrests, including for immigration enforcement, in and around courthouses. Out: criminal arrests; enforcement activity at schools or other places."
+  },
+  {
+   "id": "courts-civil-19",
+   "question": "Court orders that temporarily bar a person found to be a risk from having firearms (substantial risk orders)",
+   "end_a": "Expands who can petition for a substantial risk order or which courts can issue one",
+   "end_b": "Narrows who can petition for a substantial risk order or which courts can issue one",
+   "scope": "In: petitioners, factors, jurisdiction and procedure for substantial risk orders. Out: anti-harassment and family abuse protective orders; firearm industry liability."
+  },
+  {
+   "id": "courts-civil-20",
+   "question": "State cooperation with other states' legal actions over health care that is lawful in Virginia",
+   "end_a": "Prohibits state and local officers and courts from assisting another state's investigation, extradition or suit over health care lawful in Virginia",
+   "end_b": "Permits or requires state and local officers and courts to assist another state's investigation, extradition or suit over such health care",
+   "scope": "In: limits on investigations, extradition, subpoenas and out-of-state litigation tied to protected health care activity. Out: what health care is lawful in Virginia itself."
+  },
+  {
+   "id": "courts-civil-21",
+   "question": "Legal right to obtain and use contraception",
+   "end_a": "Establishes a statutory right to contraception and allows suits against those who infringe it",
+   "end_b": "Removes a statutory right to contraception or limits suits to enforce it",
+   "scope": "In: a statutory right to contraceptives and its enforcement in court. Out: insurance coverage, pharmacy practice, abortion."
+  }
+ ]
+}

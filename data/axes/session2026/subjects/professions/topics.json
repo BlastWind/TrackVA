@@ -1,0 +1,177 @@
+{
+ "topics": [
+  {
+   "id": "professions-01",
+   "question": "Whether Virginia accepts licenses issued by other states through interstate licensure compacts",
+   "end_a": "Requires a Virginia-issued license: withdraws from a compact, declines one, or narrows who qualifies under it",
+   "end_b": "Joins an interstate licensure compact, or widens who qualifies under one, so that a license from another member state allows practice in Virginia",
+   "scope": "In: bills that join, leave or change the entry terms of an interstate licensure compact for any occupation (health, teaching, cosmetology). Out: recognition of out-of-state or foreign credentials outside a compact, and procedural steps to carry out a compact already joined.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0952",
+    "B1565",
+    "B1254",
+    "B0910",
+    "B1652",
+    "B0677",
+    "B1711"
+   ]
+  },
+  {
+   "id": "professions-02",
+   "question": "How much prior licensure or Virginia-specific qualification a person licensed or trained in another state or country needs to be licensed in Virginia (outside compacts)",
+   "end_a": "Lengthens the time a license must have been held elsewhere, or adds examinations or conditions for applicants licensed or trained in another state or country",
+   "end_b": "Shortens the time a license must have been held elsewhere, or removes examinations or conditions for applicants licensed or trained in another state or country",
+   "scope": "In: licensure by endorsement or recognition for out-of-state and foreign-trained applicants, including temporary licenses for foreign graduates. Out: interstate compacts; pathways for applicants trained in Virginia.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0062",
+    "B1022",
+    "B1752",
+    "B1206"
+   ]
+  },
+  {
+   "id": "professions-03",
+   "question": "Which acts health practitioners other than physicians may perform",
+   "end_a": "Removes acts from, or narrows, what a non-physician health practitioner may do",
+   "end_b": "Adds acts to what a non-physician health practitioner may do (for example dispensing, prescribing, initiating treatment, or performing a procedure)",
+   "scope": "In: changes to the scope of practice of pharmacists, optometrists, nurses, athletic trainers, dental assistants, military-trained medical personnel and similar. Out: whether a practice agreement with a physician is required (separate topic); who needs a license at all.",
+   "example_rows_a": [
+    "B1533"
+   ],
+   "example_rows_b": [
+    "B0271",
+    "B1070",
+    "B0948",
+    "B1491",
+    "B0593"
+   ]
+  },
+  {
+   "id": "professions-04",
+   "question": "Whether advanced practice nurses and physician assistants must have a practice agreement with a physician",
+   "end_a": "Requires a practice agreement, or lengthens the experience needed before practicing without one",
+   "end_b": "Removes the practice agreement requirement, or shortens or widens the ways to qualify to practice without one",
+   "scope": "In: practice agreements, collaboration and consultation requirements for advanced practice registered nurses, clinical nurse specialists and physician assistants. Out: which specific acts a practitioner may perform; studies of licensure pathways.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0285",
+    "B1597",
+    "B1768"
+   ]
+  },
+  {
+   "id": "professions-05",
+   "question": "Which subjects license holders must be trained in to get or keep a license",
+   "end_a": "Adds a required training course or continuing education requirement on a named subject",
+   "end_b": "Removes a required training course or continuing education requirement, or makes it optional",
+   "scope": "In: mandated courses and continuing education for licensed or commissioned occupations (suicide assessment, bias, fraud recognition, annual hours). Out: the basic degree, examination or experience needed for entry (separate topic).",
+   "example_rows_a": [
+    "B1306",
+    "B1509",
+    "B0065",
+    "B0275",
+    "B1492"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "professions-06",
+   "question": "Criminal history checks and disqualifying convictions for people seeking an occupational license or permit",
+   "end_a": "Adds or widens a criminal history check, disclosure requirement or disqualifying conviction for applicants or license holders",
+   "end_b": "Removes or narrows a criminal history check, disclosure requirement or disqualifying conviction for applicants or license holders",
+   "scope": "In: fingerprinting, background checks, self-certification of criminal history, and convictions that bar a license or employment in a licensed occupation. Out: discipline for conduct on the job.",
+   "example_rows_a": [
+    "B1588",
+    "B0585",
+    "B1554",
+    "B1427"
+   ],
+   "example_rows_b": [
+    "B0897"
+   ]
+  },
+  {
+   "id": "professions-07",
+   "question": "Which occupations and workers must hold a state license or certification to do the work",
+   "end_a": "Requires a license or certification for an occupation or group of workers not required to hold one now, or removes an exemption",
+   "end_b": "Exempts an occupation or group of workers from a license requirement, or widens an exemption",
+   "scope": "In: creating a new licensed or certified occupation, and adding or removing exemptions from an existing license requirement. Out: the qualifications needed to obtain an existing license; moving an occupation from one board to another.",
+   "example_rows_a": [
+    "B1003",
+    "B0039",
+    "B0885"
+   ],
+   "example_rows_b": [
+    "B0688",
+    "B0845"
+   ]
+  },
+  {
+   "id": "professions-08",
+   "question": "What examination, education or supervised experience an applicant must complete to enter a licensed occupation",
+   "end_a": "Adds an examination, education or experience requirement for entry, or removes a waiver of one",
+   "end_b": "Removes or waives an examination, education or experience requirement for entry, or adds an alternative route (such as on-the-job training or a different credential) to the same license",
+   "scope": "In: entry requirements and alternative pathways for applicants, including exam waivers, trainee routes, short-term licenses and the languages exams are offered in. Out: applicants relying on a license or training from another state or country; continuing education after licensure.",
+   "example_rows_a": [
+    "B1492",
+    "B0022"
+   ],
+   "example_rows_b": [
+    "B0616",
+    "B1163",
+    "B0780",
+    "B0389",
+    "B1285"
+   ]
+  },
+  {
+   "id": "professions-09",
+   "question": "Limits on the fees and costs licensing bodies may charge license holders",
+   "end_a": "Sets or lowers a cap on fees or costs charged to license holders, or requires excess fee revenue to be returned",
+   "end_b": "Removes or raises a cap on fees or costs charged to license holders, or ends a requirement to return excess fee revenue",
+   "scope": "In: fee caps, required fee reductions or refunds, and charging disciplined license holders the cost of their cases. Out: fees for one named service; board budgets generally.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0352",
+    "B0194"
+   ]
+  },
+  {
+   "id": "professions-10",
+   "question": "What a notary must do to verify identity and keep records when notarizing a document",
+   "end_a": "Adds identity verification, training, recordkeeping or document requirements for notaries",
+   "end_b": "Removes identity verification, training, recordkeeping or document requirements for notaries",
+   "scope": "In: how a notary establishes a signer's identity, required training for a commission, journals of notarial acts, and rules on altered certificates and names. Out: court clerks' land-record systems; electronic notarization technology standards.",
+   "example_rows_a": [
+    "B0160",
+    "B1160"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "professions-11",
+   "question": "Whether software chatbots may give advice that only a licensed professional may lawfully give",
+   "end_a": "Prohibits or adds liability for a chatbot giving advice or taking actions that would require a professional license if done by a person",
+   "end_b": "Permits, or removes liability for, a chatbot giving advice or taking actions that would require a professional license if done by a person",
+   "scope": "In: rules applying licensed-practice laws (medicine, law, mental health, engineering, teaching and others) to chatbots and their operators, including notice to users. Out: other regulation of artificial intelligence.",
+   "example_rows_a": [
+    "B0981"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "professions-12",
+   "question": "Medical supervision requirements for pregnancy clinics that are not licensed medical facilities",
+   "end_a": "Requires a licensed medical provider to supervise care at such clinics, or adds penalties or discipline tied to them",
+   "end_b": "Removes or narrows supervision requirements, penalties or discipline for such clinics",
+   "scope": "In: supervision, disclosure and penalty rules for pregnancy clinics not otherwise regulated as medical facilities, and discipline of licensed providers for statements about their care. Out: regulation of licensed abortion providers or hospitals.",
+   "example_rows_a": [
+    "B0894"
+   ],
+   "example_rows_b": []
+  }
+ ],
+ "notes": "One reader, not checked by a second reader. Rows judged unrelated to the subject and given no topic: B0522 (open captioning in theaters), B0453 (campaign finance database), B0317 (number of judges), B1232 (school funding index), B1714 (headlight stops), B0371 (Medicaid billing navigators), B0449 (Medicaid authorization review), B1704 (kratom product sales). Considered and rejected: board membership and quorum (B1695, B0173, B1779, B0482, B0476), administrative; moving an occupation between boards (B0655, B0381), administrative; boards' disciplinary powers (B0753 deferral and dismissal, cost recovery in B0352), only one clear bill and no shared axis; compounding pharmacy rules (B0374), one bill; CPA title and status (B0799, B1130), definitional; septic inspectors (B0888), auction definition (B0653), veterinarian-of-record list (B1397), nursing scholarships administration (B0331), one bill each and administrative; B0813 is a study. To check: (1) professions-11 and professions-12 each rest on a single bill, included as recognisable public issues; (2) B1768 has no summary text, placed by its title only; (3) B1492 and B1055 are a Senate and House copy and touch two topics (exam waiver removed, continuing education added); (4) B0022 is an omnibus that pulls both ways on professions-07 (removes one exemption, lets agencies fill posts with unlicensed staff) and removes an exam waiver; (5) B0897 changes who runs the fingerprint check rather than clearly removing it; (6) B1469 (military medical personnel) touches scope of practice and entry requirements; (7) B0885 is filed as landlord and consumer law but sets a certification requirement for mold inspectors; (8) professions-01 and professions-02 could be merged into one topic on accepting credentials earned elsewhere; (9) professions-01 has no example at end A since no bill this session sits there."
+}

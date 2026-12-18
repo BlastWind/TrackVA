@@ -1,0 +1,217 @@
+{
+ "topics": [
+  {
+   "id": "technology-privacy-01",
+   "question": "What online platforms and app stores must do for users under 18",
+   "end_a": "Adds requirements on platforms or app stores for minors' accounts (age checks, parental consent, default settings, duties of care, or new ways to sue)",
+   "end_b": "Removes or narrows requirements on platforms or app stores for minors' accounts",
+   "scope": "In: duties of social media platforms, online services and app stores toward minors, parental consent and age verification for accounts, and enforcement of those duties. Out: AI chatbots (topic 02), school phone rules, general consumer data rules that are not about minors.",
+   "example_rows_a": [
+    "B1439",
+    "B1435",
+    "B0050",
+    "B1632",
+    "B0837"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "technology-privacy-02",
+   "question": "Rules for AI companion chatbots, including minors' access to them",
+   "end_a": "Adds restrictions on companion chatbots (bars minors' access, requires age verification, not-a-human notices or self-harm protocols)",
+   "end_b": "Removes or narrows restrictions on companion chatbots",
+   "scope": "In: bills regulating chatbots that simulate a human relationship or have human-like features, for minors or all users. Out: chatbots giving professional advice (topic 03), AI in school instruction (topic 11).",
+   "example_rows_a": [
+    "B1591",
+    "B0876",
+    "B0890"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "technology-privacy-03",
+   "question": "Whether AI systems may deliver services that otherwise require a licensed professional",
+   "end_a": "Prohibits or adds liability for AI systems that provide therapy, medical, legal or other licensed services without a licensed person",
+   "end_b": "Permits AI systems to provide such services without a licensed person",
+   "scope": "In: AI or chatbots doing the work of licensed professionals (therapy, medicine, law, and similar). Out: companion chatbots (topic 02), insurers' claim decisions (topic 04).",
+   "example_rows_a": [
+    "B0981",
+    "B1224"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "technology-privacy-04",
+   "question": "Rules for using automated systems to decide insurance claims, hiring, credit or housing",
+   "end_a": "Adds requirements when automated systems are used for such decisions (disclosure, human review, bias testing, or a ban on fully automated decisions)",
+   "end_b": "Removes or narrows such requirements",
+   "scope": "In: automated or AI decision systems applied to an individual's insurance coverage, employment, credit or housing. Out: price-setting (topic 05), police use of AI (topic 06), reporting on AI's effect on state jobs.",
+   "example_rows_a": [
+    "B1329",
+    "B0094",
+    "B0490"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "technology-privacy-05",
+   "question": "Use of personal data or algorithms to set prices and rents",
+   "end_a": "Prohibits or adds disclosure requirements for prices or rents set from personal data or by pricing algorithms",
+   "end_b": "Removes or narrows limits on prices or rents set from personal data or by pricing algorithms",
+   "scope": "In: surveillance pricing, device- or location-based pricing, algorithmic rent-setting and rent-coordination software. Out: non-price decisions about individuals (topic 04).",
+   "example_rows_a": [
+    "B1223",
+    "B1633",
+    "B1518",
+    "B0044"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "technology-privacy-06",
+   "question": "Rules for law-enforcement use of artificial intelligence",
+   "end_a": "Adds requirements on police use of AI (disclosure in reports, public inventories, written policies, training)",
+   "end_b": "Removes or narrows requirements on police use of AI",
+   "scope": "In: disclosure, inventory, policy and training rules for AI tools used by law-enforcement agencies. Out: drones (topic 07), forensic laboratory accreditation.",
+   "example_rows_a": [
+    "B0223",
+    "B1273",
+    "B1756",
+    "B1758"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "technology-privacy-07",
+   "question": "When police may use drones without a search warrant",
+   "end_a": "Narrows the situations in which police may use unmanned aircraft without a warrant",
+   "end_b": "Expands the situations in which police may use unmanned aircraft without a warrant",
+   "scope": "In: warrant requirements and exceptions for law-enforcement use of unmanned aircraft systems. Out: other police technology (topic 06).",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B1132"
+   ]
+  },
+  {
+   "id": "technology-privacy-08",
+   "question": "What businesses may do with consumers' personal data",
+   "end_a": "Adds consent requirements, prohibitions or registration duties for businesses collecting, selling or disclosing personal data (biometric, location, health, data brokers)",
+   "end_b": "Adds exemptions to, or removes, limits on businesses collecting, selling or disclosing personal data",
+   "scope": "In: Consumer Data Protection Act and Consumer Protection Act rules on personal, biometric, geolocation and health data, data brokers, biometric data of student-athletes. Out: rules specific to minors (topic 01), pricing (topic 05), government-held data (topic 09).",
+   "example_rows_a": [
+    "B1733",
+    "B0665",
+    "B0492",
+    "B0029"
+   ],
+   "example_rows_b": [
+    "B0928"
+   ]
+  },
+  {
+   "id": "technology-privacy-09",
+   "question": "When government agencies may release personal information they hold",
+   "end_a": "Limits or adds conditions (consent, public notice) on agencies releasing personal information",
+   "end_b": "Authorizes or requires agencies to release personal information in more cases",
+   "scope": "In: release of personal records held by state or local agencies and courts to other governments, institutions or officials. Out: data held by businesses (topic 08).",
+   "example_rows_a": [
+    "B0620",
+    "B0346"
+   ],
+   "example_rows_b": [
+    "B0082",
+    "B0705"
+   ]
+  },
+  {
+   "id": "technology-privacy-10",
+   "question": "Obligations and liability of companies that develop or operate AI systems",
+   "end_a": "Adds duties on AI developers or operators (disclosures, registration, duty of care, licensed verification) or limits their legal defenses",
+   "end_b": "Provides safe harbors for AI developers or operators, or bars state or local regulation of them",
+   "scope": "In: general duties, licensing or verification schemes, liability rules and safe harbors for AI models and systems. Out: sector-specific AI rules (topics 02-06, 11) and state programs that only coordinate or report.",
+   "example_rows_a": [
+    "B1261",
+    "B0241",
+    "B1645",
+    "B1439"
+   ],
+   "example_rows_b": [
+    "B0281"
+   ]
+  },
+  {
+   "id": "technology-privacy-11",
+   "question": "Use of artificial intelligence in public school instruction",
+   "end_a": "Prohibits or restricts student use of AI tools for instruction or assignments",
+   "end_b": "Permits or funds use of AI tools for instruction",
+   "scope": "In: school board and Board of Education policies on AI chatbots and AI tools in teaching. Out: lessons about internet safety, student phones (topic 12).",
+   "example_rows_a": [
+    "B1500"
+   ],
+   "example_rows_b": [
+    "B1443"
+   ]
+  },
+  {
+   "id": "technology-privacy-12",
+   "question": "Student cell phone possession and use during the school day",
+   "end_a": "Prohibits or further restricts student phone possession and use during the school day",
+   "end_b": "Loosens restrictions on student phone possession and use during the school day",
+   "scope": "In: school board policies on student cell phones and smart devices. Out: schools' use of social media to reach students.",
+   "example_rows_a": [
+    "B1288"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "technology-privacy-13",
+   "question": "Conditions for operating autonomous vehicles on public roads",
+   "end_a": "Adds requirements for autonomous vehicles (state license, human operator on board, federal compliance, penalties)",
+   "end_b": "Removes requirements for autonomous vehicles or bars localities from restricting them",
+   "scope": "In: licensing, human-operator and commercial-use rules for autonomous vehicles and automated driving systems. Out: work groups alone. Note HB1125 both adds a license requirement and bars local bans.",
+   "example_rows_a": [
+    "B1218",
+    "B0214",
+    "B0539"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "technology-privacy-14",
+   "question": "Use of a real person's voice or likeness, including AI-generated replicas",
+   "end_a": "Adds liability, consent or labelling requirements for using or imitating a person's voice or likeness (digital replicas, synthetic media in campaign ads)",
+   "end_b": "Removes or narrows liability, consent or labelling requirements for such uses",
+   "scope": "In: unauthorized commercial use of voice or likeness, digital replicas, disclosure of synthetic media in election communications. Out: chatbots posing as professionals (topic 03).",
+   "example_rows_a": [
+    "B1153",
+    "B0817",
+    "B0684"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "technology-privacy-15",
+   "question": "Local authority to deny wireless towers and facilities",
+   "end_a": "Expands the grounds on which a locality may deny or condition wireless facilities",
+   "end_b": "Limits the grounds on which a locality may deny wireless facilities, or requires localities to allow them",
+   "scope": "In: zoning rules for wireless support structures and temporary facilities. Out: broadband grants and their tax treatment.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0659",
+    "B1489"
+   ]
+  },
+  {
+   "id": "technology-privacy-16",
+   "question": "Whether manufacturers must provide parts, tools and documentation for repairing electronics",
+   "end_a": "Requires manufacturers to make repair parts, tools, documentation or lock-reset information available to owners and independent repairers",
+   "end_b": "Removes or narrows such requirements on manufacturers",
+   "scope": "In: right-to-repair requirements for digital electronic equipment. Out: other consumer protection rules.",
+   "example_rows_a": [
+    "B0821"
+   ],
+   "example_rows_b": []
+  }
+ ],
+ "notes": "One reader, not checked by a second reader. Single-proposal topics kept as plainly live issues: 07 (police drones), 12 (school phone ban), 16 (right to repair); a person should confirm each deserves a topic. Overlaps to check: SB245 (B1439) spans topics 01 and 10; HB1252 (B1518) and SB585 (B0044) touch both 04 and 05; HB1261 (B1758) is mostly policy/training and forensic labs; HB1125 (B0214) pulls both ways on topic 13; SB819 (B0807, lottery marketing with player data) could arguably sit in 08 but is mainly a lottery advertising bill. Topic 14 joins commercial likeness and election synthetic-media labelling; could be split. Rejected: broadband grant income tax subtraction (HB1155, HB458: two filings of one proposal, narrow tax detail); electronic monitoring in assisted living rooms (SB409, one bill); parental access to minors' health records (HB1194, one bill, though SB232 also gives parents a copy of a minor's data); foreign genetic sequencers (HB685, one bill); adult-website tax (HB720); decentralized autonomous organizations (SB782); streaming ad volume (HB518); interoperability interfaces (SB85); AI workforce reporting for state agencies (HB310), AI fraud alert program (HB580), Technology Governance program (HB1250), Cyber Civilian Corps (HB83), student support agency data certification (SB190), internet safety instruction (HB171): administrative, programs or one-off. Treated as unrelated to the subject (no topic): SB681, HB209, SB642, HB1061, SB545, HB1504, HB916, SB428, HB66."
+}

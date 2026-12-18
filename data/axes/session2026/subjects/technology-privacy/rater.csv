@@ -1,0 +1,75 @@
+row_id,topic_id,end,centrality,reason
+B1439,technology-privacy-01,A,main,"Adds default privacy settings, a dark-pattern ban and a duty of reasonable care for social media platforms toward known minors."
+B1439,technology-privacy-10,A,main,"Adds a duty of care, disclosure, consent and annual registration requirements for operators of artificial intelligence systems."
+B1288,technology-privacy-12,A,main,"Requires school board policies to prohibit, where current law says restrict, student phone possession and use from bell to bell."
+B0082,technology-privacy-09,B,main,"Authorizes the DMV to release privileged data to certain colleges, with the subject's consent required."
+B1535,,none,,City charter amendment.
+B0241,technology-privacy-10,A,main,Creates a state licensing framework for independent organizations that verify AI models against safety standards.
+B1218,technology-privacy-13,A,main,"Requires autonomous vehicles to meet federal standards and requires a human operator on board for motor carriers, with civil penalties."
+B0214,technology-privacy-13,mixed,main,Requires an autonomous operation license with civil penalties and also bars localities from prohibiting autonomous vehicles.
+B0659,technology-privacy-15,B,main,Bars localities from disapproving certain new wireless support structures and raises the height below which height cannot be a ground for denial.
+B1079,,none,,Income tax subtraction for broadband grants.
+B1531,,none,,State program and alert system on AI fraud; places no duty on a regulated party.
+B0684,technology-privacy-14,A,main,"Requires a disclosure statement on electioneering communications that contain synthetic media, with penalties."
+B0346,technology-privacy-09,A,main,Requires public notice when social services receives a request for records on 25 or more public assistance applicants or recipients.
+B0492,technology-privacy-08,A,main,Requires data brokers to register and keep a security program and prohibits acquiring personal information by fraud or for harassment.
+B0928,technology-privacy-08,B,main,Exempts information covered by the federal Gramm-Leach-Bliley Act from the consent rule for reproductive or sexual health information.
+B1591,technology-privacy-02,A,main,"Requires age verification confirming users are 18 before access to a companion chatbot, with civil penalties and an individual action."
+B1591,technology-privacy-10,A,secondary,"Adds a duty of loyalty, emergency notification and incident reporting for operators of widely used chatbots generally."
+B0281,technology-privacy-10,mixed,main,Requires risk management policies for critical AI systems and also provides safe harbors and preempts local regulation.
+B0559,,none,,State coordination program and report on emergent technologies.
+B0029,technology-privacy-08,A,main,Requires a student-athlete's written consent before an institution discloses biometric data or a contract is conditioned on rights to it.
+B0223,technology-privacy-06,A,main,Requires police reports to disclose use of AI in a criminal investigation and keep drafts and an audit trail.
+B0437,,none,,Hiring guidelines for peer recovery specialists.
+B1333,,none,,"Parental access to a minor's health records held by health care entities, not agencies or platforms."
+B1157,technology-privacy-10,A,main,"Requires AI model operators, along with social media platforms, to build interoperability interfaces for users' data."
+B1261,technology-privacy-10,A,main,Requires disclosures from developers of base AI models and limits the defenses available to AI developers and deployers in suits over harm.
+B0718,,none,,State agency reporting on AI's effect on the state workforce.
+B1518,technology-privacy-05,A,main,Requires larger landlords to disclose use of an algorithmic pricing device to set rent and gives tenants a human review.
+B1223,technology-privacy-05,A,main,"Prohibits surveillance pricing, meaning customized prices based on personal data collected by electronic surveillance."
+B1638,,none,,Modernization of agency technology systems for benefit programs.
+B1329,technology-privacy-04,A,main,Requires health carriers to disclose AI use in claims and bars adverse determinations made by AI alone.
+B0807,,none,,Lottery advertising rules and age verification at lottery terminals.
+B1733,technology-privacy-08,A,main,Requires consent before processing biometric data under the Consumer Data Protection Act.
+B0880,,none,,"Certification and data-security rules for nonprofit student support agencies, not consumer data held by businesses."
+B0675,,none,,Income tax subtraction for broadband grants.
+B0044,technology-privacy-05,A,main,Requires disclosure of personalized algorithmic pricing in housing and prohibits rent-setting from rent-coordination software.
+B1744,,none,,Pharmacy choice in health insurance.
+B1489,technology-privacy-15,B,main,Requires localities to allow temporary wireless support structures in their zoning ordinances.
+B0539,technology-privacy-13,A,main,Requires an autonomous operation license before fully autonomous vehicles or automated driving systems operate in the state.
+B0049,,none,,Housing grants for local employees.
+B0528,,none,,Over-the-counter sale of ivermectin.
+B0094,technology-privacy-04,A,main,"Requires disclosure, testing, an opt-out and a human decision maker when automated systems are used in public employment decisions."
+B1153,technology-privacy-14,A,main,Extends the unauthorized-use suit to voice and likeness and creates liability for digital replicas made without written consent.
+B0817,technology-privacy-14,A,main,Extends the unauthorized-use suit to a person's voice or likeness.
+B0490,technology-privacy-04,A,main,"Makes discriminatory automated decisions in employment, credit and housing unlawful and requires disclosure and annual bias assessment."
+B1500,technology-privacy-11,A,main,Requires school boards to prohibit students from interacting with AI chatbots to receive instruction or complete assignments.
+B1478,,none,,Screening patients for service member status.
+B0876,technology-privacy-02,A,main,Requires companion chatbots to carry not-a-human notices and a self-harm protocol and bars certain chatbot capabilities.
+B1224,technology-privacy-03,A,main,"Prohibits use of an AI system to provide therapy or counseling without a mental health service provider, with a civil penalty."
+B1192,,none,,Volume of streaming advertisements.
+B1011,,none,,Concealed handgun permit training.
+B0620,technology-privacy-09,A,main,Limits agencies' dissemination of personal information to listed purposes or the data subject's consent.
+B1758,technology-privacy-06,A,main,"Requires model policies, agency policies and training standards for police use of generative AI and machine learning, alongside interrogation and forensic laboratory rules."
+B0087,,none,,School crossing zone definition.
+B1112,,none,,Volunteer cybersecurity corps.
+B0551,,none,,"Internet safety lessons, which the scope excludes."
+B1132,technology-privacy-07,B,main,"Adds situations in which police may use unmanned aircraft without a search warrant, including crime scenes, calls for service and large gatherings."
+B1435,technology-privacy-01,A,main,"Requires verified parental consent for certain agreements with known minors and adds advertising, algorithm and care duties for online services."
+B1645,technology-privacy-10,A,main,Creates a state licensing framework for independent organizations that verify AI systems against safety standards.
+B0412,,none,,Electronic monitoring in assisted living rooms.
+B0050,technology-privacy-01,A,main,Requires verifiable parental consent before registering anyone under 18 with a product or service or collecting the child's data.
+B0890,technology-privacy-02,A,main,Bars chatbots with human-like features and social AI companions from being available to minors and requires age verification.
+B1343,,none,,Decentralized autonomous organizations as legal entities.
+B1634,,none,,Foreign genetic sequencing equipment and data storage by medical facilities.
+B1632,technology-privacy-01,A,main,"Requires app stores to verify age and obtain parental consent for minor account holders, with a civil action."
+B0821,technology-privacy-16,A,main,"Requires manufacturers of digital electronic equipment to provide parts, tools, documentation and lock-reset means to owners and independent repairers."
+B0837,technology-privacy-01,A,main,Lets a parent or minor sue over violations of the social media platform provisions for minors.
+B1273,technology-privacy-06,A,main,Requires law-enforcement agencies to publish an annual inventory of the AI systems they use.
+B1756,technology-privacy-06,A,main,Requires a model policy and public written agency policies on law-enforcement use of AI systems.
+B0665,technology-privacy-08,A,main,Prohibits controllers from selling precise geolocation data about a consumer.
+B0981,technology-privacy-03,A,main,Prohibits chatbots from giving responses that would be unlicensed practice of a licensed profession and creates civil liability.
+B1443,technology-privacy-11,B,main,Funds a pilot program for AI in instruction and tutoring and requires guidance on AI use in schools.
+B1257,,none,,Tax on adult websites.
+B0705,technology-privacy-09,B,main,"Requires courts to give Commonwealth's attorneys aggregated case data including names, birth dates and social security numbers."
+B1633,technology-privacy-05,A,main,"Prohibits setting a consumer's price from the hardware, software or precise location of the consumer's device."

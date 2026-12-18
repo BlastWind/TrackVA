@@ -1,0 +1,198 @@
+{
+ "topics": [
+  {
+   "id": "alcohol-cannabis-gaming-01",
+   "question": "Whether marijuana may be sold at retail to adults",
+   "end_a": "Prohibits, delays or narrows licensed retail sales of marijuana",
+   "end_b": "Authorizes licensed retail sales of marijuana or moves the start date earlier",
+   "scope": "In: bills that create, block, delay or speed up a licensed adult retail marijuana market, including its licences and taxes. Out: medical cannabis, hemp, and penalties for unlicensed sales.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B1181",
+    "B1661",
+    "B0988"
+   ]
+  },
+  {
+   "id": "alcohol-cannabis-gaming-02",
+   "question": "Penalties for marijuana violations and for underage possession of alcohol or marijuana",
+   "end_a": "Raises penalties or adds enforcement powers for these violations",
+   "end_b": "Lowers penalties or removes enforcement powers for these violations",
+   "scope": "In: size and kind of penalty for illegal marijuana sales or for underage possession or use of alcohol or marijuana, and agency powers to act against unlicensed sellers. Out: police stop, search and evidence rules; penalties on gambling or alcohol licensees.",
+   "example_rows_a": [
+    "B1101"
+   ],
+   "example_rows_b": [
+    "B1513"
+   ]
+  },
+  {
+   "id": "alcohol-cannabis-gaming-03",
+   "question": "When suspected marijuana use or possession allows a police stop, a search, or field-test evidence",
+   "end_a": "Expands the grounds for a stop or search, or the use of field-test evidence, in marijuana cases",
+   "end_b": "Limits the grounds for a stop or search, or the use of field-test evidence, in marijuana cases",
+   "scope": "In: odor of marijuana as a basis for a stop or search, whether visible possession is probable cause, officer testimony on field tests. Out: the size of the penalty itself.",
+   "example_rows_a": [
+    "B1037",
+    "B0219"
+   ],
+   "example_rows_b": [
+    "B1513"
+   ]
+  },
+  {
+   "id": "alcohol-cannabis-gaming-04",
+   "question": "Where and how patients may receive or use medical cannabis",
+   "end_a": "Limits the places or ways patients may receive or use medical cannabis",
+   "end_b": "Expands the places or ways patients may receive or use medical cannabis",
+   "scope": "In: use in medical care facilities, delivery and dispensing locations, administration to terminally ill patients. Out: adult retail sales; label content alone.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0023",
+    "B0292",
+    "B0250"
+   ]
+  },
+  {
+   "id": "alcohol-cannabis-gaming-05",
+   "question": "Which businesses, places and events may be licensed to sell or serve alcohol",
+   "end_a": "Removes or narrows licence types, locations or events at which alcohol may be sold or served",
+   "end_b": "Adds or widens licence types, locations or events at which alcohol may be sold or served",
+   "scope": "In: new or widened licences and privileges (outdoor refreshment areas, golf courses, winery and distillery sales at events and markets, special event and caterer licences, tastings at state stores). Out: food-sales ratios, supplier sponsorship rules, taxes, penalties on licensees.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0606",
+    "B0197",
+    "B1121",
+    "B0356",
+    "B0902",
+    "B0345"
+   ]
+  },
+  {
+   "id": "alcohol-cannabis-gaming-06",
+   "question": "How much food a restaurant must sell to hold a liquor licence",
+   "end_a": "Raises the required share of food sales, or adds licensees subject to it",
+   "end_b": "Lowers the required share of food sales, or exempts licensees from it",
+   "scope": "In: the food-to-beverage ratio and monthly food-sales minimums for mixed beverage and other retail licensees. Out: which venues can get a licence at all.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0674",
+    "B1121"
+   ]
+  },
+  {
+   "id": "alcohol-cannabis-gaming-07",
+   "question": "What alcohol manufacturers and wholesalers may give to retailers and event hosts",
+   "end_a": "Limits or prohibits sponsorships, gifts or support from manufacturers and wholesalers",
+   "end_b": "Allows more sponsorships, gifts or support from manufacturers and wholesalers",
+   "scope": "In: sponsorship, donations, equipment, staff or items of value passing from a manufacturer, bottler, importer or wholesaler to a retailer, nonprofit or event licensee. Out: who may hold a licence or where alcohol may be sold.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B0905",
+    "B0606",
+    "B0197",
+    "B0413"
+   ]
+  },
+  {
+   "id": "alcohol-cannabis-gaming-08",
+   "question": "Penalties and licence loss for alcohol licensees that break the rules or pay taxes late",
+   "end_a": "Raises penalties, or shortens the time before a licence is suspended or revoked",
+   "end_b": "Lowers or caps penalties, lengthens grace periods, or requires reinstatement of a licence",
+   "scope": "In: civil penalties, suspension, revocation and reinstatement of alcohol licences. Out: penalties on individuals (underage possession, open containers); gambling permits.",
+   "example_rows_a": [],
+   "example_rows_b": [
+    "B1162",
+    "B0612"
+   ]
+  },
+  {
+   "id": "alcohol-cannabis-gaming-09",
+   "question": "Which forms of gambling are legal and where",
+   "end_a": "Prohibits or narrows a form of gambling, or the places where it may be offered",
+   "end_b": "Authorizes a new form of gambling, or adds places where it may be offered",
+   "scope": "In: skill game machines, internet casino gaming, online sweepstakes games, bets on in-state college sports, fantasy contests, localities eligible for a casino. Out: charitable gaming; rules on advertising, payment or age within a form that is already legal.",
+   "example_rows_a": [
+    "B0402"
+   ],
+   "example_rows_b": [
+    "B0322",
+    "B0673",
+    "B1042",
+    "B1262"
+   ]
+  },
+  {
+   "id": "alcohol-cannabis-gaming-10",
+   "question": "Whether one state agency regulates all gambling",
+   "end_a": "Consolidates regulation of legal gambling under a single commission",
+   "end_b": "Keeps or divides regulation of gambling among separate agencies",
+   "scope": "In: creating or abolishing a gaming commission and moving oversight of gambling between agencies. Out: adding members to advisory committees; technical wording changes.",
+   "example_rows_a": [
+    "B0301",
+    "B1604"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "alcohol-cannabis-gaming-11",
+   "question": "Limits on how gambling is advertised, paid for, and who may play",
+   "end_a": "Adds limits on gambling advertising, payment methods or minimum age",
+   "end_b": "Removes limits on gambling advertising, payment methods or minimum age",
+   "scope": "In: restrictions on operators aimed at players: advertising and marketing, credit-card funding, age verification and minimum age. Out: whether a form of gambling is legal at all; taxes; winner privacy.",
+   "example_rows_a": [
+    "B1722",
+    "B0807",
+    "B0333",
+    "B1700"
+   ],
+   "example_rows_b": []
+  },
+  {
+   "id": "alcohol-cannabis-gaming-12",
+   "question": "Which organizations may run charitable games and which games they may run",
+   "end_a": "Narrows who may conduct charitable gaming, or the games, locations or play allowed",
+   "end_b": "Adds organizations that may conduct charitable gaming, or games, locations or play allowed",
+   "scope": "In: eligibility to hold charitable gaming (bingo, raffles and drawings, poker), and limits on where and how such games are played. Out: how receipts must be spent; commercial gambling.",
+   "example_rows_a": [
+    "B1700"
+   ],
+   "example_rows_b": [
+    "B0983",
+    "B0308",
+    "B0177"
+   ]
+  },
+  {
+   "id": "alcohol-cannabis-gaming-13",
+   "question": "How much of its charitable gaming receipts an organization may keep for its own expenses",
+   "end_a": "Lowers the share of receipts an organization may use for its own expenses, or removes permitted uses",
+   "end_b": "Raises the share of receipts an organization may use for its own expenses, or adds permitted uses",
+   "scope": "In: the predetermined percentage of charitable or electronic gaming receipts and the purposes it may be spent on. Out: who may hold a permit or which games are allowed.",
+   "example_rows_a": [
+    "B0887"
+   ],
+   "example_rows_b": [
+    "B0567",
+    "B1408"
+   ]
+  },
+  {
+   "id": "alcohol-cannabis-gaming-14",
+   "question": "Requirements and taxes placed on sellers of tobacco and nicotine vapor products",
+   "end_a": "Adds taxes, permits or certification requirements for selling these products, or moves deadlines earlier",
+   "end_b": "Removes taxes, permits or certification requirements for selling these products, or moves deadlines later",
+   "scope": "In: local or state taxes on nicotine vapor products, retailer permitting, manufacturer certification deadlines. Out: where a civil penalty is deposited; kratom; hemp.",
+   "example_rows_a": [
+    "B1321",
+    "B0358",
+    "B0486"
+   ],
+   "example_rows_b": [
+    "B0739"
+   ]
+  }
+ ],
+ "notes": "One reader, not checked by a second reader. Read from titles and summaries only; several summaries are one line (SB833, SB712, SB826, SB609), and no summary was checked against bill text or current law. WEAK POINTS: (1) Direction relative to current law is NOT verified for the food-ratio bill (B0674, placed at end B on the reader's unverified belief that the present ratio is higher) or for the two charitable-proceeds caps (B0887 at 10 percent, B0567 at 25 percent; the examples only reflect that one cap is lower than the other, and the summaries do not say what the percentage is spent on - 'own expenses' is inferred from B1408). A person should check both. (2) Topics 06, 08, 10 and 13 each rest on one or two proposals. (3) Topic 14 joins taxes and permit/certification requirements on one stricter/looser line; split it if raters disagree. (4) Topic 10 (single gaming commission) may be judged purely administrative; kept because HB271/SB558 are a major structural proposal and HB1527 is made contingent on it. (5) Topic 09 includes SB756 (Fairfax casino), which is a single-locality bill; kept in scope because it changes where a form of gambling is legal - a person may prefer to exclude it. (6) B1513 is an example in both the penalties topic and the police-powers topic, and B1700, B0606, B0197 and B1121 also appear under two topics, because those bills do two things. CONSIDERED AND REJECTED: taxes on gambling revenue (HB145, HB49, and tax clauses inside SB661, SB118, HB1527: no two bills move the same tax in opposite or like directions); open containers in vehicles (SB833, one bill, no summary); ABC voluntary no-buy list (HB980, one bill); lottery winner privacy (SB701, one bill); casino service permit applications (HB218, one bill, administrative); medical cannabis label content (part of HB391, detail); where the under-21 tobacco penalty is deposited (SB142, administrative); definitions and duplicative-text removals (HB1429, HB1157, SB609); studies and committees (SB821 kratom, HB32). Single-locality or single-venue alcohol bills (HB679 Portsmouth, HB1045 Richmond, SB14) were not used as examples. APPEAR UNRELATED TO THE SUBJECT (given no topic): B1703 hotel guest policies, B0505 jail reimbursements, B0637 Potomac ferry, B1512 medical aid in dying, B1664 bad-check fees, B1324 assault on judges, B0618 sales tax penalties for event venues, B0760 nursing home staffing."
+}
