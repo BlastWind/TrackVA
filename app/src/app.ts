@@ -39,8 +39,8 @@ const BODIES: BodyName[] = ['House', 'Senate'];
 const BODY_TITLE: Record<BodyName, string> = { House: 'Del.', Senate: 'Sen.' };
 const ROLE: Record<BodyName, string> = { House: 'your delegate', Senate: 'your senator' };
 let pin = readPin();
-let showAll = false; // uncontested bills in the matrix
-let withCommittee = false; // bills decided in committee in the matrix
+let showAll = true; // uncontested bills in the matrix: shown by default (the user: compare all, filter later)
+let withCommittee = true; // bills decided in committee in the matrix: shown by default (the user: compare all, filter later)
 let sort: Sort = 'name';
 
 const flat = (kid: Kid): (Node | string)[] => (Array.isArray(kid) ? kid.flatMap(flat) : kid == null || kid === false ? [] : [kid]);

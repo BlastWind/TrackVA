@@ -26,7 +26,7 @@ The datasets are built with AI help, not only displayed with it. There are two l
 - write the loader, the matching rule or the labelling method,
 - run it, measure it, and say where it is wrong.
 
-Finding topics is the model case: group bills into subjects, propose the questions on which bills pull opposite ways, keep only questions with real bills at both ends, check against roll calls (`plan.md`, "How axes are found"). The same pattern applies to matching donors across spellings, linking a PAC to the organization behind it, tagging donors by industry, labelling which end of a topic a bill moves toward, and spotting gaps in the record. If a cell needs a dataset or an algorithm nobody has named yet, propose one.
+Finding topics is the model case: group bills into subjects, propose the questions on which bills pull opposite ways, keep every question (one-sided ones included: the user dropped the keep rule on 2026-12-18), check against roll calls (`plan.md`, "How axes are found"). The same pattern applies to matching donors across spellings, linking a PAC to the organization behind it, tagging donors by industry, labelling which end of a topic a bill moves toward, and spotting gaps in the record. If a cell needs a dataset or an algorithm nobody has named yet, propose one.
 
 ## Where the user is needed
 

@@ -171,7 +171,7 @@ Virginia items already known from Phase 0, as seeds:
 How axes are found. The original plan asked for automatic clustering and said no more. Proposed method, tried once on 2026 energy bills (results below the list):
 1. Subjects: group bills by text similarity, seeded by the LIS subject index and Code titles where they exist. (The 2026 subject index has only 110 rows, so it cannot be the only seed.)
 2. Axes: for each subject, a model reads the bills and proposes the questions on which bills pull in opposite directions, with both ends worded.
-3. Keep an axis if real bills sit at both ends, or if bills at one end drew contested votes. An area with bills at one end and no contested votes is a subject, not yet a question.
+3. No keep rule (decided by the user, 2026-12-18): every topic is shown and every member is compared on it, even when all its bills sit at one end and every vote was lopsided. Whether a topic has bills at both ends or contested votes is information for filters on the page, added later if wanted, not a gate on the topic list. (Earlier wording, superseded: keep an axis only if bills sit at both ends or bills at one end drew contested votes.)
 4. Use roll calls as a check, not as the source. If bills on one end of an axis draw unrelated voting coalitions, the axis is probably two axes. Do not derive axes from vote splits alone: that would define topics by party.
 5. A person approves each topic's name and end wording before it is shown. It is an editorial claim.
 6. Each session, assign new bills to existing topics first; cluster what is left over to propose new topics. Splits and merges keep the old IDs in history.
@@ -186,7 +186,7 @@ How many readers and raters. Decided by the user: one by default, and the agent 
 First test, 2026 energy bills (270 bills plus 20 controls; files in `data/axes/energy/`, report in `results_report.txt`):
 - Two independent model readers proposed nearly the same questions; they differed only on how finely to split two of them.
 - Two independent model raters then gave 285 of 290 bills identical topic and end assignments, with no bill placed at opposite ends, and left all 20 controls unassigned. Both raters are the same model, so this shows the wording can be applied consistently, not that the assignments are right. No person has checked them.
-- Only 5 of 27 candidate topics have at least two bills at each end. Most energy bills in a session pull one way; nobody files the opposite bill. Step 3 is therefore changed: keep a topic that has bills at one end if at least two of them drew contested floor votes (17 topics here). The other end stays named but may be empty in a given session.
+- Only 5 of 27 candidate topics have at least two bills at each end. Most energy bills in a session pull one way; nobody files the opposite bill. The other end stays named but may be empty in a given session. (This led to a keep rule, later dropped: see step 3.)
 - Roll calls cannot confirm a topic: any two contested votes in the set already line up strongly (0.73 House, 0.80 Senate). They can flag one. Two topics (costs recovered through rates; transmission line approval) show no alignment between end and vote, on three vote pairs each. Either those are cross-cutting questions or each is more than one question.
 - Not tested: grouping all bills into subjects automatically (the subject was picked by keyword), and labelling from bill text where a summary says only that a figure is "amended".
 - Known faults in the merged list: one catch-all topic (utility planning and reporting duties), and bill groups left without a topic (solar canopies over parking, agrivoltaics, on-bill upgrade programs, landlord utility billing).
@@ -194,7 +194,7 @@ First test, 2026 energy bills (270 bills plus 20 controls; files in `data/axes/e
 Whole session, 2026 (run 2026-12-17/18, one reader and one rater per subject by the user's choice, nothing checked by a person):
 - 2,076 bills beyond energy were sorted into 26 subjects, read and rated. With energy: 460 draft topics in 27 subjects, 1,940 assignments on 1,479 bills.
 - Every assignment now says whether the topic is the bill's main purpose or a side provision. Side provisions (82) are listed and never counted in a member's score.
-- 79 topics have bills at both ends; 259 have a contested floor vote on a counted bill. The plan's keep rule (step 3) has not yet been applied to prune the rest.
+- 79 topics have bills at both ends; 259 have a contested floor vote on a counted bill. No topic is pruned for being one-sided (step 3).
 - Method, prompts, outputs and the weak points are in `data/axes/session2026/method/RUN.md`.
 
 **Subjects, decided by the user (2026-12-18):** a subject has many topics and a topic has exactly one subject. Where the same question was drafted under two subjects, one home subject is chosen and the copies are merged; each merge is the user's ruling.
@@ -241,11 +241,11 @@ Built, in `app/` (see `app/README.md` to build and run):
 
 Done on 2026-12-18, waiting on the user:
 - Directions: 562 tags on 423 topics, one rater by the user's choice (`data/axes/directions/METHOD.md`). Against the votes, D01, D03, D10 and D12 line up across subjects only through party: within each party the correlation is near zero. D02 and D09 point opposite ways in different subjects. The rest have too few votes. Ruling needed: may "votes predict votes" include party? Hand-check: `data/axes/directions/handcheck_60.csv`.
-- Keep rule applied to the topic list, nothing removed: 210 topics pass, 250 are "subject, not yet a question" (`data/axes/session2026/review/keep_rule.csv`). Ruling needed: hide the 250?
+- Keep rule: dropped by the user. All 460 topics stay and all are compared; one-sided or lopsided topics can be filtered on the page later.
 - Questions drafted under two subjects: 198 candidate pairs with one model's suggestion (54 same, 95 overlap, 49 different) in `data/axes/session2026/review/overlap_review.csv`. Ruling needed per pair.
 
 Next, in order. Items marked (ask) need the user's answer before they start.
-1. Act on the three rulings above once given.
+1. Act on the two rulings above once given.
 2. Funder merges: make the loader act on "same funder" rulings in `data/money/possible_same_funder.csv`. 17 pairs are ruled different; 502 are undecided in the file. (ask: the user's decisions on the rest; also how to fetch the Elections files given the 403)
 3. Use outcome and division in the views: hide near-unanimous votes by default (the "contested votes only" feature) and the "where bills die" view.
 4. Later: bill size, stages inside the subjects that have them, lobbying data, the redesign (GitHub as inspiration).
