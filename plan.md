@@ -197,6 +197,8 @@ Whole session, 2026 (run 2026-12-17/18, one reader and one rater per subject by 
 - 79 topics have bills at both ends; 259 have a contested floor vote on a counted bill. The plan's keep rule (step 3) has not yet been applied to prune the rest.
 - Method, prompts, outputs and the weak points are in `data/axes/session2026/method/RUN.md`.
 
+**Subjects, decided by the user (2026-12-18):** a subject has many topics and a topic has exactly one subject. Where the same question was drafted under two subjects, one home subject is chosen and the copies are merged; each merge is the user's ruling.
+
 **Names and IDs.** Every Legislator, Funder, Bill, Topic, Committee and district has a permanent ID. Names are labels in one table: ID, kind, name, in use from, in use to, jurisdiction, source. A rename adds a row and changes nothing else. This covers PAC versus sponsoring organization (the Funder is the organization), donor spellings, members who change chamber, renumbered committees and districts, and topic vocabulary that shifts ("data center", "high-load facility"). Deciding whether a new term is a rename or a change in meaning is a recorded, disputable ruling, not an automatic step.
 
 Decided by the user:
