@@ -48,3 +48,11 @@ files: `committee_member.csv`, `member_party.csv`, `unmatched_members.csv`, `pos
 name "research-client", one a second) was answered 403 by the site's CDN (Akamai), including the folder root.
 The same requests succeeded on 2026-12-17. Per the standing rule the agent stopped; nothing was saved and the
 refused requests were not added to fetch_log.csv.
+
+2026-12-18 rerun: the user ran `scripts/money_fetch.py 2024_01 2026_12` on their own computer (the site refused the
+cloud session, see above); all 68 requests answered 200 and are in `fetch_log.csv`. The build changed slightly from
+the 2026-12-17 run, as expected from a source refreshed daily: 54 more contributions ($33,240 more), 44 more report
+versions, 5,336 more Schedule A rows read, 11 fewer funder groups. Lines dropped as dated outside the period rose by
+1,462, which was not looked into. The 17 "different funder" rulings were kept, and the same 524 pairs are listed.
+The Schedule G self-check was skipped because `2025_07/ScheduleG.csv` was not on that machine; `money_fetch.py` now
+fetches it.
