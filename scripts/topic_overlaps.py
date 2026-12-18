@@ -4,7 +4,9 @@ The plan (2026-12-18): a topic has exactly one subject; where the same question 
 the user picks one home subject and the copies are merged. This script only finds candidates, cheaply:
   - shared bills: the two topics, in different subjects, hold at least one bill in common;
   - wording: the questions share at least 30% of their content words (Jaccard), with no bill in common.
-Nothing is merged here. Output: data/axes/session2026/review/overlap_candidates.csv
+Nothing is merged here. Output: data/axes/session2026/review/overlap_candidates.csv. If a model's suggestions
+exist (review/overlap_suggestions.csv, see review/method/overlap_prompt.md), they are joined into
+review/overlap_review.csv with an empty column for the user's ruling.
 
 Usage: python3 -I scripts/topic_overlaps.py <repo root>
 """
@@ -62,6 +64,21 @@ def main(root):
         w.writeheader()
         w.writerows(rows)
     print(f"{len(rows)} candidate pairs ({sum(1 for r in rows if r['shared_bills'])} share a bill)")
+    sugg = out / "overlap_suggestions.csv"
+    if sugg.exists():
+        with open(sugg, encoding="utf-8", newline="") as f:
+            by_pair = {r["pair"]: r for r in csv.DictReader(f)}
+        assert set(by_pair) == {r["pair"] for r in rows}, "suggestions do not match the candidate pairs"
+        order = {"same": 0, "overlap": 1, "different": 2}
+        review = [dict(r, model_suggestion=by_pair[r["pair"]]["suggestion"], model_home_subject=by_pair[r["pair"]]["home_subject"],
+                       model_ends=by_pair[r["pair"]]["ends"], model_reason=by_pair[r["pair"]]["reason"],
+                       **{"your_ruling (same: merge into which subject / overlap: keep both / different)": ""}) for r in rows]
+        review.sort(key=lambda r: (order[r["model_suggestion"]], r["pair"]))
+        with open(out / "overlap_review.csv", "w", encoding="utf-8", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=list(review[0]), lineterminator="\n")
+            w.writeheader()
+            w.writerows(review)
+        print("overlap_review.csv:", ", ".join(f"{k} {sum(1 for r in review if r['model_suggestion'] == k)}" for k in order))
 
 
 def _selfcheck():

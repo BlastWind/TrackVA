@@ -229,25 +229,30 @@ The user changed the front door. Earlier text in this plan says the front door i
 
 First slice: the 2026 regular session and the energy topics only. SQLite database built by Python loaders, which also write the page's data as JSON files; a small TypeScript server serves those files and does the address lookup; the page is TypeScript with no framework yet. Floor votes on final passage only; committee votes, money, news and other sessions come later. Topics and assignments are shown as drafts with how they were made (for example "agreed by two raters, not checked by a person").
 
-## Where things stand and next steps (2026-12-18)
+## Where things stand and next steps (2026-12-18, second update)
 
 Built, in `app/` (see `app/README.md` to build and run):
 - Topics for the whole 2026 session: 460 draft topics in 27 subjects, 1,940 assignments on 1,479 bills, each marked main or secondary. One reader and one rater; nothing checked by a person.
 - Votes: 1,527 final passage roll calls and 3,350 committee and subcommittee roll calls.
-- Campaign money: itemised contributions, 2024-01 to 2026-12, for all 148 members; a page per funder.
-- Find-my-legislator by address.
-- Nobody has yet looked at the page in a browser. The look is a placeholder.
+- Bill outcome for every assigned bill, from its history lines: became law 664, died in committee 396, continued then left in committee 262, incorporated 72, vetoed 28, withdrawn by its patron 21, stricken from the docket 17, died in conference 12, defeated on the floor 7. Agrees with Bills.csv's own Approved, Vetoed and Failed flags on all 1,479. Shown under each bill on the topic page, with the line it came from.
+- How divided each roll call was, from members' parties: near-unanimous (the existing 10% rule), party-line (each party at least 90% one way, opposite ways), split across parties. Final passage: 759, 493, 275. Shown beside every tally. The 90% cut-off is the agent's choice, not yet the user's.
+- Campaign money: itemised contributions, 2024-01 to 2026-12, for all 148 members; a page per funder. Not rebuilt on 2026-12-18: the Department of Elections bulk site answered 403 (an Akamai refusal page) to the approved generic client name from the cloud session, so per the standing rule the agent stopped. The build now runs without those files and takes parties from `data/money/member_party.csv`.
+- Find-my-legislator by address. The topic page was looked at in a headless browser (no errors); the look is still a placeholder.
+
+Done on 2026-12-18, waiting on the user:
+- Directions: 562 tags on 423 topics, one rater by the user's choice (`data/axes/directions/METHOD.md`). Against the votes, D01, D03, D10 and D12 line up across subjects only through party: within each party the correlation is near zero. D02 and D09 point opposite ways in different subjects. The rest have too few votes. Ruling needed: may "votes predict votes" include party? Hand-check: `data/axes/directions/handcheck_60.csv`.
+- Keep rule applied to the topic list, nothing removed: 210 topics pass, 250 are "subject, not yet a question" (`data/axes/session2026/review/keep_rule.csv`). Ruling needed: hide the 250?
+- Questions drafted under two subjects: 198 candidate pairs with one model's suggestion (54 same, 95 overlap, 49 different) in `data/axes/session2026/review/overlap_review.csv`. Ruling needed per pair.
 
 Next, in order. Items marked (ask) need the user's answer before they start.
-1. Bill outcome (became law, vetoed, died in committee, and so on) and how divided each roll call was (near-unanimous, party-line, cross-party split). Computed from files already held; no labelling. (ask: go-ahead)
-2. Tag the 460 topics with the 16 directions and test each against the votes; ship a hand-check sample. (ask: how many raters)
-3. Prune the topic list: apply the keep rule to the 381 one-sided topics; list the questions drafted under two subjects for the user to rule on.
-4. Funder merges: make the loader act on "same funder" rulings in `data/money/possible_same_funder.csv`. 17 pairs are ruled different; 502 are undecided in the file. (ask: the user's decisions on the rest)
-5. Later: bill size, stages inside the subjects that have them, lobbying data, the redesign (GitHub as inspiration).
+1. Act on the three rulings above once given.
+2. Funder merges: make the loader act on "same funder" rulings in `data/money/possible_same_funder.csv`. 17 pairs are ruled different; 502 are undecided in the file. (ask: the user's decisions on the rest; also how to fetch the Elections files given the 403)
+3. Use outcome and division in the views: hide near-unanimous votes by default (the "contested votes only" feature) and the "where bills die" view.
+4. Later: bill size, stages inside the subjects that have them, lobbying data, the redesign (GitHub as inspiration).
 
 For the user, at any time:
 - Look at the app in a browser and say what is broken.
-- Hand-checks: `data/axes/session2026/final/handcheck_60.csv` (the most useful), `data/axes/energy/final/handcheck_40.csv`, `data/money/handcheck_funders.csv`, `data/partB/handcheck_50.csv`.
+- Hand-checks: `data/axes/session2026/final/handcheck_60.csv` (the most useful), `data/axes/directions/handcheck_60.csv`, `data/axes/energy/final/handcheck_40.csv`, `data/money/handcheck_funders.csv`, `data/partB/handcheck_50.csv`.
 - Approve or reword topic names and ends before anything is published.
 - Rule on whether a Yes on "continue to next session" in committee counts as a vote against the bill (it does today).
 

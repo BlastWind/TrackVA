@@ -125,16 +125,34 @@ def motion_kind(desc):
 OUTCOME_LINES = [
     (r"approved by governor\s*-\s*chapter", "became law"),
     (r"without (the )?governor'?s signature|notwithstanding the objections", "became law"),
+    (r"^assigned chapter \d+|^acts of assembly chapter text( reprinted)? \(chap\d+\)", "became law"),
     (r"vetoed by (the )?governor", "vetoed"),
-    (r"^(left in committee|passed by indefinitely in|failed to report|tabled in|failed to recommend reporting)", "died in committee"),
-    (r"^continued to (next session|20\d\d) in", "continued to next session"),
+    (r"^(left in |passed by indefinitely in|failed to report|tabled in|failed to recommend reporting)", "died in committee"),
+    (r"^continued (to (next session|20\d\d) in|pursuant to)", "continued to next session"),
     (r"^stricken at (the )?request of (the )?patron", "withdrawn by its patron"),
     (r"^stricken from (the )?docket", "stricken from the docket"),
     (r"^incorporated (into|by)", "incorporated into another bill"),
-    (r"failed to pass from conference|conference report rejected", "died in conference"),
-    (r"^(defeated by|failed to pass in|failed to pass house|failed to pass senate)", "defeated on the floor"),
+    (r"failed to pass from conference|conference report rejected|conference report agreed to by each chamber \(failed\)", "died in conference"),
+    (r"^(read third time and )?defeated by (house|senate)|^failed to pass in (house|senate)", "defeated on the floor"),
 ]
-OUTCOMES = [o for _, o in OUTCOME_LINES]
+OUTCOMES = [o for _, o in OUTCOME_LINES] + ["continued, then left in committee"]
+
+
+def mdy(d):
+    """'2/18/2026' -> (2026, 2, 18); blank or odd -> (0, 0, 0), which sorts first."""
+    m = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{4})", d.strip())
+    return (int(m.group(3)), int(m.group(1)), int(m.group(2))) if m else (0, 0, 0)
+
+
+def carried_over_end(outcome, bill_row):
+    """History.csv stops at the summer; Bills.csv is newer. A bill continued to the next session that Bills.csv
+    marks Failed and Carried_over was later left in committee (data/findings/legislation.md): say so, and keep
+    Bills.csv's last action as the raw text. Returns (outcome, extra raw text)."""
+    if outcome == "continued to next session" and bill_row["Failed"].strip() == "Y" and bill_row["Carried_over"].strip() == "Y":
+        last = max((bill_row["Last_house_action_date"], bill_row["Last_house_action"]),
+                   (bill_row["Last_senate_action_date"], bill_row["Last_senate_action"]), key=lambda x: mdy(x[0]))
+        return "continued, then left in committee", f"Bills.csv last action: {last[1].strip()} ({last[0].strip()})"
+    return outcome, ""
 
 
 def bill_outcome(lines):
@@ -149,8 +167,8 @@ def bill_outcome(lines):
             if re.search(pattern, text.strip().lower()):
                 place = re.search(r"\b(?:in|by) ((?:[A-Z][\w,']*\s?(?:and |of |for )?)+)", text)
                 where = place.group(1).strip(" ,") if place and outcome not in ("became law", "vetoed") else ""
-                if outcome == "died in committee" and text.lower().startswith("left in committee"):
-                    where = text[len("left in committee"):].strip()
+                if outcome == "died in committee" and text.lower().startswith("left in "):
+                    where = re.sub(r"^left in (committee )?", "", text, flags=re.I).strip()
                 got = (outcome, ch, re.sub(r"\s*\(.*$", "", where), date, raw)
                 break
     return got
@@ -248,6 +266,9 @@ def build():
         roster = [(r["MBR_MBRNO"].strip(), r["MBR_NAME"]) for r in csv.DictReader(f)]
     reports = []
     for p in REPORTS:
+        if not p.exists():  # Department of Elections files not fetched: parties come from MONEY_PARTY alone
+            print(f"not found, skipped: {p.relative_to(W)}")
+            continue
         with open(p, encoding="cp1252", newline="") as f:
             reports += list(csv.DictReader(f))
 
@@ -355,8 +376,11 @@ def build():
         b = norm(r["Bill_id"])
         if b in bill_id:
             history.setdefault(b, []).append((r["History_date"], clean(r["History_description"])))
+    bill_rows = {norm(r["Bill_id"]): r for r in read_csv(LIS / "Bills.csv")}
     for b in numbers:
-        con.execute("INSERT INTO outcome VALUES (?,?,?,?,?,?,?)", (bill_id[b], JUR, *bill_outcome(history.get(b, []))))
+        outcome, ch, place, date, raw = bill_outcome(history.get(b, []))
+        outcome, extra = carried_over_end(outcome, bill_rows[b])
+        con.execute("INSERT INTO outcome VALUES (?,?,?,?,?,?,?)", (bill_id[b], JUR, outcome, ch, place, date, raw + ("; " + extra if extra else "")))
 
     con.executemany("INSERT INTO meta VALUES (?,?)", [
         ("session", SESSION_NAME), ("retrieved", RETRIEVED), ("source_name", "Virginia Legislative Information System (LIS)"),

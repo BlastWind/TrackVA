@@ -58,6 +58,17 @@ assert out(" Vetoed by Governor")[:3] == ("vetoed", "", "")
 assert out("H Stricken at request of Patron in General Laws (21-Y 0-N)")[0] == "withdrawn by its patron"
 assert out("H Incorporated by Finance (HB1)")[0] == "incorporated into another bill"
 assert out("H Read first time", "H Fiscal Impact Statement from Department of Planning and Budget (HB5)") == ("", "", "", "", "")
+assert out("H Passed in enrolled form (73-Y 25-N 0-A)", "Assigned Chapter 980 (effective 7/1/2026)")[0] == "became law"
+assert out(" Acts of Assembly Chapter text (CHAP0980)")[0] == "became law"
+assert out("S Different conference report agreed to by each chamber (failed)", "S Fiscal Impact Statement from X (SB1)")[0] == "died in conference"
+assert out("H Read third time and defeated by House (33-Y 64-N)")[:2] == ("defeated on the floor", "H")
+assert out("H Left in Labor and Commerce")[:3] == ("died in committee", "H", "Labor and Commerce")
+assert out("H Continued pursuant to House Rule 22 to 2027")[0] == "continued to next session"
+row = dict(Failed="Y", Carried_over="Y", Last_house_action="Left in Committee Rules", Last_house_action_date="11/17/2026",
+           Last_senate_action="Reported", Last_senate_action_date="2/9/2026")
+assert build_db.carried_over_end("continued to next session", row) == ("continued, then left in committee", "Bills.csv last action: Left in Committee Rules (11/17/2026)")
+assert build_db.carried_over_end("died in committee", row)[0] == "died in committee"
+assert build_db.mdy("2/9/2026") < build_db.mdy("11/17/2026") and build_db.mdy("") == (0, 0, 0)
 assert set(build_db.OUTCOMES) >= {"became law", "vetoed", "died in committee"}
 
 # How divided a roll call was.
