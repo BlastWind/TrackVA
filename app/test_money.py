@@ -61,6 +61,7 @@ assert match([row("Bill Doe", office="0.00", cname="Doe for Delegate")])[0][0]["
 assert match([row("Bill Doe"), row("Bill Doe", party="Republican", code="CC-2")])[0] == []  # two parties
 assert match([row("Bill Doe"), row("Bill Doe", d="12", code="CC-2")])[0] == []  # two committees, no shared district
 assert len(match([row("Bill Doe"), row("Bill Doe", d="12")])[0]) == 1  # one committee, two district numbers: one filer
+assert L.match_committees([("H0001", "JJ Doe")], [row("Jas Doe", office="")], {"CC-1": "H0001"})[0][0]["evidence"].startswith("confirmed by the user")
 both = L.match_committees([("H0001", "Ann Doe"), ("S0001", "Ann Doe")],
                           [row("Ann Doe"), row("Ann Doe", office="Senate", d="3", code="CC-2")])[0]
 assert {(x["lis_id"], x["committee_code"]) for x in both} == {("H0001", "CC-1"), ("S0001", "CC-2")}

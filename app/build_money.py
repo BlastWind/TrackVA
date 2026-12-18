@@ -221,7 +221,11 @@ def build():
     display = dict(con.execute("SELECT id, name FROM names WHERE kind = 'legislator' AND valid_to IS NULL"))
 
     # ---- step 2: committees to members
-    matches, unmatched = L.match_committees([(i, n) for i, n, _, _ in members], reports)
+    confirmed = {}  # the user's rulings on members the name rule would not match
+    if (OUT / "confirmed_committees.csv").exists():
+        with open(OUT / "confirmed_committees.csv", encoding="utf-8", newline="") as f:
+            confirmed = {r["committee_code"]: r["member_id"].split("-")[-1] for r in csv.DictReader(f)}
+    matches, unmatched = L.match_committees([(i, n) for i, n, _, _ in members], reports, confirmed)
     owner = {}
     for x in matches:
         assert x["committee_code"] not in owner, f"{x['committee_code']} matched two members"

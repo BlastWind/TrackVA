@@ -80,7 +80,7 @@ def name_rule(member_name, candidate_name):
     return ""
 
 
-def match_committees(members, reports):
+def match_committees(members, reports, confirmed=None):
     """members: [(lis_id, name)]; reports: Report.csv rows. Returns (matches, unmatched).
     matches: [{lis_id, committee_code, committee_name, party, district, chamber, evidence, rows}];
     unmatched: [{lis_id, name, reason}].
@@ -91,9 +91,10 @@ def match_committees(members, reports):
     no number in common may be two people). Any disagreement leaves the member unmatched. The district
     reported is the most common one on own-chamber rows of the latest report year, blank on a tie. A committee that matches two member ids goes to
     the one whose chamber is the committee's (one person who sat in both chambers has two LIS ids)."""
+    confirmed = confirmed or {}  # {committee code: lis_id}: matches a person ruled on, which the name rule refused
     coms = {}
     for r in reports:
-        ch = chamber(r["OfficeSought"], r["CommitteeName"])
+        ch = chamber(r["OfficeSought"], r["CommitteeName"]) or confirmed.get(r["CommitteeCode"], "")[:1]
         if r["CommitteeType"] != "Candidate Campaign Committee" or not ch or not r["CandidateName"].strip():
             continue
         c = coms.setdefault(r["CommitteeCode"], {"names": set(), "cnames": set(), "parties": set(), "ch": set(),
@@ -112,6 +113,9 @@ def match_committees(members, reports):
             rules = sorted({name_rule(name, n) for n in c["names"]} - {""})
             if rules:
                 hits[lis_id][code] = rules[0]
+    for code, lis_id in confirmed.items():
+        if code in coms:
+            hits[lis_id][code] = "confirmed by the user"
     # one person, two LIS ids: the committee goes to the id of its own chamber
     owners = defaultdict(list)
     for lis_id, d in hits.items():
