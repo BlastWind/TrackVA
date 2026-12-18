@@ -199,6 +199,16 @@ Whole session, 2026 (run 2026-12-17/18, one reader and one rater per subject by 
 
 **Subjects, decided by the user (2026-12-18):** a subject has many topics and a topic has exactly one subject. Where the same question was drafted under two subjects, one home subject is chosen and the copies are merged; each merge is the user's ruling.
 
+**Directions across subjects (list approved by the user for testing, 2026-12-18; not yet run).** Besides its subject, a topic can carry direction tags that cut across subjects. One tag covers both ends: it names the direction and which side end A is on. A topic may have none or several. The 16 to test:
+1. Rules on businesses: adds / removes. 2. Rules on individuals: adds / removes. 3. Rules on government itself: adds / removes.
+4. Who decides: state / locality. 5. Who decides: agency discretion / fixed in statute. 6. Public spending: more / less.
+7. Taxes: raises or ends a break / cuts or adds a break. 8. Criminal penalty: harsher / lighter. 9. Disclosure: more / less.
+10. Eligibility for a benefit or right: more people / fewer. 11. Required / left optional.
+12. Who bears a cost: tenant, patient, worker or customer / landlord, insurer, employer or utility (wording to be made plainer).
+13. Technology: allowed until shown harmful / restricted until shown safe. 14. Expert authority: follows the expert body / leaves it to the individual or elected body.
+15. Growth / preservation. 16. Protects licensed or established players / opens the field.
+A direction is kept only if it has topics on both sides in several subjects and votes on one subject's tagged topics predict votes on another's. Ideology names (libertarian, conservative and so on) are never attached to a member; at most they are a lens a reader chooses. "Who is affected" as a separate label was considered and dropped by the user (direction 12 covers it). Other facets discussed, not built: bill outcome and how divided a roll call was (both computed, no labelling), bill size, stage within a subject.
+
 **Names and IDs.** Every Legislator, Funder, Bill, Topic, Committee and district has a permanent ID. Names are labels in one table: ID, kind, name, in use from, in use to, jurisdiction, source. A rename adds a row and changes nothing else. This covers PAC versus sponsoring organization (the Funder is the organization), donor spellings, members who change chamber, renumbered committees and districts, and topic vocabulary that shifts ("data center", "high-load facility"). Deciding whether a new term is a rename or a change in meaning is a recorded, disputable ruling, not an automatic step.
 
 Decided by the user:
