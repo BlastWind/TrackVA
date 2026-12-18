@@ -43,3 +43,8 @@ The member list comes from `app/trackva.db` (table `member`, built by `app/build
 Files here, all written by `app/build_money.py` except `fetch_log.csv` (`scripts/money_fetch.py`) and the two `.md`
 files: `committee_member.csv`, `member_party.csv`, `unmatched_members.csv`, `possible_same_funder.csv`,
 `handcheck_funders.csv`, `inspection_sample_50.csv`, `measurements.json`.
+
+2026-12-18: from a new cloud session, every request to apps.elections.virginia.gov (the same files, the same client
+name "research-client", one a second) was answered 403 by the site's CDN (Akamai), including the folder root.
+The same requests succeeded on 2026-12-17. Per the standing rule the agent stopped; nothing was saved and the
+refused requests were not added to fetch_log.csv.
