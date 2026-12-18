@@ -187,3 +187,10 @@ Congress / Virginia ...", "Friends of", "to elect": candidate; "PAC", a word end
 - Checked before running (the raw files are on the user's machine): the 480 rulings join 416 ids into 148
   funders, and no "different" pair lands in one group. The effect on totals is measured when the user reruns the
   build (`funders_merged_by_user_ruling`, `funder_groups_after_merges` in `measurements.json`).
+- The 27 held-back pairs were decided on 2026-12-18 by the agent with a general web search, at the user's request
+  (the user asked for Google; the search tool available was a general web search). Result: 4 same (VEA Fund,
+  strong; Emily's List Mid Atlantic, Sentara Health Plus, Mid-Atlantic Trades Association, weak), 23 different.
+  Each row of `held_back_pairs_2026-12-18.csv` has the decision, a confidence (strong / medium / weak, the agent's
+  own word, not an accuracy rate), the evidence link and an empty column for the user's check. Parent-company
+  links (Amazon, McGuireWoods, SEIU and 32BJ) are not merges; they belong to the PAC-to-organization link, not built.
+  With these, the rulings join 420 ids into 149 funders.
