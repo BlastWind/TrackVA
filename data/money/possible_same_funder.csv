@@ -1,5 +1,5 @@
 funder_a_id,name_a,kind_a,total_a,funder_b_id,name_b,kind_b,total_b,why_listed,same_funder_your_decision
-funder-5dc77a0804,Virginia House Democratic Caucus,political committee,12993000.0,funder-a20525124a,Virginia Senate Democratic Caucus,political committee,292500.0,similar spelling (0.89),
+funder-5dc77a0804,Virginia House Democratic Caucus,political committee,12993000.0,funder-a20525124a,Virginia Senate Democratic Caucus,political committee,292500.0,similar spelling (0.89),"different (user, 2026-12-17)"
 funder-af132f4efa,Dominion Energy Inc. Political Action Committee,political committee,5652959.18,funder-16dc438dd6,Dominion Energy Inc. Political Action Committee - Virginia,political committee,3112500.0,one name begins with the other,
 funder-af132f4efa,Dominion Energy Inc. Political Action Committee,political committee,5652959.18,funder-4807d7add1,Dominion Energy Inc. Political Action Committee VA,political committee,222500.0,one name begins with the other,
 funder-af132f4efa,Dominion Energy Inc. Political Action Committee,political committee,5652959.18,funder-221cf90130,Dominion Energy Inc. Political Action,political committee,146000.0,one name begins with the other,
@@ -82,7 +82,7 @@ funder-08f1f4413c,Amazon.com Services LLC,business or organisation,220500.0,fund
 funder-08f1f4413c,Amazon.com Services LLC,business or organisation,220500.0,funder-5c35205cc5,Amazon.com Service LLC,business or organisation,500.0,similar spelling (0.97),
 funder-9cb7f9b885,Virginia Cable Political Action Committee,political committee,220000.0,funder-08a7b1158b,Virginia Cable Telecommunications Association,political committee,54000.0,one name begins with the other,
 funder-9cb7f9b885,Virginia Cable Political Action Committee,political committee,220000.0,funder-4baccb506e,Virginia Cable Telecommunications Association (VCTA PAC),political committee,14500.0,one name begins with the other,
-funder-9cb7f9b885,Virginia Cable Political Action Committee,political committee,220000.0,funder-dd20950a28,Virginia Chamber Political Action Committee,political committee,8000.0,similar spelling (0.87),
+funder-9cb7f9b885,Virginia Cable Political Action Committee,political committee,220000.0,funder-dd20950a28,Virginia Chamber Political Action Committee,political committee,8000.0,similar spelling (0.87),"different (user, 2026-12-17)"
 funder-9cb7f9b885,Virginia Cable Political Action Committee,political committee,220000.0,funder-953c46cc82,Virginia Cable Telecommunications Association PAC (VCTA PAC),political committee,6500.0,one name begins with the other,
 funder-9cb7f9b885,Virginia Cable Political Action Committee,political committee,220000.0,funder-cd96a3c061,Virginia Cable Telecommuniction Association,business or organisation,2500.0,one name begins with the other,
 funder-9cb7f9b885,Virginia Cable Political Action Committee,political committee,220000.0,funder-4102cfd4b5,Virginia Cable Politcal Action Committee,business or organisation,1500.0,one name begins with the other,
@@ -179,11 +179,11 @@ funder-8404209be7,Allen Allen Allen & Allen,business or organisation,113000.0,fu
 funder-8404209be7,Allen Allen Allen & Allen,business or organisation,113000.0,funder-6299dcbc8e,Allen Allen,business or organisation,2500.0,one name begins with the other,
 funder-8404209be7,Allen Allen Allen & Allen,business or organisation,113000.0,funder-8faea4fe57,"Allen, Allen, & Allen",business or organisation,2500.0,similar spelling (0.88),
 funder-6d95292df4,Virginia Transportation Construction Alliance,political committee,113000.0,funder-32e5923594,Virginia Transportation Construction Alliance Political Action Committee (VTCA PAC),political committee,1000.0,one name begins with the other,
-funder-edd95830e9,Virginia Sheriffs' Association,political committee,112700.0,funder-08a6312634,Virginia Spirits Association,business or organisation,16500.0,similar spelling (0.88),
+funder-edd95830e9,Virginia Sheriffs' Association,political committee,112700.0,funder-08a6312634,Virginia Spirits Association,business or organisation,16500.0,similar spelling (0.88),"different (user, 2026-12-17)"
 funder-edd95830e9,Virginia Sheriffs' Association,political committee,112700.0,funder-3c8a0897fb,Virginia Sheriffs Assn,business or organisation,11500.0,similar spelling (0.86),
 funder-edd95830e9,Virginia Sheriffs' Association,political committee,112700.0,funder-a4e78578bf,Virginia Sheriffs PAC,political committee,3500.0,one name begins with the other,
 funder-edd95830e9,Virginia Sheriffs' Association,political committee,112700.0,funder-d00d3a0f90,Virginia Sherriff's Association,political committee,2500.0,similar spelling (0.98),
-funder-edd95830e9,Virginia Sheriffs' Association,political committee,112700.0,funder-17c4526fcc,Virginia Spirits Assocition,business or organisation,1500.0,similar spelling (0.86),
+funder-edd95830e9,Virginia Sheriffs' Association,political committee,112700.0,funder-17c4526fcc,Virginia Spirits Assocition,business or organisation,1500.0,similar spelling (0.86),"different (user, 2026-12-17)"
 funder-edd95830e9,Virginia Sheriffs' Association,political committee,112700.0,funder-ab914ce012,Virginia Sheriff Association,business or organisation,750.0,similar spelling (0.98),
 funder-edd95830e9,Virginia Sheriffs' Association,political committee,112700.0,funder-c9c6835570,Virginia Sheriffs Association Political Action Committee (PAC 12-00056),political committee,500.0,one name begins with the other,
 funder-edd95830e9,Virginia Sheriffs' Association,political committee,112700.0,funder-35aadaa8a0,Virginia Sheriff's Assoction PAC,political committee,500.0,similar spelling (0.96),
@@ -210,7 +210,7 @@ funder-b67f3d9f2e,The American Electric Power Company,political committee,101500
 funder-b67f3d9f2e,The American Electric Power Company,political committee,101500.0,funder-f85a57b8d6,American Electric Power Co. Virginia Committee for Responsible Government,business or organisation,4000.0,one name begins with the other,
 funder-b67f3d9f2e,The American Electric Power Company,political committee,101500.0,funder-df8b8322da,The American Electric Power Company - VA Committee for Responsible Government,business or organisation,2500.0,one name begins with the other,
 funder-b67f3d9f2e,The American Electric Power Company,political committee,101500.0,funder-7f6eab9713,American Electric Power - VA Committe for Responsible Growth,business or organisation,1000.0,one name begins with the other,
-funder-5dc89c1c3e,Virginia Association of Health Plans PAC,political committee,99500.0,funder-394569675e,Virginia Association of Realtors,political committee,28000.0,similar spelling (0.85),
+funder-5dc89c1c3e,Virginia Association of Health Plans PAC,political committee,99500.0,funder-394569675e,Virginia Association of Realtors,political committee,28000.0,similar spelling (0.85),"different (user, 2026-12-17)"
 funder-5dc89c1c3e,Virginia Association of Health Plans PAC,political committee,99500.0,funder-244fa0f714,Virginia Assocation of Health Plans,business or organisation,500.0,similar spelling (0.99),
 funder-5dc89c1c3e,Virginia Association of Health Plans PAC,political committee,99500.0,funder-612e9a3296,Virginia Association of Healthcare Plans PAC,political committee,500.0,similar spelling (0.95),
 funder-5dc89c1c3e,Virginia Association of Health Plans PAC,political committee,99500.0,funder-7b6cb0fffe,Virginia Association of Heath Plans PAC,political committee,500.0,similar spelling (0.99),
@@ -293,8 +293,8 @@ funder-fd7d6304aa,Virginia Society of Anesthesiologists PAC,political committee,
 funder-fd7d6304aa,Virginia Society of Anesthesiologists PAC,political committee,70000.0,funder-844f0dabac,Virginia Society of Anethesiologists PAC,political committee,4000.0,similar spelling (0.99),
 funder-a28881a9e1-1,Marvin W. Gilliam,individual,70000.0,funder-6b8e7827a5-1,Marvin W. Gilliam Jr.,individual,20000.0,one name begins with the other,
 funder-a28881a9e1-1,Marvin W. Gilliam,individual,70000.0,funder-a28881a9e1-2,Marvin W. Gilliam,individual,15000.0,"same name, different ZIP code",
-funder-331e3364ef-1,Christopher Clemente,individual,70000.0,funder-8cc8d1b1c1-2,Christopher Leyen,individual,250.0,similar spelling (0.86),
-funder-331e3364ef-1,Christopher Clemente,individual,70000.0,funder-8cc8d1b1c1-1,Christopher Leyen,individual,200.0,similar spelling (0.86),
+funder-331e3364ef-1,Christopher Clemente,individual,70000.0,funder-8cc8d1b1c1-2,Christopher Leyen,individual,250.0,similar spelling (0.86),"different (user, 2026-12-17)"
+funder-331e3364ef-1,Christopher Clemente,individual,70000.0,funder-8cc8d1b1c1-1,Christopher Leyen,individual,200.0,similar spelling (0.86),"different (user, 2026-12-17)"
 funder-9309c5eb15,Washington Gas Light Company PAC,political committee,69800.0,funder-fd1a875671,Washington Gas,political committee,8000.0,one name begins with the other,
 funder-9309c5eb15,Washington Gas Light Company PAC,political committee,69800.0,funder-a83c2be6dd,Washington Gas Light Company/SEMCO Energy,business or organisation,1000.0,one name begins with the other,
 funder-9309c5eb15,Washington Gas Light Company PAC,political committee,69800.0,funder-2a1fd395a8,Washington Gas Light Company/SEMCO Energy Employee Political Action Committee,political committee,1000.0,one name begins with the other,
@@ -308,9 +308,9 @@ funder-3de6b3a36e,Virginia Bankers Association PAC,political committee,67000.0,f
 funder-3de6b3a36e,Virginia Bankers Association PAC,political committee,67000.0,funder-aa4a45ee8e,Virginia Bankers Assoc State PAC,political committee,2500.0,similar spelling (0.86),
 funder-3de6b3a36e,Virginia Bankers Association PAC,political committee,67000.0,funder-00650c98e8,Virginia Bankers Associations State PAC,political committee,2000.0,similar spelling (0.89),
 funder-3de6b3a36e,Virginia Bankers Association PAC,political committee,67000.0,funder-9cc793d1ab,Virginia Bankers Association PAC (Virginia BankPAC),political committee,1500.0,one name begins with the other,
-funder-3de6b3a36e,Virginia Bankers Association PAC,political committee,67000.0,funder-cd4ceb9bd1,Virginia Loggers Association,political committee,1250.0,similar spelling (0.86),
+funder-3de6b3a36e,Virginia Bankers Association PAC,political committee,67000.0,funder-cd4ceb9bd1,Virginia Loggers Association,political committee,1250.0,similar spelling (0.86),"different (user, 2026-12-17)"
 funder-3de6b3a36e,Virginia Bankers Association PAC,political committee,67000.0,funder-6925496700,Virginia Bankers Association State (PAC-12-00747),political committee,1000.0,one name begins with the other,
-funder-3de6b3a36e,Virginia Bankers Association PAC,political committee,67000.0,funder-452674b6df,Virginia Mortgage Bankers Association Political Action Committee,political committee,500.0,similar spelling (0.86),
+funder-3de6b3a36e,Virginia Bankers Association PAC,political committee,67000.0,funder-452674b6df,Virginia Mortgage Bankers Association Political Action Committee,political committee,500.0,similar spelling (0.86),"different (user, 2026-12-17)"
 funder-7d63e56a18,Anheuser Busch Companies,political committee,65750.0,funder-0d2b09841e,Anheuser Busch Compaines,business or organisation,1000.0,similar spelling (0.96),
 funder-c86566b1ae,Virginia AFL-CIO,business or organisation,65100.0,funder-1a44cc6b8a,Virginia AFL-CIO Political Expenditures Fund,business or organisation,27320.0,one name begins with the other,
 funder-c86566b1ae,Virginia AFL-CIO,business or organisation,65100.0,funder-20b8ad9650,Virginia A.F.L - C.I.O,business or organisation,6000.0,similar spelling (0.89),
@@ -396,7 +396,7 @@ funder-8358102c3c,Virginia Dental Association,political committee,48250.0,funder
 funder-8358102c3c,Virginia Dental Association,political committee,48250.0,funder-12563adce9,Virginia Dental Association Exempt Functions Account H,business or organisation,5000.0,one name begins with the other,
 funder-8358102c3c,Virginia Dental Association,political committee,48250.0,funder-b5b6ab0d55,Virginia Dental Association PAC-S (VADPAC-S),political committee,3500.0,one name begins with the other,
 funder-8358102c3c,Virginia Dental Association,political committee,48250.0,funder-aad7dc1711,Virginia Dental Association (VAD-PAC),political committee,2000.0,one name begins with the other,
-funder-8358102c3c,Virginia Dental Association,political committee,48250.0,funder-cc89297c0c,Virginia Hospital Association PAC,political committee,2000.0,similar spelling (0.86),
+funder-8358102c3c,Virginia Dental Association,political committee,48250.0,funder-cc89297c0c,Virginia Hospital Association PAC,political committee,2000.0,similar spelling (0.86),"different (user, 2026-12-17)"
 funder-3e4cc6cba6,"Associated Distributors, LLC",business or organisation,48000.0,funder-3ea7eb19d0,Associated Distributors LLC dba Breakthru Beverage Virginia,business or organisation,3000.0,one name begins with the other,
 funder-3e4cc6cba6,"Associated Distributors, LLC",business or organisation,48000.0,funder-2dd3f828e3,Associated Distributors dba Breakthru Beverage Virginia,business or organisation,2500.0,one name begins with the other,
 funder-3e4cc6cba6,"Associated Distributors, LLC",business or organisation,48000.0,funder-36d4489cc6,"Associated Distributors, LLC - Breakthru Beverage Va",business or organisation,1500.0,one name begins with the other,
@@ -423,7 +423,7 @@ funder-8cd83b2a11,CWA - COPE PCC,business or organisation,44500.0,funder-1dbde59
 funder-a9d6b1a8af,Northern Virginia Electric Cooperative,business or organisation,44000.0,funder-8b7faa192a,Northern Virginia Electric Cooperative (NOVEC),business or organisation,2000.0,one name begins with the other,
 funder-a9d6b1a8af,Northern Virginia Electric Cooperative,business or organisation,44000.0,funder-07e51d4adb,Northern Virginia Electric Cooperation,business or organisation,1500.0,similar spelling (0.95),
 funder-a9d6b1a8af,Northern Virginia Electric Cooperative,business or organisation,44000.0,funder-6d773896fd,Northern Virginia Electric Co-Op,business or organisation,1500.0,similar spelling (0.89),
-funder-04dc6a4e03,Virginia Society of CPAs PAC,political committee,43500.0,funder-f3219e77dc,Virginia Society of AIA PAC,political committee,5000.0,similar spelling (0.89),
+funder-04dc6a4e03,Virginia Society of CPAs PAC,political committee,43500.0,funder-f3219e77dc,Virginia Society of AIA PAC,political committee,5000.0,similar spelling (0.89),"different (user, 2026-12-17)"
 funder-04dc6a4e03,Virginia Society of CPAs PAC,political committee,43500.0,funder-a93103603c,Virginia Society of CPA PAC,political committee,1000.0,similar spelling (0.98),
 funder-f08f5bceec,Republic Services,business or organisation,43000.0,funder-99b875a8e6,Republic Services Le03-Awin Management Inc,business or organisation,4250.0,one name begins with the other,
 funder-f08f5bceec,Republic Services,business or organisation,43000.0,funder-ae1a50fab8,Republic Services - AWIN Management Inc,business or organisation,2500.0,one name begins with the other,
@@ -437,13 +437,13 @@ funder-ea1b5d6bcb,Virginia Land Title Association PAC,political committee,41600.
 funder-ea1b5d6bcb,Virginia Land Title Association PAC,political committee,41600.0,funder-0e392b8af0,Virginia Land Title Association PAC Account,political committee,2500.0,one name begins with the other,
 funder-ea1b5d6bcb,Virginia Land Title Association PAC,political committee,41600.0,funder-f874777a9e,Virginia Land Title Associaton,business or organisation,500.0,similar spelling (0.98),
 funder-ea1b5d6bcb,Virginia Land Title Association PAC,political committee,41600.0,funder-cc9fe112dd,Virginia Martitime Association,business or organisation,500.0,similar spelling (0.85),
-funder-7033dc3e01,Virginia Oil & Gas Association,political committee,41500.0,funder-69159c587d,Virginia Propane Gas Association PAC,political committee,2500.0,similar spelling (0.88),
-funder-7033dc3e01,Virginia Oil & Gas Association,political committee,41500.0,funder-0bba704e9d,Virginia Propane Gas Asscociation PAC,political committee,750.0,similar spelling (0.86),
+funder-7033dc3e01,Virginia Oil & Gas Association,political committee,41500.0,funder-69159c587d,Virginia Propane Gas Association PAC,political committee,2500.0,similar spelling (0.88),"different (user, 2026-12-17)"
+funder-7033dc3e01,Virginia Oil & Gas Association,political committee,41500.0,funder-0bba704e9d,Virginia Propane Gas Asscociation PAC,political committee,750.0,similar spelling (0.86),"different (user, 2026-12-17)"
 funder-7033dc3e01,Virginia Oil & Gas Association,political committee,41500.0,funder-2f651b60e0,Virginia Oil & Oil Gas Association,business or organisation,500.0,similar spelling (0.94),
 funder-ab33572426-2,Tom McInerney,individual,41500.0,funder-ab33572426-1,Tom McInerney,individual,37500.0,"same name, different ZIP code",
 funder-f52889d1b1,Roanoke Gas PAC,political committee,41000.0,funder-00ef6c95f7,Roanoke Gas Political Action Committe,political committee,1000.0,one name begins with the other,
 funder-622ada5ea9,"Altria client Service, LLC",business or organisation,41000.0,funder-1b28d69fd1,Altria Client Services LCC,business or organisation,500.0,similar spelling (0.89),
-funder-6926e147f0,Virginia Future PAC,political committee,40750.0,funder-cc5ccc55b3,Virginia Free,business or organisation,1600.0,similar spelling (0.86),
+funder-6926e147f0,Virginia Future PAC,political committee,40750.0,funder-cc5ccc55b3,Virginia Free,business or organisation,1600.0,similar spelling (0.86),"different (user, 2026-12-17)"
 funder-6926e147f0,Virginia Future PAC,political committee,40750.0,funder-442745ebc1,Virginia Futures PAC,political committee,500.0,similar spelling (0.97),
 funder-cbf4d8c603,Climate Cabinet PAC,political committee,40000.0,funder-bd810dbe42,Climate Cabinet Action,business or organisation,24500.0,one name begins with the other,
 funder-cbf4d8c603,Climate Cabinet PAC,political committee,40000.0,funder-e7b116585b,Climate Cabinet Action Fund,business or organisation,4000.0,one name begins with the other,
@@ -493,10 +493,10 @@ funder-05ced41e52,Home Builders Association of Virginia Build-PAC,political comm
 funder-05ced41e52,Home Builders Association of Virginia Build-PAC,political committee,34500.0,funder-aab04cad12,Home Builders Association of Virginia BuildPAC,political committee,5500.0,similar spelling (0.97),
 funder-05ced41e52,Home Builders Association of Virginia Build-PAC,political committee,34500.0,funder-62eb36d746,Home Builders Assocation of Virginia PAC,political committee,5000.0,similar spelling (0.91),
 funder-05ced41e52,Home Builders Association of Virginia Build-PAC,political committee,34500.0,funder-4f6d3f2851,Home Builders Association of Virginia PAC (HBAV Build-PAC),political committee,1000.0,similar spelling (0.91),
-funder-8ac70ce474,Virginia Radiology PAC,political committee,34500.0,funder-5d47b2ab83,Virginia Urology,business or organisation,1000.0,similar spelling (0.88),
+funder-8ac70ce474,Virginia Radiology PAC,political committee,34500.0,funder-5d47b2ab83,Virginia Urology,business or organisation,1000.0,similar spelling (0.88),"different (user, 2026-12-17)"
 funder-03a49e0e97,Vote Mama,political committee,34500.0,funder-3d094199f0,"Vote Mama Foundation, Inc",business or organisation,5500.0,one name begins with the other,
-funder-e594703aaf,Virginia Asphalt Association,political committee,34250.0,funder-08a6312634,Virginia Spirits Association,business or organisation,16500.0,similar spelling (0.86),
-funder-e594703aaf,Virginia Asphalt Association,political committee,34250.0,funder-cc89297c0c,Virginia Hospital Association PAC,political committee,2000.0,similar spelling (0.88),
+funder-e594703aaf,Virginia Asphalt Association,political committee,34250.0,funder-08a6312634,Virginia Spirits Association,business or organisation,16500.0,similar spelling (0.86),"different (user, 2026-12-17)"
+funder-e594703aaf,Virginia Asphalt Association,political committee,34250.0,funder-cc89297c0c,Virginia Hospital Association PAC,political committee,2000.0,similar spelling (0.88),"different (user, 2026-12-17)"
 funder-e594703aaf,Virginia Asphalt Association,political committee,34250.0,funder-5d9c151883,Virginia Asphalt Inc,business or organisation,1750.0,one name begins with the other,
 funder-e594703aaf,Virginia Asphalt Association,political committee,34250.0,funder-1b90825c09,Virginia Asphalt Assoc Inc,business or organisation,1500.0,similar spelling (0.88),
 funder-7904772430,Service Employees International Union,business or organisation,34000.0,funder-a206b9aff0,Service Employees International Union - Committee on Political Education,business or organisation,28000.0,one name begins with the other,
