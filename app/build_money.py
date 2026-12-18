@@ -57,6 +57,20 @@ def write_csv(path, cols, rows):
         w.writerows([r[c] for c in cols] if isinstance(r, dict) else r for r in rows)
 
 
+def keep_answers(path, cols, rows, keys):
+    """rows for a review file, with the person's answers (last column) carried over from the file already on
+    disk, matched on the key columns. Answered rows that are no longer proposed are kept at the end."""
+    rows = [[r[c] for c in cols] if isinstance(r, dict) else list(r) for r in rows]
+    if not path.exists():
+        return rows
+    with open(path, encoding="utf-8", newline="") as f:
+        old = {tuple(r[k] for k in keys): r for r in csv.DictReader(f) if r.get(cols[-1], "").strip()}
+    at = [cols.index(k) for k in keys]
+    for r in rows:
+        r[-1] = r[-1] or old.pop(tuple(str(r[i]) for i in at), {}).get(cols[-1], "")
+    return rows + [[r.get(c, "") for c in cols] for r in old.values()]
+
+
 def load_reports(folders):
     reports, bad = [], 0
     for fo in folders:
@@ -320,9 +334,10 @@ def build():
     # review files: fuzzy near-matches, my own 50-group inspection sample, 40 groups for the user
     named = {i: f for i, f in funders.items() if not f["small"]}
     near = near_matches(named)
-    write_csv(OUT / "possible_same_funder.csv",
-              ["funder_a_id", "name_a", "kind_a", "total_a", "funder_b_id", "name_b", "kind_b", "total_b", "why_listed",
-               "same_funder_your_decision"], near)
+    pair_cols = ["funder_a_id", "name_a", "kind_a", "total_a", "funder_b_id", "name_b", "kind_b", "total_b", "why_listed",
+                 "same_funder_your_decision"]
+    write_csv(OUT / "possible_same_funder.csv", pair_cols,
+              keep_answers(OUT / "possible_same_funder.csv", pair_cols, near, ["funder_a_id", "funder_b_id"]))
     m["possible_same_funder_pairs"] = len(near)
     show = lambda f: [f["id"], f["kind"], f["detail"], round(f["total"], 2), len(f["rows"]),
                       len({a["rep"]["CommitteeCode"] for a in f["rows"]}),
@@ -332,8 +347,9 @@ def build():
     inspect_ids = random.Random(20261218).sample(multi, min(50, len(multi)))
     write_csv(OUT / "inspection_sample_50.csv", cols, [show(named[i]) for i in inspect_ids])
     hand = random.Random(40).sample(sorted(named), min(40, len(named)))
-    write_csv(OUT / "handcheck_funders.csv", cols + ["status", "one_funder_your_judgment"],
-              [show(named[i]) + [STATUS, ""] for i in hand])
+    hand_cols = cols + ["status", "one_funder_your_judgment"]
+    write_csv(OUT / "handcheck_funders.csv", hand_cols,
+              keep_answers(OUT / "handcheck_funders.csv", hand_cols, [show(named[i]) + [STATUS, ""] for i in hand], ["funder_id"]))
 
     # ---- step 6: database
     con.executescript("DROP TABLE IF EXISTS funder; DROP TABLE IF EXISTS campaign_committee; "

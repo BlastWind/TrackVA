@@ -67,6 +67,14 @@ both = L.match_committees([("H0001", "Ann Doe"), ("S0001", "Ann Doe")],
 assert {(x["lis_id"], x["committee_code"]) for x in both} == {("H0001", "CC-1"), ("S0001", "CC-2")}
 assert L.chamber("HD") == "H" and L.chamber("SD") == "S" and L.chamber("Member School Board") == ""
 
+# A rebuild must not wipe a person's answers in a review file.
+import tempfile  # noqa: E402
+with tempfile.TemporaryDirectory() as d:
+    f = B.Path(d) / "r.csv"
+    B.write_csv(f, ["a", "b", "ans"], [["1", "2", "different"], ["3", "4", ""], ["9", "9", "same"]])
+    assert B.keep_answers(f, ["a", "b", "ans"], [["1", "2", ""], ["3", "4", ""], ["5", "6", ""]], ["a", "b"]) == \
+        [["1", "2", "different"], ["3", "4", ""], ["5", "6", ""], ["9", "9", "same"]]
+
 # After a build: the page data equals the database.
 assert B.DB.exists(), "run app/build_db.py and app/build_money.py first"
 con = sqlite3.connect(f"file:{B.DB}?mode=ro", uri=True)
