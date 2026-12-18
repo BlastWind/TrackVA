@@ -4,14 +4,19 @@
 type BodyName = 'House' | 'Senate';
 type End = 'A' | 'B' | 'mixed';
 type Cell = 'A' | 'B' | 'y' | 'n' | '-' | ''; // counted toward an end; vote on a mixed bill; did not vote; no vote recorded
+type Motion = 'report' | 'kill' | 'other'; // what a committee voted on; only report and kill have a direction
 interface Topic { id: string; question: string; end_a: string; end_b: string }
 interface TopicCard extends Topic { subject_id: string; bills: Record<End, number>; contested: Record<End, number> }
 interface Tally { yeas: number; nays: number; contested: boolean; date: string; history_raw: string; lis_url: string }
 interface Member { id: string; body: BodyName; party: string; district: string; name: string }
-interface Bill { id: string; number: string; title: string; lis_url: string; end: End; centrality: 'main' | 'secondary'; reason: string; votes: Partial<Record<BodyName, Tally>> }
-interface Chamber { bills: string[]; members: (Member & { cells: Cell[] })[] }
+interface CommitteeVote { body: BodyName; stage: string; name: string; motion: Motion; failed?: boolean; yeas: number; nays: number; contested: boolean; date: string; history_raw: string }
+interface Bill { id: string; number: string; title: string; lis_url: string; end: End; centrality: 'main' | 'secondary'; reason: string; votes: Partial<Record<BodyName, Tally>>; committee: CommitteeVote[] }
+// cbills: bills with no final passage vote in the chamber and a committee vote with a direction; ccells are their cells.
+interface Chamber { bills: string[]; cbills: string[]; members: (Member & { cells: Cell[]; ccells: Cell[] })[] }
 interface TopicPage { topic: Topic; bills: Bill[]; chambers: Record<BodyName, Chamber> }
-interface MemberBill { number: string; lis_url: string; end: End; centrality: 'main' | 'secondary'; reason: string; vote: string; toward: 'A' | 'B' | null; tally: Tally }
+interface MemberCommitteeVote { stage: string; name?: string; motion: Motion; vote: string; toward?: 'A' | 'B'; date: string; history_raw: string }
+// vote, toward and tally are the final passage vote, absent when the member voted on the bill only in committee.
+interface MemberBill { number: string; lis_url: string; end: End; centrality: 'main' | 'secondary'; reason: string; vote?: string; toward?: 'A' | 'B' | null; tally?: Tally; committee?: MemberCommitteeVote[] }
 interface MemberPage { member: Member; topics: (Topic & { bills: MemberBill[] })[] }
 interface Meta { basis: string[]; source_url: string; source_name: string; session: string; retrieved: string }
 interface Period { from: string; to: string }
@@ -33,6 +38,7 @@ const BODY_TITLE: Record<BodyName, string> = { House: 'Del.', Senate: 'Sen.' };
 const ROLE: Record<BodyName, string> = { House: 'your delegate', Senate: 'your senator' };
 let pin = readPin();
 let showAll = false; // uncontested bills in the matrix
+let withCommittee = false; // bills decided in committee in the matrix
 let sort: Sort = 'name';
 
 const flat = (kid: Kid): (Node | string)[] => (Array.isArray(kid) ? kid.flatMap(flat) : kid == null || kid === false ? [] : [kid]);
@@ -100,6 +106,12 @@ function tallyLink(t: Tally | undefined): Kid {
     t.contested ? '' : h('span', { class: 'small' }, ' uncontested')];
 }
 
+function committeeVotes(b: Bill): Kid {
+  if (!b.committee.length) return h('span', { class: 'small' }, 'no committee vote with names');
+  return b.committee.map(c => h('div', { title: c.history_raw + ' (' + c.date + ')' },
+    c.name + ': ', h('span', { class: 'data' }, c.yeas + '-' + c.nays), ', ' + c.motion + (c.failed ? ' (failed)' : '')));
+}
+
 function summary(topic: Topic, a: number, n: number): string {
   return n ? 'toward A (' + short(topic.end_a) + '): ' + a + ' of ' + n : 'no counted votes';
 }
@@ -123,11 +135,20 @@ async function topicsView(): Promise<View> {
 }
 
 function matrix(topic: Topic, body: BodyName, chamber: Chamber, bills: Bill[], rerender: () => void): HTMLElement {
-  const all = chamber.bills.map((id, i) => ({ bill: bills.find(b => b.id === id)!, i }));
-  const cols = all.filter(c => showAll || c.bill.votes[body]!.contested);
+  const floor = chamber.bills.map((id, i) => {
+    const bill = bills.find(b => b.id === id)!;
+    return { bill, i, contested: bill.votes[body]!.contested, committees: '' };
+  });
+  const decided = !withCommittee ? [] : chamber.cbills.map((id, i) => {
+    const bill = bills.find(b => b.id === id)!;
+    const votes = bill.committee.filter(c => c.body === body && c.motion !== 'other');
+    return { bill, i, contested: votes.some(c => c.contested), committees: [...new Set(votes.map(c => c.name))].join('; ') };
+  });
+  const all = [...floor, ...decided];
+  const cols = all.filter(c => showAll || c.contested);
   const hidden = all.length - cols.length;
-  const rows = chamber.members.map(m => {
-    const cells = cols.map(c => m.cells[c.i]);
+  const rows = chamber.members.filter(m => withCommittee || m.cells.some(c => c !== '')).map(m => {
+    const cells = cols.map(c => (c.committees ? m.ccells : m.cells)[c.i]);
     const a = cells.filter(c => c === 'A').length, n = a + cells.filter(c => c === 'B').length;
     return { m, cells, a, n, share: n ? a / n : -1 };
   });
@@ -135,16 +156,25 @@ function matrix(topic: Topic, body: BodyName, chamber: Chamber, bills: Bill[], r
   const ordered = [...rows.filter(r => pinned(r.m.id)), ...rows.filter(r => !pinned(r.m.id))];
   const toggle = h('label', null, h('input', { type: 'checkbox', checked: showAll, onchange: (e: Event) => { showAll = (e.target as HTMLInputElement).checked; rerender(); } }),
     ' Show uncontested bills' + (showAll ? '' : ' (' + hidden + ' hidden)'));
+  const committeeToggle = chamber.cbills.length ? h('label', null, h('input', { type: 'checkbox', checked: withCommittee, onchange: (e: Event) => { withCommittee = (e.target as HTMLInputElement).checked; rerender(); } }),
+    ' Include committee votes (' + count(chamber.cbills.length, 'bill') + ' with a committee vote and no final passage vote in the ' + body + ')') : null;
+  // The 2026 counts are from data/findings/legislation.md.
+  const gaps = withCommittee && h('p', { class: 'small' }, 'The public record of committee votes is incomplete: Senate subcommittee votes are not recorded, ' +
+    'and of the 441 House bills left in committee in 2026, 78 have no vote with names, so a bill or a member missing here may still have acted in committee.');
   const cellText: Record<Cell, string> = { A: 'A', B: 'B', y: 'Y', n: 'N', '-': '–', '': '' };
   const cellSays: Record<Cell, string> = { A: 'voted toward end A', B: 'voted toward end B', y: 'voted yes on a mixed or side-provision bill, not counted',
     n: 'voted no on a mixed or side-provision bill, not counted', '-': 'did not vote', '': 'no vote recorded' };
   const cellClass: Partial<Record<Cell, string>> = { A: 'cell end-a', B: 'cell end-b' };
   const head = [h('h2', null, 'How ' + body + ' members voted on this topic'),
     h('p', { class: 'small' }, 'Final passage votes in the ' + body + '. A bill counts as contested when the smaller of yeas and nays is at least 10% of their sum. ' +
-      'A = voted toward end A, B = voted toward end B, Y or N = vote on a bill that is mixed or touches this topic only in a side provision (not counted), – = did not vote.'),
-    toggle];
-  if (!all.length) return h('section', { class: 'stack' }, head[0], h('p', null, 'None of this topic\'s bills had a final passage vote in the ' + body + '.'));
-  if (!cols.length) return h('section', { class: 'stack' }, head, h('p', null, 'No contested final passage votes in the ' + body + ' on this topic.'));
+      'A = voted toward end A, B = voted toward end B, Y or N = vote on a bill that is mixed or touches this topic only in a side provision (not counted), – = did not vote.' +
+      (withCommittee ? ' Columns marked c are bills with no final passage vote in the ' + body + ' and a committee or subcommittee vote there: a Yes on a motion to report the bill counts as a Yes on the bill, ' +
+        'a Yes on a motion to kill it (pass by indefinitely, table, strike, continue to a later year) counts as a No on the bill, and each member\'s last such vote is shown. Only members who voted in that committee have a cell.' : '')),
+    toggle, committeeToggle];
+  const votesSaid = withCommittee ? 'final passage or committee votes' : 'final passage votes';
+  if (!all.length) return h('section', { class: 'stack' }, head[0], committeeToggle,
+    h('p', null, 'None of this topic\'s bills had a final passage vote' + (withCommittee ? ' or a committee vote with a direction' : '') + ' in the ' + body + '.'), gaps);
+  if (!cols.length) return h('section', { class: 'stack' }, head, h('p', null, 'No contested ' + votesSaid + ' in the ' + body + ' on this topic.'), gaps);
   const sortButton = (label: string, next: Sort) => h('button', { class: 'plain', type: 'button', onclick: () => { sort = next; rerender(); } }, label);
   return h('section', { class: 'stack' }, head,
     h('div', { class: 'scroll', tabindex: '0', role: 'region', 'aria-label': body + ' votes on this topic' },
@@ -153,14 +183,16 @@ function matrix(topic: Topic, body: BodyName, chamber: Chamber, bills: Bill[], r
         h('thead', null, h('tr', null,
           h('th', { scope: 'col', 'aria-sort': sort === 'name' ? 'ascending' : null }, sortButton('Member', 'name')),
           cols.map(c => h('th', { scope: 'col', class: 'bill' },
-            h('a', { class: 'data', href: c.bill.lis_url, title: c.bill.title }, c.bill.number), h('br', null), endChip(c.bill.end), c.bill.centrality === 'secondary' ? h('span', { class: 'small', title: 'side provision: not counted' }, '*') : null)),
+            h('a', { class: 'data', href: c.bill.lis_url, title: c.bill.title }, c.bill.number), h('br', null), endChip(c.bill.end), c.bill.centrality === 'secondary' ? h('span', { class: 'small', title: 'side provision: not counted' }, '*') : null,
+            c.committees ? h('span', { class: 'small', title: 'Committee vote, no final passage vote in the ' + body + ': ' + c.committees }, ' c') : null)),
           h('th', { scope: 'col', 'aria-sort': sort === 'most' ? 'descending' : sort === 'least' ? 'ascending' : null },
             sortButton('Share toward end A' + (sort === 'most' ? ' (largest first)' : sort === 'least' ? ' (smallest first)' : ''), sort === 'most' ? 'least' : 'most')))),
         h('tbody', null, ordered.map(r => h('tr', { class: pinned(r.m.id) ? 'pinned' : null },
           h('th', { scope: 'row' }, memberLabel(r.m)),
-          r.cells.map((c, i) => h('td', { class: cellClass[c] || 'cell none', title: r.m.name + ', ' + cols[i].bill.number + ': ' + cellSays[c] },
+          r.cells.map((c, i) => h('td', { class: cellClass[c] || 'cell none', title: r.m.name + ', ' + cols[i].bill.number + ': ' + cellSays[c] + (cols[i].committees && c ? ', read from a committee vote' : '') },
             cellText[c])),
-          h('td', { class: 'summary' }, summary(topic, r.a, r.n))))))));
+          h('td', { class: 'summary' }, summary(topic, r.a, r.n))))))),
+    gaps);
 }
 
 async function topicView(id: string): Promise<View> {
@@ -172,14 +204,16 @@ async function topicView(id: string): Promise<View> {
     endsLegend(d.topic),
     h('section', { class: 'stack' }, h('h2', null, 'Bills on this topic'),
       h('div', { class: 'scroll', tabindex: '0', role: 'region', 'aria-label': 'Bills on this topic' }, h('table', null,
-        h('caption', null, 'Tallies are yeas-nays on final passage and link to the roll call on LIS. Bill numbers link to the bill on LIS.'),
-        h('thead', null, h('tr', null, ['Bill', 'Moves toward', 'Why', 'House', 'Senate'].map(t => h('th', { scope: 'col' }, t)))),
+        h('caption', null, 'House and Senate tallies are yeas-nays on final passage and link to the roll call on LIS. The Committee column lists each committee and subcommittee roll call with names: ' +
+          'yeas-nays and the motion voted on (report the bill, kill it, or other). Bill numbers link to the bill on LIS.'),
+        h('thead', null, h('tr', null, ['Bill', 'Moves toward', 'Why', 'House', 'Senate', 'Committee'].map(t => h('th', { scope: 'col' }, t)))),
         h('tbody', null, d.bills.map(b => h('tr', null,
           h('th', { scope: 'row' }, h('a', { class: 'data', href: b.lis_url }, b.number), h('div', { class: 'small' }, b.title)),
           h('td', null, endWords(d.topic, b.end), b.centrality === 'secondary' ? h('div', { class: 'small' }, 'Side provision of this bill: listed, not counted.') : null),
           h('td', null, b.reason),
           h('td', null, tallyLink(b.votes.House)),
-          h('td', null, tallyLink(b.votes.Senate)))))))),
+          h('td', null, tallyLink(b.votes.Senate)),
+          h('td', null, committeeVotes(b)))))))),
     sections]];
 }
 
@@ -231,21 +265,31 @@ async function memberView(id: string): Promise<View> {
       m.party ? '' : ', party not available', pinned(m.id) ? ' (' + ROLE[m.body] + ')' : ''),
     moneySection(money),
     h('h2', null, 'Votes by topic'),
-    d.topics.length ? null : h('p', null, 'No final passage votes by this member on the listed topics.'),
+    d.topics.length ? null : h('p', null, 'No final passage or committee votes by this member on the listed topics.'),
     d.topics.map(t => {
       const a = t.bills.filter(b => b.toward === 'A').length, n = a + t.bills.filter(b => b.toward === 'B').length;
+      const notCounted = (b: MemberBill) => (b.end === 'mixed' ? 'not counted (mixed bill)' : 'not counted (side provision of the bill)');
+      // One row for the final passage vote, then one for each committee vote; the bill's own cells are on its first row.
+      const billRows = (b: MemberBill) => [
+        b.vote === undefined ? null : [h('td', null, 'final passage'),
+          h('td', null, voteWords[b.vote] || 'did not vote'),
+          h('td', null, b.toward ? endWords(t, b.toward) : !voteWords[b.vote] ? 'no position' : notCounted(b)),
+          h('td', null, tallyLink(b.tally))],
+        ...(b.committee || []).map(c => [h('td', null, c.stage + (c.name ? ': ' + c.name : '')),
+          h('td', null, voteWords[c.vote] ? voteWords[c.vote] + (c.motion === 'other' ? ' on another motion' : ' on a motion to ' + c.motion + ' the bill') : 'did not vote'),
+          h('td', null, c.toward ? endWords(t, c.toward) : !voteWords[c.vote] ? 'no position' : c.motion === 'other' ? 'not counted (motion with no direction)' : notCounted(b)),
+          h('td', null, c.history_raw, h('span', { class: 'small' }, ' ' + c.date))]),
+      ].filter(Boolean).map((cells, i) => h('tr', null,
+        h('th', { scope: 'row' }, h('a', { class: 'data', href: b.lis_url }, b.number)),
+        h('td', null, i ? null : [endWords(t, b.end), h('div', { class: 'small' }, b.reason)]),
+        cells));
       return h('section', { class: 'stack' },
         h('h2', null, h('a', { href: topicHref(t.id) }, t.question)),
         endsLegend(t),
-        h('p', null, 'Voted ', summary(t, a, n), '.'),
+        h('p', null, 'On final passage, voted ', summary(t, a, n), '. Committee votes are listed below and are not in this count.'),
         h('div', { class: 'scroll', tabindex: '0', role: 'region', 'aria-label': 'Votes on ' + t.question }, h('table', null,
-          h('thead', null, h('tr', null, ['Bill', 'Bill moves toward', 'Vote', 'Vote moved toward', 'Tally'].map(x => h('th', { scope: 'col' }, x)))),
-          h('tbody', null, t.bills.map(b => h('tr', null,
-            h('th', { scope: 'row' }, h('a', { class: 'data', href: b.lis_url }, b.number)),
-            h('td', null, endWords(t, b.end), h('div', { class: 'small' }, b.reason)),
-            h('td', null, voteWords[b.vote] || 'did not vote'),
-            h('td', null, b.toward ? endWords(t, b.toward) : !voteWords[b.vote] ? 'no position' : b.end === 'mixed' ? 'not counted (mixed bill)' : 'not counted (side provision of the bill)'),
-            h('td', null, tallyLink(b.tally))))))));
+          h('thead', null, h('tr', null, ['Bill', 'Bill moves toward', 'Stage', 'Vote', 'Vote moved toward', 'Tally'].map(x => h('th', { scope: 'col' }, x)))),
+          h('tbody', null, t.bills.map(billRows)))));
     })]];
 }
 
@@ -304,7 +348,7 @@ el('find').addEventListener('submit', async e => {
 api<Meta>('meta').then(meta => {
   el('draft').replaceChildren('Draft. Topics, their ends and the assignment of bills to them are drafts: ' + meta.basis.join('; ') + '.');
   el('footer').replaceChildren('Source: ', h('a', { href: meta.source_url }, meta.source_name),
-    ' bulk data files, ' + meta.session + ', retrieved ' + meta.retrieved + '. Votes shown are final passage floor votes only.');
+    ' bulk data files, ' + meta.session + ', retrieved ' + meta.retrieved + '. Votes shown are final passage floor votes and committee and subcommittee roll calls with names.');
 });
 window.addEventListener('hashchange', route);
 drawPin();

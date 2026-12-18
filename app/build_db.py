@@ -14,7 +14,8 @@ from build_axes_energy import floor_votes  # noqa: E402  (floor and final passag
 from build_partB import clean, norm, read_csv  # noqa: E402
 
 LIS = W / "data/samples/06_bill_text/2026_csv"
-ROSTER = W / "data/samples/08_rosters/2026_csv/Members.csv"
+ROSTERS = W / "data/samples/08_rosters/2026_csv"
+ROSTER = ROSTERS / "Members.csv"
 AXES = W / "data/axes/session2026/final"  # every subject, energy included
 MONEY_PARTY = W / "data/money/member_party.csv"  # optional: party and district found from more months of filings
 REPORTS = [W / "data/samples/01_contributions/raw" / m / "Report.csv" for m in ("2025_07", "2025_10")]
@@ -29,6 +30,9 @@ RETRIEVED = "2026-12-17"
 LIS_FILES = "https://lis.blob.core.windows.net/lisfiles/20261/"
 BODY = {"H": "House", "S": "Senate"}
 TALLY = re.compile(r"\((\d+)-Y (\d+)-N")
+# Committee vote ids (data/findings/legislation.md): H14V2610034 is House committee 14, H14003V2610048 its
+# subcommittee 003, S2V1869 Senate committee 2 (not zero-padded). Senate subcommittee votes are not recorded.
+COMMITTEE_VOTE = re.compile(r"([HS])(\d{1,2})(\d{3})?V\d+")
 
 SCHEMA = """
 CREATE TABLE names (id TEXT, kind TEXT, name TEXT, valid_from TEXT, valid_to TEXT, jurisdiction TEXT, source TEXT);
@@ -48,7 +52,9 @@ CREATE TABLE assignment (bill_id TEXT, topic_id TEXT, jurisdiction TEXT, body TE
                          basis TEXT, centrality TEXT);
 CREATE TABLE roll_call (id TEXT, bill_id TEXT, jurisdiction TEXT, body TEXT, stage TEXT, history_raw TEXT,
                         date_raw TEXT, yeas INTEGER, nays INTEGER, printed_yeas INTEGER, printed_nays INTEGER,
-                        lis_url TEXT, PRIMARY KEY (id, bill_id));
+                        lis_url TEXT, committee TEXT, motion TEXT, motion_raw TEXT, PRIMARY KEY (id, bill_id));
+-- stage: 'final passage', 'committee' or 'subcommittee'. committee, motion (report, kill, other) and motion_raw
+-- are filled for the last two only.
 CREATE TABLE member_vote (roll_call_id TEXT, member_id TEXT, jurisdiction TEXT, body TEXT, vote TEXT,
                           PRIMARY KEY (roll_call_id, member_id));
 """
@@ -85,6 +91,56 @@ def match_parties(members, reports):
         raw = sorted({f"{r['CandidateName'].strip()} | {r['Party']} | {r['OfficeSought']} | {r['District']}" for _, r in rows})
         if letter:
             out[lis_id] = (letter, dists.pop() if len(dists) == 1 else "", "; ".join(raw))
+    return out
+
+
+def motion_kind(desc):
+    """The motion a committee voted on, from its history line: report (advance the bill), kill (pass by
+    indefinitely, table, continue to a later year) or other. It names the motion, not the outcome:
+    on "Failed to report (6-Y 8-N)" the motion was to report, and the 6 voted for the bill."""
+    d = desc.lower()
+    # shortcut: a kill motion that failed is "other" (3 lines in 2026, and one of them, HB539, prints 7-Y 3-N,
+    # so which way a Yes went is unclear), orient them when LIS's vote page for one has been read.
+    if re.search(r"failed to recommend (laying|passing|striking|continuing)", d):
+        return "other"
+    if re.search(r"\b(reported from|recommends reporting|failed to (report|recommend reporting))", d):
+        return "report"
+    # Striking a bill is usually done at its own sponsor's request: a courtesy, not a position on the bill.
+    if re.search(r"stricken|striking", d):
+        return "other"
+    if re.search(r"pass(ed|ing) by indefinitely|tabled in|laying on the table|continu", d):
+        return "kill"
+    return "other"
+
+
+def committee_names():
+    """{(chamber letter, committee number): name} and {(chamber, committee, subcommittee number): name}."""
+    coms = {(r["COM_COMNO"][0], int(r["COM_COMNO"][1:])): clean(r["COM_NAME"]) for r in read_csv(ROSTERS / "Committees.csv")}
+    subs = {(r["CHAMBER"].strip(), int(r["COMMITTEE_NUMBER"].strip()[1:]), r["SUBCOMMITTEE_NUMBER"].strip()): clean(r["SUBCOMMITTEE_NAME"])
+            for r in read_csv(ROSTERS / "SubCommittees.csv")}
+    return coms, subs
+
+
+def committee_calls(numbers):
+    """Committee and subcommittee roll calls with named votes for the bills in numbers, in History.csv order:
+    (bill, vote id, chamber letter, stage, committee name, date, history line, [(member id, vote)])."""
+    named = {}
+    with open(LIS / "Vote.csv", encoding="utf-8-sig", newline="") as f:
+        for r in csv.reader(f):
+            if len(r) > 1:  # rows holding only a vote id have no member votes
+                named[r[0].strip()] = [(m.strip(), v.strip()) for m, v in zip(r[1::2], r[2::2])]
+    coms, subs = committee_names()
+    out = []
+    for r in read_csv(LIS / "History.csv"):
+        b, ref = norm(r["Bill_id"]), r["History_refid"].strip()
+        m = COMMITTEE_VOTE.fullmatch(ref)
+        if b in numbers and m and ref in named:
+            ch, com, sub = m.group(1), int(m.group(2)), m.group(3)
+            name = coms.get((ch, com), "")
+            if sub:  # an unknown subcommittee leaves the name blank, which the checks in test_app.py catch
+                name = f"{name}, subcommittee {subs[ch, com, sub]}" if name and (ch, com, sub) in subs else ""
+            out.append((b, ref, ch, "subcommittee" if sub else "committee", name, r["History_date"],
+                        clean(r["History_description"]), named[ref]))
     return out
 
 
@@ -180,9 +236,8 @@ def build():
         con.execute("INSERT INTO assignment VALUES (?,?,?,?,?,?,?,?)",
                     (b, a["topic_id"], JUR, BODY[b.split("-")[-1][0]], a["end"].strip(), a["reason"], a["basis"], a["centrality"]))
 
-    # shortcut: final passage floor votes only (the last "passed" or "defeated by" line in each chamber, as
-    # scripts/build_axes_energy.py finds it), add committee, subcommittee and other floor votes when a view
-    # needs them.
+    # shortcut: of the floor votes, final passage only (the last "passed" or "defeated by" line in each chamber,
+    # as scripts/build_axes_energy.py finds it), add second reading and other floor votes when a view needs them.
     votes, _ = floor_votes({b: i for i, b in enumerate(numbers)}, LIS)
     calls, seen = {}, set()
     for v in votes:
@@ -196,12 +251,31 @@ def build():
                         (rc, f"{JUR}-member-{v['member_id']}", JUR, BODY[v["chamber"]], v["vote"]))
     for (rc, b), (v, cast) in calls.items():
         printed = TALLY.search(v["history_line"])
-        con.execute("INSERT INTO roll_call VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+        con.execute("INSERT INTO roll_call VALUES (?,?,?,?,?,?,?,?,?,?,?,?,'','','')",
                     (rc, bill_id[b], JUR, BODY[v["chamber"]], "final passage", v["history_line"], v["history_date"],
                      cast.count("Y"), cast.count("N"), *(map(int, printed.groups()) if printed else (None, None)),
                      # shortcut: the roll call link assumes History_refid is the id LIS uses in its vote-details
                      # address (route confirmed, id not confirmed), drop to the bill page if a link fails.
                      f"https://lis.virginia.gov/vote-details/{b}/{SESSION_CODE}/{v['vote_id']}"))
+
+    # Committee stage, after the floor votes and in History.csv order: export_json.py reads roll calls in the
+    # order they were stored to find a member's last committee vote on a bill.
+    # shortcut: no link to LIS for a committee roll call (the vote-details address is unconfirmed even for
+    # floor votes), add one when the address has been checked against the site.
+    for b, ref, ch, stage, committee, date, desc, cast in committee_calls(set(numbers)):
+        rc = f"{JUR}-{SESSION_CODE}-vote-{ref}"
+        if con.execute("SELECT 1 FROM roll_call WHERE id = ? AND bill_id = ?", (rc, bill_id[b])).fetchone():
+            continue  # History.csv lists the same roll call twice on a few bills
+        for member, vote in cast:
+            if (rc, member) not in seen:
+                seen.add((rc, member))
+                con.execute("INSERT INTO member_vote VALUES (?,?,?,?,?)", (rc, f"{JUR}-member-{member}", JUR, BODY[ch], vote))
+        votes_cast = [v for _, v in cast]
+        printed = TALLY.search(desc)
+        con.execute("INSERT INTO roll_call VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                    (rc, bill_id[b], JUR, BODY[ch], stage, desc, date, votes_cast.count("Y"), votes_cast.count("N"),
+                     *(map(int, printed.groups()) if printed else (None, None)), "", committee, motion_kind(desc),
+                     re.sub(r"^[HS] |\s*\(\d+-Y.*$", "", desc)))
 
     con.executemany("INSERT INTO meta VALUES (?,?)", [
         ("session", SESSION_NAME), ("retrieved", RETRIEVED), ("source_name", "Virginia Legislative Information System (LIS)"),
@@ -212,8 +286,11 @@ def build():
         print(f"{table}: {con.execute(f'SELECT COUNT(*) FROM {table}').fetchone()[0]} rows")  # table names are constants
     for body in BODY.values():
         n, = con.execute("SELECT COUNT(DISTINCT a.topic_id) FROM assignment a JOIN roll_call r ON r.bill_id = a.bill_id "
-                         "WHERE r.body = ?", (body,)).fetchone()
+                         "WHERE r.body = ? AND r.stage = 'final passage'", (body,)).fetchone()
         print(f"topics with a final passage vote in the {body}: {n} of {len(topics)}")
+    for row in con.execute("SELECT body, stage, motion, COUNT(*) FROM roll_call WHERE stage != 'final passage' "
+                           "GROUP BY body, stage, motion ORDER BY body, stage, motion"):
+        print("%s %s roll calls, motion %s: %d" % tuple(row))
     for body in BODY.values():
         got, with_d, total = con.execute("SELECT SUM(party != ''), SUM(district != ''), COUNT(*) FROM member WHERE body = ?",
                                          (body,)).fetchone()

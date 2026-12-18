@@ -14,6 +14,33 @@ assert server.orient("mixed", "Y") is None and server.orient("mixed", "N") is No
 assert server.orient("A", "Y", "secondary") is None and server.cell("A", "Y", "secondary") == "y"  # side provisions never count
 assert [server.cell("A", "N"), server.cell("mixed", "Y"), server.cell("B", "A"), server.cell("A", "X")] == ["B", "y", "-", "-"]
 
+# Committee votes: a Yes on a motion to report counts like a Yes on the bill, a Yes on a motion to kill like a No.
+bv = server.bill_vote
+assert [bv("report", "Y"), bv("report", "N"), bv("kill", "Y"), bv("kill", "N")] == ["Y", "N", "N", "Y"]
+assert [bv("kill", "X"), bv("report", "A")] == ["X", "A"] and bv("other", "Y") == "" and bv("", "Y") == ""
+assert server.orient("A", bv("kill", "Y")) == "B" and server.orient("B", bv("kill", "Y")) == "A"
+assert server.orient("A", bv("other", "Y")) is None and server.cell("A", bv("kill", "X")) == "-"
+# The motion is what was voted on, not how it came out: the Yes votes on "Failed to report" were for the bill.
+kind = build_db.motion_kind
+assert all(kind(d) == "report" for d in (
+    "S Reported from Courts of Justice with substitute and rereferred to Finance and Appropriations (9-Y 5-N)",
+    "H Subcommittee recommends reporting with amendment(s) (6-Y 2-N)", "S Failed to report (defeated) in Courts of Justice (6-Y 8-N 1-A)",
+    "H Subcommittee failed to recommend reporting (4-Y 6-N)"))
+assert all(kind(d) == "kill" for d in (
+    "S Passed by indefinitely in Finance and Appropriations (10-Y 5-N)", "H Tabled in Public Safety (15-Y 7-N)",
+    "H Subcommittee recommends laying on the table (10-Y 0-N)",
+    "H Subcommittee recommends passing by indefinitely (5-Y 3-N)", "S Continued to next session in Rules (12-Y 3-N)",
+    "H Subcommittee recommends continuing to (10-Y 0-N)"))
+assert all(kind(d) == "other" for d in (
+    "S Rereferred from Rules to Finance and Appropriations (15-Y 0-N)", "H Referred from Finance and referred to Appropriations (21-Y 0-N)",
+    "H Subcommittee recommends incorporating (8-Y 0-N)", "H Removed from the Table by Labor and Commerce (18-Y 2-N)",
+    "H Subcommittee failed to recommend laying on the table (7-Y 3-N)", "S Incorporated by Rules (12-Y 0-N)",
+    "H Stricken from docket by General Laws (19-Y 0-N)", "S Stricken at request of Patron in Rules (15-Y 0-N)",
+    "H Subcommittee recommends striking from the docket (8-Y 0-N)"))
+m = build_db.COMMITTEE_VOTE.fullmatch
+assert m("H14V2610034").groups() == ("H", "14", None) and m("H14003V2610048").groups() == ("H", "14", "003")
+assert m("S2V1869").groups() == ("S", "2", None) and not m("SV77") and not m("2619841") and not m("H14")
+
 # The contested rule: the smaller side is at least 10% of the sum.
 assert server.contested(90, 10) and server.contested(10, 90) and server.contested(21, 19)
 assert not server.contested(91, 9) and not server.contested(40, 0) and not server.contested(0, 0)
@@ -57,9 +84,16 @@ wrong = con.execute(
     "WHERE r.printed_yeas IS NOT NULL GROUP BY r.id, r.bill_id "
     "HAVING SUM(v.vote = 'Y') != r.printed_yeas OR SUM(v.vote = 'N') != r.printed_nays OR SUM(v.vote = 'Y') != r.yeas OR SUM(v.vote = 'N') != r.nays").fetchall()
 # LIS's own files sometimes disagree: the tally printed in the history line against the named votes in the
-# vote file (2 of 1,527 in 2026). The page shows the named votes. More than 1% would mean our loader is wrong.
+# vote file (4 of 4,863 in 2026: 2 floor, 2 subcommittee). The page shows the named votes. More than 1% would mean our loader is wrong.
 assert printed > 0 and len(wrong) * 100 <= printed, wrong
 print(f"roll calls where LIS's printed tally differs from its named votes: {len(wrong)} of {printed}", [w[0] for w in wrong])
+# Committee and subcommittee roll calls: each names its committee and its motion; floor votes carry neither.
+assert one("SELECT COUNT(*) FROM roll_call WHERE stage NOT IN ('final passage', 'committee', 'subcommittee')") == 0
+assert one("SELECT COUNT(*) FROM roll_call WHERE stage = 'committee'") > 0 and one("SELECT COUNT(*) FROM roll_call WHERE stage = 'subcommittee'") > 0
+assert one("SELECT COUNT(*) FROM roll_call WHERE stage != 'final passage' AND "
+           "(committee = '' OR motion NOT IN ('report', 'kill', 'other') OR motion_raw = '')") == 0
+assert one("SELECT COUNT(*) FROM roll_call WHERE stage = 'final passage' AND (committee != '' OR motion != '')") == 0
+assert one("SELECT COUNT(*) FROM roll_call WHERE stage = 'subcommittee' AND (body = 'Senate' OR committee NOT LIKE '%, subcommittee %')") == 0
 # No member appears in both chambers' matrices: every vote sits in the voter's own chamber.
 assert one("SELECT COUNT(*) FROM member_vote v JOIN roll_call r ON r.id = v.roll_call_id JOIN member m ON m.id = v.member_id "
            "WHERE r.body != m.body OR v.body != m.body") == 0
@@ -69,7 +103,12 @@ for name in ("T01", next(iter(con.execute("SELECT id FROM topic ORDER BY id DESC
     t = server.api_topic(server.db(), {"id": name})
     seen = [m["id"] for body in server.BODIES for m in t["chambers"][body]["members"]]
     assert len(seen) == len(set(seen))
-    assert all(len(m["cells"]) == len(t["chambers"][b]["bills"]) for b in server.BODIES for m in t["chambers"][b]["members"])
+    for b in server.BODIES:
+        ch = t["chambers"][b]
+        assert all(len(m["cells"]) == len(ch["bills"]) and len(m["ccells"]) == len(ch["cbills"]) for m in ch["members"])
+        assert not set(ch["bills"]) & set(ch["cbills"])  # a committee column only where there is no floor vote
+        assert all(any(m["ccells"][i] for m in ch["members"]) for i in range(len(ch["cbills"])))
+    assert all(c["motion"] in ("report", "kill", "other") and c["name"] for bill in t["bills"] for c in bill["committee"])
 assert server.api_topic(server.db(), {"id": "nope' OR 1=1"}) is None
 # The exported files are what the functions above return.
 data = app / "static/data"

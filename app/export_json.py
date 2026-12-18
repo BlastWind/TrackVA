@@ -22,6 +22,15 @@ def orient(end, vote, centrality="main"):
     return end if vote == "Y" else "B" if end == "A" else "A"
 
 
+def bill_vote(motion, vote):
+    """A committee vote read as a vote on the bill: Yes on a motion to report is a Yes on the bill, Yes on a
+    motion to kill is a No on the bill, and the reverse for No. "" for any other motion, which has no
+    direction. X and A (did not vote) stay as they are."""
+    if motion not in ("report", "kill"):
+        return ""
+    return {"Y": "N", "N": "Y"}.get(vote, vote) if motion == "kill" else vote
+
+
 def contested(yeas, nays):
     """Contested: the smaller of yeas and nays is at least 10% of their sum."""
     return yeas + nays > 0 and min(yeas, nays) * 10 >= yeas + nays
@@ -68,6 +77,15 @@ def tally(r):
             "history_raw": r["history_raw"], "lis_url": r["lis_url"]}
 
 
+def committee_tally(r):
+    """One committee or subcommittee roll call, for a bill's row on the topic page."""
+    out = dict(tally(r), body=r["body"], stage=r["stage"], name=r["committee"], motion=r["motion"])
+    del out["lis_url"]  # none stored for committee votes
+    if "failed" in r["motion_raw"].lower():
+        out["failed"] = True  # the motion did not carry, e.g. "Failed to report"
+    return out
+
+
 def api_meta(con, q):
     out = dict(con.execute("SELECT key, value FROM meta").fetchall())
     out["basis"] = [r[0] for r in con.execute("SELECT DISTINCT basis FROM assignment ORDER BY basis")]
@@ -75,7 +93,7 @@ def api_meta(con, q):
 
 
 def api_topics(con, q):
-    hot = {r["bill_id"] for r in con.execute("SELECT bill_id, yeas, nays FROM roll_call") if contested(r["yeas"], r["nays"])}
+    hot = {r["bill_id"] for r in con.execute("SELECT bill_id, yeas, nays FROM roll_call WHERE stage = 'final passage'") if contested(r["yeas"], r["nays"])}
     topics = {t["id"]: dict(t, bills={"A": 0, "B": 0, "mixed": 0}, contested={"A": 0, "B": 0, "mixed": 0})
               for t in con.execute("SELECT id, question, end_a, end_b, status, subject_id FROM topic ORDER BY id")}
     for a in con.execute("SELECT topic_id, bill_id, end FROM assignment"):
@@ -90,21 +108,35 @@ def api_topic(con, q):
     topic = con.execute("SELECT id, question, end_a, end_b, status FROM topic WHERE id = ?", (q.get("id", ""),)).fetchone()
     if not topic:
         return None
-    bills = sorted((dict(b, votes={}) for b in con.execute(BILL_SQL + "WHERE a.topic_id = ?", (topic["id"],))), key=bill_sort)
+    bills = sorted((dict(b, votes={}, committee=[]) for b in con.execute(BILL_SQL + "WHERE a.topic_id = ?", (topic["id"],))), key=bill_sort)
     by_id = {b["id"]: b for b in bills}
-    cast = {}
-    for r in con.execute("SELECT r.* FROM roll_call r JOIN assignment a ON a.bill_id = r.bill_id WHERE a.topic_id = ?",
-                         (topic["id"],)):
-        by_id[r["bill_id"]]["votes"][r["body"]] = tally(r)
+    cast, in_committee = {}, {}  # (body, member) -> {bill: vote}; in_committee holds votes already read as votes on the bill
+    # Stored order: floor votes, then committee votes in the order of the bill's history.
+    for r in con.execute("SELECT r.* FROM roll_call r JOIN assignment a ON a.bill_id = r.bill_id WHERE a.topic_id = ? "
+                         "ORDER BY r.rowid", (topic["id"],)):
+        floor = r["stage"] == "final passage"
+        if floor:
+            by_id[r["bill_id"]]["votes"][r["body"]] = tally(r)
+        else:
+            by_id[r["bill_id"]]["committee"].append(committee_tally(r))
         for v in con.execute("SELECT member_id, vote FROM member_vote WHERE roll_call_id = ?", (r["id"],)):
-            cast.setdefault((r["body"], v["member_id"]), {})[r["bill_id"]] = v["vote"]
+            if floor:
+                cast.setdefault((r["body"], v["member_id"]), {})[r["bill_id"]] = v["vote"]
+            elif as_bill := bill_vote(r["motion"], v["vote"]):
+                votes = in_committee.setdefault((r["body"], v["member_id"]), {})
+                if as_bill in ("Y", "N") or r["bill_id"] not in votes:  # the member's last Yes or No on a motion with a direction
+                    votes[r["bill_id"]] = as_bill
     members = {m["id"]: dict(m) for m in con.execute(MEMBER_SQL)}
+    cells = lambda votes, cols: [cell(b["end"], votes[b["id"]], b["centrality"]) if b["id"] in votes else "" for b in cols]
     chambers = {}
     for body in BODIES:
         cols = [b for b in bills if body in b["votes"]]
-        rows = [dict(members[mid], cells=[cell(b["end"], votes[b["id"]], b["centrality"]) if b["id"] in votes else "" for b in cols])
-                for (bd, mid), votes in cast.items() if bd == body]
-        chambers[body] = {"bills": [b["id"] for b in cols], "members": sorted(rows, key=last_name)}
+        # Decided in committee: no final passage vote in this chamber, and a committee vote there on a motion with a direction.
+        ccols = [b for b in bills if body not in b["votes"] and any(c["body"] == body and c["motion"] != "other" for c in b["committee"])]
+        rows = [dict(members[mid], cells=cells(cast.get((body, mid), {}), cols), ccells=cells(in_committee.get((body, mid), {}), ccols))
+                for mid in sorted({mid for bd, mid in [*cast, *in_committee] if bd == body})]
+        chambers[body] = {"bills": [b["id"] for b in cols], "cbills": [b["id"] for b in ccols],
+                          "members": sorted((r for r in rows if any(r["cells"] + r["ccells"])), key=last_name)}
     return {"topic": dict(topic), "bills": bills, "chambers": chambers}
 
 
@@ -115,17 +147,28 @@ def api_member(con, q):
     topics = {}
     for r in con.execute(
             "SELECT t.id AS topic_id, t.question, t.end_a, t.end_b, n.name AS number, b.lis_url AS bill_url, a.end, a.centrality, "
-            "a.reason, r.yeas, r.nays, r.date_raw, r.history_raw, r.lis_url, v.vote "
+            "a.reason, r.yeas, r.nays, r.date_raw, r.history_raw, r.lis_url, r.stage, r.committee, r.motion, v.vote "
             "FROM member_vote v JOIN roll_call r ON r.id = v.roll_call_id JOIN bill b ON b.id = r.bill_id "
             "JOIN names n ON n.id = b.id AND n.valid_to IS NULL JOIN assignment a ON a.bill_id = b.id "
-            "JOIN topic t ON t.id = a.topic_id WHERE v.member_id = ? ORDER BY t.id", (member["id"],)):
+            "JOIN topic t ON t.id = a.topic_id WHERE v.member_id = ? ORDER BY t.id, r.rowid", (member["id"],)):
         t = topics.setdefault(r["topic_id"], {"id": r["topic_id"], "question": r["question"], "end_a": r["end_a"],
-                                              "end_b": r["end_b"], "bills": []})
-        t["bills"].append({"number": r["number"], "lis_url": r["bill_url"], "end": r["end"], "centrality": r["centrality"], "reason": r["reason"],
-                           "vote": r["vote"] if r["vote"] in ("Y", "N") else "did not vote",
-                           "toward": orient(r["end"], r["vote"], r["centrality"]), "tally": tally(r)})
+                                              "end_b": r["end_b"], "bills": {}})
+        # One entry per bill: the member's final passage vote if there is one, and their committee votes on it
+        # nested under it. Kept compact (no tally fields: the raw line prints the tally), because the member
+        # files are the bulk of the page data.
+        row = t["bills"].setdefault(r["number"], {"number": r["number"], "lis_url": r["bill_url"], "end": r["end"],
+                                                  "centrality": r["centrality"], "reason": r["reason"]})
+        vote = r["vote"] if r["vote"] in ("Y", "N") else "did not vote"
+        if r["stage"] == "final passage":
+            row.update(vote=vote, toward=orient(r["end"], r["vote"], r["centrality"]), tally=tally(r))
+        else:
+            toward = orient(r["end"], bill_vote(r["motion"], r["vote"]), r["centrality"])
+            row.setdefault("committee", []).append({
+                "stage": r["stage"], "motion": r["motion"], "vote": vote, "date": r["date_raw"], "history_raw": r["history_raw"],
+                # The raw line of a full committee's vote names the committee; a subcommittee's does not.
+                **({"name": r["committee"]} if r["stage"] == "subcommittee" else {}), **({"toward": toward} if toward else {})})
     for t in topics.values():
-        t["bills"].sort(key=bill_sort)
+        t["bills"] = sorted(t["bills"].values(), key=bill_sort)
     return {"member": dict(member), "topics": list(topics.values())}
 
 
@@ -138,7 +181,7 @@ def export():
     shutil.rmtree(OUT, ignore_errors=True)
     (OUT / "topic").mkdir(parents=True)
     (OUT / "member").mkdir()
-    write = lambda path, data: (OUT / path).write_text(json.dumps(plain(data)), encoding="utf-8")
+    write = lambda path, data: (OUT / path).write_text(json.dumps(plain(data), separators=(",", ":")), encoding="utf-8")
     index, members = api_topics(con, {}), api_members(con, {})
     topics = index["topics"]
     write("meta.json", api_meta(con, {}))
