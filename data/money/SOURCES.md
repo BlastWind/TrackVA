@@ -56,3 +56,10 @@ versions, 5,336 more Schedule A rows read, 11 fewer funder groups. Lines dropped
 1,462, which was not looked into. The 17 "different funder" rulings were kept, and the same 524 pairs are listed.
 The Schedule G self-check was skipped because `2025_07/ScheduleG.csv` was not on that machine; `money_fetch.py` now
 fetches it.
+
+2026-12-18 rebuild on a second computer (the first was lost): the user fetched all 73 files again (every request
+answered 200, `fetch_log.csv`) and rebuilt. Every count and dollar total came out the same as the merge rebuild
+(62,259 contributions, $96,668,975.64, 17,462 funder groups), so the build reproduces from a fresh download. The
+Schedule G self-check ran for the first time: on all 129 kept July 2025 reports, the sum of the Schedule A lines we
+kept equals the report's own Schedule A total. The line counts match on 92 of the 129; the other 37 match in dollars
+but not in number of lines, which was not looked into.
