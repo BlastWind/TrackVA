@@ -1,0 +1,127 @@
+"""Checks for the money side. Run after a build: python3 -I app/test_money.py"""
+import json, re, sqlite3, sys
+from pathlib import Path
+
+W = Path(__file__).resolve().parent.parent
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(W / "scripts"))
+sys.path.insert(0, str(W / "app"))
+import money_load as L, build_money as B  # noqa: E402
+
+# Name normalisation.
+org = L.norm_org
+assert org("The Dominion Energy, Inc. PAC") == org("DOMINION ENERGY INC") == "dominion energy"
+assert org("Smith & Jones LLC") == org("Smith and Jones, L.L.C.".replace("L.L.C.", "LLC")) == "smith and jones"
+assert org("Virginia Sierra Club Political Action Committee") == org("Virginia Sierra Club PAC")
+assert org("Cozen O?Connor") == org("Cozen O'Connor") == "cozen oconnor"
+assert org("PAC") == "pac" and org("Inc") == "inc"  # a name is never emptied
+assert org("Dominion Energy") != org("Dominion Energy Virginia")  # no fuzzy merging
+per = L.norm_person
+assert per("John A.", "Smith") == per("JOHN", "smith") == "john smith"
+assert per("John", "Smith", "Jr.") == per("John", "Smith Jr") == "john smith jr" != per("John", "Smith")
+line = lambda first, last, z, ind="True": dict(FirstName=first, MiddleName="", LastOrCompanyName=last, Suffix="",
+                                               ZipCode=z, IsIndividual=ind)
+assert L.funder_key(line("Ann", "Lee", "23220-1234"), "CC-1") == L.funder_key(line("ann", "LEE", "23220"), "CC-2")
+assert L.funder_key(line("Ann", "Lee", "23220"), "CC-1") != L.funder_key(line("Ann", "Lee", "23221"), "CC-1")  # ZIP differs
+assert L.funder_key(line("Ann", "Lee", ""), "CC-1") != L.funder_key(line("Ann", "Lee", ""), "CC-2")  # no ZIP: no cross-committee merge
+assert L.funder_key(line("", "Acme Inc", "23220", "False"), "CC-1") == L.funder_key(line("", "ACME", "90210", "False"), "CC-2")
+
+# Kind of funder.
+reg = {"clean virginia fund": "PAC"}
+assert L.kind_of(True, ["Friends of X"], reg)[0] == "individual"  # the file's flag decides first
+assert L.kind_of(False, ["Clean Virginia Fund"], reg)[:2] == ("political committee", "PAC")
+assert L.kind_of(False, ["Fairfax County Democratic Committee"], {})[:2] == ("political committee", "party")
+assert L.kind_of(False, ["Jane Doe for Delegate"], {})[:2] == ("political committee", "candidate")
+assert L.kind_of(False, ["VADPAC"], {})[:2] == ("political committee", "PAC")
+assert L.kind_of(False, ["Pacific Coast Supply"], {})[0] == "business or organisation"
+
+# Amendments: the highest AmendmentCount per ReportUID wins.
+v = lambda uid, n, rid: dict(ReportUID=uid, AmendmentCount=str(n), ReportId=str(rid))
+assert {k: r["ReportId"] for k, r in L.latest([v("u", 0, 9), v("u", 2, 5), v("u", 1, 7), v("w", 0, 1)]).items()} == {"u": "5", "w": "1"}
+
+# Large-contribution reports: a line inside a regular report's period is dropped, one after it is kept.
+rep = lambda kind, s="2025-01-01", e="2025-03-31": dict(FilingType=kind, CommitteeCode="CC-1", StartDate=s, EndDate=e)
+ln = lambda kind, date: dict(rep=rep(kind), date=date, amount=5000.0, key=("o", "acme", ""))
+kept = B.drop_large_report_repeats([ln("Report", "2025-02-01"), ln("Large Contribution Report", "2025-02-01"),
+                                    ln("Large Contribution Report", "2025-04-02")], __import__("collections").Counter())
+assert [(a["rep"]["FilingType"], a["date"]) for a in kept] == [("Report", "2025-02-01"), ("Large Contribution Report", "2025-04-02")]
+
+# Committee matching never guesses.
+row = lambda name, party="Democratic", office="Member, House Of Delegates", d="House Of Delegates - 9th District", code="CC-1", cname="X": dict(
+    CommitteeCode=code, CommitteeName=cname, CommitteeType="Candidate Campaign Committee", CandidateName=name, Party=party,
+    OfficeSought=office, District=d, ReportYear="2025")
+match = lambda rows, member=("H0001", "Bill Q. Doe"): L.match_committees([member], rows)
+got, miss = match([row("Mr. William Doe")])
+assert not miss and (got[0]["party"], got[0]["district"]) == ("D", "9") and "bill=william" in got[0]["evidence"]
+assert match([row("John Doe")])[0] == []  # same last name only
+assert match([row("Robert Doe")])[0] == []  # Bill is not Robert
+assert match([row("Bill Doe", office="Sheriff")])[0] == []  # not a House or Senate office
+assert match([row("Bill Doe", office="", cname="Friends of Bill Doe")])[0] == []  # blank office, no office in the name
+assert match([row("Bill Doe", office="0.00", cname="Doe for Delegate")])[0][0]["evidence"].endswith("office read from committee name")
+assert match([row("Bill Doe"), row("Bill Doe", party="Republican", code="CC-2")])[0] == []  # two parties
+assert match([row("Bill Doe"), row("Bill Doe", d="12", code="CC-2")])[0] == []  # two committees, no shared district
+assert len(match([row("Bill Doe"), row("Bill Doe", d="12")])[0]) == 1  # one committee, two district numbers: one filer
+both = L.match_committees([("H0001", "Ann Doe"), ("S0001", "Ann Doe")],
+                          [row("Ann Doe"), row("Ann Doe", office="Senate", d="3", code="CC-2")])[0]
+assert {(x["lis_id"], x["committee_code"]) for x in both} == {("H0001", "CC-1"), ("S0001", "CC-2")}
+assert L.chamber("HD") == "H" and L.chamber("SD") == "S" and L.chamber("Member School Board") == ""
+
+# After a build: the page data equals the database.
+assert B.DB.exists(), "run app/build_db.py and app/build_money.py first"
+con = sqlite3.connect(f"file:{B.DB}?mode=ro", uri=True)
+money = sorted((B.PAGE / "money").glob("*.json"))
+assert money, "run app/build_money.py first"
+members = {i for i, in con.execute("SELECT id FROM member")}
+kinds = dict(con.execute("SELECT id, kind FROM funder"))
+grand = 0
+for p in money:
+    d = json.loads(p.read_text())
+    assert B.SAFE_ID.fullmatch(p.stem) and d["member_id"] == p.stem and p.stem in members
+    total, n = con.execute("SELECT ROUND(SUM(amount), 2), COUNT(*) FROM contribution WHERE member_id = ?", (p.stem,)).fetchone()
+    assert abs(d["total_raised"] - total) < 0.005 and d["contributions"] == n, p
+    assert abs(sum(k["total"] for k in d["by_kind"].values()) - total) < 0.02, p
+    assert abs(sum(k["share"] for k in d["by_kind"].values()) - 1) < 0.001, p
+    assert len(d["top_funders"]) <= 25 and all(f["id"] != B.SMALL for f in d["top_funders"])
+    for f in d["top_funders"]:
+        t, = con.execute("SELECT ROUND(SUM(amount), 2) FROM contribution WHERE member_id = ? AND funder_id = ?", (p.stem, f["id"])).fetchone()
+        assert abs(f["total"] - t) < 0.005 and kinds[f["id"]] == f["kind"]
+        assert (B.PAGE / "funder" / f"{f['id']}.json").exists(), f["id"]
+    grand += d["total_raised"]
+db_total, = con.execute("SELECT SUM(amount) FROM contribution").fetchone()
+assert abs(grand - db_total) < 1, (grand, db_total)
+for p in (B.PAGE / "funder").glob("*.json"):
+    d = json.loads(p.read_text())
+    t, = con.execute("SELECT ROUND(SUM(amount), 2) FROM contribution WHERE funder_id = ?", (p.stem,)).fetchone()
+    assert B.SAFE_ID.fullmatch(p.stem) and abs(d["total_given"] - t) < 0.005, p
+    assert sorted(d["spellings"]) == sorted(n for n, in con.execute("SELECT name FROM names WHERE id = ? AND kind = 'funder'", (p.stem,)))
+
+# The tables agree with each other.
+assert con.execute("SELECT COUNT(*) FROM contribution WHERE funder_id NOT IN (SELECT id FROM funder)").fetchone()[0] == 0
+assert con.execute("SELECT COUNT(*) FROM contribution WHERE committee_id NOT IN (SELECT id FROM campaign_committee)").fetchone()[0] == 0
+assert con.execute("SELECT COUNT(*) FROM campaign_committee WHERE member_id NOT IN (SELECT id FROM member)").fetchone()[0] == 0
+assert con.execute("SELECT COUNT(*) FROM contribution WHERE report_id = '' OR date < ?", (B.PERIOD_FROM,)).fetchone()[0] == 0
+assert con.execute("SELECT COUNT(*) FROM funder WHERE id NOT IN (SELECT id FROM names WHERE kind = 'funder')").fetchone()[0] == 0
+# Individuals under $100 in total are in the aggregate only: no named individual funder is below the floor.
+assert con.execute("SELECT COUNT(*) FROM (SELECT f.id FROM funder f JOIN contribution c ON c.funder_id = f.id WHERE f.kind = 'individual' "
+                   "AND f.id != ? GROUP BY f.id HAVING SUM(c.amount) < ?)", (B.SMALL, B.FLOOR)).fetchone()[0] == 0
+assert con.execute("SELECT COUNT(*) FROM contribution WHERE funder_id = ? AND raw_donor_name != ''", (B.SMALL,)).fetchone()[0] == 0
+
+# No address, phone or email in anything written, and neutral wording.
+EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[a-z]{2,}", re.I)
+PHONE = re.compile(r"\(?\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b")
+STREET = re.compile(r"\b\d{1,5} [A-Z][a-z]+ (Street|St|Avenue|Ave|Road|Rd|Drive|Dr|Lane|Ln|Boulevard|Blvd|Court|Ct|Way)\b\.?,? ")
+BANNED = re.compile(r"\b(bought|influenced|influence)\b", re.I)
+files = [*money, *(B.PAGE / "funder").glob("*.json"), *(p for p in B.OUT.iterdir() if p.suffix in (".csv", ".json"))]
+for p in files:
+    text = p.read_text()
+    for rx in (EMAIL, PHONE, STREET, BANNED):
+        hit = rx.search(text)
+        assert not hit, (p.name, hit.group(0))
+    assert not re.search(r"ZipCode|AddressLine|SubmitterPhone|SubmitterEmail", text), p
+for name, in con.execute("SELECT name FROM names WHERE kind = 'funder' UNION SELECT raw_donor_name FROM contribution"):
+    assert not EMAIL.search(name) and not PHONE.search(name), name
+cols = [c[1] for t in ("funder", "campaign_committee", "contribution") for c in con.execute(f"PRAGMA table_info({t})")]
+assert not [c for c in cols if re.search("zip|address|phone|email|city", c, re.I)], cols
+for p in (W / "scripts/money_load.py", W / "app/build_money.py"):
+    assert not BANNED.search(p.read_text()), p
+print("money checks passed:", len(money), "member files,", len(list((B.PAGE / "funder").glob("*.json"))), "funder files")

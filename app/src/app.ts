@@ -14,6 +14,12 @@ interface TopicPage { topic: Topic; bills: Bill[]; chambers: Record<BodyName, Ch
 interface MemberBill { number: string; lis_url: string; end: End; centrality: 'main' | 'secondary'; reason: string; vote: string; toward: 'A' | 'B' | null; tally: Tally }
 interface MemberPage { member: Member; topics: (Topic & { bills: MemberBill[] })[] }
 interface Meta { basis: string[]; source_url: string; source_name: string; session: string; retrieved: string }
+interface Period { from: string; to: string }
+interface TopFunder { id: string; name: string; kind: string; total: number; gifts: number; first_date: string; last_date: string }
+interface Money { period: Period; basis: string; status: string; total_raised: number; contributions: number; source: string;
+  by_kind: Record<string, { total: number; share: number }>; top_funders: TopFunder[]; committees: { name: string }[] }
+interface Funder { id: string; name: string; kind: string; status: string; spellings: string[]; period: Period; total_given: number; source: string;
+  gave_to: { member_id: string; name: string; total: number; gifts: number; first_date: string; last_date: string }[] }
 interface Person { id: string; name: string }
 interface Pin { delegate: Person; senator: Person }
 type Kid = Node | string | null | false | undefined | Kid[];
@@ -61,6 +67,8 @@ const pinnedFirst = <T extends { id: string }>(members: T[]) => [...members.filt
 const memberHref = (id: string) => '#/member/' + encodeURIComponent(id);
 const topicHref = (id: string) => '#/topic/' + encodeURIComponent(id);
 const short = (s: string) => (s.length <= 48 ? s : s.slice(0, 48).replace(/\s+\S*$/, '') + '…');
+const dollars = (n: number) => '$' + Math.round(n).toLocaleString('en-US');
+const funderHref = (id: string) => '#/funder/' + encodeURIComponent(id);
 const count = (n: number, word: string) => n + ' ' + word + (n === 1 ? '' : 's');
 
 function memberLabel(m: Member): Kid {
@@ -175,14 +183,54 @@ async function topicView(id: string): Promise<View> {
     sections]];
 }
 
+const KIND_WORDS: Record<string, string> = { individuals: 'individuals', businesses_and_organisations: 'businesses and organisations', political_committees: 'political committees' };
+
+function moneySection(m: Money | null): HTMLElement {
+  if (!m) return h('section', { class: 'stack' }, h('h2', null, 'Campaign money received'), h('p', null, 'No candidate committee was matched to this member, so no contributions are shown.'));
+  return h('section', { class: 'stack' }, h('h2', null, 'Campaign money received'),
+    h('p', null, 'Received ', h('span', { class: 'data' }, dollars(m.total_raised)), ' in ', count(m.contributions, 'itemised contribution'), ', ' + m.period.from + ' to ' + m.period.to +
+      ', through ' + m.committees.map(c => c.name).join(', ') + '. ',
+      Object.entries(m.by_kind).map(([k, v]) => Math.round(v.share * 100) + '% from ' + (KIND_WORDS[k] || k)).join(', ') + '.'),
+    h('p', { class: 'small' }, m.basis + ' Donor names are grouped by rule (' + m.status + '), so one funder may appear under more than one name. ',
+      h('a', { href: m.source }, 'Source: Virginia Department of Elections bulk files'), '.'),
+    h('div', { class: 'scroll', tabindex: '0', role: 'region', 'aria-label': 'Largest funders' }, h('table', null,
+      h('caption', null, 'The 25 funders that gave the most in this period.'),
+      h('thead', null, h('tr', null, ['Funder', 'Kind', 'Total', 'Gifts', 'First and last gift'].map(x => h('th', { scope: 'col' }, x)))),
+      h('tbody', null, m.top_funders.map(f => h('tr', null,
+        h('th', { scope: 'row' }, h('a', { href: funderHref(f.id) }, f.name)),
+        h('td', null, f.kind),
+        h('td', { class: 'data' }, dollars(f.total)),
+        h('td', { class: 'data' }, String(f.gifts)),
+        h('td', { class: 'data' }, f.first_date + ' to ' + f.last_date)))))));
+}
+
+async function funderView(id: string): Promise<View> {
+  const f = await api<Funder>('funder/' + encodeURIComponent(id));
+  return [f.name, [
+    h('p', null, 'Kind: ' + f.kind + '. Gave ', h('span', { class: 'data' }, dollars(f.total_given)), ' to the members below, ' + f.period.from + ' to ' + f.period.to + '.'),
+    f.spellings.length > 1 ? h('p', null, 'Names in the filings treated as this funder: ' + f.spellings.join('; ') + '.') : null,
+    h('p', { class: 'small' }, 'Grouping of names and the kind are ' + f.status + '. Itemised cash contributions to sitting members only. ',
+      h('a', { href: f.source }, 'Source: Virginia Department of Elections bulk files'), '.'),
+    h('div', { class: 'scroll', tabindex: '0', role: 'region', 'aria-label': 'Members this funder gave to' }, h('table', null,
+      h('thead', null, h('tr', null, ['Member', 'Total', 'Gifts', 'First and last gift'].map(x => h('th', { scope: 'col' }, x)))),
+      h('tbody', null, f.gave_to.map(g => h('tr', { class: pinned(g.member_id) ? 'pinned' : null },
+        h('th', { scope: 'row' }, h('a', { href: memberHref(g.member_id) }, g.name)),
+        h('td', { class: 'data' }, dollars(g.total)),
+        h('td', { class: 'data' }, String(g.gifts)),
+        h('td', { class: 'data' }, g.first_date + ' to ' + g.last_date))))))]];
+}
+
 async function memberView(id: string): Promise<View> {
   const d = await api<MemberPage>('member/' + encodeURIComponent(id));
+  const money = await api<Money>('money/' + encodeURIComponent(id)).catch(() => null);
   const m = d.member;
   const voteWords: Record<string, string> = { Y: 'Yes', N: 'No' };
   return [BODY_TITLE[m.body] + ' ' + m.name + (m.party ? ' (' + m.party + ')' : ''), [
     h('p', null, m.body === 'House' ? 'House of Delegates' : 'Senate of Virginia',
       m.district ? [', district ', h('span', { class: 'data' }, m.district)] : ', district not available',
       m.party ? '' : ', party not available', pinned(m.id) ? ' (' + ROLE[m.body] + ')' : ''),
+    moneySection(money),
+    h('h2', null, 'Votes by topic'),
     d.topics.length ? null : h('p', null, 'No final passage votes by this member on the listed topics.'),
     d.topics.map(t => {
       const a = t.bills.filter(b => b.toward === 'A').length, n = a + t.bills.filter(b => b.toward === 'B').length;
@@ -216,7 +264,7 @@ async function route(): Promise<void> {
   let title: string, body: Kid[];
   try {
     const [, view, arg = ''] = location.hash.split('/').map(decodeURIComponent);
-    [title, body] = await (view === 'topic' ? topicView(arg) : view === 'member' ? memberView(arg)
+    [title, body] = await (view === 'topic' ? topicView(arg) : view === 'member' ? memberView(arg) : view === 'funder' ? funderView(arg)
       : view === 'members' ? membersView() : topicsView());
   } catch (e) {
     [title, body] = ['Could not show this page', [h('p', null, e instanceof Error ? e.message : 'Unreadable address.'), h('p', null, h('a', { href: '#/' }, 'Back to topics'))]];

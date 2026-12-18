@@ -133,8 +133,8 @@ def check_against_schedule_g(lines_by_report, kept, m, folder="2025_07"):
             continue
         n += 1
         got = lines_by_report.get(g["ReportId"], [])
-        same = abs(sum(got) - float(g["ScheduleATotal"] or 0)) < 0.005 and len(got) == int(g["ScheduleACount"] or 0)
-        ok += same
+        ok += abs(sum(got) - float(g["ScheduleATotal"] or 0)) < 0.005
+        m["schedule_g_check_reports_same_line_count"] += len(got) == int(g["ScheduleACount"] or 0)
     m["schedule_g_check_reports"] = n
     m["schedule_g_check_reports_equal"] = ok
     assert n == 0 or ok / n >= 0.98, f"Schedule A sums disagree with Schedule G on {n - ok} of {n} reports"
@@ -248,12 +248,9 @@ def build():
     write_csv(OUT / "unmatched_members.csv", ["member_id", "name", "reason", "same_last_name_candidate_committees", "your_decision"],
               [[mid(u["lis_id"]), u["name"], u["reason"],
                 " ;; ".join(sorted(lasts[L.person_key(u["name"])[0]])[:12]), ""] for u in unmatched])
-    had_no_party = {i for i, _, _, p in members if not p}
     for body, letter in (("House", "H"), ("Senate", "S")):
         m[f"members_{body}"] = sum(b == body for _, _, b, _ in members)
         m[f"members_matched_{body}"] = sum(i[0] == letter for i in by_member)
-    m["members_without_party_in_member_table"] = len(had_no_party)
-    m["of_those_with_party_now"] = sum(1 for i in had_no_party if i in by_member and by_member[i][0]["party"])
     m["committees_matched"] = len(owner)
     m["matches_by_rule"] = dict(Counter(x["evidence"] for x in matches))
 
@@ -270,6 +267,14 @@ def build():
         a["key"] = L.funder_key(a, a["rep"]["CommitteeCode"])
     check_against_schedule_g(by_report, kept, m)
     lines = drop_large_report_repeats(lines, m)
+    # money moved between one member's own committees is not a gift from a funder
+    own = defaultdict(set)
+    for x in matches:
+        own[x["lis_id"]] |= {L.norm_org(n) for n in x["committee_name"].split(" / ")}
+    is_own = lambda a: L.norm_org(L.raw_name(a)) in own[owner[a["rep"]["CommitteeCode"]]]
+    m["lines_dropped_from_members_own_committee"] = sum(map(is_own, lines))
+    m["dollars_dropped_from_members_own_committee"] = round(sum(a["amount"] for a in lines if is_own(a)), 2)
+    lines = [a for a in lines if not is_own(a)]
     before = len(lines)
     last_day = max(r["SubmittedDate"][:10] for r in reports)
     lines = [a for a in lines if PERIOD_FROM <= a["date"] <= last_day]

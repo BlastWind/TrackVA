@@ -174,6 +174,7 @@ PERSON_SUFFIX = {"jr", "sr", "ii", "iii", "iv"}
 
 def _words(text):
     t = text.lower().replace("&", " and ").replace("'", "").replace("\u2019", "")
+    t = re.sub(r"(?<=[a-z])\?(?=[a-z])", "", t)  # the source prints some apostrophes as '?': O?Connor, America?s
     t = re.sub(r"political action committee", " pac ", t)
     return re.sub(r"[^a-z0-9]+", " ", t).split()
 
@@ -229,7 +230,7 @@ def name_hash(kind, name):
 
 PARTY_WORDS = re.compile(r"\b(democratic|republican|gop|libertarian)\b.*\b(party|committee|caucus|cmte)\b|\bcaucus\b", re.I)
 CANDIDATE_WORDS = re.compile(r"\bfor (delegate|senate|state senate|governor|lt\.? governor|lieutenant governor|attorney general|congress|virginia|va|supervisor|mayor|sheriff|city council|school board)\b|^friends (of|for)\b|^(committee )?to elect\b|\bcampaign committee\b", re.I)
-PAC_WORDS = re.compile(r"\bpac\b|political action|\bvictory fund\b|\bleadership (fund|committee)\b", re.I)
+PAC_WORDS = re.compile(r"(?i:\bpac\b|political action|\bvictory fund\b|\bleadership (fund|committee)\b|\bgood government\b)|[A-Za-z]PAC\b")  # the last arm is case-sensitive: VADPAC, RealtorsPAC
 COMMITTEE_TYPE = {"Candidate Campaign Committee": "candidate", "Political Action Committee": "PAC",
                   "Political Party Committee": "party", "Out of State Political Committee": "PAC",
                   "Out Of State Political Committee": "PAC", "Referendum Committee": "PAC",

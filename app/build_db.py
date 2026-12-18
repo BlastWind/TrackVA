@@ -227,3 +227,4 @@ if __name__ == "__main__":
     sys.path.insert(0, str(W / "app"))  # -I leaves the script's folder off the path
     import export_json
     print("page data: %d topic and %d member files in app/static/data" % export_json.export())
+    print("campaign money is a separate step, run after this one: python3 -I app/build_money.py")

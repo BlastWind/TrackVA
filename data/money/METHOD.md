@@ -1,0 +1,174 @@
+# Campaign money: the rules as run, what was measured, what was not verified
+
+Run on 2026-12-17 by `app/build_money.py` with the rules in `scripts/money_load.py`. Inputs are in `SOURCES.md`.
+Numbers below are from `measurements.json`, which the build rewrites each time. No model judged any record here: every
+step is a fixed rule. Every match and every funder group carries the status "matched by rule, not checked by a person".
+
+## Weak points first
+
+- **Totals are itemised cash contributions only.** Schedule A lists gifts from donors over the state's itemisation
+  floor (over $100 in aggregate, per `data/findings/money.md`). Small unitemised gifts and in-kind gifts (Schedule B)
+  are not loaded, so "total raised" on a member's page is lower than the committee's own total receipts. The page data
+  says so in its `basis` field.
+- **Four House members have no money page**: Barry D. Knight, Marty Martinez, JJ Singh, Anne Ferrell Tata. Each has an
+  evident committee that the never-guess rule refuses (office blank or "0.00" with no office in the committee name; a
+  legal first name that is not a listed nickname). They are in `unmatched_members.csv` with the candidate rows and an
+  empty column for a decision. There is no way yet to feed a decision back into the build.
+- **Nickname matches could not be checked against a district.** LIS gives no district for a member, so "district
+  agrees" was not testable. The 13 nickname matches are listed below for a person to check.
+- **The period starts 2024-01-01.** Senators were last elected in November 2023, so most of their election-year money
+  is outside the period. House and Senate totals are not comparable.
+- **Same name is not the same funder, and one funder has many names.** The rule merges only identical normalised names.
+  It under-merges heavily for the largest funders (Dominion's PAC appears as at least seven groups, "Virginia House
+  Democratic Caucus" and "House Democratic Caucus" are two groups holding $13.0M and $9.6M). `possible_same_funder.csv`
+  lists 519 such pairs for a decision; none was merged.
+- **A PAC and its sponsor are one group when only the suffix differs** ("Virginia Health Care Association" and
+  "Virginia Health Care Association PAC"), as the plan's Funder noun asks, and the group is then tagged by its
+  spellings: one PAC spelling makes the whole group a political committee.
+- **Kind tags rest on the file's individual flag and on words in the name.** The flag is sometimes wrong ("Clean
+  Virginia" and "Friends of Don Scott" each appear once flagged as an individual). 1,916 groups are "business or
+  organisation" only because nothing said otherwise; unions, trade associations, tribes and PACs with unusual names are
+  all in there. Nobody checked the tags against an answer key.
+- **Individuals: same name and same ZIP code can still be two people** (a parent and child without Jr/Sr), and one
+  person who moved or gives from home and office is two funders. Not measured.
+- **Funder ids for individuals can shift** if an older filing is amended (the id holds a counter over ZIP codes
+  ordered by first gift date, so that no ZIP code is stored). They are not yet safe to publish as permanent.
+- **Large-contribution reports**: 93 of the 1,999 lines dropped as repeats had no line with the same date, amount and
+  donor in a regular report. They may be respelled repeats or real gifts lost.
+- The table is named `campaign_committee`, not `committee`, to keep it apart from the plan's Committee noun
+  (a legislative committee).
+
+## Step 2. Committees to members
+
+A committee is matched to a member when all of these hold:
+1. It is a "Candidate Campaign Committee" in some month's `Report.csv`.
+2. Its office text names a chamber: "senat" or the word "SD" for the Senate; "deleg", "delg", "house", "HoD" or "HD" for
+   the House. Only when the office is blank, "0.00", "N/A" or "NA" is the committee's own name read instead
+   ("... for Delegate", "... for State Senate").
+3. The candidate's last name equals the member's, and they share a given name (initials, titles and Jr/Sr dropped; a
+   quoted nickname counts), or the pair is in the nickname table: Bill/William, Mike/Michael, Chris/Christopher,
+   Jackie/Jacqueline, Timmy/Timothy (given by the user); Will/William, Dan/Daniel, Danny/Daniel, Phil/Philip,
+   Charlie/Charles, Cliff/Clifton, Lily/Lillian (added after seeing each pair on a House or Senate committee).
+4. All of the member's matched committees together name at most one party (blank ignored).
+5. Two different matched committees for the member's own chamber share a district number. One committee may carry
+   several numbers (old and new after redistricting); two committees with none in common may be two people.
+
+Any failure leaves the member unmatched. A committee that fits two member ids goes to the id of the committee's own
+chamber (Elizabeth B. Bennett-Parker is H0334 and S0135). A member's committee for the other chamber is kept as theirs.
+District reported: the most common number on own-chamber rows of the latest report year, blank on a tie; every number
+seen is in `districts_seen`.
+
+Result: 144 of 148 members, 151 committees. House 102 of 106, Senate 42 of 42. Of the 42 members who had no party
+when this work began, 38 now have one in `member_party.csv` (the other four are the unmatched members). 136 matches
+by given name, 2 of them with the office read from the committee name (Leftwich for Delegate, Wren Williams for
+Delegate), 13 by nickname:
+
+| Member | Committee | Candidate name in reports | Pair |
+|---|---|---|---|
+| H0335 Mike A. Cherry | CC-20-00372 | Delegate Michael A. Cherry | Mike/Michael |
+| H0357 Will Davis | CC-22-00255 | William Pearson Davis | Will/William |
+| H0393 Lily V. Franklin | CC-22-00737 | Lillian Franklin | Lily/Lillian |
+| H0349 Jackie H. Glass | CC-21-01119 | Jacqueline Hope Glass | Jackie/Jacqueline |
+| H0285 C.E. Cliff Hayes, Jr. | CC-16-00336 | Mr. Clifton Eugene Hayes Jr. | Cliff/Clifton |
+| H0317 Dan I. Helmer | CC-18-00353 | Mr Daniel Isaac Helmer | Dan/Daniel |
+| H0366 Phil M. Hernandez | CC-22-00017 | Philip Hernandez | Phil/Philip |
+| H0321 Chris S. Runion | CC-19-00355 | Mr. Christopher S. Runion | Chris/Christopher |
+| H0402 Charlie Schmidt | CC-25-00900 | Charles Schmidt | Charlie/Charles |
+| H0329 Bill Wiley | CC-20-00299 | William D. Wiley | Bill/William |
+| S0096 Bill DeSteph | CC-15-00187 | Mr William Robert DeSteph Jr | Bill/William |
+| S0119 J.D. "Danny" Diggs | CC-22-00138 | Mr. Joseph Daniel Diggs | Danny/Daniel |
+| S0121 Timmy French | CC-23-00380 | Timothy Frank French | Timmy/Timothy |
+
+Not covered: a member's committee for a statewide or local office is never matched. 14 `Report.csv` rows (of 61,852)
+could not be parsed (unescaped quotes) and were skipped.
+
+## Step 3. Contributions
+
+- All 36 months are read together. Per `ReportUID`, the version with the highest `AmendmentCount` is kept (then the
+  highest `ReportId`); only Schedule A lines with that `ReportId` are loaded. Matched committees: 4,353 report
+  versions, 3,868 kept. No `ReportId` and no `ScheduleAId` appears in two monthly folders (checked over all 36).
+- A "Large Contribution Report" line is dropped when its date falls inside the period of a kept regular report of the
+  same committee, and kept when no regular report covers the date yet. 2,131 such lines: 1,999 dropped (1,906 of them
+  found again in a regular report with the same date, amount and donor), 132 kept.
+- Lines from a committee whose name equals one of the same member's matched committees are dropped (money moved
+  between a member's own committees): 7 lines, $1,896,857.55.
+- Lines dated before 2024-01-01, after the last submission date, or undated are dropped: 9,078 (mostly the second half
+  of 2023, reported in January 2024). Earlier dates reach these files only through late amendments, so they would be
+  partial.
+- Self-check: for the 131 kept reports of matched committees that are in 2025_07's `ScheduleG.csv`, the sum of loaded
+  Schedule A lines equals the report's own `ScheduleATotal` on all 131. (`Report.csv` itself carries no total.) The
+  line count equals `ScheduleACount` on 90 of the 131; what that field counts was not established. Only this one month
+  was checked, because Schedule G was not downloaded for the others.
+- Loaded: **60,270 contributions, $95,049,139.09**, dated 2024-01-01 to 2026-12-17. No negative amounts.
+  Every row keeps its `ReportId` and a link to the report on cfreports.elections.virginia.gov (the link pattern
+  `/Report/Index/<ReportId>` was not fetched to confirm).
+
+## Step 4. Same-funder grouping
+
+- Organisations (lines not flagged individual): lower case; "&" reads "and"; apostrophes removed (also the "?" the
+  source prints for some apostrophes); punctuation to spaces; "Political Action Committee" reads "PAC"; a leading
+  "The" dropped; trailing Inc, Incorporated, LLC, LLP, LP, Ltd, PLC, PLLC, PC, Corp, Corporation, Co, Company, PAC
+  dropped. Identical results are one funder.
+- Individuals: first name without a trailing middle initial, last name, Jr/Sr/II/III/IV kept; the middle name is
+  ignored. Same normalised name and same 5-digit ZIP code are one funder. The ZIP code is used in memory only. An
+  individual with no ZIP code (3 groups) is grouped only within one receiving committee.
+- Nothing is merged on similarity. `possible_same_funder.csv` lists, for the top 300 funders by dollars, every other
+  funder sharing the first word whose normalised name is at least 0.85 similar (Python difflib ratio) or begins with /
+  is begun by it, the same individual name under another ZIP code, and the same name flagged individual in one place
+  and not in another: 519 pairs, with an empty decision column.
+- Individuals whose gifts total under $100 (1,213 groups, 2,022 gifts, $55,461) are folded into one unnamed aggregate
+  funder, `funder-individuals-under-100`; their names are not stored.
+
+Measured: 19,565 distinct raw spellings became 16,981 groups (13% fewer). For organisations, 4,880 raw names became
+3,160 groups (35% fewer). 1,541 groups hold more than one spelling.
+
+Inspection by the agent that wrote the rule (not blind, not a person): 50 random groups with more than one spelling
+(`inspection_sample_50.csv`, seed in the build; the sample was read twice, before and after the last rule changes).
+**No certain false merge found; one doubtful.** The 26 individuals differ only by case, a middle name or initial, or a
+title, with one exception: "Tracy Marie Baynard" and "Tracy N. Baynard" share a ZIP code but not a middle name, and may
+be two people. The 24 organisations differ only by case, punctuation, a suffix or "&"/"and". One of them joins a
+company with its PAC ("Boeing" with "The Boeing Company PAC"), which the rule intends but a reader may not expect.
+What else the sample showed: in the first reading four PACs were tagged "business or organisation" (VAMICPAC, Win VA,
+Virginia Dental Association VADPAC, Verizon Good Government Club); the name rule was widened for names ending in
+"PAC" and for "Good Government" afterwards, and names such as "Win VA" and "Clean VA" are still tagged that way. Two
+groups in the sample ("Virginia Manufactured & Modular Housing PAC" and "... Housing Assn PAC") are one funder the
+rule did not join. Whether two individuals with one name and one ZIP code are one person cannot be seen from the
+names alone and was not checked.
+
+`handcheck_funders.csv` holds 40 random funder groups (any number of spellings) with an empty column for the user's
+judgment.
+
+## Step 5. Kind of funder
+
+In order: (1) `IsIndividual` true on the group's lines: individual. (2) A spelling's normalised name equals the
+normalised name of a committee in any month's `Report.csv`: political committee, with the detail from that
+committee's type (candidate, PAC, party; out-of-state and referendum committees count as PAC). (3) Words in the name:
+a party name with "party", "committee" or "caucus", or "caucus" alone: party; "for Delegate / Senate / Governor /
+Congress / Virginia ...", "Friends of", "to elect": candidate; "PAC", a word ending in PAC, "political action",
+"victory fund", "leadership fund", "good government": PAC. (4) Otherwise business or organisation. No industry tags.
+
+| Kind | Funders | Dollars |
+|---|---|---|
+| Individual (named) | 12,608 | about $15.1M, plus $55,461 in the under-$100 aggregate |
+| Business or organisation | 1,916 | about $21.4M |
+| Political committee: PAC | 953 | |
+| Political committee: candidate | 224 | |
+| Political committee: party | 67 | all political committees: about $58.5M |
+
+(Dollar figures by kind are rounded from a database query; exact shares per member are in the page data.)
+
+## Step 6. Outputs
+
+- `app/trackva.db`: tables `funder`, `campaign_committee`, `contribution`, and rows of kind 'funder' in `names` (one
+  per spelling, dated from its first gift, source = the monthly file and report id of that gift). The build drops and
+  recreates only these. `app/build_db.py` deletes the whole database and `app/static/data/`, so run this after it.
+- `app/static/data/money/<member id>.json` (144 files) and `app/static/data/funder/<funder id>.json` (1,388 files,
+  every funder in some member's top 25). Written from the database, and `app/test_money.py` checks they agree.
+- Review files in this folder, listed in `SOURCES.md`.
+
+## Rebuild
+
+    python3 -I scripts/money_fetch.py 2024_01 2026_12   # only fetches files not on disk
+    python3 -I app/build_db.py
+    python3 -I app/build_money.py
+    python3 -I app/test_money.py
