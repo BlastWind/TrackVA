@@ -194,3 +194,12 @@ Congress / Virginia ...", "Friends of", "to elect": candidate; "PAC", a word end
   own word, not an accuracy rate), the evidence link and an empty column for the user's check. Parent-company
   links (Amazon, McGuireWoods, SEIU and 32BJ) are not merges; they belong to the PAC-to-organization link, not built.
   With these, the rulings join 420 ids into 149 funders.
+
+2026-12-18, the 27 pairs listed after the merge rebuild: the user ruled them in `possible_same_funder.csv`. Three
+are different: William Murray vs William F. Murdy, William Murray vs William Ray, and Ben Davenport vs Ben
+Davenport Jr ("Jr is different from senior"). The other 24 are the same. That includes the five pairs of individuals
+with the same name under different ZIP codes (Leonard Bennett, David Frederick, three William Murray pairs). The user
+ruled these the same for this batch only. It is not a standing rule that a different ZIP code means the same person.
+Checked before the rebuild: the rulings merge 444 IDs into 162 funders, and no pair ruled different ends up in one
+group. Not yet compared: "VA Beer Wholesalers PAC" and "Virginia Beer Wholesalers Association PAC". The search only
+pairs names with the same first word, so "VA" and "Virginia" never meet.
