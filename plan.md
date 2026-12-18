@@ -229,6 +229,28 @@ The user changed the front door. Earlier text in this plan says the front door i
 
 First slice: the 2026 regular session and the energy topics only. SQLite database built by Python loaders, which also write the page's data as JSON files; a small TypeScript server serves those files and does the address lookup; the page is TypeScript with no framework yet. Floor votes on final passage only; committee votes, money, news and other sessions come later. Topics and assignments are shown as drafts with how they were made (for example "agreed by two raters, not checked by a person").
 
+## Where things stand and next steps (2026-12-18)
+
+Built, in `app/` (see `app/README.md` to build and run):
+- Topics for the whole 2026 session: 460 draft topics in 27 subjects, 1,940 assignments on 1,479 bills, each marked main or secondary. One reader and one rater; nothing checked by a person.
+- Votes: 1,527 final passage roll calls and 3,350 committee and subcommittee roll calls.
+- Campaign money: itemised contributions, 2024-01 to 2026-12, for all 148 members; a page per funder.
+- Find-my-legislator by address.
+- Nobody has yet looked at the page in a browser. The look is a placeholder.
+
+Next, in order. Items marked (ask) need the user's answer before they start.
+1. Bill outcome (became law, vetoed, died in committee, and so on) and how divided each roll call was (near-unanimous, party-line, cross-party split). Computed from files already held; no labelling. (ask: go-ahead)
+2. Tag the 460 topics with the 16 directions and test each against the votes; ship a hand-check sample. (ask: how many raters)
+3. Prune the topic list: apply the keep rule to the 381 one-sided topics; list the questions drafted under two subjects for the user to rule on.
+4. Funder merges: make the loader act on "same funder" rulings in `data/money/possible_same_funder.csv`. 17 pairs are ruled different; 502 are undecided in the file. (ask: the user's decisions on the rest)
+5. Later: bill size, stages inside the subjects that have them, lobbying data, the redesign (GitHub as inspiration).
+
+For the user, at any time:
+- Look at the app in a browser and say what is broken.
+- Hand-checks: `data/axes/session2026/final/handcheck_60.csv` (the most useful), `data/axes/energy/final/handcheck_40.csv`, `data/money/handcheck_funders.csv`, `data/partB/handcheck_50.csv`.
+- Approve or reword topic names and ends before anything is published.
+- Rule on whether a Yes on "continue to next session" in committee counts as a vote against the bill (it does today).
+
 ## Features
 
 | Feature | Status | Notes |
