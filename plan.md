@@ -246,7 +246,7 @@ Done on 2026-12-18, waiting on the user:
 
 Next, in order. Items marked (ask) need the user's answer before they start.
 1. Act on the two rulings above once given.
-2. Funder merges: every pair listed so far is ruled (551; the rulings merge 444 ids into 162 funders). The duplicate search now starts from every funder, not only the top 300, and reads VA as Virginia and similar abbreviations (`data/money/METHOD.md`). Next: the user rebuilds on their machine (the Elections site refuses the cloud session); the agent gives a first read of the new pairs, largest first; the user rules.
+2. Funder merges: done (2026-12-19). The search starts from every funder; all 2,266 listed pairs are ruled (the user's own rulings, one rater's suggestions the user accepted, and group rulings on the unsure ones); 1,234 ids merge, leaving 16,648 funders (`data/money/METHOD.md`). Left open: 149 same-name people kept apart by default, and PAC-to-parent links (Amazon, McGuireWoods, SEIU/32BJ).
 3. Use outcome and division in the views: hide near-unanimous votes by default (the "contested votes only" feature) and the "where bills die" view.
 4. Later: bill size, stages inside the subjects that have them, lobbying data, the redesign (GitHub as inspiration).
 
