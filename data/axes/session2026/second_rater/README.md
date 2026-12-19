@@ -8,16 +8,22 @@ Blindness checked: no rater's tool log or helper script opens rater 1's rater.cs
 database.
 
 ## Result (`summary.json`)
-Of 1,622 rater-1 placements, 1,552 agreed exactly (topic, end and main/secondary): 95.7%. Not agreed:
+Of 1,605 rater-1 placements on bills rater 2 was shown, 1,552 agreed exactly (topic, end and main/secondary): 96.7%.
+(A first count said 1,622 and 95.7%: it wrongly included 17 one-rater energy placements rater 2 never saw. They stay
+"one rater".) Not agreed:
 - end: 10 (both raters chose the topic, different ends)
 - centrality: 25 (same end; one says main, the other secondary)
-- only_rater_1: 35 (rater 2 put the bill elsewhere or nowhere)
+- only_rater_1: 18 (rater 2 put the bill elsewhere or nowhere)
 - only_rater_2: 33 new placements (not used unless the user accepts them)
 Rater 2 placed 2 control bills (dropped).
 
 The build (`app/build_db.py`, `verdicts.csv`) marks agreed placements "agreed by two raters, not checked by a person";
 the rest keep rater 1's call, marked "two raters differ (...), awaiting the user". `disagreements.csv` has an empty
-column for the user. `handcheck.csv`: 40 agreed placements for a person to check.
+column for the user.
+User rulings go in `rulings.csv` (bill, topic, action keep/drop/add, end, centrality, who, date); the build applies
+them and `final` copies them into the your_ruling column. 2026-12-19: the 10 end disagreements, the user accepting
+the agent's suggestions (SB536 A, HB952 B, SB298 B, HB125 and SB117 A, HB1125 HB396 HB722 HB842 HB1521 mixed).
+The comparison reads rater 1 from `final/assignments.csv` carried through the merges, never from the database. `handcheck.csv`: 40 agreed placements for a person to check.
 
 ## Weak points
 - Both raters are the same model with the same instructions: agreement shows the reading is stable, not that it is

@@ -130,13 +130,16 @@ def final(root):
                     r2[k] = ("mixed", r2[k][1])
                 r2[k] = (r2.get(k, (r["end"],))[0], "main" if "main" in (r["centrality"], r2.get(k, ("", ""))[1]) else "secondary")
                 reasons2[k] = r["reason"]
-    rows1 = con.execute("SELECT b.number, a.topic_id, a.end, a.centrality, a.reason, a.basis FROM assignment a "
-                        "JOIN bill b ON b.id = a.bill_id").fetchall()
-    one = {(b, t): (e, c) for b, t, e, c, _, basis in rows1 if basis.startswith("one rater")}
-    reasons1 = {(b, t): rs for b, t, _, _, rs, _ in rows1}
-    energy = {(b, t) for b, t, *_ , basis in rows1 if not basis.startswith("one rater")}
-    in_scope = {number[i] for i in number} | {c for cs in copies.values() for c in cs}
-    r2 = {k: v for k, v in r2.items() if k not in energy}  # the energy placements were already rated twice
+    # Rater 1 as it rated, carried through the merges: the database holds the user's rulings and is not used here.
+    sys.path.insert(0, str(root / "app"))
+    import build_db  # noqa: E402
+    src = build_db.placements_after_merges()
+    in_scope = {number[i] for i in number} | {c for cs in copies.values() for c in cs}  # the bills rater 2 was shown
+    one = {(a["bill_number"], a["topic_id"]): (a["end"], a["centrality"]) for a in src
+           if a["basis"].startswith("one rater") and a["bill_number"] in in_scope}
+    reasons1 = {(a["bill_number"], a["topic_id"]): a["reason"] for a in src}
+    energy = {(a["bill_number"], a["topic_id"]) for a in src if a["bill_number"] not in in_scope}
+    r2 = {k: v for k, v in r2.items() if k not in energy}
     verdicts = compare(one, r2, parent)
     q = dict(con.execute("SELECT id, question FROM topic"))
     ends = {i: (a, b) for i, a, b in con.execute("SELECT id, end_a, end_b FROM topic")}
@@ -150,7 +153,9 @@ def final(root):
                          lis_url=f"https://lis.virginia.gov/bill-details/20261/{b}"))
     cols = list(comp[0])
     write(out / "comparison.csv", cols, comp)
-    dis = [r for r in comp if r["verdict"] != "agreed"]
+    ruled = {(r["bill_number"], r["topic_id"]): r for r in read(out / "rulings.csv")} if (out / "rulings.csv").exists() else {}
+    dis = [dict(r, your_ruling=" ".join(ruled[k][f] for f in ("action", "end", "centrality")) + f" ({ruled[k]['decided_by']})"
+                if (k := (r["bill_number"], r["topic_id"])) in ruled else "") for r in comp if r["verdict"] != "agreed"]
     write(out / "disagreements.csv", cols + ["your_ruling"], dis)
     agreed = [r for r in comp if r["verdict"] == "agreed"]
     write(out / "handcheck.csv", cols + ["your_judgment (right / wrong end / wrong topic / should be mixed / wrong centrality)"],

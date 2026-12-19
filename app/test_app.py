@@ -162,6 +162,15 @@ assert one("""SELECT COUNT(*) FROM member a JOIN member b ON a.body = b.body AND
               WHERE a.district != '' AND EXISTS (SELECT 1 FROM member_vote x JOIN member_vote y USING (roll_call_id)
                                                  WHERE x.member_id = a.id AND y.member_id = b.id)""") == 0
 assert one("SELECT COUNT(*) FROM member WHERE seat_source IS NULL OR (district = '' AND seat_source = '')") == 0
+# Every user ruling on a placement the two raters disagreed on is in the database as ruled.
+_rul = Path(__file__).resolve().parent.parent / "data/axes/session2026/second_rater/rulings.csv"
+if _rul.exists():
+    import csv as _csv
+    for _r in _csv.DictReader(open(_rul, encoding="utf-8")):
+        _got = con.execute("SELECT a.end, a.centrality, a.basis FROM assignment a JOIN bill b ON b.id = a.bill_id "
+                           "WHERE b.number = ? AND a.topic_id = ?", (_r["bill_number"], _r["topic_id"])).fetchone()
+        assert (_got is None) == (_r["action"] == "drop"), _r
+        assert _got is None or (_got[:2] == (_r["end"], _r["centrality"]) and "ruled by" in _got[2]), (_r, _got)
 assert one("SELECT COUNT(*) FROM topic_subject WHERE subject_id NOT IN (SELECT id FROM subject)") == 0
 assert one("SELECT COUNT(*) FROM topic WHERE id NOT IN (SELECT topic_id FROM topic_subject)") == 0  # every topic has a subject
 assert one("SELECT COUNT(*) FROM topic_parent WHERE child_id NOT IN (SELECT id FROM topic) OR parent_id NOT IN (SELECT id FROM topic)") == 0

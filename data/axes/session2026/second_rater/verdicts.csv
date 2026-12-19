@@ -51,7 +51,6 @@ HB106,firearms-09,agreed
 HB1060,behavioral-social-05,agreed
 HB1061,housing-14,agreed
 HB1061,local-land-use-11,agreed
-HB1062,T31,only_rater_1
 HB1068,ethics-transparency-09,agreed
 HB1069,higher-ed-06,agreed
 HB1072,environment-01,agreed
@@ -177,7 +176,6 @@ HB1228,business-consumer-06,agreed
 HB123,transportation-13,agreed
 HB1233,criminal-06,agreed
 HB1233,criminal-13,only_rater_1
-HB1234,T32,only_rater_1
 HB1238,agriculture-animals-05,agreed
 HB1239,state-government-07,agreed
 HB124,criminal-01,only_rater_1
@@ -620,9 +618,7 @@ HB425,reproductive-07,agreed
 HB426,labor-08,agreed
 HB428,k12-14,centrality
 HB428,k12-23,agreed
-HB429,T28,only_rater_1
 HB43,criminal-21,only_rater_2
-HB434,T30,only_rater_1
 HB435,health-care-08,agreed
 HB436,higher-ed-01,agreed
 HB437,business-consumer-18,agreed
@@ -639,7 +635,6 @@ HB451,professions-08,agreed
 HB452,professions-07,agreed
 HB454,behavioral-social-19,agreed
 HB455,behavioral-social-19,agreed
-HB457,T32,only_rater_1
 HB46,courts-civil-07,agreed
 HB461,k12-23,agreed
 HB462,k12-15,agreed
@@ -854,7 +849,6 @@ HB755,k12-11,agreed
 HB757,technology-privacy-01,agreed
 HB758,technology-privacy-02,agreed
 HB76,behavioral-social-06,agreed
-HB766,T29,only_rater_1
 HB773,elections-04,agreed
 HB774,elections-04,agreed
 HB775,behavioral-social-01,agreed
@@ -897,7 +891,6 @@ HB822,reproductive-05,agreed
 HB823,behavioral-social-15,agreed
 HB825,business-consumer-10,agreed
 HB827,business-consumer-09,agreed
-HB828,T29,only_rater_1
 HB829,health-care-13,agreed
 HB830,health-care-04,agreed
 HB834,housing-08,agreed
@@ -908,7 +901,6 @@ HB836,civil-rights-03,agreed
 HB836,k12-07,agreed
 HB837,housing-04,agreed
 HB838,behavioral-social-15,agreed
-HB84,T29,only_rater_1
 HB841,professions-03,agreed
 HB842,state-government-07,end
 HB846,environment-07,agreed
@@ -948,8 +940,6 @@ HB880,environment-01,agreed
 HB886,health-care-06,agreed
 HB888,housing-11,agreed
 HB888,local-land-use-02,agreed
-HB892,T28,only_rater_1
-HB893,T28,only_rater_1
 HB9,state-government-01,agreed
 HB90,health-care-02,agreed
 HB900,taxes-07,agreed
@@ -1059,7 +1049,6 @@ SB101,behavioral-social-15,agreed
 SB101,veterans-emergency-03,agreed
 SB102,k12-25,agreed
 SB103,police-prisons-13,agreed
-SB104,T29,only_rater_1
 SB106,criminal-12,agreed
 SB106,health-care-15,agreed
 SB107,courts-civil-08,agreed
@@ -1182,14 +1171,12 @@ SB245,technology-privacy-01,agreed
 SB245,technology-privacy-10,agreed
 SB247,health-care-08,agreed
 SB248,health-care-16,agreed
-SB249,T28,only_rater_1
 SB257,health-care-01,agreed
 SB257,health-care-02,agreed
 SB258,civil-rights-09,agreed
 SB258,labor-12,agreed
 SB259,behavioral-social-07,only_rater_2
 SB259,behavioral-social-18,agreed
-SB26,T32,only_rater_1
 SB261,agriculture-animals-04,agreed
 SB261,criminal-19,agreed
 SB262,courts-civil-01,agreed
@@ -1243,7 +1230,6 @@ SB323,criminal-11,agreed
 SB323,firearms-06,agreed
 SB324,labor-09,agreed
 SB326,state-government-10,agreed
-SB327,T31,only_rater_1
 SB328,housing-14,agreed
 SB328,local-land-use-11,agreed
 SB329,criminal-06,agreed
@@ -1389,7 +1375,6 @@ SB50,ethics-transparency-11,agreed
 SB500,health-care-01,agreed
 SB504,local-land-use-10,agreed
 SB51,elections-15,agreed
-SB516,T29,only_rater_1
 SB518,labor-09,agreed
 SB519,environment-06,agreed
 SB52,elections-05,agreed
@@ -1477,7 +1462,6 @@ SB616,criminal-15,agreed
 SB617,environment-12,agreed
 SB62,criminal-04,agreed
 SB620,alcohol-cannabis-gaming-14,agreed
-SB621,T30,only_rater_1
 SB622,business-consumer-10,agreed
 SB624,criminal-21,agreed
 SB625,health-care-19,agreed
@@ -1600,7 +1584,6 @@ SB771,labor-08,agreed
 SB775,veterans-emergency-01,agreed
 SB775,veterans-emergency-03,agreed
 SB776,criminal-07,agreed
-SB777,T29,only_rater_1
 SB778,criminal-13,agreed
 SB78,criminal-01,agreed
 SB780,courts-civil-07,agreed

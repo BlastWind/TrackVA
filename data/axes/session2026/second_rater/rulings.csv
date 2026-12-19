@@ -1,0 +1,11 @@
+bill_number,topic_id,action,end,centrality,decided_by,date,note
+HB1125,transportation-07,keep,mixed,main,"user, accepting the agent's suggestion",2026-12-19,raters: A / mixed
+HB125,k12-21,keep,A,main,"user, accepting the agent's suggestion",2026-12-19,raters: A / B
+HB1521,technology-privacy-10,keep,mixed,main,"user, accepting the agent's suggestion",2026-12-19,raters: mixed / B
+HB396,alcohol-cannabis-gaming-12,keep,mixed,main,"user, accepting the agent's suggestion",2026-12-19,raters: mixed / A
+HB722,labor-11,keep,mixed,main,"user, accepting the agent's suggestion",2026-12-19,raters: B / mixed
+HB842,state-government-07,keep,mixed,main,"user, accepting the agent's suggestion",2026-12-19,raters: A / mixed
+HB952,environment-18,keep,B,main,"user, accepting the agent's suggestion",2026-12-19,raters: B / A
+SB117,k12-21,keep,A,main,"user, accepting the agent's suggestion",2026-12-19,raters: A / B
+SB298,elections-01,keep,B,main,"user, accepting the agent's suggestion",2026-12-19,raters: mixed / B
+SB536,health-care-17,keep,A,main,"user, accepting the agent's suggestion",2026-12-19,raters: A / B

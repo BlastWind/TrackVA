@@ -19,6 +19,7 @@ ROSTERS = W / "data/samples/08_rosters/2026_csv"
 ROSTER = ROSTERS / "Members.csv"
 AXES = W / "data/axes/session2026/final"  # the 2026 bill placements (assignments.csv), every subject
 SECOND = W / "data/axes/session2026/second_rater/verdicts.csv"  # optional: a second blind rater's verdict per placement
+RULINGS = W / "data/axes/session2026/second_rater/rulings.csv"  # the user's rulings where the two raters differed
 SECOND_BASIS = {"agreed": "agreed by two raters, not checked by a person"}  # any other verdict: the raters differ
 
 REGISTRY = W / "data/registry/topics.json"  # every topic, every jurisdiction and session (scripts/topic_registry.py)
@@ -320,6 +321,18 @@ def write_tokens_css():
     CSS.write_text(css)
 
 
+def placements_after_merges():
+    """The source placements carried through the topic merges, before any second-rater verdict or user ruling.
+    scripts/second_rater_2026.py compares against this, never against the built database."""
+    topics = [dict(t, subject=t["subjects"][0]) for t in json.loads(REGISTRY.read_text())["topics"]]
+    with open(AXES / "assignments.csv", encoding="utf-8", newline="") as f:
+        assigns = list(csv.DictReader(f))
+    rulings = LG.load(LG.path(W))
+    merges = [{"from_topic": a, "into_topic": b, "ends": r["detail"], "basis": f"{r['decided_by']}: {r['basis']}"}
+              for (a, b), r in LG.current(rulings, "topic").items() if r["relation"] == "same"]
+    return merge_topics(topics, assigns, merges)[1]
+
+
 def build():
     registry = json.loads(REGISTRY.read_text())
     subjects = registry["subjects"]
@@ -421,10 +434,28 @@ def build():
     if SECOND.exists():
         with open(SECOND, encoding="utf-8", newline="") as f:
             second = {(r["bill_number"], r["topic_id"]): r["verdict"] for r in csv.DictReader(f)}
+    ruled = {}
+    if RULINGS.exists():
+        with open(RULINGS, encoding="utf-8", newline="") as f:
+            ruled = {(r["bill_number"], r["topic_id"]): r for r in csv.DictReader(f)}
+    for k, r in ruled.items():  # a placement only rater 2 made, accepted by the user
+        if r["action"] == "add":
+            assigns.append({"bill_number": k[0], "topic_id": k[1], "end": r["end"], "centrality": r["centrality"],
+                            "reason": "placed by the second rater", "basis": "one rater"})
+    kept = []
     for a in assigns:
-        v = second.get((norm(a["bill_number"]), a["topic_id"]))
+        k = (norm(a["bill_number"]), a["topic_id"])
+        v = second.get(k)
         if v and a["basis"].startswith("one rater"):
             a = dict(a, basis=SECOND_BASIS.get(v, f"two raters differ ({v.replace('_', ' ')}), awaiting the user"))
+        if k in ruled:
+            r = ruled[k]
+            if r["action"] == "drop":
+                continue
+            a = dict(a, end=r["end"], centrality=r["centrality"],
+                     basis=f"two raters differed; ruled by the {r['decided_by']} ({r['date']})")
+        kept.append(a)
+    for a in kept:
         b = bill_id[norm(a["bill_number"])]
         con.execute("INSERT INTO assignment VALUES (?,?,?,?,?,?,?,?)",
                     (b, a["topic_id"], JUR, BODY[b.split("-")[-1][0]], a["end"].strip(), a["reason"], a["basis"], a["centrality"]))
