@@ -240,3 +240,29 @@ user) said different.
 Suggestions for the 1,714 (`pair_rater/pair_suggestions.csv`, unsure and low confidence first): same 1,105,
 different 388, unsure 221. Every suggestion is "one rater, unchecked"; nothing is written to
 `possible_same_funder.csv` until the user rules.
+
+2026-12-18/19, the user's rulings on the wider search. The user accepted the rater's 1,493 same/different
+suggestions, then took the agent's suggested ruling for each group of the 221 unsure pairs (the groups and each
+pair's number are in `pair_rater/unsure_221.csv`; group letters are in each decision). The groups:
+- A, one family of names each: Virginia Beverage Association and its PAC; the Everytown funds; the VADPAC exempt
+  function accounts; the Community Associations Institute PACs. All same.
+- B, Apartment Association vs Apartment Management Association: different.
+- C, Education vs "Educators" Association: same.
+- D, Manufacturers vs Manufactured Association: different.
+- E, renamed or near-named groups (Mortgage Bankers/Lenders, Petroleum, Pharmacists/Pharmacy, Forest, State Farm):
+  same.
+- F, a company and its branch, subsidiary or location: same.
+- G, Aristotle "FBO" processor lines: different. The donor is the client named after FBO.
+- H, people: spelling pairs, same. The 149 same-name people with in-between names: different, kept apart as the
+  safe default.
+- Agent's call on two pairs in no group: Plumbers and Steamfitters Local 10 vs the name without a local: different.
+  Virginia Beach Fire & EMS L2923 vs L2924: same, read as a typo.
+Eight earlier "different" rulings were then changed to "same", because other rulings joined them and the build
+stops on such a contradiction:
+- the six family pairs in group A;
+- AGC of Virginia vs AGC (group F); State Farm PAC vs State Farm Agents PAC, and Mortgage Lenders vs Bankers
+  (group E);
+- three same-name people (Christie Craig, William B. Hopkins Jr, Thomas Shepley). Confident "same" rulings on
+  their other entries already joined them.
+Each changed decision keeps the old one in brackets. Result, checked before the rebuild: 1,684 same and 581
+different rulings; 1,234 ids merge into 642 funders; no contradiction; nothing left undecided.
