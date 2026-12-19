@@ -1,5 +1,5 @@
 """Checks for the first slice. Run after a build: python3 -I app/test_app.py"""
-import re, sqlite3, sys
+import csv, re, sqlite3, sys
 from pathlib import Path
 
 sys.dont_write_bytecode = True
@@ -199,3 +199,20 @@ for _f in (Path(__file__).resolve().parent / "static/data/topic").glob("*.json")
             _s = _t["by_party"]
             assert [sum(v[0] for v in _s.values()), sum(v[1] for v in _s.values())] == [_t["yeas"], _t["nays"]], (_f.name, _b["number"])
 print("party splits add up on every topic page")
+
+# Directions: only approved wordings, tags on live topics only, and each party's totals are its members' own counts.
+_con = server.db()
+_approved = {r["direction_id"] for r in csv.DictReader(open(Path(__file__).resolve().parent.parent / "data/axes/directions/wording_approved.csv"))}
+assert {r[0] for r in _con.execute("SELECT id FROM direction")} == _approved
+assert not _con.execute("SELECT 1 FROM topic_direction x JOIN topic t ON t.id = x.topic_id WHERE t.status = 'merged' "
+                        "OR x.direction_id NOT IN (SELECT id FROM direction) OR x.end_a_side NOT IN (1, 2)").fetchall()
+_dirs = json.loads((Path(__file__).resolve().parent / "static/data/directions.json").read_text())["directions"]
+_sum = {}
+for _f in (Path(__file__).resolve().parent / "static/data/member").glob("*.json"):
+    _m = json.loads(_f.read_text())
+    for _d in _m["directions"]:
+        assert not set(_d["side_1_bills"]) & set(_d["side_2_bills"])
+        _c = _sum.setdefault((_d["id"], _m["member"]["body"], _m["member"]["party"] or "?"), [0, 0, 0])
+        _c[0] += 1; _c[1] += len(_d["side_1_bills"]); _c[2] += len(_d["side_2_bills"])
+assert _sum == {(d["id"], b, p): [c["members"], c["side_1"], c["side_2"]] for d in _dirs for b, ps in d["parties"].items() for p, c in ps.items()}
+print("direction counts add up")

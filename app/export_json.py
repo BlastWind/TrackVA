@@ -69,12 +69,19 @@ def last_name(m):
     return re.sub(r",? (Jr\.|Sr\.|II|III|IV)$", "", m["name"]).split()[-1].lower()
 
 
+def by_number(n):
+    return bill_sort({"number": n})
+
+
 def bill_sort(b):
     prefix, digits = b["number"].split(" ")
     return prefix, int(digits)
 
 
 SPLITS = {}  # roll call id -> {party letter: [yeas, nays]}; filled by load_splits
+
+
+DVOTES = None  # direction_votes(), computed once per export
 
 
 def load_splits(con):
@@ -100,6 +107,46 @@ def committee_tally(r):
     if "failed" in r["motion_raw"].lower():
         out["failed"] = True  # the motion did not carry, e.g. "Failed to report"
     return out
+
+
+def direction_votes(con):
+    """{(member_id, direction_id): {bill number: side}}: the side (1 or 2) of each direction a member's final passage
+    vote moved toward. Counted as the topic pages count: main placements on end A or B, Yes or No. A bill reaches a
+    direction through the tagged topics it was placed on directly; a bill whose tagged topics put it on both sides
+    of one direction is left out of that direction."""
+    side = {}  # (bill, direction) -> sides end A of the bill's topics stands on, after the bill's own end
+    for r in con.execute("SELECT a.bill_id, a.end, d.direction_id, d.end_a_side FROM assignment a "
+                         "JOIN topic_direction d ON d.topic_id = a.topic_id WHERE a.centrality = 'main' AND a.end IN ('A','B')"):
+        s = r["end_a_side"] if r["end"] == "A" else 3 - r["end_a_side"]
+        side.setdefault(r["bill_id"], {}).setdefault(r["direction_id"], set()).add(s)
+    out = {}
+    for r in con.execute("SELECT r.bill_id, n.name AS number, v.member_id, v.vote FROM roll_call r JOIN member_vote v ON v.roll_call_id = r.id "
+                         "JOIN names n ON n.id = r.bill_id AND n.valid_to IS NULL WHERE r.stage = 'final passage' AND v.vote IN ('Y','N')"):
+        for d, sides in side.get(r["bill_id"], {}).items():
+            if len(sides) == 1:
+                s = next(iter(sides))
+                out.setdefault((r["member_id"], d), {})[r["number"]] = s if r["vote"] == "Y" else 3 - s
+    return out
+
+
+def api_directions(con, q):
+    """Every approved direction: its tagged topics, and each chamber's parties' votes toward either side."""
+    dvotes = direction_votes(con)
+    party = {m["id"]: (m["body"], m["party"] or "?") for m in con.execute(MEMBER_SQL)}
+    out = []
+    for d in con.execute("SELECT * FROM direction ORDER BY id"):
+        topics = [dict(t) for t in con.execute("SELECT t.id, t.question, t.end_a, t.end_b, x.end_a_side, x.basis FROM topic_direction x "
+                                               "JOIN topic t ON t.id = x.topic_id WHERE x.direction_id = ? ORDER BY t.question", (d["id"],))]
+        parties = {}
+        for (mid, did), bills in dvotes.items():
+            if did == d["id"]:
+                body, p = party[mid]
+                c = parties.setdefault(body, {}).setdefault(p, {"members": 0, "side_1": 0, "side_2": 0})
+                c["members"] += 1
+                for s in bills.values():
+                    c[f"side_{s}"] += 1
+        out.append(dict(d, topics=topics, parties=parties))
+    return {"directions": out}
 
 
 def api_meta(con, q):
@@ -196,7 +243,10 @@ def api_topic(con, q):
                 for mid in sorted({mid for bd, mid in [*cast, *in_committee] if bd == body})]
         chambers[body] = {"bills": [b["id"] for b in cols], "cbills": [b["id"] for b in ccols],
                           "members": sorted((r for r in rows if any(r["cells"] + r["ccells"])), key=last_name)}
-    return {"topic": dict(topic), "subjects": subjects, "parent": up, "children": down, "bills": bills, "chambers": chambers}
+    directions = con.execute("SELECT d.id, d.name, d.side_1, d.side_2, x.end_a_side, x.basis FROM topic_direction x "
+                             "JOIN direction d ON d.id = x.direction_id WHERE x.topic_id = ? ORDER BY d.id", (topic["id"],)).fetchall()
+    return {"topic": dict(topic), "subjects": subjects, "parent": up, "children": down, "directions": directions, "bills": bills,
+            "chambers": chambers}
 
 
 def api_member(con, q):
@@ -229,7 +279,14 @@ def api_member(con, q):
                 **({"name": r["committee"]} if r["stage"] == "subcommittee" else {}), **({"toward": toward} if toward else {})})
     for t in topics.values():
         t["bills"] = sorted(t["bills"].values(), key=bill_sort)
-    return {"member": dict(member), "topics": list(topics.values())}
+    dvotes = DVOTES if DVOTES is not None else direction_votes(con)
+    directions = []
+    for d in con.execute("SELECT id, name, side_1, side_2 FROM direction ORDER BY id"):
+        bills = dvotes.get((member["id"], d["id"]), {})
+        if bills:
+            directions.append(dict(d, side_1_bills=sorted((b for b, s in bills.items() if s == 1), key=by_number),
+                                   side_2_bills=sorted((b for b, s in bills.items() if s == 2), key=by_number)))
+    return {"member": dict(member), "topics": list(topics.values()), "directions": directions}
 
 
 def api_members(con, q):
@@ -242,11 +299,14 @@ def export():
     (OUT / "topic").mkdir(parents=True)
     (OUT / "member").mkdir()
     write = lambda path, data: (OUT / path).write_text(json.dumps(plain(data), separators=(",", ":")), encoding="utf-8")
+    global DVOTES
+    DVOTES = direction_votes(con)
     index, members = api_topics(con, {}), api_members(con, {})
     topics = index["topics"]
     write("meta.json", api_meta(con, {}))
     write("topics.json", index)
     write("members.json", members)
+    write("directions.json", api_directions(con, {}))
     # For the address lookup: LIS member id to the member's permanent id and current name.
     write("roster.json", {r["lis_id"]: {"id": r["id"], "name": r["name"]}
                           for r in con.execute(MEMBER_SQL.replace("m.id,", "m.id, m.lis_id,", 1))})

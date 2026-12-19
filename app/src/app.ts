@@ -18,11 +18,19 @@ interface Bill { id: string; number: string; title: string; lis_url: string; end
   outcome: string | null; outcome_chamber: string | null; outcome_place: string | null; outcome_date: string | null; outcome_raw: string | null }
 // cbills: bills with no final passage vote in the chamber and a committee vote with a direction; ccells are their cells.
 interface Chamber { bills: string[]; cbills: string[]; members: (Member & { cells: Cell[]; ccells: Cell[] })[] }
-interface TopicPage { topic: Topic; subjects: { id: string; name: string }[]; parent: TopicLink | null; children: TopicLink[]; bills: Bill[]; chambers: Record<BodyName, Chamber> }
+// A direction cuts across subjects; end_a_side says which of its sides the topic's end A is on (1 or 2).
+interface Direction { id: string; name: string; side_1: string; side_2: string }
+interface TopicDirection extends Direction { end_a_side: 1 | 2; basis: string }
+interface TopicPage { topic: Topic; subjects: { id: string; name: string }[]; parent: TopicLink | null; children: TopicLink[]; directions: TopicDirection[]; bills: Bill[]; chambers: Record<BodyName, Chamber> }
+// The member's final passage votes (Yes or No, main placements) on bills reaching the direction, by the side each moved toward.
+interface MemberDirection extends Direction { side_1_bills: string[]; side_2_bills: string[] }
+interface PartyCount { members: number; side_1: number; side_2: number }
+interface DirectionCard extends Direction { guidance: string; wording_basis: string; topics: (Topic & { end_a_side: 1 | 2; basis: string })[];
+  parties: Partial<Record<BodyName, Record<string, PartyCount>>>; vote_test?: string }
 interface MemberCommitteeVote { stage: string; name?: string; motion: Motion; vote: string; toward?: 'A' | 'B'; date: string; history_raw: string }
 // vote, toward and tally are the final passage vote, absent when the member voted on the bill only in committee.
 interface MemberBill { number: string; lis_url: string; end: End; centrality: 'main' | 'secondary'; reason: string; vote?: string; toward?: 'A' | 'B' | null; tally?: Tally; committee?: MemberCommitteeVote[] }
-interface MemberPage { member: Member; topics: (Topic & { bills: MemberBill[] })[] }
+interface MemberPage { member: Member; topics: (Topic & { bills: MemberBill[] })[]; directions: MemberDirection[] }
 interface Meta { basis: string[]; source_url: string; source_name: string; session: string; retrieved: string }
 interface Period { from: string; to: string }
 interface TopFunder { id: string; name: string; kind: string; total: number; gifts: number; first_date: string; last_date: string }
@@ -231,6 +239,9 @@ async function topicView(id: string): Promise<View> {
     d.children.length ? h('div', { class: 'small' }, 'Narrower topics, whose bills are counted here too:',
       h('ul', null, d.children.map(c => h('li', null, link(c))))) : null,
     endsLegend(d.topic),
+    d.directions.length ? h('div', { class: 'small' }, h('a', { href: '#/directions' }, 'Directions'), ' this topic runs along:',
+      h('ul', null, d.directions.map(x => h('li', null, x.name + ': end A ' + (x.end_a_side === 1 ? x.side_1 : x.side_2) + ', end B ' +
+        (x.end_a_side === 1 ? x.side_2 : x.side_1) + ' (' + x.basis + ').')))) : null,
     h('section', { class: 'stack' }, h('h2', null, 'Bills on this topic'),
       h('div', { class: 'scroll', tabindex: '0', role: 'region', 'aria-label': 'Bills on this topic' }, h('table', null,
         h('caption', null, 'House and Senate tallies are yeas-nays on final passage and link to the roll call on LIS. The Committee column lists each committee and subcommittee roll call with names: ' +
@@ -287,6 +298,7 @@ async function funderView(id: string): Promise<View> {
 async function memberView(id: string): Promise<View> {
   const d = await api<MemberPage>('member/' + encodeURIComponent(id));
   const money = await api<Money>('money/' + encodeURIComponent(id)).catch(() => null);
+  const dirs = await api<{ directions: DirectionCard[] }>('directions').catch(() => ({ directions: [] }));
   const m = d.member;
   const voteWords: Record<string, string> = { Y: 'Yes', N: 'No' };
   return [BODY_TITLE[m.body] + ' ' + m.name + (m.party ? ' (' + m.party + ')' : ''), [
@@ -294,6 +306,7 @@ async function memberView(id: string): Promise<View> {
       m.district ? [', district ', h('span', { class: 'data' }, m.district)] : ', district not available',
       m.party ? '' : ', party not available', pinned(m.id) ? ' (' + ROLE[m.body] + ')' : ''),
     moneySection(money),
+    directionsSection(m, d.directions, dirs),
     h('h2', null, 'Votes by topic'),
     d.topics.length ? null : h('p', null, 'No final passage or committee votes by this member on the listed topics.'),
     d.topics.map(t => {
@@ -323,6 +336,51 @@ async function memberView(id: string): Promise<View> {
     })]];
 }
 
+const PARTY_NAME: Record<string, string> = { D: 'Democrats', R: 'Republicans', I: 'Independents', '?': 'Party not known' };
+const DIRECTION_NOTE = 'A direction groups topics from different subjects that move the same way, such as adding or removing rules on businesses. ' +
+  'Counted: final passage votes, Yes or No, on bills placed mainly on a topic tagged with the direction. ' +
+  'A vote moves toward the side of the end the bill moves toward if Yes, and toward the other side if No.';
+
+// "86% of 14,644 votes": the share of counted votes that moved toward side 1.
+const share = (k: number, n: number): Kid => [h('span', { class: 'data' }, (n ? Math.round(100 * k / n) : 0) + '%'), ' of ', h('span', { class: 'data' }, n.toLocaleString('en-US')), n === 1 ? ' vote' : ' votes'];
+
+function partyLine(c: Record<string, PartyCount> | undefined, x: Direction): Kid {
+  if (!c) return null;
+  return Object.entries(c).map(([p, n]) => h('li', null, (PARTY_NAME[p] || p) + ' (' + count(n.members, 'member') + '): ',
+    share(n.side_1, n.side_1 + n.side_2), ' toward ' + x.side_1 + '.'));
+}
+
+function directionsSection(m: Member, mine: MemberDirection[], all: { directions: DirectionCard[] }): HTMLElement | null {
+  if (!mine.length) return null;
+  const card = (id: string) => all.directions.find(x => x.id === id);
+  const bills = (side: string, ns: string[]) => ns.length ? h('details', { class: 'small' }, h('summary', null, 'Bills where the vote moved toward ' + side),
+    h('p', { class: 'data' }, ns.join(', '))) : null;
+  return h('section', { class: 'stack' }, h('h2', null, 'Votes by direction'),
+    h('p', { class: 'small' }, DIRECTION_NOTE, ' ', h('a', { href: '#/directions' }, 'About directions'), '.'),
+    mine.map(x => h('div', null, h('h3', null, x.name),
+      h('p', null, share(x.side_1_bills.length, x.side_1_bills.length + x.side_2_bills.length), ' toward ' + x.side_1 + ' (',
+        h('span', { class: 'data' }, String(x.side_1_bills.length)), ' toward ' + x.side_1 + ', ', h('span', { class: 'data' }, String(x.side_2_bills.length)), ' toward ' + x.side_2 + ').'),
+      bills(x.side_1, x.side_1_bills), bills(x.side_2, x.side_2_bills),
+      card(x.id) ? h('div', { class: 'small' }, 'For comparison, all votes counted the same way in the ' + m.body + ':',
+        h('ul', null, partyLine(card(x.id)!.parties[m.body], x)), card(x.id)!.vote_test ? h('p', null, card(x.id)!.vote_test!) : null) : null)));
+}
+
+async function directionsView(): Promise<View> {
+  const d = await api<{ directions: DirectionCard[] }>('directions');
+  return ['Directions', [
+    h('p', null, DIRECTION_NOTE),
+    h('p', { class: 'small' }, 'Each topic was tagged with directions by two raters (one AI model, run twice, blind to each other) who saw only the topic and its two ends; ' +
+      'a tag is shown only when both gave it the same way. No person has checked the tags.'),
+    d.directions.map(x => h('section', { class: 'stack' }, h('h2', null, x.name),
+      h('p', null, 'Side 1: ' + x.side_1 + '. Side 2: ' + x.side_2 + '. ', h('span', { class: 'small' }, x.guidance)),
+      x.vote_test ? h('p', null, x.vote_test) : null,
+      BODIES.map(body => x.parties[body] ? h('div', null, h('h3', null, body === 'House' ? 'House of Delegates' : 'Senate of Virginia'),
+        h('ul', null, partyLine(x.parties[body], x))) : null),
+      h('h3', null, count(x.topics.length, 'topic')),
+      h('ul', null, x.topics.map(t => h('li', null, h('a', { href: topicHref(t.id) }, t.question), ' End A: ' + (t.end_a_side === 1 ? x.side_1 : x.side_2) + '.'))))),
+  ]];
+}
+
 async function membersView(): Promise<View> {
   const members = await api<Member[]>('members');
   return ['Members', BODIES.map(body => h('section', { class: 'stack' },
@@ -339,7 +397,7 @@ async function route(): Promise<void> {
   try {
     const [, view, arg = ''] = location.hash.split('/').map(decodeURIComponent);
     [title, body] = await (view === 'topic' ? topicView(arg) : view === 'member' ? memberView(arg) : view === 'funder' ? funderView(arg)
-      : view === 'members' ? membersView() : topicsView());
+      : view === 'members' ? membersView() : view === 'directions' ? directionsView() : topicsView());
   } catch (e) {
     [title, body] = ['Could not show this page', [h('p', null, e instanceof Error ? e.message : 'Unreadable address.'), h('p', null, h('a', { href: '#/' }, 'Back to topics'))]];
   }

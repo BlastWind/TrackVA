@@ -22,6 +22,10 @@ SECOND = W / "data/axes/session2026/second_rater/verdicts.csv"  # optional: a se
 RULINGS = W / "data/axes/session2026/second_rater/rulings.csv"  # the user's rulings where the two raters differed
 SECOND_BASIS = {"agreed": "agreed by two raters, not checked by a person"}  # any other verdict: the raters differ
 
+DIRECTIONS = W / "data/axes/directions/directions.json"  # cross-subject directions, each with two sides
+DIRECTION_TAGS = W / "data/axes/directions/two_raters/tags.csv"  # optional: (topic, direction) tags two raters agreed on
+WORDING_APPROVED = W / "data/axes/directions/wording_approved.csv"  # directions whose name and sides the user approved
+VOTE_TEST = W / "data/axes/directions/two_raters/vote_test.csv"  # optional: whether votes along each direction hang together
 REGISTRY = W / "data/registry/topics.json"  # every topic, every jurisdiction and session (scripts/topic_registry.py)
 OFFICIAL = W / "data/samples/08_rosters/official_districts.csv"  # district and party from the chambers' own member lists
 MONEY_PARTY = W / "data/money/member_party.csv"  # optional: party and district found from more months of filings
@@ -76,6 +80,14 @@ CREATE TABLE outcome (bill_id TEXT PRIMARY KEY, jurisdiction TEXT, outcome TEXT,
 -- A topic folded into another because both asked one question (ledger rulings "same"). Its bills now sit on
 -- into_id; ends 'flipped' means its end A was the kept topic's end B, so its bills' ends were swapped.
 CREATE TABLE topic_merge (from_id TEXT PRIMARY KEY, into_id TEXT, ends TEXT, from_question TEXT, basis TEXT);
+-- Directions that cut across subjects (data/axes/directions/). Only directions whose name and two sides the user
+-- approved for publishing are loaded; wording_basis says who approved them and when.
+-- vote_test: one plain sentence from scripts/directions_v2.py test, run on the previous build's votes ('' if not run).
+CREATE TABLE direction (id TEXT PRIMARY KEY, name TEXT, side_1 TEXT, side_2 TEXT, guidance TEXT, wording_basis TEXT,
+                        vote_test TEXT);
+-- end_a_side: 1 if the topic's end A is on the direction's side 1 (and end B on side 2), 2 the other way round.
+CREATE TABLE topic_direction (topic_id TEXT, direction_id TEXT, end_a_side INTEGER, reason TEXT, basis TEXT,
+                              PRIMARY KEY (topic_id, direction_id));
 CREATE TABLE member_vote (roll_call_id TEXT, member_id TEXT, jurisdiction TEXT, body TEXT, vote TEXT,
                           PRIMARY KEY (roll_call_id, member_id));
 """
@@ -321,6 +333,21 @@ def write_tokens_css():
     CSS.write_text(css)
 
 
+def load_directions(con, live):
+    """The approved directions and the tags on live topics that two raters agreed on (scripts/directions_v2.py)."""
+    approved = {r["direction_id"]: f"wording approved by the {r['decided_by']} ({r['date']})" for r in read_csv(WORDING_APPROVED)}
+    dirs = [d for d in json.load(open(DIRECTIONS))["directions"] if d["id"] in approved]
+    says = {r["direction"]: r["says"] for r in read_csv(VOTE_TEST)} if VOTE_TEST.exists() else {}
+    con.executemany("INSERT INTO direction VALUES (?,?,?,?,?,?,?)",
+                    [(d["id"], d["name"], d["side_1"], d["side_2"], d["guidance"], approved[d["id"]], says.get(d["id"], "")) for d in dirs])
+    if not DIRECTION_TAGS.exists():
+        return
+    rows = [r for r in read_csv(DIRECTION_TAGS) if r["direction_id"] in approved]
+    assert all(r["topic_id"] in live for r in rows), "a direction tag on a topic that is not live"
+    con.executemany("INSERT INTO topic_direction VALUES (?,?,?,?,?)",
+                    [(r["topic_id"], r["direction_id"], int(r["end_a_side"]), r["r1_reason"], r["basis"]) for r in rows])
+
+
 def placements_after_merges():
     """The source placements carried through the topic merges, before any second-rater verdict or user ruling.
     scripts/second_rater_2026.py compares against this, never against the built database."""
@@ -430,6 +457,7 @@ def build():
     con.executemany("INSERT INTO topic_merge VALUES (?,?,?,?,?)", merged_topics)
     con.executemany("INSERT INTO topic_subject VALUES (?,?,?)", [(t, s, b) for (t, s), b in sorted(tags.items())])
     con.executemany("INSERT INTO topic_parent VALUES (?,?,?,?)", parents)
+    load_directions(con, {t["id"] for t in topics if t["status"] != "merged"})
 
     bill_id = {b: f"{JUR}-{SESSION_CODE}-{b}" for b in numbers}
     for b in numbers:

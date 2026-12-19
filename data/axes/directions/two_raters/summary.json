@@ -1,0 +1,28 @@
+{
+ "topics": 411,
+ "rater_1_tags": 471,
+ "rater_2_tags": 484,
+ "agreed": 432,
+ "not_agreed": {
+  "rater 1 only": 39,
+  "rater 2 only": 52
+ },
+ "topics_with_an_agreed_tag": 368,
+ "agreed_by_direction": {
+  "D01": 111,
+  "D02": 39,
+  "D03": 62,
+  "D04": 17,
+  "D05": 1,
+  "D06": 29,
+  "D07": 23,
+  "D08": 22,
+  "D09": 25,
+  "D10": 42,
+  "D11": 2,
+  "D12": 14,
+  "D13": 15,
+  "D15": 12,
+  "D16": 18
+ }
+}
