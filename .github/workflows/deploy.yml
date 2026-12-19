@@ -32,7 +32,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download data --pattern data.tar.gz --output - | tar -xz -C static
+          gh release download data --pattern data.tar.gz --dir "$RUNNER_TEMP"
+          tar -xzf "$RUNNER_TEMP/data.tar.gz" -C static
           test -s static/data/v3-bills.json && test -s static/data/roster.json
       - name: Deploy
         uses: cloudflare/wrangler-action@v4
