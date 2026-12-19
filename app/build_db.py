@@ -12,12 +12,13 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, str(W / "scripts"))
 from build_axes_energy import floor_votes  # noqa: E402  (floor and final passage logic lives there)
 from build_partB import clean, norm, read_csv  # noqa: E402
+import ledger as LG  # noqa: E402  (every merge and topic-tree ruling: data/ledger/rulings.csv)
 
 LIS = W / "data/samples/06_bill_text/2026_csv"
 ROSTERS = W / "data/samples/08_rosters/2026_csv"
 ROSTER = ROSTERS / "Members.csv"
-AXES = W / "data/axes/session2026/final"  # every subject, energy included
-TOPIC_MERGES = W / "data/axes/session2026/review/topic_merges.csv"  # the user's rulings: one topic folded into another
+AXES = W / "data/axes/session2026/final"  # the 2026 bill placements (assignments.csv), every subject
+REGISTRY = W / "data/registry/topics.json"  # every topic, every jurisdiction and session (scripts/topic_registry.py)
 MONEY_PARTY = W / "data/money/member_party.csv"  # optional: party and district found from more months of filings
 REPORTS = [W / "data/samples/01_contributions/raw" / m / "Report.csv" for m in ("2025_07", "2025_10")]
 TOKENS = W / "design-system/project/tokens.json"
@@ -46,7 +47,13 @@ CREATE TABLE bill (id TEXT PRIMARY KEY, jurisdiction TEXT, body TEXT, session TE
 -- second level is needed.
 CREATE TABLE subject (id TEXT PRIMARY KEY, name TEXT);
 CREATE TABLE topic (id TEXT PRIMARY KEY, jurisdiction TEXT, body TEXT, question TEXT, end_a TEXT, end_b TEXT,
-                    status TEXT, subject_id TEXT);
+                    status TEXT);
+-- Subjects are tags, not homes (the user, 2026-12-19): a topic carries every subject it was drafted under,
+-- including the subjects of topics folded into it. basis: 'drafted under' or 'from <folded topic id>'.
+CREATE TABLE topic_subject (topic_id TEXT, subject_id TEXT, basis TEXT, PRIMARY KEY (topic_id, subject_id));
+-- The topic tree (ledger rulings "narrower"): child_id is a narrower case of parent_id. ends 'flipped' means the
+-- child's end A is toward the parent's end B. A bill on a child counts toward its parents too.
+CREATE TABLE topic_parent (child_id TEXT PRIMARY KEY, parent_id TEXT, ends TEXT, basis TEXT);
 -- centrality: 'main' if the topic is what the bill is mainly about, 'secondary' for a side provision (shown,
 -- never counted in a member's score).
 CREATE TABLE assignment (bill_id TEXT, topic_id TEXT, jurisdiction TEXT, body TEXT, end TEXT, reason TEXT,
@@ -61,7 +68,7 @@ CREATE TABLE roll_call (id TEXT, bill_id TEXT, jurisdiction TEXT, body TEXT, sta
 -- line names it; outcome_raw is the history line that decided it.
 CREATE TABLE outcome (bill_id TEXT PRIMARY KEY, jurisdiction TEXT, outcome TEXT, chamber TEXT, place TEXT,
                       date_raw TEXT, outcome_raw TEXT);
--- A topic folded into another because both asked one question (rulings in TOPIC_MERGES). Its bills now sit on
+-- A topic folded into another because both asked one question (ledger rulings "same"). Its bills now sit on
 -- into_id; ends 'flipped' means its end A was the kept topic's end B, so its bills' ends were swapped.
 CREATE TABLE topic_merge (from_id TEXT PRIMARY KEY, into_id TEXT, ends TEXT, from_question TEXT, basis TEXT);
 CREATE TABLE member_vote (roll_call_id TEXT, member_id TEXT, jurisdiction TEXT, body TEXT, vote TEXT,
@@ -310,8 +317,9 @@ def write_tokens_css():
 
 
 def build():
-    final = json.loads((AXES / "topics.json").read_text())
-    topics, subjects = final["topics"], final["subjects"]
+    registry = json.loads(REGISTRY.read_text())
+    subjects = registry["subjects"]
+    topics = [dict(t, subject=t["subjects"][0]) for t in registry["topics"]]
     with open(AXES / "assignments.csv", encoding="utf-8", newline="") as f:
         assigns = list(csv.DictReader(f))
     titles = {norm(r["Bill_id"]): r["Bill_description"] for r in read_csv(LIS / "Bills.csv")}
@@ -325,13 +333,23 @@ def build():
         with open(p, encoding="cp1252", newline="") as f:
             reports += list(csv.DictReader(f))
 
-    merges = []
-    if TOPIC_MERGES.exists():
-        with open(TOPIC_MERGES, encoding="utf-8", newline="") as f:
-            merges = list(csv.DictReader(f))
-    n_topics = len(topics)
+    rulings = LG.load(LG.path(W))
+    merges = [{"from_topic": a, "into_topic": b, "ends": r["detail"], "basis": f"{r['decided_by']}: {r['basis']}"}
+              for (a, b), r in LG.current(rulings, "topic").items() if r["relation"] == "same"]
+    folded = {m["from_topic"] for m in merges}
+    marked = {t["id"] for t in topics if t["status"] == "merged"}
+    assert folded == marked, f"registry and ledger disagree on merged topics: {sorted(folded ^ marked)[:10]}"
+    n_topics, drafted = len(topics), {t["id"]: t["subjects"] for t in topics}
     topics, assigns, merged_topics = merge_topics(topics, assigns, merges)
     print(f"topics merged by ruling: {len(merged_topics)} ({n_topics} -> {len(topics)})")
+    tags = {(t["id"], s): "drafted under" for t in topics for s in t["subjects"]}
+    for frm, into, *_ in merged_topics:
+        for s in drafted[frm]:
+            tags.setdefault((into, s), f"from {frm}")
+    tree = LG.topic_tree(rulings, {t["id"] for t in topics})
+    parents = [(c, p, "flipped" if f else "aligned", LG.current(rulings, "topic").get((c, p), {}).get("decided_by", "")
+                ) for c, (p, f) in sorted(tree.items())]
+    print(f"topic tree: {len(parents)} narrower topics under {len({p for _, p, *_ in parents})} parents")
     numbers = sorted({norm(a["bill_number"]) for a in assigns})
     missing = [b for b in numbers if b not in titles]
     assert not missing, f"assigned bills not in Bills.csv: {missing}"
@@ -368,10 +386,12 @@ def build():
     # the jurisdiction whose bills these drafts were made from, and no body.
     con.executemany("INSERT INTO subject VALUES (?,?)", [(s["slug"], s["name"]) for s in subjects])
     for t in topics:
-        con.execute("INSERT INTO topic VALUES (?,?,?,?,?,?,?,?)",
-                    (t["id"], JUR, "", t["question"], t["end_a"], t["end_b"], t["status"], t["subject"]))
-        name(t["id"], "topic", t["question"], "data/axes/session2026/final/topics.json")
+        con.execute("INSERT INTO topic VALUES (?,?,?,?,?,?,?)",
+                    (t["id"], JUR, "", t["question"], t["end_a"], t["end_b"], t["status"]))
+        name(t["id"], "topic", t["question"], "data/registry/topics.json")
     con.executemany("INSERT INTO topic_merge VALUES (?,?,?,?,?)", merged_topics)
+    con.executemany("INSERT INTO topic_subject VALUES (?,?,?)", [(t, s, b) for (t, s), b in sorted(tags.items())])
+    con.executemany("INSERT INTO topic_parent VALUES (?,?,?,?)", parents)
 
     bill_id = {b: f"{JUR}-{SESSION_CODE}-{b}" for b in numbers}
     for b in numbers:

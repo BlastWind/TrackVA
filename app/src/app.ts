@@ -6,16 +6,19 @@ type End = 'A' | 'B' | 'mixed';
 type Cell = 'A' | 'B' | 'y' | 'n' | '-' | ''; // counted toward an end; vote on a mixed bill; did not vote; no vote recorded
 type Motion = 'report' | 'kill' | 'other'; // what a committee voted on; only report and kill have a direction
 interface Topic { id: string; question: string; end_a: string; end_b: string }
-interface TopicCard extends Topic { subject_id: string; bills: Record<End, number>; contested: Record<End, number> }
+// subject_ids: subjects are tags (a topic can sit under several); parent_id: the broader topic this one is a narrower case of.
+interface TopicCard extends Topic { subject_ids: string[]; parent_id: string | null; bills: Record<End, number>; contested: Record<End, number> }
+interface TopicLink { id: string; question: string }
 type Division = 'near-unanimous' | 'party-line' | 'cross-party' | ''; // '' = cannot be said (a voter's party unknown)
 interface Tally { yeas: number; nays: number; contested: boolean; division: Division; date: string; history_raw: string; lis_url: string }
 interface Member { id: string; body: BodyName; party: string; district: string; name: string }
 interface CommitteeVote { body: BodyName; stage: string; name: string; motion: Motion; failed?: boolean; yeas: number; nays: number; contested: boolean; division: Division; date: string; history_raw: string }
-interface Bill { id: string; number: string; title: string; lis_url: string; end: End; centrality: 'main' | 'secondary'; reason: string; votes: Partial<Record<BodyName, Tally>>; committee: CommitteeVote[];
+// via: the narrower topic the bill was placed on, when it reaches this topic through the topic tree (end already turned to this topic's ends).
+interface Bill { id: string; number: string; title: string; lis_url: string; end: End; centrality: 'main' | 'secondary'; reason: string; via: TopicLink | null; votes: Partial<Record<BodyName, Tally>>; committee: CommitteeVote[];
   outcome: string | null; outcome_chamber: string | null; outcome_place: string | null; outcome_date: string | null; outcome_raw: string | null }
 // cbills: bills with no final passage vote in the chamber and a committee vote with a direction; ccells are their cells.
 interface Chamber { bills: string[]; cbills: string[]; members: (Member & { cells: Cell[]; ccells: Cell[] })[] }
-interface TopicPage { topic: Topic; bills: Bill[]; chambers: Record<BodyName, Chamber> }
+interface TopicPage { topic: Topic; subjects: { id: string; name: string }[]; parent: TopicLink | null; children: TopicLink[]; bills: Bill[]; chambers: Record<BodyName, Chamber> }
 interface MemberCommitteeVote { stage: string; name?: string; motion: Motion; vote: string; toward?: 'A' | 'B'; date: string; history_raw: string }
 // vote, toward and tally are the final passage vote, absent when the member voted on the bill only in committee.
 interface MemberBill { number: string; lis_url: string; end: End; centrality: 'main' | 'secondary'; reason: string; vote?: string; toward?: 'A' | 'B' | null; tally?: Tally; committee?: MemberCommitteeVote[] }
@@ -143,7 +146,7 @@ async function topicsView(): Promise<View> {
   return ['Topics', [
     h('p', null, 'Each topic is a neutral question with two named ends. Pick a topic to see its bills and how each member voted on them.'),
     subjects.map(s => {
-      const mine = topics.filter(t => t.subject_id === s.id);
+      const mine = topics.filter(t => t.subject_ids.includes(s.id));
       return h('details', { class: 'card' }, h('summary', null, h('strong', null, s.name), ' ', h('span', { class: 'small' }, count(mine.length, 'topic'))),
         h('ul', { class: 'stack' }, mine.map(t => h('li', null,
           h('h2', null, h('a', { href: topicHref(t.id) }, t.question)),
@@ -218,7 +221,12 @@ async function topicView(id: string): Promise<View> {
   const sections = h('div', { class: 'sections' });
   const draw = () => sections.replaceChildren(...BODIES.map(body => matrix(d.topic, body, d.chambers[body], d.bills, draw)));
   draw();
+  const link = (t: TopicLink) => h('a', { href: topicHref(t.id) }, t.question);
   return [d.topic.question, [
+    h('p', { class: 'small' }, 'Subjects: ' + d.subjects.map(s => s.name).join(', ') + '.'),
+    d.parent ? h('p', { class: 'small' }, 'A narrower case of: ', link(d.parent), '.') : null,
+    d.children.length ? h('div', { class: 'small' }, 'Narrower topics, whose bills are counted here too:',
+      h('ul', null, d.children.map(c => h('li', null, link(c))))) : null,
     endsLegend(d.topic),
     h('section', { class: 'stack' }, h('h2', null, 'Bills on this topic'),
       h('div', { class: 'scroll', tabindex: '0', role: 'region', 'aria-label': 'Bills on this topic' }, h('table', null,
@@ -227,7 +235,8 @@ async function topicView(id: string): Promise<View> {
         h('thead', null, h('tr', null, ['Bill', 'Moves toward', 'Why', 'House', 'Senate', 'Committee'].map(t => h('th', { scope: 'col' }, t)))),
         h('tbody', null, d.bills.map(b => h('tr', null,
           h('th', { scope: 'row' }, h('a', { class: 'data', href: b.lis_url }, b.number), h('div', { class: 'small' }, b.title), outcomeLine(b)),
-          h('td', null, endWords(d.topic, b.end), b.centrality === 'secondary' ? h('div', { class: 'small' }, 'Side provision of this bill: listed, not counted.') : null),
+          h('td', null, endWords(d.topic, b.end), b.centrality === 'secondary' ? h('div', { class: 'small' }, 'Side provision of this bill: listed, not counted.') : null,
+            b.via ? h('div', { class: 'small' }, 'Placed on the narrower topic ', link(b.via), '.') : null),
           h('td', null, b.reason),
           h('td', null, tallyLink(b.votes.House)),
           h('td', null, tallyLink(b.votes.Senate)),

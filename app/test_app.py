@@ -153,7 +153,10 @@ assert one("SELECT COUNT(*) FROM roll_call WHERE stage = 'subcommittee' AND (bod
 assert one("SELECT COUNT(*) FROM member_vote v JOIN roll_call r ON r.id = v.roll_call_id JOIN member m ON m.id = v.member_id "
            "WHERE r.body != m.body OR v.body != m.body") == 0
 assert one("SELECT COUNT(*) FROM member_vote WHERE member_id NOT IN (SELECT id FROM member)") == 0
-assert one("SELECT COUNT(*) FROM topic WHERE subject_id NOT IN (SELECT id FROM subject)") == 0
+assert one("SELECT COUNT(*) FROM topic_subject WHERE subject_id NOT IN (SELECT id FROM subject)") == 0
+assert one("SELECT COUNT(*) FROM topic WHERE id NOT IN (SELECT topic_id FROM topic_subject)") == 0  # every topic has a subject
+assert one("SELECT COUNT(*) FROM topic_parent WHERE child_id NOT IN (SELECT id FROM topic) OR parent_id NOT IN (SELECT id FROM topic)") == 0
+assert one("SELECT COUNT(*) FROM assignment WHERE topic_id IN (SELECT from_id FROM topic_merge)") == 0  # no bill on a folded topic
 for name in ("T01", next(iter(con.execute("SELECT id FROM topic ORDER BY id DESC")))[0]):
     t = server.api_topic(server.db(), {"id": name})
     seen = [m["id"] for body in server.BODIES for m in t["chambers"][body]["members"]]

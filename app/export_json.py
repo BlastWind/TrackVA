@@ -94,15 +94,51 @@ def api_meta(con, q):
     return out
 
 
+SWAP = {"A": "B", "B": "A", "mixed": "mixed"}
+
+
+def descendants(con, topic_id):
+    """The narrower topics under one topic, at any depth: [(child id, flipped toward this topic)]."""
+    kids = {}
+    for r in con.execute("SELECT child_id, parent_id, ends FROM topic_parent"):
+        kids.setdefault(r["parent_id"], []).append((r["child_id"], r["ends"] == "flipped"))
+    out, todo = [], [(topic_id, False)]
+    while todo:
+        t, flip = todo.pop()
+        for c, f in kids.get(t, []):
+            out.append((c, flip ^ f))
+            todo.append((c, flip ^ f))
+    return out
+
+
+def topic_bills(con, topic_id):
+    """A topic's bills: its own, and those of its narrower topics, with ends turned to this topic's ends and
+    "via" naming the narrower topic. A bill on the topic itself keeps that row."""
+    rows = [dict(b, via=None) for b in con.execute(BILL_SQL + "WHERE a.topic_id = ?", (topic_id,))]
+    seen = {b["id"] for b in rows}
+    for c, flip in descendants(con, topic_id):
+        q, = con.execute("SELECT question FROM topic WHERE id = ?", (c,)).fetchone()
+        for b in con.execute(BILL_SQL + "WHERE a.topic_id = ?", (c,)):
+            if b["id"] not in seen:
+                seen.add(b["id"])
+                rows.append(dict(b, end=SWAP[b["end"]] if flip else b["end"], via={"id": c, "question": q}))
+    return rows
+
+
 def api_topics(con, q):
     hot = {r["bill_id"] for r in con.execute("SELECT bill_id, yeas, nays FROM roll_call WHERE stage = 'final passage'") if contested(r["yeas"], r["nays"])}
-    topics = {t["id"]: dict(t, bills={"A": 0, "B": 0, "mixed": 0}, contested={"A": 0, "B": 0, "mixed": 0})
-              for t in con.execute("SELECT id, question, end_a, end_b, status, subject_id FROM topic ORDER BY id")}
-    for a in con.execute("SELECT topic_id, bill_id, end FROM assignment"):
-        t = topics[a["topic_id"]]
-        t["bills"][a["end"]] += 1
-        t["contested"][a["end"]] += a["bill_id"] in hot
-    return {"subjects": [dict(s) for s in con.execute("SELECT id, name FROM subject WHERE id IN (SELECT subject_id FROM topic) ORDER BY name")],
+    tags = {}
+    for r in con.execute("SELECT topic_id, subject_id FROM topic_subject ORDER BY subject_id"):
+        tags.setdefault(r["topic_id"], []).append(r["subject_id"])
+    parent = dict(con.execute("SELECT child_id, parent_id FROM topic_parent").fetchall())
+    topics = {t["id"]: dict(t, subject_ids=tags[t["id"]], parent_id=parent.get(t["id"]),
+                            bills={"A": 0, "B": 0, "mixed": 0}, contested={"A": 0, "B": 0, "mixed": 0})
+              for t in con.execute("SELECT id, question, end_a, end_b, status FROM topic ORDER BY id")}
+    for t in topics.values():  # counts include the narrower topics' bills, as the topic page does
+        for b in topic_bills(con, t["id"]):
+            t["bills"][b["end"]] += 1
+            t["contested"][b["end"]] += b["id"] in hot
+    return {"subjects": [dict(s) for s in con.execute("SELECT id, name FROM subject WHERE id IN (SELECT subject_id FROM topic_subject) ORDER BY name")],
             "topics": list(topics.values())}
 
 
@@ -110,12 +146,18 @@ def api_topic(con, q):
     topic = con.execute("SELECT id, question, end_a, end_b, status FROM topic WHERE id = ?", (q.get("id", ""),)).fetchone()
     if not topic:
         return None
-    bills = sorted((dict(b, votes={}, committee=[]) for b in con.execute(BILL_SQL + "WHERE a.topic_id = ?", (topic["id"],))), key=bill_sort)
+    bills = sorted((dict(b, votes={}, committee=[]) for b in topic_bills(con, topic["id"])), key=bill_sort)
     by_id = {b["id"]: b for b in bills}
+    up = con.execute("SELECT p.parent_id AS id, t.question FROM topic_parent p JOIN topic t ON t.id = p.parent_id "
+                     "WHERE p.child_id = ?", (topic["id"],)).fetchone()
+    down = con.execute("SELECT p.child_id AS id, t.question FROM topic_parent p JOIN topic t ON t.id = p.child_id "
+                       "WHERE p.parent_id = ? ORDER BY t.question", (topic["id"],)).fetchall()
+    subjects = con.execute("SELECT s.id, s.name FROM topic_subject x JOIN subject s ON s.id = x.subject_id "
+                           "WHERE x.topic_id = ? ORDER BY s.name", (topic["id"],)).fetchall()
     cast, in_committee = {}, {}  # (body, member) -> {bill: vote}; in_committee holds votes already read as votes on the bill
     # Stored order: floor votes, then committee votes in the order of the bill's history.
-    for r in con.execute("SELECT r.* FROM roll_call r JOIN assignment a ON a.bill_id = r.bill_id WHERE a.topic_id = ? "
-                         "ORDER BY r.rowid", (topic["id"],)):
+    marks = ",".join("?" * len(by_id)) or "NULL"  # a topic with no bills matches no roll call
+    for r in con.execute(f"SELECT r.* FROM roll_call r WHERE r.bill_id IN ({marks}) ORDER BY r.rowid", list(by_id)):
         floor = r["stage"] == "final passage"
         if floor:
             by_id[r["bill_id"]]["votes"][r["body"]] = tally(r)
@@ -139,7 +181,7 @@ def api_topic(con, q):
                 for mid in sorted({mid for bd, mid in [*cast, *in_committee] if bd == body})]
         chambers[body] = {"bills": [b["id"] for b in cols], "cbills": [b["id"] for b in ccols],
                           "members": sorted((r for r in rows if any(r["cells"] + r["ccells"])), key=last_name)}
-    return {"topic": dict(topic), "bills": bills, "chambers": chambers}
+    return {"topic": dict(topic), "subjects": subjects, "parent": up, "children": down, "bills": bills, "chambers": chambers}
 
 
 def api_member(con, q):

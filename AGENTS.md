@@ -19,6 +19,7 @@ The datasets are built with AI help, not only displayed with it. There are two l
 - The record checklist: the questions asked of every government's public record.
 - The names table: every entity has a permanent ID, and names are dated labels on it.
 - A topic is a neutral question with two named ends.
+- Since 2026-12-19 (the user agreed): subjects are tags, not homes; topics form a tree of narrower cases (at most three levels); topics live in one registry (`data/registry/topics.json`) with permanent ids; every same / different / narrower / rename ruling, for any entity, goes in the ledger (`data/ledger/rulings.csv`, `scripts/ledger.py`), which builds read. See `plan.md`, "Reorganisation, 2026-12-19".
 
 **How the scaffold gets filled is yours to work out.** For each cell of the grid, in each jurisdiction, an agent is expected to:
 - find the public sources that could fill it,
@@ -43,6 +44,7 @@ Gaps in the record are published without waiting for review, labelled "not found
 
 - **Keep the method with the result.** For anything a model produced, save the instructions it was given, the inputs, the outputs and the date, so it can be re-run and disputed.
 - **Test blind.** When checking a model's judgment against an answer key, the model doing the judging must not see the key. See `data/partB/` for the pattern.
+- **Use one pipeline.** New model judgments run through `scripts/raters.py` (a spec kept with the results; agreements applied, disagreements to the user, a hand-check sample).
 - **Ask how many raters.** Before any run that proposes topics or assigns bills, ask the user whether they want one reader and rater (the default) or more than one, and wait for the answer. A rater sees only the topic list and the bill. One-rater assignments are marked "one rater, unchecked" until a person checks them. See `plan.md`, "How axes are found", and `data/axes/energy/` for the two-rater pattern.
 - **Leave something for a person to check.** Every model-made dataset ships with a small sample and an empty column for the user's own judgment.
 - **Report the weak points first.** Say what was not verified. A confidence level a model gave itself is not an accuracy rate.

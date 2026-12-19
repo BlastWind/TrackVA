@@ -314,3 +314,47 @@ Decisions for the user before it is built:
    look alike; leaving them out changes every score, so it is a ruling on how members are compared.
 4. Whether the party-line cut-off (each party at least 90% one way) is fine as it is (the agent's choice, not yet
    the user's).
+
+## Reorganisation, 2026-12-19 (agreed by the user: "I agree with all of these. Go do it.")
+
+Why: topics were drafted one subject at a time, so the same question was written twice and cleaned up after. Each
+topic had exactly one subject, so a question that belongs to two subjects (a firearms sales tax) forced a choice.
+There was no way to say one topic is a narrower case of another. And every kind of ruling (funder merges, topic
+merges, directions, hand-checks) had its own file and code.
+
+What changed. The rule that a topic is a neutral question with two named ends is unchanged.
+1. **The ledger** (`data/ledger/rulings.csv`, `scripts/ledger.py`): every identity and relationship ruling for every
+   kind of entity (funder, topic, person, committee) in one dated, append-only table. Relations: same, different,
+   narrower, rename. Each row records who decided (the user, the user accepting one rater, two raters agreeing,
+   the agent) and the decision as written. The latest row about a pair wins; earlier rows stay. Builds read only
+   the ledger. One generic check catches contradictions for every entity: a "different" pair joined by "same"
+   rulings; a topic with two parents, a loop, or a tree deeper than three levels. The review files stay the place
+   to rule: decisions written there are added to the ledger at the next build. Migrated 2026-12-19: 2,278 funder
+   rows (a changed decision is two rows, the earlier first) and 49 topic merges.
+2. **Subjects are tags** (`topic_subject` table): a topic carries every subject it was drafted under, plus those of
+   topics folded into it. Subjects are for browsing; they never decide anything. 48 topics now carry two or more.
+   The 5 pairs both raters called the same but homed in different subjects merged (the kept topic is the one with
+   more bills); with tags, the home no longer matters.
+3. **The topic tree** (ledger relation "narrower", `topic_parent` table): a topic can be a narrower case of one
+   broader topic, at most three levels. A bill sits on the most specific topic that fits and counts toward the
+   broader ones. The broader topic's page lists the narrower topics' bills, with "via", and its matrix counts them.
+   Member pages still list bills under the topic they were placed on. First run: two raters on 124 candidate pairs
+   (`data/axes/session2026/review/tree/`); `scripts/topic_tree.py apply` adds the agreed ones to the ledger.
+4. **The registry** (`data/registry/topics.json`, `scripts/topic_registry.py`): one list of topics for every
+   jurisdiction and session, each with a permanent id, only ever added to. Folded topics stay with status
+   "merged" and merged_into. The build reads topic definitions from it (and checks that it agrees with the
+   ledger) and the session's bill placements from `data/axes/session2026/final/assignments.csv`. Before a new
+   session or state gets new topic ids, `topic_registry.py nearest` lists the nearest existing topics for each
+   proposal, and a rater run decides: same (bills go to the existing topic), narrower or broader (joins the tree),
+   or new (gets an id).
+5. **One rater pipeline** (`scripts/raters.py`): a run is a spec (input, what a rater sees, fields and allowed
+   values, how many raters, an optional blind test of items the user already decided) kept with its results.
+   `prep` gives neutral item ids and one filled prompt per rater; `final` checks every file, writes agreed.csv,
+   disagreements.csv (for the user), blind_test.csv, handcheck.csv (30 agreed items with an empty column for the
+   user) and summary.json. The earlier one-off scripts (`directions.py`, `funder_pairs.py`, `topic_overlaps.py`)
+   stay as the record of their runs; new runs use this tool.
+
+Not done, by design: placing parts of bills (provisions) instead of whole bills waits until the rest proves itself.
+Weak points: candidate pairs for the tree were only those already flagged (the overlap review, and pairs in one
+subject sharing two or more main bills); nested pairs that share no bill were not looked for. Agreement between two
+raters is not an accuracy rate. The hand-check files are what would measure it.

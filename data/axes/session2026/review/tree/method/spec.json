@@ -1,0 +1,14 @@
+{
+ "name": "topic tree, 2026 topics (2026-12-19)",
+ "input": "data/axes/session2026/review/tree/candidates.csv",
+ "id": "pair",
+ "show": ["question_1", "end_a_1", "end_b_1", "subjects_1", "bills_1", "question_2", "end_a_2", "end_b_2", "subjects_2", "bills_2", "shared_bills"],
+ "prompt": "data/axes/session2026/review/tree/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 1,
+ "fields": {"relation": ["1 inside 2", "2 inside 1", "related, neither inside", "same", "different"],
+            "ends": ["aligned", "flipped", ""]},
+ "agree_on": ["relation", "ends"],
+ "free": ["reason"],
+ "out": "data/axes/session2026/review/tree"
+}

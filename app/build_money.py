@@ -15,6 +15,7 @@ W = Path(__file__).resolve().parent.parent
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(W / "scripts"))
 import money_load as L  # noqa: E402
+import ledger as LG  # noqa: E402
 
 RAW = W / "data/samples/01_contributions/raw"
 OUT = W / "data/money"
@@ -182,15 +183,21 @@ def assign_ids(groups):
     return ids
 
 
-def rulings(path):
-    """The user's answers in possible_same_funder.csv: (same pairs, different pairs), each a list of (id, id, answer)."""
-    same, diff = [], []
-    if path.exists():
-        with open(path, encoding="utf-8", newline="") as f:
-            for r in csv.DictReader(f):
-                ans = r["same_funder_your_decision"].strip()
-                pair = (r["funder_a_id"], r["funder_b_id"], ans)
-                (same if ans.lower().startswith("same") else diff if ans.lower().startswith("different") else []).append(pair)
+def rulings(review, ledger_path):
+    """The funder rulings in force, from the ledger (scripts/ledger.py): (same pairs, different pairs), each a list
+    of (id, id, basis). Decisions the user wrote into the review file since the last build are added to the ledger
+    first, so the review file stays the place to rule and the ledger the record the build reads."""
+    if review.exists():
+        with open(review, encoding="utf-8", newline="") as f:
+            new = [(r["funder_a_id"], r["funder_b_id"], r["same_funder_your_decision"]) for r in csv.DictReader(f)]
+        added = LG.import_review(ledger_path, "funder", new, str(review.relative_to(W)))
+        if added:
+            print(f"ledger: {added} new funder rulings from {review.name}")
+    rows = LG.load(ledger_path)
+    now = LG.current(rows, "funder")
+    LG.groups(rows, "funder")  # the generic contradiction check
+    same = [(a, b, r["basis"]) for (a, b), r in now.items() if r["relation"] == "same"]
+    diff = [(a, b, r["basis"]) for (a, b), r in now.items() if r["relation"] == "different"]
     return same, diff
 
 
@@ -395,7 +402,7 @@ def build():
         f["parts"] = [{"id": f["id"], "name": f["name"], "kind": f["kind"], "detail": f["detail"],
                        "total": round(f["total"], 2)}]
     # the user's "same funder" rulings: fold each merged funder into the one kept
-    merged = merge_plan(*rulings(OUT / "possible_same_funder.csv"), {i: f["total"] for i, f in funders.items()})
+    merged = merge_plan(*rulings(OUT / "possible_same_funder.csv", LG.path(W)), {i: f["total"] for i, f in funders.items()})
     for old, (keep, _) in merged.items():
         f, g = funders.pop(old), funders[keep]
         g["rows"] += f["rows"]
@@ -424,9 +431,12 @@ def build():
     near = near_matches(named)
     pair_cols = ["funder_a_id", "name_a", "kind_a", "total_a", "funder_b_id", "name_b", "kind_b", "total_b", "why_listed",
                  "same_funder_your_decision"]
-    write_csv(OUT / "possible_same_funder.csv", pair_cols,
-              keep_answers(OUT / "possible_same_funder.csv", pair_cols, near, ["funder_a_id", "funder_b_id"],
-                         unordered=True))
+    held = LG.current(LG.load(LG.path(W)), "funder")
+    listed = keep_answers(OUT / "possible_same_funder.csv", pair_cols, near, ["funder_a_id", "funder_b_id"], unordered=True)
+    for r in listed:  # a pair the ledger has ruled shows that ruling
+        h = held.get((r[0], r[4])) or held.get((r[4], r[0]))
+        r[-1] = r[-1] or (h["basis"] if h else "")
+    write_csv(OUT / "possible_same_funder.csv", pair_cols, listed)
     m["possible_same_funder_pairs"] = len(near)
     m["possible_same_funder_pairs_by_reason"] = dict(Counter(re.sub(r" \(\d\.\d\d\)", "", r[8]) for r in near))
     show = lambda f: [f["id"], f["kind"], f["detail"], round(f["total"], 2), len(f["rows"]),
