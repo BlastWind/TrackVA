@@ -31,3 +31,5 @@ The comparison reads rater 1 from `final/assignments.csv` carried through the me
 - Rater 2 saw merged topics; rater 1 saw the pre-merge lists. Some only_rater_1/only_rater_2 pairs may be that.
 - 110 of the 1,552 agreed placements have word-for-word identical reasons; checked as short, plain sentences
   describing the same bill, not copying (see the blindness check above).
+
+2026-12-19, the user's rule for the 25 main-or-secondary splits: secondary (listed on the topic, not counted).

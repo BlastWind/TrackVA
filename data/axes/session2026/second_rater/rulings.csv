@@ -9,3 +9,28 @@ HB952,environment-18,keep,B,main,"user, accepting the agent's suggestion",2026-1
 SB117,k12-21,keep,A,main,"user, accepting the agent's suggestion",2026-12-19,raters: A / B
 SB298,elections-01,keep,B,main,"user, accepting the agent's suggestion",2026-12-19,raters: mixed / B
 SB536,health-care-17,keep,A,main,"user, accepting the agent's suggestion",2026-12-19,raters: A / B
+HB1074,taxes-04,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB1074,taxes-05,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB1074,taxes-10,keep,B,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB1074,taxes-20,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB1407,alcohol-cannabis-gaming-12,keep,B,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB1432,alcohol-cannabis-gaming-03,keep,B,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: secondary / main
+HB1471,criminal-01,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB163,professions-05,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB216,behavioral-social-15,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB244,criminal-02,keep,B,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: secondary / main
+HB294,criminal-01,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB295,criminal-01,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB359,civil-rights-09,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB428,k12-14,keep,B,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB516,health-care-01,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB583,environment-03,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB704,k12-10,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB836,civil-rights-02,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB979,taxes-06,keep,B,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+SB219,transportation-13,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+SB316,professions-05,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+SB411,civil-rights-06,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+SB491,civil-rights-02,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+SB702,taxes-02,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: secondary / main
+SB731,labor-17,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
