@@ -5,7 +5,8 @@
     "build": "tsc -p tsconfig.json && tsc -p tsconfig.page.json",
     "test": "npm run build && node dist/test.js",
     "start": "npm run build && node dist/server.js",
-    "publish-data": "tar -czf data.tar.gz --exclude=data/member -C static data && (gh release view data > /dev/null 2>&1 || gh release create data --title \"Built page data\" --notes \"The page data the deployed site serves (app/static/data without data/member), refreshed by npm run publish-data. Built by the scripts in app/ from public records.\") && gh release upload data data.tar.gz --clobber && rm data.tar.gz && gh workflow run deploy.yml"
+    "publish-data": "tar -czf data.tar.gz --exclude=data/member -C static data && (gh release view data > /dev/null 2>&1 || gh release create data --title \"Built page data\" --notes \"The page data the deployed site serves (app/static/data without data/member), refreshed by npm run publish-data. Built by the scripts in app/ from public records.\") && gh release upload data data.tar.gz --clobber && rm data.tar.gz",
+    "cf-build": "npm ci && npm run build && curl -fsSL https://github.com/BlastWind/WatchThemBack/releases/download/data/data.tar.gz | tar -xz -C static"
   },
   "devDependencies": {
     "@types/node": "^20.19.43",

@@ -1,6 +1,7 @@
-// Cloudflare Worker with static assets. Deployed by .github/workflows/deploy.yml on every push to main.
+// Cloudflare Worker with static assets. Cloudflare builds and deploys it on every push to main (the repository is
+// connected in the Cloudflare dashboard; root directory app, build command in app/README.md).
 {
-  "name": "trackva",
+  "name": "watchthemback",
   "main": "src/worker.ts",
   "compatibility_date": "2026-12-19",
   // app/static is served as is; only the address lookup runs code.
