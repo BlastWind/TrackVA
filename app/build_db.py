@@ -19,6 +19,7 @@ ROSTERS = W / "data/samples/08_rosters/2026_csv"
 ROSTER = ROSTERS / "Members.csv"
 AXES = W / "data/axes/session2026/final"  # the 2026 bill placements (assignments.csv), every subject
 REGISTRY = W / "data/registry/topics.json"  # every topic, every jurisdiction and session (scripts/topic_registry.py)
+OFFICIAL = W / "data/samples/08_rosters/official_districts.csv"  # district and party from the chambers' own member lists
 MONEY_PARTY = W / "data/money/member_party.csv"  # optional: party and district found from more months of filings
 REPORTS = [W / "data/samples/01_contributions/raw" / m / "Report.csv" for m in ("2025_07", "2025_10")]
 TOKENS = W / "design-system/project/tokens.json"
@@ -40,7 +41,7 @@ SCHEMA = """
 CREATE TABLE names (id TEXT, kind TEXT, name TEXT, valid_from TEXT, valid_to TEXT, jurisdiction TEXT, source TEXT);
 CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT);
 CREATE TABLE member (id TEXT PRIMARY KEY, jurisdiction TEXT, body TEXT, lis_id TEXT UNIQUE, name_raw TEXT,
-                     party TEXT, district TEXT, party_source_raw TEXT);
+                     party TEXT, district TEXT, party_source_raw TEXT, seat_source TEXT);
 CREATE TABLE bill (id TEXT PRIMARY KEY, jurisdiction TEXT, body TEXT, session TEXT, number TEXT, title_raw TEXT,
                    lis_url TEXT);
 -- shortcut: subjects are the top level of the topic tree, kept as a flat table, fold into one tree when a
@@ -375,11 +376,22 @@ def build():
             for r in csv.DictReader(f):
                 if r["party"]:
                     parties.setdefault(r["member_id"].split("-")[-1], (r["party"], r["district"], "data/money/member_party.csv"))
+    # District and party: the chamber's official member list first (scripts/roster_fetch.py); it holds only members
+    # serving now, so a member who left falls back to campaign filings, checked against the roster further down.
+    official = {}
+    if OFFICIAL.exists():
+        with open(OFFICIAL, encoding="utf-8", newline="") as f:
+            official = {r["lis_id"]: r for r in csv.DictReader(f)}
     for lis_id, raw in roster:
         party, district, source_raw = parties.get(lis_id, ("", "", ""))
+        seat = "campaign filings (member not on the chamber's current list)" if district else ""
+        if lis_id in official:
+            o = official[lis_id]
+            party, district = o["party"], o["district"]
+            seat = f"official member list, {o['source_url']} (retrieved {o['retrieved']})"
         mid = f"{JUR}-member-{lis_id}"
-        con.execute("INSERT INTO member VALUES (?,?,?,?,?,?,?,?)",
-                    (mid, JUR, BODY[lis_id[0]], lis_id, raw, party, district, source_raw))
+        con.execute("INSERT INTO member VALUES (?,?,?,?,?,?,?,?,?)",
+                    (mid, JUR, BODY[lis_id[0]], lis_id, raw, party, district, source_raw, seat))
         name(mid, "legislator", clean(raw), LIS_FILES + "Members.csv")
 
     # Topics are shared across jurisdictions (plan.md), so their id carries no jurisdiction; the row records
@@ -445,6 +457,16 @@ def build():
                     (rc, bill_id[b], JUR, BODY[ch], stage, desc, date, votes_cast.count("Y"), votes_cast.count("N"),
                      *(map(int, printed.groups()) if printed else (None, None)), "", committee, motion_kind(desc),
                      re.sub(r"^[HS] |\s*\(\d+-Y.*$", "", desc)))
+
+    # A member who left keeps the district from their filings only if no one on the official list holds it while
+    # having sat beside them: on any shared roll call (a committee's an old district number, like 81 for H0206).
+    for mid, body, d in con.execute("SELECT id, body, district FROM member WHERE district != '' AND seat_source LIKE 'campaign%'").fetchall():
+        held = [m for m, in con.execute("SELECT id FROM member WHERE body = ? AND district = ? AND id != ? "
+                                        "AND seat_source LIKE 'official%'", (body, d, mid))]
+        if held and con.execute("SELECT 1 FROM member_vote a JOIN member_vote b USING (roll_call_id) "
+                                "WHERE a.member_id = ? AND b.member_id = ? LIMIT 1", (mid, held[0])).fetchone():
+            con.execute("UPDATE member SET district = '', seat_source = ? WHERE id = ?",
+                        (f"not found by us: filings say {d}, held by {held[0]} who served alongside", mid))
 
     # How divided each roll call was, from the members' parties. Done after all votes are stored.
     party = dict(con.execute("SELECT id, party FROM member"))

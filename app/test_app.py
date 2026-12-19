@@ -153,6 +153,15 @@ assert one("SELECT COUNT(*) FROM roll_call WHERE stage = 'subcommittee' AND (bod
 assert one("SELECT COUNT(*) FROM member_vote v JOIN roll_call r ON r.id = v.roll_call_id JOIN member m ON m.id = v.member_id "
            "WHERE r.body != m.body OR v.body != m.body") == 0
 assert one("SELECT COUNT(*) FROM member_vote WHERE member_id NOT IN (SELECT id FROM member)") == 0
+# Seats: members on a chamber's official list hold distinct districts; a member who left never shares a district
+# with someone they sat beside (H0206's filings say 81, McQuinn's seat).
+for body in ("House", "Senate"):
+    n, d = con.execute("SELECT COUNT(*), COUNT(DISTINCT district) FROM member WHERE body = ? AND seat_source LIKE 'official%'", (body,)).fetchone()
+    assert n == d and n > 0, (body, n, d)
+assert one("""SELECT COUNT(*) FROM member a JOIN member b ON a.body = b.body AND a.district = b.district AND a.id < b.id
+              WHERE a.district != '' AND EXISTS (SELECT 1 FROM member_vote x JOIN member_vote y USING (roll_call_id)
+                                                 WHERE x.member_id = a.id AND y.member_id = b.id)""") == 0
+assert one("SELECT COUNT(*) FROM member WHERE seat_source IS NULL OR (district = '' AND seat_source = '')") == 0
 assert one("SELECT COUNT(*) FROM topic_subject WHERE subject_id NOT IN (SELECT id FROM subject)") == 0
 assert one("SELECT COUNT(*) FROM topic WHERE id NOT IN (SELECT topic_id FROM topic_subject)") == 0  # every topic has a subject
 assert one("SELECT COUNT(*) FROM topic_parent WHERE child_id NOT IN (SELECT id FROM topic) OR parent_id NOT IN (SELECT id FROM topic)") == 0
