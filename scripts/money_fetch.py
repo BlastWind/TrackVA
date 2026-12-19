@@ -12,6 +12,7 @@ RAW = W / "data/samples/01_contributions/raw"
 LOG = W / "data/money/fetch_log.csv"
 BASE = "https://apps.elections.virginia.gov/SBE_CSV/CF/"
 FILES = ("Report.csv", "ScheduleA.csv")
+EXTRA = {"2025_07": ("ScheduleG.csv",)}  # one month of report totals, for the self-check in app/build_money.py
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -40,7 +41,7 @@ def main(first, last):
         if new:
             log.writerow(["month", "file", "url", "status", "bytes", "retrieved"])
         for mo in months(first, last):
-            for name in FILES:
+            for name in FILES + EXTRA.get(mo, ()):
                 dest = RAW / mo / name
                 if dest.exists():
                     continue

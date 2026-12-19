@@ -1,0 +1,74 @@
+topic_id,direction_id,end_a_side,reason
+business-consumer-10,D01,1,End A adds disclosure and cancellation duties on sellers.
+business-consumer-10,D09,1,"End A adds price, fee and cancellation information sellers must give."
+business-consumer-11,D01,1,End A prohibits or limits a pricing practice of sellers.
+business-consumer-12,D01,1,End A requires retail sellers to accept cash and bars a cash surcharge.
+business-consumer-13,D01,1,End A adds requirements on merchants selling or redeeming gift certificates.
+business-consumer-14,D01,1,End A requires an added label or warning on products or menus.
+business-consumer-14,D09,1,End A adds information that must appear on products or menus.
+business-consumer-15,D01,1,End A prohibits making or selling products with listed ingredients.
+business-consumer-16,D01,1,End A prohibits charging for help with veterans' benefits claims.
+business-consumer-17,D01,1,End A adds steps a business must take before selling or disposing of held property.
+business-consumer-18,D01,1,"End A adds license, conduct, advertising and record requirements on adjusters."
+business-consumer-18,D16,1,"End A requires a license for more adjusters, an added entry condition."
+business-consumer-19,D01,1,End A requires lenders to include assumption provisions or send notice.
+civil-rights-01,D03,1,End A prohibits or limits state and local agencies from assisting immigration enforcement.
+civil-rights-02,D03,1,End A prohibits or adds conditions on enforcement activity at named public places.
+civil-rights-03,D03,1,End A prohibits public schools from limiting education by immigration status.
+civil-rights-03,D10,1,End A bars denying education to children based on immigration status.
+civil-rights-04,D03,1,End A requires more language access from government bodies.
+civil-rights-05,D01,1,End A prohibits or penalizes providing a treatment to minors.
+civil-rights-05,D10,2,End A removes minors' access to a medical treatment.
+civil-rights-06,D03,1,End A requires schools and government employees to notify parents or get permission.
+civil-rights-06,D09,1,End A requires information about the request to be given to parents.
+civil-rights-07,D03,1,End A requires schools to designate teams and facilities by biological sex.
+civil-rights-08,D03,1,End A adds a duty on schools to honor parent or student opt-outs.
+civil-rights-08,D11,2,End A makes participation in such instruction optional for those who opt out.
+civil-rights-09,D01,1,"End A adds characteristics or practices barred to employers, landlords, lenders and insurers."
+civil-rights-09,D10,1,End A extends anti-discrimination protection to more characteristics and settings.
+civil-rights-10,D01,1,End A covers smaller employers and requires employers to give deadline notices.
+civil-rights-10,D10,1,"End A lets more workers file, for longer, against more employers."
+civil-rights-11,D03,1,End A prohibits government bodies and schools from running a type of program.
+civil-rights-12,D03,1,End A makes officials and agencies suable for rights violations and waives immunity.
+civil-rights-13,D03,1,End A requires state agencies to consult or obtain consent from tribes.
+civil-rights-14,D01,1,End A requires more accommodation or access from businesses.
+civil-rights-14,D03,1,"End A requires more accommodation or access from public bodies, courts and schools."
+civil-rights-15,D10,2,End A limits marriage to one man and one woman.
+civil-rights-16,D10,1,End A establishes a right to obtain and use contraceptives.
+civil-rights-17,D02,1,End A permits or imposes penalties on individuals sleeping or resting in public.
+civil-rights-18,D10,1,End A expands who may sue over vote suppression or dilution.
+courts-civil-01,D03,1,"End A expands when the Commonwealth, localities and officials can be held liable."
+courts-civil-02,D12,2,"End A raises or removes the cap, moving more of the loss onto the provider side."
+courts-civil-03,D10,1,End A gives more people time to bring a childhood abuse suit.
+courts-civil-04,D12,1,"End A expands what creditors can take, moving more of the cost onto the debtor."
+courts-civil-05,D01,1,End A adds filing duties on plaintiffs collecting consumer debts.
+courts-civil-05,D09,1,End A adds statements and disclosures the plaintiff must give.
+courts-civil-06,none,,End A changes how long and how soon fines are collected; no direction fits cleanly.
+courts-civil-07,D06,1,"End A authorizes more judgeships, which are public jobs."
+courts-civil-08,D02,1,End A removes exemptions so more individuals must serve on juries.
+courts-civil-08,D10,1,End A makes more persons eligible for jury service.
+courts-civil-09,D01,1,End A adds conduct standards on firearm industry members and allows suits.
+courts-civil-10,none,,End A expands a right to sue anyone using a likeness; the wording does not single out businesses or individuals.
+courts-civil-11,none,,"End A adds liability for any private defendant, business or individual; no direction fits cleanly."
+courts-civil-12,none,,End A expands a court procedure; no direction fits on its face.
+courts-civil-13,none,,End A shifts a jurisdiction limit between courts; no direction fits.
+courts-civil-14,none,,End A raises appeal bonds for parties generally; no direction fits on its face.
+courts-civil-15,D09,2,End A seals more court records and closes more proceedings.
+courts-civil-16,D03,1,End A adds duties and disclosure requirements for the judicial review commission.
+courts-civil-17,D03,1,End A adds findings and procedures courts must complete before an adult loses rights.
+courts-civil-18,D03,1,End A prohibits or adds conditions on civil arrests at courthouses.
+courts-civil-19,D10,1,End A expands who can petition for a substantial risk order.
+courts-civil-20,D03,1,End A prohibits state and local officers and courts from assisting another state.
+criminal-01,D08,1,End A adds or lengthens a mandatory minimum term.
+criminal-02,D08,1,End A narrows release on parole or conditional release.
+criminal-02,D10,2,End A narrows the group of prisoners eligible for parole.
+criminal-03,D03,1,End A adds procedural duties on the Parole Board.
+criminal-03,D09,1,End A requires the Board to share its file and state reasons.
+criminal-04,D08,1,End A limits or removes hearings that could shorten a sentence.
+criminal-05,D08,1,End A adds presumptions against bail and secured-bond requirements.
+criminal-06,none,,End A adds court fees and widens collection; fees and costs are not a criminal sentence or a tax on their face.
+criminal-07,D08,1,End A lengthens probation and expands conduct leading to confinement.
+criminal-08,D08,1,End A narrows expungement and vacatur.
+criminal-08,D10,2,End A narrows the charges and records eligible for expungement.
+criminal-09,D08,1,End A expands formal delinquency proceedings or lengthens juvenile commitment.
+criminal-10,D08,1,End A adds groups to enhanced penalties or raises them.

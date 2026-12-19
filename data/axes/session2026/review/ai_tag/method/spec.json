@@ -1,0 +1,13 @@
+{
+ "name": "AI tag on the 2026 topics (2026-12-19)",
+ "input": "data/axes/session2026/review/ai_tag/topics.csv",
+ "id": "topic_id",
+ "show": ["question", "end_a", "end_b", "subjects"],
+ "prompt": "data/axes/session2026/review/ai_tag/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 2,
+ "fields": {"ai": ["yes", "no"]},
+ "agree_on": ["ai"],
+ "free": ["reason"],
+ "out": "data/axes/session2026/review/ai_tag"
+}

@@ -1,0 +1,123 @@
+{
+ "topics": [
+  {
+   "id": "housing-01",
+   "question": "Limits on how much a landlord may raise rent",
+   "end_a": "Authorizes or imposes a cap or a bar on rent increases",
+   "end_b": "Removes or prohibits caps on rent increases",
+   "scope": "In: local rent stabilization or rent-increase-cap authority, and bars on raising rent or lot rent in stated circumstances. Out: notice periods for an increase, tax credits tied to voluntary rent limits, and rent-setting software."
+  },
+  {
+   "id": "housing-02",
+   "question": "Steps and waiting time required of a landlord before ending a lease or filing for eviction over unpaid rent",
+   "end_a": "Lengthens the waiting period or adds notices or offers the landlord must make first",
+   "end_b": "Shortens the waiting period or removes steps the landlord must take first",
+   "scope": "In: the pay-or-quit waiting period, required payment plans, and what a termination notice must contain before an unlawful detainer may be filed. Out: what happens in court after filing, and terminations for reasons other than unpaid rent."
+  },
+  {
+   "id": "housing-03",
+   "question": "What a tenant must pay into court to raise a defense, sue over conditions or appeal in a rent or eviction case",
+   "end_a": "Requires or raises payments into court, escrow or bond as a condition of being heard",
+   "end_b": "Removes or lowers payments into court, escrow or bond as a condition of being heard",
+   "scope": "In: rent escrow before relief, paying rent into court before asserting a defense, and appeal bonds in unlawful detainer cases. Out: attorney fee amounts, how the hearing is scheduled or split, and diversion programs."
+  },
+  {
+   "id": "housing-04",
+   "question": "Availability of court eviction diversion and state eviction reduction programs",
+   "end_a": "Creates such a program or widens who may take part",
+   "end_b": "Ends such a program or narrows who may take part",
+   "scope": "In: eligibility for the Eviction Diversion Program and creation of state programs meant to divert eviction filings. Out: information sheets attached to a summons with no change in eligibility, and rules on notices or waiting periods."
+  },
+  {
+   "id": "housing-05",
+   "question": "Which fees a landlord may charge a tenant and how rent may be paid",
+   "end_a": "Prohibits or caps fees, or requires the landlord to accept more ways of paying",
+   "end_b": "Allows more fees, or lets the landlord restrict the ways of paying",
+   "scope": "In: maintenance and payment-processing fees, required payment methods and receipts, fee itemization in rental agreements (including manufactured home lots), and caps on attorney fees charged to a tenant. Out: the amount of rent itself."
+  },
+  {
+   "id": "housing-06",
+   "question": "The condition a landlord must keep a rental unit in, and how that duty is enforced",
+   "end_a": "Adds duties about the unit's condition or adds ways to enforce them",
+   "end_b": "Removes duties about the unit's condition or removes ways to enforce them",
+   "scope": "In: mold remediation standards and liability, what counts as an essential service, and enforcement suits by localities. Out: the rent-escrow payment condition (see the pay-into-court topic) and building-code study groups."
+  },
+  {
+   "id": "housing-07",
+   "question": "What a landlord may consider, and must tell applicants, when screening for a rental",
+   "end_a": "Adds limits on screening criteria or adds notices and refunds owed to applicants",
+   "end_b": "Removes limits on screening criteria or removes notices owed to applicants",
+   "scope": "In: use of dismissed or expungeable eviction filings, application-fee and adverse-action notices, and required disclosure of rental terms at application. Out: fair housing protected classes and pricing software."
+  },
+  {
+   "id": "housing-08",
+   "question": "Reasons for which a landlord may end a tenancy or act against a tenant",
+   "end_a": "Adds limits on when a landlord may terminate or adds conduct counted as prohibited retaliation",
+   "end_b": "Removes limits on when a landlord may terminate or narrows what counts as retaliation",
+   "scope": "In: retaliation rules, termination after family abuse by a barred person, and termination after fire or casualty damage. Out: termination for unpaid rent (see the waiting-time topic) and tenants' own rights to leave early."
+  },
+  {
+   "id": "housing-09",
+   "question": "Use of pricing software to set rents",
+   "end_a": "Prohibits, or requires disclosure of, landlords' use of algorithmic pricing tools",
+   "end_b": "Allows landlords to use algorithmic pricing tools without disclosure or limits",
+   "scope": "In: bans on coordinated rent-setting through shared software and required disclosure or human review of algorithm-set rents. Out: rent caps."
+  },
+  {
+   "id": "housing-10",
+   "question": "Purchases of single-family homes by investment firms",
+   "end_a": "Limits or prohibits acquisitions of single-family homes by investment entities",
+   "end_b": "Removes limits on acquisitions of single-family homes by investment entities",
+   "scope": "In: caps on how many single-family homes (or manufactured home parks counted as such) a pooled-investment entity may acquire, and required marketing periods before sale to such an entity. Out: rights of first refusal for residents or localities."
+  },
+  {
+   "id": "housing-11",
+   "question": "State requirements that localities allow housing without discretionary approval",
+   "end_a": "Requires localities to permit more housing types or density by right, or sets limits on local zoning conditions and approval time",
+   "end_b": "Leaves or returns those decisions to each locality's discretionary zoning approval",
+   "scope": "In: mandatory by-right multifamily, transit-area, small-lot, accessory-unit, manufactured-home and faith-or-nonprofit-land housing; statewide housing targets; caps on parking minimums; deadlines for acting on residential applications. Out: bills that only allow a locality to streamline approval or that pay localities to change zoning."
+  },
+  {
+   "id": "housing-12",
+   "question": "Local authority to require affordable units in new development",
+   "end_a": "Expands which localities may require affordable units or payments from developers, or what they may require",
+   "end_b": "Narrows which localities may require affordable units or payments from developers, or what they may require",
+   "scope": "In: affordable dwelling unit program authority (statewide or added localities), in-lieu cash contributions, and affordable-unit conditions on permits. Out: grants, loans and tax credits for affordable housing."
+  },
+  {
+   "id": "housing-13",
+   "question": "Public money and tax relief for building or keeping lower-cost housing",
+   "end_a": "Creates or increases grants, loans, bond allocations, tax credits or tax exemptions for housing development",
+   "end_b": "Reduces or ends grants, loans, bond allocations, tax credits or tax exemptions for housing development",
+   "scope": "In: state funds and programs, housing trust fund loans, private activity bond shares, landlord or developer tax credits, and local tax exemptions or grants for affordable housing. Out: help paid to individual homebuyers and zoning rules."
+  },
+  {
+   "id": "housing-14",
+   "question": "Public financial help for people buying a home",
+   "end_a": "Creates or increases credits, grants or tax-favored savings for homebuyers",
+   "end_b": "Reduces or ends credits, grants or tax-favored savings for homebuyers",
+   "scope": "In: first-time homebuyer tax credits and savings accounts, employer down-payment assistance grants, and local grants to public employees for buying a home. Out: subsidies to developers or landlords and tax treatment of home sellers."
+  },
+  {
+   "id": "housing-15",
+   "question": "First chance for residents, localities or housing groups to buy housing property before other buyers",
+   "end_a": "Creates or widens a right of first refusal or exclusive offer period",
+   "end_b": "Removes or narrows a right of first refusal or exclusive offer period",
+   "scope": "In: right of first refusal on manufactured home parks and on publicly supported affordable housing, and exclusive offer periods for surplus public land for affordable housing. Out: limits on investor purchases of single-family homes."
+  },
+  {
+   "id": "housing-16",
+   "question": "What a seller, lender or settlement agent must tell a home buyer or owner",
+   "end_a": "Adds required disclosures or notices",
+   "end_b": "Removes required disclosures or notices",
+   "scope": "In: additions to the residential property disclosure rules (permits, military zones, association control), settlement-agent notices, and lender notices to owners. Out: landlord-to-tenant disclosures and study-only bills."
+  },
+  {
+   "id": "housing-17",
+   "question": "Factors a home insurer may use to refuse, cancel or price a policy",
+   "end_a": "Prohibits insurers from using a stated factor",
+   "end_b": "Allows insurers to use a stated factor",
+   "scope": "In: bars on using roof age or condition, or dog breed, in homeowner's insurance decisions. Out: contractor regulation and landlord pet policies in the same bills."
+  }
+ ]
+}

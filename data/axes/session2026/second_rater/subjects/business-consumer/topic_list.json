@@ -1,0 +1,137 @@
+{
+ "topics": [
+  {
+   "id": "business-consumer-01",
+   "question": "What manufacturers must supply so that owners and independent shops can repair equipment",
+   "end_a": "Requires manufacturers to make parts, tools, documentation and lock-reset means available to owners and independent repairers",
+   "end_b": "Removes or narrows a requirement that manufacturers make parts, tools and documentation available",
+   "scope": "In: repair-access duties on makers of farm, digital or other equipment. Out: warranties and service contracts."
+  },
+  {
+   "id": "business-consumer-02",
+   "question": "Whether and how kratom products may be sold",
+   "end_a": "Prohibits sale of kratom or adds limits on its contents, form, labeling, placement or buyer age",
+   "end_b": "Allows sale of kratom or removes limits on its contents, form, labeling, placement or buyer age",
+   "scope": "In: bans, age limits, content caps and labeling rules for kratom. Out: other substances."
+  },
+  {
+   "id": "business-consumer-04",
+   "question": "Licensing, transaction limits and fee caps for virtual currency kiosks",
+   "end_a": "Requires a license for kiosk operators, adds or lowers transaction limits, or adds or lowers a cap on charges",
+   "end_b": "Removes the license requirement, removes or raises transaction limits, or removes or raises the cap on charges",
+   "scope": "In: virtual currency (crypto) kiosks/ATMs. Out: other digital-asset law (unclaimed property, DAOs)."
+  },
+  {
+   "id": "business-consumer-06",
+   "question": "Which facts about a person or property an insurer may use to refuse, cancel, not renew or price a policy",
+   "end_a": "Prohibits or limits an insurer's use of a named factor (such as credit score, roof age, dog breed, aerial imagery, a medication) in issuing, renewing or pricing",
+   "end_b": "Allows an insurer to use a factor in issuing, renewing or pricing, or removes a limit on that use",
+   "scope": "In: underwriting and rating factors for any line of insurance, and automatic additions of drivers that change the premium. Out: caps on rate increases, claims handling, adjusters."
+  },
+  {
+   "id": "business-consumer-09",
+   "question": "Which charges and payment terms consumer lenders may use",
+   "end_a": "Extends interest-rate limits to more lenders or transactions, or adds limits on charges or on how payments are applied",
+   "end_b": "Allows additional charges, or exempts lenders or transactions from limits on rates or payment terms",
+   "scope": "In: usury coverage, permitted add-on charges, balloon/refinance rights, payment allocation on consumer credit. Out: licensing paperwork for lenders, mortgages, debt collection."
+  },
+  {
+   "id": "business-consumer-10",
+   "question": "What sellers must disclose about price, fees and cancellation",
+   "end_a": "Adds disclosures a seller must give on total price, fees, published rates or how to cancel, or requires an easier way to cancel",
+   "end_b": "Removes disclosures a seller must give on price, fees or cancellation, or adds exemptions from them",
+   "scope": "In: automatic-renewal rules, all-in ticket prices, shipping invoices, required publication of prices or rates. Out: product ingredient labels, limits on the price itself."
+  },
+  {
+   "id": "business-consumer-11",
+   "question": "Whether a seller may set a price for an individual consumer using that consumer's personal data",
+   "end_a": "Prohibits or limits pricing based on personal data collected about the consumer",
+   "end_b": "Allows pricing based on personal data collected about the consumer",
+   "scope": "In: individualized ('surveillance') pricing. Out: insurance rating factors, general data privacy. One bill this session."
+  },
+  {
+   "id": "business-consumer-12",
+   "question": "Whether a retail seller must accept cash",
+   "end_a": "Requires retail sellers to accept cash and prohibits charging more for paying in cash",
+   "end_b": "Allows retail sellers to refuse cash or removes a requirement to accept it",
+   "scope": "In: acceptance of cash at retail. Out: card processing fees. One bill this session."
+  },
+  {
+   "id": "business-consumer-13",
+   "question": "What a merchant must do when selling or redeeming a gift certificate",
+   "end_a": "Adds requirements on merchants (activation holds, cash redemption of small balances)",
+   "end_b": "Removes requirements on merchants that sell or redeem gift certificates",
+   "scope": "In: gift certificate/gift card sale and redemption rules. Out: other payment instruments."
+  },
+  {
+   "id": "business-consumer-14",
+   "question": "What ingredient, warning or identity information must appear on food, supplements and personal products",
+   "end_a": "Requires an added label, warning or qualifying term on a product or menu",
+   "end_b": "Removes a required label, warning or qualifying term",
+   "scope": "In: ingredient lists, allergen/sodium warnings, labeling of manufactured-protein foods, menstrual product labels. Out: bans on ingredients (next topic), kratom, price disclosures."
+  },
+  {
+   "id": "business-consumer-15",
+   "question": "Which ingredients are prohibited in cosmetics and personal care products",
+   "end_a": "Prohibits making or selling products that contain listed ingredients, or adds ingredients to the list",
+   "end_b": "Allows products that contain listed ingredients, or removes ingredients from the list",
+   "scope": "In: substance bans in cosmetics and menstrual supplies. Out: label-only requirements, kratom, food."
+  },
+  {
+   "id": "business-consumer-17",
+   "question": "What a business holding someone's vehicle or belongings for unpaid charges must do before selling or disposing of them",
+   "end_a": "Adds steps (court order, notice, waiting period) or lowers the value above which a court order is needed",
+   "end_b": "Removes steps, creates a faster sale or disposal process, or raises the value above which a court order is needed",
+   "scope": "In: mechanics', storage, towing-keeper, stable and self-storage liens and disposal. Out: DMV data lookups, liens on real estate."
+  },
+  {
+   "id": "business-consumer-18",
+   "question": "Licensing and conduct rules for insurance adjusters",
+   "end_a": "Requires a license for more adjusters or adds conduct, advertising or record requirements on adjusters and on changes to loss estimates",
+   "end_b": "Removes license, conduct or record requirements on adjusters",
+   "scope": "In: public, company and all-lines adjusters and the handling of loss estimates. Out: underwriting factors, insurance fraud penalties."
+  },
+  {
+   "id": "business-consumer-19",
+   "question": "Whether a mortgage lender must permit, or tell borrowers about, taking over an existing home loan",
+   "end_a": "Requires lenders to include assumption provisions or to send notice that a loan may be assumable",
+   "end_b": "Removes a requirement that lenders permit assumption or give notice of it",
+   "scope": "In: assumption of residential mortgages. Out: licensing of mortgage lenders and brokers."
+  },
+  {
+   "id": "courts-civil-04",
+   "question": "How much of a debtor's money and property a creditor can reach to collect a judgment",
+   "end_a": "Expands what a creditor can garnish or seize, or lengthens the time a judgment can be enforced",
+   "end_b": "Exempts more of a debtor's earnings or account balances from collection, or shortens the time a judgment can be enforced",
+   "scope": "In: garnishment exemptions, protected balances, bankruptcy exemptions, how long a civil judgment stays enforceable. Out: court fines and costs; what a collector must file to get a judgment."
+  },
+  {
+   "id": "courts-civil-05",
+   "question": "What a debt collector must file and disclose to win a consumer debt lawsuit",
+   "end_a": "Adds statements, notices or disclosures required of the plaintiff in a consumer debt collection suit",
+   "end_b": "Removes statements, notices or disclosures required of the plaintiff in a consumer debt collection suit",
+   "scope": "In: pleading, notice and default-judgment requirements in suits to collect consumer debts. Out: what can be garnished after judgment; pleading rules for all civil cases."
+  },
+  {
+   "id": "health-care-04",
+   "question": "Rules on how pharmacy benefits managers are paid and how they deal with pharmacies",
+   "end_a": "Adds requirements or prohibitions on pharmacy benefits managers' pricing, fees, reimbursement of pharmacies or pharmacy networks",
+   "end_b": "Removes requirements or prohibitions on pharmacy benefits managers",
+   "scope": "In: pass-through pricing, reimbursement floors, network access for pharmacies, steering to mail-order or affiliated pharmacies, reporting, in commercial plans and Medicaid. Out: caps on patient cost-sharing that do not regulate the manager (03)."
+  },
+  {
+   "id": "technology-privacy-02",
+   "question": "Rules for AI companion chatbots, including minors' access to them",
+   "end_a": "Adds restrictions on companion chatbots (bars minors' access, requires age verification, not-a-human notices or self-harm protocols)",
+   "end_b": "Removes or narrows restrictions on companion chatbots",
+   "scope": "In: bills regulating chatbots that simulate a human relationship or have human-like features, for minors or all users. Out: chatbots giving professional advice (topic 03), AI in school instruction (topic 11)."
+  },
+  {
+   "id": "veterans-emergency-09",
+   "question": "Whether people may charge veterans for help with benefits claims",
+   "end_a": "Prohibits or adds restrictions on charging a fee for help with a veterans' benefits claim",
+   "end_b": "Permits or removes restrictions on charging a fee for help with a veterans' benefits claim",
+   "scope": "In: rules on compensation for preparing, presenting or advising on veterans' benefits matters. Out: the state's own free outreach and benefits portals."
+  }
+ ]
+}

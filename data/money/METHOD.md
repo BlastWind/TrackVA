@@ -112,8 +112,8 @@ could not be parsed (unescaped quotes) and were skipped.
 - Individuals: first name without a trailing middle initial, last name, Jr/Sr/II/III/IV kept; the middle name is
   ignored. Same normalised name and same 5-digit ZIP code are one funder. The ZIP code is used in memory only. An
   individual with no ZIP code (3 groups) is grouped only within one receiving committee.
-- Nothing is merged on similarity. `possible_same_funder.csv` lists, for the top 300 funders by dollars, every other
-  funder sharing the first word whose normalised name is at least 0.85 similar (Python difflib ratio) or begins with /
+- Nothing is merged on similarity. (Until 2026-12-18; the wider search that replaced this is described at the end.)
+  `possible_same_funder.csv` lists, for the top 300 funders by dollars, every other funder sharing the first word whose normalised name is at least 0.85 similar (Python difflib ratio) or begins with /
   is begun by it, the same individual name under another ZIP code, and the same name flagged individual in one place
   and not in another: 519 pairs, with an empty decision column.
 - Individuals whose gifts total under $100 (1,213 groups, 2,022 gifts, $55,461) are folded into one unnamed aggregate
@@ -172,3 +172,108 @@ Congress / Virginia ...", "Friends of", "to elect": candidate; "PAC", a word end
     python3 -I app/build_db.py
     python3 -I app/build_money.py
     python3 -I app/test_money.py
+
+## Merging funders the user ruled the same (added 2026-12-18)
+
+- Ruling: on 2026-12-18 the user said the undecided pairs in `possible_same_funder.csv` are all the same funder.
+  Before applying it, the agent read all 507 and held back 27 that looked different or unclear (for example beer
+  and wine wholesalers, Land Title and Maritime associations, two people with different surnames, a Jr.). They
+  are in `held_back_pairs_2026-12-18.csv` with the reason and an empty column; they stay undecided until the user
+  answers. That reading was one model's judgment, not checked. The other 480 are marked "same (user, 2026-12-18)".
+- `app/build_money.py` reads the rulings (`rulings`, `merge_plan`). "Same" pairs are joined in groups (if A is
+  B and B is C, all three are one funder). The id kept is the one with the most dollars; its kind is kept. Every
+  other id in the group is recorded in the `funder_merge` table (from, into, ruling), and its spellings become
+  names of the kept funder. A pair ruled "different" that would end up inside one group stops the build.
+- Checked before running (the raw files are on the user's machine): the 480 rulings join 416 ids into 148
+  funders, and no "different" pair lands in one group. The effect on totals is measured when the user reruns the
+  build (`funders_merged_by_user_ruling`, `funder_groups_after_merges` in `measurements.json`).
+- The 27 held-back pairs were decided on 2026-12-18 by the agent with a general web search, at the user's request
+  (the user asked for Google; the search tool available was a general web search). Result: 4 same (VEA Fund,
+  strong; Emily's List Mid Atlantic, Sentara Health Plus, Mid-Atlantic Trades Association, weak), 23 different.
+  Each row of `held_back_pairs_2026-12-18.csv` has the decision, a confidence (strong / medium / weak, the agent's
+  own word, not an accuracy rate), the evidence link and an empty column for the user's check. Parent-company
+  links (Amazon, McGuireWoods, SEIU and 32BJ) are not merges; they belong to the PAC-to-organization link, not built.
+  With these, the rulings join 420 ids into 149 funders.
+
+2026-12-18, the 27 pairs listed after the merge rebuild: the user ruled them in `possible_same_funder.csv`. Three
+are different: William Murray vs William F. Murdy, William Murray vs William Ray, and Ben Davenport vs Ben
+Davenport Jr ("Jr is different from senior"). The other 24 are the same. That includes the five pairs of individuals
+with the same name under different ZIP codes (Leonard Bennett, David Frederick, three William Murray pairs). The user
+ruled these the same for this batch only. It is not a standing rule that a different ZIP code means the same person.
+Checked before the rebuild: the rulings merge 444 IDs into 162 funders, and no pair ruled different ends up in one
+group. Not yet compared: "VA Beer Wholesalers PAC" and "Virginia Beer Wholesalers Association PAC". The search only
+pairs names with the same first word, so "VA" and "Virginia" never meet.
+
+2026-12-18, one wider pass (the user chose it over small rounds after each rebuild). Until now the duplicate search
+started only from the 300 funders with the most dollars, so a merge that moved funders up the ranking brought new
+pairs at every rebuild, and pairs of two smaller funders were never compared. `near_matches` now:
+- starts from every named funder (the under-$100 aggregate excepted), each pair listed once, the funder with more
+  dollars as A, sorted by A's dollars and then B's, so the review can stop where the amounts stop mattering;
+- spells out common abbreviations before comparing (`ABBREV` in `app/build_money.py`: VA = Virginia, Assoc / Assn =
+  Association, Intl = International and a few more). This is for finding pairs only; it never groups anything. The
+  spelling ratio is the higher of the names with and without abbreviations spelled out;
+- compares people word by word: the same number of words, and each word equal or close (difflib ratio at least 0.8
+  with the same first letter). So Sarah O'Neill meets Sarah ONeil, but William Murray does not meet William Ray or
+  William F. Murdy, and Ben Davenport does not meet Ben Davenport Jr (the user: "Jr is different from senior").
+  Same name under another ZIP code is still listed.
+- carries a decision over even if a pair is now listed the other way round (`keep_answers(..., unordered=True)`).
+
+Checked before the user's rebuild, by rerunning the finder on the names in the 551 pairs already ruled: it finds all
+508 pairs ruled the same. Of the 43 ruled different it no longer lists 7, all pairs of people that the word-by-word
+rule now leaves out (Murray/Ray, Murray/Murdy, Davenport/Jr, Gilliam/Gilliam Jr, Gilliam/Williams, Clemente/Leyen
+twice). Rulings already made stay in the file and keep applying. A filter that also required the words after a
+shared start to look alike was tried and dropped: at every setting it lost more pairs ruled the same than pairs
+ruled different. Timed on 17,500 made-up names: 13 seconds. The number of pairs on the real data is not known until
+the user's rebuild.
+
+2026-12-18, first read of the 1,714 pairs listed by the wider search: one model rater per batch, eight batches,
+by the user's choice ("one model rater"). Prompt: `pair_rater/method/rater_prompt.md`; inputs, the key and each
+rater's helper script: `pair_rater/work/`; outputs: `pair_rater/rater/`; built by `scripts/funder_pairs.py`.
+Same-name people under different ZIP codes were judged by how common the name is, by the user's rule ("If it is a
+unique looking name then no [not separate]. If it's David Frederick, yes they are separate, probably"). How common
+a name is was judged from the model's general knowledge, with no name-frequency data.
+Blind test: 122 pairs the user had already ruled were mixed in unmarked. The rater agreed on 113 (73 of 80 ruled
+same, 40 of 42 ruled different). Of the 9 disagreements, 6 were "unsure" and 2 followed the user's new name rule
+over an older ruling (David Frederick, now "common name"). 1 was a confident disagreement: Virginia Beverage
+Association and its own PAC, rated same, where the earlier ruling (made by the agent's web search, not by the
+user) said different.
+Suggestions for the 1,714 (`pair_rater/pair_suggestions.csv`, unsure and low confidence first): same 1,105,
+different 388, unsure 221. Every suggestion is "one rater, unchecked"; nothing is written to
+`possible_same_funder.csv` until the user rules.
+
+2026-12-18/19, the user's rulings on the wider search. The user accepted the rater's 1,493 same/different
+suggestions, then took the agent's suggested ruling for each group of the 221 unsure pairs (the groups and each
+pair's number are in `pair_rater/unsure_221.csv`; group letters are in each decision). The groups:
+- A, one family of names each: Virginia Beverage Association and its PAC; the Everytown funds; the VADPAC exempt
+  function accounts; the Community Associations Institute PACs. All same.
+- B, Apartment Association vs Apartment Management Association: different.
+- C, Education vs "Educators" Association: same.
+- D, Manufacturers vs Manufactured Association: different.
+- E, renamed or near-named groups (Mortgage Bankers/Lenders, Petroleum, Pharmacists/Pharmacy, Forest, State Farm):
+  same.
+- F, a company and its branch, subsidiary or location: same.
+- G, Aristotle "FBO" processor lines: different. The donor is the client named after FBO.
+- H, people: spelling pairs, same. The 149 same-name people with in-between names: different, kept apart as the
+  safe default.
+- Agent's call on two pairs in no group: Plumbers and Steamfitters Local 10 vs the name without a local: different.
+  Virginia Beach Fire & EMS L2923 vs L2924: same, read as a typo.
+Twelve earlier "different" rulings were then changed to "same", because other rulings joined them and the build
+stops on such a contradiction:
+- the six family pairs in group A;
+- AGC of Virginia vs AGC (group F); State Farm PAC vs State Farm Agents PAC, and Mortgage Lenders vs Bankers
+  (group E);
+- three same-name people (Christie Craig, William B. Hopkins Jr, Thomas Shepley). Confident "same" rulings on
+  their other entries already joined them.
+Each changed decision keeps the old one in brackets. Result, checked before the rebuild: 1,684 same and 581
+different rulings; 1,234 ids merge into 642 funders; no contradiction; nothing left undecided.
+
+## Same-name people, second pass (2026-12-19)
+
+The user asked for two raters on the same-name people kept apart by default ("The main thing being checking for
+uniqueness of name"). 146 pairs were still apart (the other 3 of the 149 had been joined by other rulings). Two
+blind raters (`scripts/raters.py`, `same_name_raters/method/`) saw only the two names and dollar totals, no ZIP
+codes or ids, and judged how distinctive the name is (the user's rule of 2026-12-18). Both said same on 72, both
+different on 51, and they split on 23. The 72 are now "same" in `possible_same_funder.csv` and the ledger; the 51
+and the 23 splits stay apart (when in doubt, different). Weak points: a name's rarity was judged by a model from the
+name alone, without addresses or employers; two raters of the same model; a raters' note shows two calls leaned on
+identical dollar totals. `same_name_raters/handcheck.csv` holds 30 agreed pairs for a person to check.

@@ -43,3 +43,28 @@ The member list comes from `app/trackva.db` (table `member`, built by `app/build
 Files here, all written by `app/build_money.py` except `fetch_log.csv` (`scripts/money_fetch.py`) and the two `.md`
 files: `committee_member.csv`, `member_party.csv`, `unmatched_members.csv`, `possible_same_funder.csv`,
 `handcheck_funders.csv`, `inspection_sample_50.csv`, `measurements.json`.
+
+2026-12-18: from a new cloud session, every request to apps.elections.virginia.gov (the same files, the same client
+name "research-client", one a second) was answered 403 by the site's CDN (Akamai), including the folder root.
+The same requests succeeded on 2026-12-17. Per the standing rule the agent stopped; nothing was saved and the
+refused requests were not added to fetch_log.csv.
+
+2026-12-18 rerun: the user ran `scripts/money_fetch.py 2024_01 2026_12` on their own computer (the site refused the
+cloud session, see above); all 68 requests answered 200 and are in `fetch_log.csv`. The build changed slightly from
+the 2026-12-17 run, as expected from a source refreshed daily: 54 more contributions ($33,240 more), 44 more report
+versions, 5,336 more Schedule A rows read, 11 fewer funder groups. Lines dropped as dated outside the period rose by
+1,462, which was not looked into. The 17 "different funder" rulings were kept, and the same 524 pairs are listed.
+The Schedule G self-check was skipped because `2025_07/ScheduleG.csv` was not on that machine; `money_fetch.py` now
+fetches it.
+
+2026-12-18 rebuild on a second computer (the first was lost): the user fetched all 73 files again (every request
+answered 200, `fetch_log.csv`) and rebuilt. Every count and dollar total came out the same as the merge rebuild
+(62,259 contributions, $96,668,975.64, 17,462 funder groups), so the build reproduces from a fresh download. The
+Schedule G self-check ran for the first time: on all 129 kept July 2025 reports, the sum of the Schedule A lines we
+kept equals the report's own Schedule A total. The line counts match on 92 of the 129; the other 37 match in dollars
+but not in number of lines, which was not looked into.
+
+2026-12-19 rebuild with every pair ruled (user's computer): 1,234 ids merged by ruling, 16,648 funder groups
+(17,438 before). Contributions and dollars unchanged (62,259; $96,668,975.64). The Schedule G check still passes
+on all 129 reports. The search listed one new pair (Virginia Pharmacists Association vs Virginia Spirits
+Association), which the agent marked different.

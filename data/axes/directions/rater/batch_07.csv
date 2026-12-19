@@ -1,0 +1,70 @@
+topic_id,direction_id,end_a_side,reason
+state-government-11,D06,1,End A creates or increases a state grant fund.
+state-government-12,D03,1,End A adds review steps and analyses that agencies must follow when making regulations.
+state-government-13,D03,1,End A prohibits or limits how government may invest public funds.
+state-government-14,D03,1,End A adds confirmation requirements and personnel-law coverage that limit the Governor's appointments.
+state-government-15,D03,1,End A requires agencies to offer telework and to justify denials.
+state-government-16,none,,The ends require removing or keeping monuments; neither matches a direction on its face.
+taxes-01,D07,1,End A raises the vehicle tax a locality may charge or reduces the state's share.
+taxes-02,D07,2,"End A raises the standard deduction, a tax break."
+taxes-03,D07,1,End A adds a higher rate or new tax on high incomes.
+taxes-04,D07,2,End A raises the refundable earned income credit.
+taxes-05,D07,2,End A creates or enlarges a per-child tax credit.
+taxes-06,D07,1,End A adds or raises sales tax on groceries and essentials.
+taxes-07,D07,1,End A extends the sales tax to services or digital products not taxed now.
+taxes-08,D04,2,End A lets more localities decide by referendum to impose the tax.
+taxes-08,D07,1,End A authorizes an added sales tax in more places or for longer.
+taxes-09,D07,1,End A imposes or raises a tax on firearms and ammunition.
+taxes-10,D07,1,"End A reduces a retirement income subtraction, shrinking a tax break."
+taxes-11,D07,1,End A keeps tips and overtime taxable or removes a subtraction.
+taxes-12,D04,2,End A lets more localities set their own split land and building rates.
+taxes-13,D03,1,End A adds limits and waiting periods on government tax liens and garnishment.
+taxes-14,D07,2,End A extends or adds tax credits and exemptions for film production.
+taxes-15,none,,"The ends move tax choices between federal law and the General Assembly, which no direction covers."
+taxes-16,D07,1,End A raises the corporate income tax rate.
+taxes-17,D07,2,End A creates or enlarges a homebuyer tax credit or tax-favored account.
+taxes-18,D07,2,End A creates or enlarges tax credits and exemptions for below-market rental owners.
+taxes-19,D07,2,End A creates or enlarges employer child care tax credits.
+taxes-20,D07,2,End A creates or enlarges a tax credit toward health premiums.
+taxes-21,D07,1,End A imposes or raises regional taxes and fees for transportation.
+taxes-22,D07,2,End A widens a property tax exemption or credit.
+technology-privacy-01,D01,1,End A adds requirements on platforms and app stores.
+technology-privacy-02,D01,1,End A adds restrictions on companies offering companion chatbots.
+technology-privacy-02,D13,2,End A bars minors' access and adds conditions before chatbots may be offered.
+technology-privacy-03,D01,1,End A prohibits or adds liability for firms whose AI provides licensed services.
+technology-privacy-03,D13,2,End A prohibits a new AI use unless a licensed person is involved.
+technology-privacy-03,D16,1,End A keeps licensed services with licensed professionals rather than AI providers.
+technology-privacy-04,D01,1,End A adds requirements on firms using automated decision systems.
+technology-privacy-05,D01,1,End A prohibits or adds disclosure duties for businesses setting prices from personal data.
+technology-privacy-06,D03,1,End A adds requirements on police use of AI.
+technology-privacy-07,D03,1,End A narrows when police may use drones without a warrant.
+technology-privacy-08,D01,1,"End A adds consent, prohibitions or registration duties on businesses handling personal data."
+technology-privacy-09,D03,1,End A adds conditions on agencies releasing personal information.
+technology-privacy-09,D09,2,End A limits release of information that end B would authorize or require.
+technology-privacy-10,D01,1,End A adds duties on AI developers and operators.
+technology-privacy-10,D13,2,"End A adds registration and verification duties, where end B gives AI safe harbors."
+technology-privacy-11,D02,1,End A restricts student use of AI tools.
+technology-privacy-11,D13,2,End A prohibits or restricts a new technology in instruction.
+technology-privacy-12,D02,1,End A prohibits or restricts student phone possession and use.
+technology-privacy-13,D13,2,End A adds licenses and operator requirements before autonomous vehicles may run.
+technology-privacy-14,none,,"End A adds liability on anyone using a likeness, businesses and individuals alike, so no single direction fits."
+technology-privacy-15,D04,2,End A expands a locality's grounds to deny wireless facilities.
+technology-privacy-15,D15,2,End A expands grounds to deny or condition building new towers.
+technology-privacy-16,D01,1,"End A requires manufacturers to provide repair parts, tools and documentation."
+technology-privacy-16,D16,2,End A opens repair to independent repairers.
+transportation-01,D13,1,End A adds places and times where speed cameras may be used.
+transportation-02,D13,1,End A adds violations and places that automated cameras may enforce.
+transportation-03,D03,1,"End A adds notice, reporting and data requirements on camera programs."
+transportation-04,D03,1,End A limits who may certify violations and adds training requirements.
+transportation-05,D12,1,"End A raises tolls or removes exemptions, moving cost toward drivers."
+transportation-06,D07,1,"End A requires registration and plate fees from more veterans, ending a fee break."
+transportation-06,D10,2,End A narrows who is exempt from these fees.
+transportation-07,D13,2,End A adds licenses and conditions before autonomous vehicles may operate.
+transportation-08,D01,1,End A adds screening and safety requirements on rideshare operations.
+transportation-09,D01,1,End A requires rideshare companies to pay minimums or disclose fares and earnings.
+transportation-10,D01,1,"End A holds transit contractors to set pay, benefit and rehiring terms."
+transportation-10,D03,1,End A requires localities to put those terms in transit contracts.
+transportation-11,D01,1,End A requires a minimum crew on freight trains.
+transportation-12,D07,1,End A imposes or raises regional taxes or fees for transportation.
+transportation-13,D02,1,End A adds or requires license and registration suspensions for individuals.
+transportation-14,D10,2,End A discontinues the documents or shortens their validity.

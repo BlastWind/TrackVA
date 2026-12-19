@@ -1,0 +1,199 @@
+pair,suggestion,home_subject,ends,reason
+P001,same,housing,aligned,Both ask whether state law makes localities allow housing by right rather than through discretionary approval.
+P002,same,criminal,aligned,"Both ask how criminal cases treat defendants with mental illness or disability, with matching ends."
+P003,same,labor,aligned,Both ask what wage and workforce conditions attach to public contracts and state incentives.
+P004,same,housing,aligned,The two questions are worded the same and cover local authority to require affordable units.
+P005,overlap,,,Manufactured home placement is one narrower part of the broader by-right housing question.
+P006,same,taxes,aligned,Both ask whether regional taxes and fees for transportation are raised or lowered.
+P007,same,professions,aligned,Both ask what non-physician practitioners may do on their own.
+P008,overlap,,,First-time homebuyer tax benefits are a narrower part of public help for homebuyers.
+P009,same,police-prisons,aligned,Both ask what rules apply to law-enforcement use of artificial intelligence.
+P010,same,civil-rights,aligned,Both ask how far state and local agencies may take part in federal immigration enforcement.
+P011,overlap,,,"Reproductive coverage is one narrower set of the insurance coverage mandates, and it also covers patient cost."
+P012,same,taxes,flipped,"Both ask how much military and federal retirement income is excluded from state income tax, with ends reversed."
+P013,same,firearms,aligned,Both ask whether a tax specific to firearms and ammunition is imposed or removed.
+P014,overlap,,,"Enforcement at schools is shared, but the k12 topic also covers enrolment by immigration status and the other covers more places."
+P015,overlap,,,"Collection timing is part of the broader question on court fines, fees and costs."
+P016,overlap,,,The local school-construction sales tax is one of several funding tools in the broader school-construction question.
+P017,overlap,,,Tax relief for below-market rentals is a narrower part of public support for lower-cost housing.
+P018,same,transportation,aligned,The questions are worded the same on conditions for autonomous vehicles.
+P019,same,taxes,aligned,Both ask how wide the property tax relief for surviving spouses of service members and disabled veterans is.
+P020,same,alcohol-cannabis-gaming,aligned,Both ask where and how patients may obtain and use medical cannabis.
+P021,same,behavioral-social,aligned,"Both ask what Medicaid covers, one also naming eligibility, a small change of scope."
+P022,overlap,,,Speed camera locations are a narrower part of the broader camera enforcement question.
+P023,same,veterans-emergency,aligned,Both ask whether people may charge fees for help with veterans' benefits claims.
+P024,same,higher-ed,aligned,Both ask whether school sports teams are designated by biological sex; one also covers college teams.
+P025,overlap,,,Home insurer factors are a narrower part of the question on factors any insurer may use.
+P026,overlap,,,Filing time and covered employers are a narrower part of the reach of employment discrimination law.
+P027,overlap,,,"Schools acting on immigration status is one part of the k12 topic, which also covers enforcement access to schools."
+P028,same,transportation,aligned,Both ask what pay and disclosure rideshare companies owe their drivers.
+P029,same,courts-civil,flipped,"Both ask how much of a debtor's money creditors can reach, with ends reversed."
+P030,overlap,,,Veteran suicide prevention is a narrower part of state suicide-prevention and mental-health programs.
+P031,overlap,,,Camera locations and camera program requirements are separate questions that meet on conditions for valid tickets.
+P032,overlap,,,Employment discrimination law is one setting within the broader question on discrimination law coverage.
+P033,same,housing,aligned,"Both ask whether limits on rent increases are allowed, one framed as local authority."
+P034,overlap,,,Courthouse civil arrests are one setting within the question on immigration enforcement at named places.
+P035,overlap,,,Acts against companion animals and post-conviction steps are narrower and partly distinct from animal offense penalties.
+P036,overlap,,,Prohibited-person rules are one part of the broader question on firearm possession restrictions.
+P037,overlap,,,Parking minimums are a specific local zoning condition that the by-right housing question partly covers.
+P038,overlap,,,"Local financing powers for housing overlap with, but differ from, state money and tax relief for housing."
+P039,overlap,,,AI disclosure in political ads is one narrower use within the voice and likeness question.
+P040,different,,,Homebuyer assistance and local housing finance powers share bills only because a bill touches both.
+P041,overlap,,,Teacher licensure is one occupation within the broader entry requirements question.
+P042,overlap,,,Freight train crew size is one narrower standard within workplace safety standards.
+P043,same,civil-rights,aligned,The questions are worded the same on the constitutional definition of marriage.
+P044,same,elections,aligned,The questions are worded the same on restoring voting rights after a felony.
+P045,same,local-land-use,aligned,The questions are worded the same on local authority to deny wireless facilities.
+P046,same,taxes,aligned,Both ask how much the local tax on personal vehicles may be.
+P047,same,elections,aligned,Both ask whether local governing bodies are elected by district or at large.
+P048,overlap,,,Farm worker coverage is one narrower part of the minimum wage coverage question.
+P049,same,firearms,aligned,Both ask what conduct duties and civil liability apply to firearm businesses.
+P050,same,police-prisons,aligned,Both ask when government may use drones without a search warrant.
+P051,overlap,,,Vehicle fees for veterans are one part of the broader veteran fee exemption question.
+P052,same,behavioral-social,aligned,Both ask how much state support and eligibility there is for child care and early education.
+P053,same,k12,aligned,Both ask what duties schools have regarding student mental health.
+P054,overlap,,,"AI in instruction is a narrower part of student use of phones, screens and AI at school."
+P055,overlap,,,A right to sue over likeness is one part of the broader voice and likeness question that also covers labelling.
+P056,same,business-consumer,aligned,"Both ask what rules apply to AI chatbot operators, one focused on companion chatbots."
+P057,overlap,,,Rent-setting software is a narrower part of pricing by personal data or algorithms.
+P058,same,labor,aligned,Both ask whether public employees may bargain collectively.
+P059,overlap,,,Virginia-grown food is a narrower part of purchasing preferences for Virginia products and firms.
+P060,same,health-care,aligned,Both ask what rules apply to pharmacy benefits managers in dealing with pharmacies.
+P061,overlap,,,Military family tuition eligibility is a narrower part of eligibility for state tuition aid.
+P062,overlap,,,Non-speed camera enforcement is a narrower part of the broader camera enforcement question.
+P063,same,courts-civil,aligned,Both ask what a plaintiff must file and disclose in a consumer debt lawsuit.
+P064,overlap,,,"College credit in high school is shared, while the k12 topic also covers career training."
+P065,overlap,,,Geriatric conditional release is a narrower part of parole and conditional release eligibility.
+P066,different,,,Felony voting restoration and incapacity findings are distinct routes to losing the vote.
+P067,overlap,,,State park entry for veterans is one part of the broader veteran fee exemption question.
+P068,overlap,,,Menhaden reduction fishing is a narrower part of limits on commercial fishing in the Bay.
+P069,different,,,Candidate address disclosure and public records access share bills only because a bill touches both.
+P070,overlap,,,"Reproductive coverage includes patient cost, which meets the cost-sharing question on some bills."
+P071,overlap,,,Protective order restrictions and firearm-barring orders share the firearm surrender part of those orders.
+P072,same,environment,aligned,Both ask whether pesticides are restricted and who must be certified to apply them.
+P073,overlap,,,Rehiring terms on transit contracts are a narrower case of successor worker retention.
+P074,overlap,,,Release of driver and crash records is a narrower case of agencies releasing personal information.
+P075,different,,,Mental-condition defenses and expungement share bills only because a bill touches both.
+P076,overlap,,,Lab-grown meat labelling is a narrower case of required product labels.
+P077,overlap,,,Guardianship procedures and voting-incapacity findings meet where guardianship removes the right to vote.
+P078,overlap,,,Unserialized and undetectable firearms are a narrower part of firearm possession and transfer restrictions.
+P079,different,,,Behavioral health provider rules and AI-delivered licensed services share bills only because a bill touches both.
+P080,different,,,Mental-condition defenses and enhanced assault penalties share bills only because a bill touches both.
+P081,different,,,Tribal consultation and conservation easement holders share bills only because a bill touches both.
+P082,different,,,Tribal consultation and Medicaid services share bills only because a bill touches both.
+P083,overlap,,,Environmental justice in local plans is one subject within comprehensive plan requirements.
+P084,overlap,,,Loan-for-service programs for health professionals are one kind of state scholarship and loan program.
+P085,overlap,,,Application deadlines are one part of the approval-time limits named in the by-right housing question.
+P086,different,,,School curriculum mandates and driver education requirements share bills only because a bill touches both.
+P087,overlap,,,Transit contractor pay terms are a narrower case of labor conditions on public contracts.
+P088,overlap,,,Hiring bars for driving instructors are a narrower case of criminal history rules for licensees.
+P089,overlap,,,Cancer line-of-duty periods for responders are one part of Line of Duty Act coverage.
+P090,different,,,Taxing services and regional transportation taxes share bills only because a bill touches both.
+P091,same,civil-rights,aligned,The questions are worded the same on local penalties for sleeping in public places.
+P092,same,reproductive,aligned,Both ask what supervision and penalties apply to unlicensed pregnancy clinics.
+P093,same,courts-civil,aligned,Both ask whether Virginia assists other states' legal actions over health care lawful in Virginia.
+P094,same,health-care,aligned,Both ask whether public drinking water may be fluoridated.
+P095,same,reproductive,flipped,"Both ask whether state law sets a right to contraception, with ends reversed."
+P096,overlap,,,"Sports team designation is shared, while the civil-rights topic also covers bathrooms and other facilities."
+P097,same,civil-rights,aligned,Both ask whether gender transition treatment may be provided to minors.
+P098,same,business-consumer,aligned,"Both ask whether manufacturers must supply repair parts and information, one limited to farm equipment."
+P099,overlap,,,"Phone rules are a narrower part of student use of phones, screens and AI at school."
+P100,same,k12,aligned,Both ask whether parents may opt children out of lessons on sexuality and gender identity.
+P101,same,courts-civil,aligned,Both ask when government and officials can be sued for rights violations or injuries.
+P102,same,k12,aligned,Both ask whether religious texts such as the Ten Commandments must be displayed in classrooms.
+P103,overlap,,,Individual pricing from personal data is a narrower part of pricing by personal data or algorithms.
+P104,overlap,,,"Medicaid eligibility is shared, while one topic also covers services and the other other state coverage."
+P105,same,firearms,aligned,Both ask who may petition for and which courts may issue substantial risk orders.
+P106,different,,,School resource officers and officer pay share bills only because a bill touches both.
+P107,same,k12,aligned,Both ask whether law-enforcement officers are placed in schools.
+P108,same,ethics-transparency,aligned,Both ask whether corporations and other entities may spend on elections and ballot questions.
+P109,overlap,,,A premium tax credit is one form of state help to lower health insurance premiums.
+P110,same,elections,aligned,Both ask whether election offices may accept private money or services.
+P111,overlap,,,Military family in-state tuition is a narrower part of in-state tuition eligibility.
+P112,overlap,,,Who certifies camera violations is a narrower condition within camera enforcement.
+P113,same,environment,aligned,"Both ask whether PFAS-containing sludge may be land applied, one adding wastewater."
+P114,different,,,Student mental health duties and disability requirements share bills only because a bill touches both.
+P115,overlap,,,Local firearm bans in public places are one route to the broader places-prohibited question.
+P116,overlap,,,Nursing home requirements are a narrower part of rules for adult care facilities.
+P117,overlap,,,"Parental notice of gender requests is one part of the k12 topic, which also covers facilities."
+P118,overlap,,,Lawful substance use in neglect findings is a narrower part of what counts as abuse or neglect.
+P119,different,,,Mental health duties and curriculum mandates share bills only because a bill touches both.
+P120,same,technology-privacy,aligned,Both ask whether AI may provide services that require a professional license.
+P121,overlap,,,Loan assumption notice is a narrower case of required disclosures to home buyers and owners.
+P122,overlap,,,Release of benefit applicant records is a narrower case of agencies releasing personal information.
+P123,different,,,By-right housing and local housing finance powers share bills only because a bill touches both.
+P124,overlap,,,Marijuana-based stops are a narrower case of grounds for vehicle stops and searches.
+P125,overlap,,,"Bathroom and facility assignment by sex appears in both, though each also covers other matters."
+P126,different,,,Workers' compensation and officer pay and benefits share bills only because a bill touches both.
+P127,same,health-care,aligned,Both ask how much can be recovered for medical malpractice.
+P128,different,,,Judicial complaint disclosure and public records access share bills only because a bill touches both.
+P129,overlap,,,Firearms at polling places sit in both prohibited conduct at polls and places firearms are barred.
+P130,overlap,,,"Marijuana penalties are a narrower drug-penalty question, with underage alcohol added."
+P131,overlap,,,School disability requirements are one setting within required disability accommodations.
+P132,overlap,,,Line of Duty Act benefits are one part of officer death and disability benefits.
+P133,overlap,,,Gear rules in tidal waters overlap with gear requirements within Bay fishing limits.
+P134,different,,,Disability aid eligibility and tuition aid eligibility share bills only because a bill touches both.
+P135,overlap,,,State employee plan coverage overlaps with insurance coverage mandates on some benefits.
+P136,different,,,Medicaid services and fire and EMS grants share bills only because a bill touches both.
+P137,different,,,Public employee bargaining and transit contractor pay share bills only because a bill touches both.
+P138,different,,,Parental notice of gender requests and treatment for minors share bills only because a bill touches both.
+P139,overlap,,,Safe storage is a narrower part of firearm possession and storage restrictions.
+P140,overlap,,,Toll exemptions for veterans fall in both toll exemptions and veteran fee exemptions.
+P141,overlap,,,Pharmacy benefits manager charges to patients meet the cost-sharing question.
+P142,overlap,,,Drug scheduling and prescription access meet where a substance is added to or removed from criminal law.
+P143,overlap,,,Military health workers' scope is a narrower case of what non-physician practitioners may do.
+P144,same,business-consumer,aligned,"Both ask whether manufacturers must supply repair parts and information, one limited to electronics."
+P145,overlap,,,Automated insurance claim decisions meet the rules on how insurers decide claims.
+P146,overlap,,,Appeal bonds in eviction cases are a narrower case of civil appeal bond requirements.
+P147,different,,,Animal cruelty penalties and court costs share bills only because a bill touches both.
+P148,different,,,Animal cruelty penalties and public conviction lists share bills only because a bill touches both.
+P149,different,,,Marijuana-based searches and drug penalties share bills only because a bill touches both.
+P150,overlap,,,Treating gender transition pursuit as neglect is one proposed change to what counts as abuse or neglect.
+P151,different,,,Child neglect definitions and trafficking victim immunity share bills only because a bill touches both.
+P152,overlap,,,Tuition waivers for foster youth fall in both foster care benefits and tuition aid eligibility.
+P153,different,,,Benefit appeals and Medicaid eligibility share bills only because a bill touches both.
+P154,different,,,Medicaid coverage and prior authorization rules share bills only because a bill touches both.
+P155,different,,,Medicaid coverage and private insurance mandates are separate programs that share a bill covering both.
+P156,overlap,,,Suicide-prevention training for licensees falls in both mental health programs and licensee training.
+P157,overlap,,,Kratom sales rules meet the drug penalty question where kratom is made a controlled substance.
+P158,overlap,,,Insurance is one setting within discrimination law coverage and also the subject of insurer factor limits.
+P159,different,,,Insurer factors and landlord screening criteria share bills only because a bill touches both.
+P160,overlap,,,Restaurant allergen notices are a narrower case of required product and menu labels.
+P161,overlap,,,Adjuster licensing is a narrower case of which occupations must be licensed.
+P162,overlap,,,Polling places appear in both immigration enforcement locations and conduct barred at polls.
+P163,different,,,Language access and licensing entry requirements share bills only because a bill touches both.
+P164,different,,,Discrimination law coverage and private school funding share bills only because a bill touches both.
+P165,overlap,,,Pay history rules are a pay equity measure within the reach of discrimination law.
+P166,different,,,Discrimination law coverage and workplace safety share bills only because a bill touches both.
+P167,overlap,,,"Automated decision rules meet discrimination law coverage on bias in hiring, credit and housing."
+P168,different,,,Race-conscious government programs and history curriculum share bills only because a bill touches both.
+P169,different,,,Suits against officials and treatment for minors share bills only because a bill touches both.
+P170,overlap,,,Rights to sue government and employment discrimination reach meet on suits against public employers.
+P171,different,,,Suits against officials and immigration enforcement share bills only because a bill touches both.
+P172,overlap,,,Jury service access for people with disabilities falls in both disability accommodation and jury exemptions.
+P173,overlap,,,Landlord liability for unit condition meets the broader question on private personal injury liability.
+P174,overlap,,,Court record sealing and agency release of personal information both decide disclosure of personal records.
+P175,overlap,,,Concealed carry requirements are a narrower part of carrying restrictions.
+P176,different,,,Penalties for offenses against persons and student discipline share bills only because a bill touches both.
+P177,overlap,,,Licence suspension for unpaid child support falls in both questions.
+P178,overlap,,,Medicaid pregnancy coverage is a narrower part of Medicaid services.
+P179,different,,,College scholarships and teacher pay share bills only because a bill touches both.
+P180,different,,,Rental unit condition and occupational licensing share bills only because a bill touches both.
+P181,overlap,,,Retirement credit for school staff falls in both teacher incentives and enhanced retirement benefits.
+P182,overlap,,,Teacher licensure compacts meet both teacher qualifications and interstate licensure compacts.
+P183,different,,,Local noise rules and traffic monitoring systems share bills only because a bill touches both.
+P184,overlap,,,Retiree return-to-work rules meet officer benefits where retired officers return to work.
+P185,overlap,,,Practice agreements for military health workers are a narrower case of practice agreement rules.
+P186,overlap,,,Reproductive health data is a narrower case of business limits on personal data.
+P187,overlap,,,"Sports team designation is shared, while one topic adds facilities and the other adds colleges."
+P188,different,,,Local solar requirements and affordable unit requirements are separate conditions on development.
+P189,different,,,Local solar requirements and affordable unit requirements are separate conditions on development.
+P190,overlap,,,Substantial risk orders are one kind of court order that bars firearm possession.
+P191,different,,,Police AI rules and AI in school instruction are separate questions.
+P192,different,,,Student device use at school and police AI rules are separate questions.
+P193,different,,,Student device use at school and police AI rules are separate questions.
+P194,different,,,Tree preservation and affordable unit requirements are separate conditions on development.
+P195,different,,,Tree preservation and affordable unit requirements are separate conditions on development.
+P196,different,,,Affordable unit requirements and impact fees are separate local tools for new development.
+P197,different,,,Solar and tree requirements are separate local conditions on development.
+P198,different,,,Solar requirements and impact fees are separate local tools for new development.

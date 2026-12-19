@@ -1,0 +1,231 @@
+row,suggestion,confidence,reason
+p0691,same,high,Prod is an abbreviation of Producers; otherwise identical.
+p0692,same,medium,Distinctive name; one adds a middle initial.
+p0693,same,high,"VA vs Virginia, Inc and a committee number only."
+p0694,different,medium,Common name; probably two people.
+p0695,same,high,Same association; one is its PAC and punctuation differs.
+p0696,same,medium,Both the chiropractic PAC; one adds Association.
+p0697,different,high,Asphalt association vs apartment association.
+p0698,different,high,Common name; probably two people.
+p0699,same,medium,SEIU Committee looks like a truncation of SEIU Committee on Political Education.
+p0700,same,high,Same firm; one adds Government Relations Group LLC.
+p0701,same,high,Same contractors group; one is its PAC.
+p0702,unsure,medium,"One is marked Virginia and the other names no state, so it may be the national PAC."
+p0703,unsure,low,Moderately uncommon name; cannot tell if one person.
+p0704,different,high,Common name; probably two people.
+p0705,same,high,Same district; one names its non-federal account.
+p0706,same,medium,Distinctive name; one adds a middle initial.
+p0707,same,high,And vs & and a typo in Laborers.
+p0708,different,high,Common name; probably two people.
+p0709,same,high,& Company vs Co. only.
+p0710,same,medium,Distinctive name; one adds a middle initial.
+p0711,same,high,Prosperity is a typo of Property; otherwise identical.
+p0712,unsure,low,Mortgage Bankers vs Mortgage Lenders may be two different groups.
+p0713,same,high,Association vs Assoc. only.
+p0714,unsure,low,Moderately uncommon name; cannot tell if one person.
+p0715,same,high,VA abbreviation and a typo in Mortgage.
+p0716,unsure,low,Moderately common name; cannot tell if one person.
+p0717,different,medium,Clark and Clarke are both real surnames.
+p0718,unsure,low,Fairly common name; one adds a middle name.
+p0719,unsure,low,Moderately uncommon name; cannot tell if one person.
+p0720,different,high,Common name; probably two people.
+p0721,same,high,Distinctive name.
+p0722,unsure,low,Healthcare Inc vs Health LLC may be different companies.
+p0723,same,medium,Distinctive name; one adds a middle initial.
+p0724,same,high,Abbreviation spelling of Management only.
+p0725,same,high,VA vs Virginia only.
+p0726,same,medium,Fairly distinctive name.
+p0727,same,medium,Distinctive surname; same amount given.
+p0728,different,medium,Common name; probably two people.
+p0729,unsure,low,Moderately uncommon name; cannot tell if one person.
+p0730,same,medium,Distinctive name.
+p0731,same,high,Typos and PAC spelled out only.
+p0732,unsure,medium,Local numbers 2923 and 2924 differ; may be a typo or two locals.
+p0733,different,high,Dental association vs realtors association.
+p0734,same,medium,The association and its own named fund.
+p0735,different,medium,Election Fund and Education Fund are separate GOPAC bodies.
+p0736,unsure,low,Moderately uncommon name; cannot tell if one person.
+p0737,same,medium,Allen Allen looks like a truncation of the Allen Allen Allen & Allen firm.
+p0738,same,medium,Distinctive spelling of the surname.
+p0739,same,high,Distinctive name.
+p0740,unsure,low,"Slier may be a typo of Siler, but both can be real surnames."
+p0741,same,high,Abbreviation of Management only.
+p0742,same,high,VA vs Virginia only.
+p0743,same,high,Distinctive name.
+p0744,same,medium,Distinctive name; Deu looks like a typo of Deau.
+p0745,different,medium,A union vs its District 8 regional branch.
+p0746,same,medium,Same PAC; one spells it out and adds of Virginia.
+p0747,different,high,Herman and Halterman are different surnames.
+p0748,different,medium,Common name; probably two people.
+p0749,same,medium,Fairly distinctive three-part name.
+p0750,different,high,Thomassen and Thomas are different surnames.
+p0751,same,medium,The company and its own state contribution fund.
+p0752,same,medium,The CPA society and its own PAC.
+p0753,unsure,low,Moderately uncommon name; cannot tell if one person.
+p0754,different,medium,Common name; probably two people.
+p0755,different,low,Fairly common name; probably two people.
+p0756,unsure,low,Moderately uncommon name; one adds a middle name.
+p0757,unsure,low,Moderately uncommon name; cannot tell if one person.
+p0758,different,high,A trade association vs a company with the same first words.
+p0759,same,medium,The association and its own fund.
+p0760,unsure,low,Corp vs Group may be different companies in one family.
+p0761,same,high,Typo in Walkinshaw and District added.
+p0762,same,high,Same association; one is its PAC.
+p0763,same,high,Typo in Corporation only.
+p0764,same,high,Association added only.
+p0765,same,high,COPE acronym spelled out.
+p0766,different,medium,Common name; probably two people.
+p0767,same,high,Corp abbreviation and a typo in Employees.
+p0768,different,high,Baker and Baer are both real surnames.
+p0769,same,high,Same company; one adds US Inc.
+p0770,unsure,medium,T-Mobile USA Inc is a subsidiary of T-Mobile US Inc; may be filed separately.
+p0771,same,high,Auto vs Automobile and PAC added.
+p0772,different,medium,Brand and Brandt are both real surnames.
+p0773,same,high,No vs Number only.
+p0774,same,high,Spacing only.
+p0775,same,high,Committee description added only.
+p0776,same,high,Same firm; one adds Government Relations.
+p0777,same,high,"Same association; one is its PAC, with a typo."
+p0778,different,medium,The parent company vs its Virginia company.
+p0779,same,medium,Same company; one adds Transportation Inc.
+p0780,same,medium,Both the State Police Association PAC; one drops Association.
+p0781,same,high,And vs & and Virginia vs VA only.
+p0782,different,medium,Common name; probably two people.
+p0783,different,high,Common name; probably two people.
+p0784,same,high,Abbreviation and a missing letter in PAC.
+p0785,same,high,Same company; one names its operating account.
+p0786,same,high,Association vs Assoc only.
+p0787,same,high,Build vs Builds and PAC only.
+p0788,same,medium,Same PAC; one adds a misspelled Virginia.
+p0789,different,medium,Henke and Henle are both real surnames.
+p0790,same,medium,Same group; one adds Association.
+p0791,same,high,Journeyman vs Journeymen and & vs and only.
+p0792,same,high,"Abbreviations, a typo and PAC only."
+p0793,unsure,low,Moderately uncommon name; cannot tell if one person.
+p0794,same,high,Same company PAC; one adds Inc and a typo.
+p0795,same,high,Typo in Distributors and LLC only.
+p0796,unsure,low,Moderately uncommon name with matching middle initial.
+p0797,same,high,Assn abbreviation vs a typo of Association.
+p0798,same,medium,Fairly distinctive three-part name.
+p0799,same,medium,The local and its own PAC.
+p0800,different,medium,Simmons and Simons are both real surnames.
+p0801,same,medium,Same company; Pharm is an abbreviation and US Inc added.
+p0802,same,high,Same company name; one entry flagged as a person.
+p0803,unsure,low,Moderately uncommon name; cannot tell if one person.
+p0804,same,medium,And vs & and a trailing word cut off.
+p0805,same,high,Typo in Anesthesiologists only.
+p0806,different,low,Fairly common name; one adds a middle initial.
+p0807,same,medium,Distinctive name; spellings differ by a letter or two.
+p0808,same,medium,Same company; one adds Fleets.
+p0809,different,medium,Common name; probably two people.
+p0810,same,high,Distinctive name.
+p0811,same,high,Distinctive name with the same middle initial.
+p0812,unsure,low,Moderately uncommon name; cannot tell if one person.
+p0813,different,high,Asphalt association vs apartment management association.
+p0814,same,high,FEC ID added only.
+p0815,different,high,Common name; probably two people.
+p0816,same,medium,Distinctive name.
+p0817,same,high,Typo in Lawyers and abbreviation only.
+p0818,same,high,Association added only.
+p0819,different,low,Hoffmann and Hoffman are both real spellings.
+p0820,same,medium,Same name with Sr on both; one adds a middle initial.
+p0821,same,medium,The league and its own PAC.
+p0822,same,high,Same group name; one entry flagged as a person.
+p0823,same,medium,The trial lawyers association and its own PAC.
+p0824,same,high,Typo in Therapeutics only.
+p0825,different,high,A company vs a trade association PAC.
+p0826,different,medium,Cook and Cooke are both real surnames; one adds a middle name.
+p0827,different,medium,National PAC vs Virginia PAC.
+p0828,same,medium,Distinctive name.
+p0829,same,high,Typo and acronym in brackets only.
+p0830,same,high,Abbreviations and PAC only.
+p0831,different,high,Common name; probably two people.
+p0832,different,high,Common name; probably two people.
+p0833,same,high,Same committee name; one entry flagged as a person.
+p0834,same,medium,Both nurse anesthetist PACs; one adds Registered.
+p0835,different,medium,The national club vs its Virginia chapter PAC.
+p0836,same,medium,Fairly distinctive name with the same middle initial.
+p0837,unsure,low,Moderately uncommon name; cannot tell if one person.
+p0838,same,medium,Both nurse anesthetist PACs; one adds Registered.
+p0839,same,high,Pharm vs Pharma only.
+p0840,same,medium,Distinctive name; spellings differ by a letter or two.
+p0841,same,high,Same association; one is its PAC account.
+p0842,same,high,VA vs Virginia only.
+p0843,same,high,VA vs Virginia and plural only.
+p0844,same,medium,Name looks cut off before and Dietetics.
+p0845,same,high,Typo in Convenience and PAC only.
+p0846,same,high,PAC spelled out and VA vs Virginia only.
+p0847,different,high,Harris and Harrison are different surnames.
+p0848,unsure,low,Moderately common name; cannot tell if one person.
+p0849,different,high,Murray and Murdy are different surnames.
+p0850,unsure,low,Burnis may be a typo of Burns or a real surname.
+p0851,same,high,TR DTD abbreviates Trust dated.
+p0852,same,high,Same committee name; one entry flagged as a person.
+p0853,different,medium,Grynberg and Greenberg are both real surnames.
+p0854,unsure,low,Pharmacists vs Pharmacy may name the same or different groups.
+p0855,same,high,Abbreviations only.
+p0856,same,high,VA vs Virginia only.
+p0857,same,medium,Same contractors group; one is its PAC.
+p0858,unsure,low,Apartment Management Association vs Apartment Association may be different groups.
+p0859,same,medium,Distinctive name; capitalisation differs.
+p0860,same,medium,Same group; one adds Association.
+p0861,same,high,Inc. added only.
+p0862,same,high,Distinctive name.
+p0863,same,high,Abbreviations and Associate vs Association only.
+p0864,different,high,Common name; probably two people.
+p0865,same,high,"Plural, Inc and acronym only."
+p0866,unsure,low,Moderately uncommon name; cannot tell if one person.
+p0867,different,medium,Common name; probably two people.
+p0868,unsure,medium,Commercial vs Convenience may be a typo or a different group.
+p0869,unsure,medium,Resort Owners Coalition may be a narrower group within the association.
+p0870,different,low,Fairly common name; probably two people.
+p0871,same,high,Same association; one is its political account.
+p0872,same,high,Typo in Solutions only.
+p0873,same,medium,Distinctive name.
+p0874,same,high,Distinctive name.
+p0875,unsure,low,Moderately common name; cannot tell if one person.
+p0876,different,high,Robins and Robinson are different surnames.
+p0877,different,high,Morrison and Morris are different surnames.
+p0878,unsure,medium,Brand name vs one named casino location.
+p0879,different,high,Johnston and Johnson are different surnames.
+p0880,same,high,Political Fund vs PAC only.
+p0881,different,low,Common name; one adds a middle name.
+p0882,different,low,Fairly common name; probably two people.
+p0883,same,high,Political Affairs Committee vs PAC only.
+p0884,unsure,low,Moderately common name; one adds a middle initial.
+p0885,different,high,Robins and Robinson are different surnames.
+p0886,same,medium,Plural and a suffix only.
+p0887,same,medium,The association and its own PAC.
+p0888,same,medium,Same CWA committee; wording slightly differs.
+p0889,same,high,Abbreviations and PAC only.
+p0890,same,high,Association added only.
+p0891,different,medium,A union vs its District 8 regional branch.
+p0892,same,medium,Distinctive name; same amount given.
+p0893,different,high,Sports betting alliance vs sportsmen's alliance.
+p0894,same,medium,Distinctive name.
+p0895,different,high,Common name; probably two people.
+p0896,same,medium,Same PAC; one adds 2/19 and abbreviates.
+p0897,same,high,Distinctive name; one adds a middle initial.
+p0898,same,high,Same campaign; one adds City Mayor.
+p0899,different,medium,Federal PAC vs a different State Farm PAC.
+p0900,same,high,Distinctive name.
+p0901,same,high,Distinctive name with the same middle initial.
+p0902,unsure,low,Moderately uncommon name; cannot tell if one person.
+p0903,same,high,VA vs Virginia and PAC only.
+p0904,same,high,Typo in Virginia only.
+p0905,same,medium,Same firm; one adds LLP and a division name.
+p0906,same,high,VA vs Virginia only.
+p0907,same,medium,Fairly distinctive name; one adds a middle name.
+p0908,same,high,Same association; one is its PAC.
+p0909,same,high,Distinctive name; capitalisation differs.
+p0910,same,high,Fund added only.
+p0911,same,high,Association added only.
+p0912,unsure,low,Moderately uncommon name; cannot tell if one person.
+p0913,different,high,Propane gas association vs oil and gas association.
+p0914,different,medium,Common name; probably two people.
+p0915,same,medium,The group and its own PAC fund.
+p0916,same,high,"Abbreviation, acronym and a typo only."
+p0917,same,high,Same association; one is its PAC.
+p0918,unsure,low,Moderately common name; cannot tell if one person.
+p0919,unsure,low,Moderately uncommon name; cannot tell if one person.
+p0920,different,high,Wilkinson and Wilson are different surnames.

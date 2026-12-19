@@ -1,0 +1,27 @@
+{
+ "name": "same-name people: one donor or two",
+ "input": "data/money/same_name_raters/pairs.csv",
+ "id": "pair",
+ "show": [
+  "name_a",
+  "total_a",
+  "name_b",
+  "total_b"
+ ],
+ "prompt": "data/money/same_name_raters/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 2,
+ "fields": {
+  "decision": [
+   "same",
+   "different"
+  ]
+ },
+ "agree_on": [
+  "decision"
+ ],
+ "free": [
+  "reason"
+ ],
+ "out": "data/money/same_name_raters"
+}

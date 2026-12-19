@@ -1,0 +1,87 @@
+bill_number,topic_id,action,end,centrality,decided_by,date,note
+HB1125,transportation-07,keep,mixed,main,"user, accepting the agent's suggestion",2026-12-19,raters: A / mixed
+HB125,k12-21,keep,A,main,"user, accepting the agent's suggestion",2026-12-19,raters: A / B
+HB1521,technology-privacy-10,keep,mixed,main,"user, accepting the agent's suggestion",2026-12-19,raters: mixed / B
+HB396,alcohol-cannabis-gaming-12,keep,mixed,main,"user, accepting the agent's suggestion",2026-12-19,raters: mixed / A
+HB722,labor-11,keep,mixed,main,"user, accepting the agent's suggestion",2026-12-19,raters: B / mixed
+HB842,state-government-07,keep,mixed,main,"user, accepting the agent's suggestion",2026-12-19,raters: A / mixed
+HB952,environment-18,keep,B,main,"user, accepting the agent's suggestion",2026-12-19,raters: B / A
+SB117,k12-21,keep,A,main,"user, accepting the agent's suggestion",2026-12-19,raters: A / B
+SB298,elections-01,keep,B,main,"user, accepting the agent's suggestion",2026-12-19,raters: mixed / B
+SB536,health-care-17,keep,A,main,"user, accepting the agent's suggestion",2026-12-19,raters: A / B
+HB1074,taxes-04,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB1074,taxes-05,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB1074,taxes-10,keep,B,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB1074,taxes-20,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB1407,alcohol-cannabis-gaming-12,keep,B,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB1432,alcohol-cannabis-gaming-03,keep,B,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: secondary / main
+HB1471,criminal-01,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB163,professions-05,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB216,behavioral-social-15,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB244,criminal-02,keep,B,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: secondary / main
+HB294,criminal-01,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB295,criminal-01,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB359,civil-rights-09,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB428,k12-14,keep,B,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB516,health-care-01,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB583,environment-03,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB704,k12-10,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB836,civil-rights-02,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB979,taxes-06,keep,B,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+SB219,transportation-13,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+SB316,professions-05,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+SB411,civil-rights-06,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+SB491,civil-rights-02,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+SB702,taxes-02,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: secondary / main
+SB731,labor-17,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB1233,criminal-13,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB124,criminal-01,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB1298,criminal-08,keep,B,main,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB1421,police-prisons-11,drop,A,main,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB1438,civil-rights-12,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB216,health-care-01,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB469,behavioral-social-10,keep,B,main,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB871,firearms-11,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB873,k12-17,keep,B,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB95,housing-05,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+SB144,criminal-01,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+SB264,k12-23,keep,A,main,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+SB329,criminal-13,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+SB348,firearms-11,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+SB411,civil-rights-12,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+SB748,criminal-08,keep,B,main,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+SB796,technology-privacy-10,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+SB85,technology-privacy-10,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB1221,higher-ed-04,add,B,main,"user, accepting the agent's suggestion",2026-12-19,Phases out new grants under the Virginia Guaranteed Assistance Program and repeals its fund while consolidating it into the Virginia Commonwealth Award.
+HB1271,health-care-01,add,A,secondary,"user, accepting the agent's suggestion",2026-12-19,Prohibits carriers and pharmacy benefits managers from retroactively denying or reducing covered claims except in certain cases.
+HB1284,behavioral-social-15,drop,A,main,"user, accepting the agent's suggestion",2026-12-19,only rater 2 placed it; not added
+HB131,civil-rights-09,drop,A,main,"user, accepting the agent's suggestion",2026-12-19,only rater 2 placed it; not added
+HB1519,environment-18,drop,A,main,"user, accepting the agent's suggestion",2026-12-19,only rater 2 placed it; not added
+HB186,professions-07,add,A,main,"user, accepting the agent's suggestion",2026-12-19,Creates a permanent make-up specialty license for estheticians who perform permanent make-up services.
+HB227,health-care-10,add,A,main,"user, accepting the agent's suggestion",2026-12-19,Requires the state to provide transitional health coverage to disabled Line of Duty Act beneficiaries and dependents.
+HB255,k12-19,add,B,main,"user, accepting the agent's suggestion",2026-12-19,Joins an interstate compact giving school psychologists a pathway to equivalent licenses across states.
+HB262,housing-11,add,A,secondary,"user, accepting the agent's suggestion",2026-12-19,Its ban on parking minimums also removes a local zoning condition on new housing.
+HB396,alcohol-cannabis-gaming-11,add,A,secondary,"user, accepting the agent's suggestion",2026-12-19,Raises the minimum age for charitable poker tournaments from 18 to 21.
+HB404,higher-ed-01,add,A,secondary,"user, accepting the agent's suggestion",2026-12-19,Prohibits participating institutions from passing scholarship costs to other students through tuition or mandatory fee increases.
+HB43,criminal-21,drop,B,main,"user, accepting the agent's suggestion",2026-12-19,only rater 2 placed it; not added
+HB469,behavioral-social-15,add,A,main,"user, accepting the agent's suggestion",2026-12-19,Directs Medicaid to let positive behavior support facilitators conduct Autism Competencies Checklist training for direct support professionals.
+HB478,k12-14,add,B,secondary,"user, accepting the agent's suggestion",2026-12-19,Adds a fine arts diploma seal to the credentials that satisfy the CTE credential graduation option.
+HB517,behavioral-social-17,add,A,main,"user, accepting the agent's suggestion",2026-12-19,Expands the driver communication envelope program from autism to drivers with any communication-impairing disability.
+HB523,professions-08,add,B,secondary,"user, accepting the agent's suggestion",2026-12-19,Lets qualified former service members practice up to three years while completing the usual degree.
+HB529,behavioral-social-19,add,A,secondary,"user, accepting the agent's suggestion",2026-12-19,Adds duties to provide opioid addiction and substance use resources and screening referrals for service members and veterans.
+HB532,civil-rights-05,add,A,secondary,"user, accepting the agent's suggestion",2026-12-19,"Provides that raising a child consistent with biological sex, including related medical decisions, is never abuse or neglect."
+HB647,k12-10,add,A,main,"user, accepting the agent's suggestion",2026-12-19,Allows career and technical education teachers more salary-placement credit for occupational work experience.
+HB659,health-care-10,add,A,main,"user, accepting the agent's suggestion",2026-12-19,Allows a state retiree who left the retiree health plan one chance to rejoin it.
+HB682,veterans-emergency-02,drop,A,main,"user, accepting the agent's suggestion",2026-12-19,only rater 2 placed it; not added
+HB787,local-land-use-10,add,A,main,"user, accepting the agent's suggestion",2026-12-19,Lets more localities enter binding development agreements with landowners of large or receiving-area parcels.
+HB904,veterans-emergency-14,add,A,main,"user, accepting the agent's suggestion",2026-12-19,Allows Virginia Disaster Assistance Fund money to be used for post-disaster recovery projects meeting floodplain standards.
+HB917,professions-03,add,A,main,"user, accepting the agent's suggestion",2026-12-19,Restricts pharmacists from compounding with certain bulk drug substances and copies of commercial products.
+HB985,housing-11,drop,B,main,"user, accepting the agent's suggestion",2026-12-19,only rater 2 placed it; not added
+SB167,higher-ed-04,add,B,main,"user, accepting the agent's suggestion",2026-12-19,Phases out new grants under the Virginia Guaranteed Assistance Program and repeals its fund while consolidating it into the Virginia Commonwealth Award.
+SB259,behavioral-social-07,add,A,main,"user, accepting the agent's suggestion",2026-12-19,Establishes an early childhood mental health consultation program for early care and education programs.
+SB354,housing-11,add,A,secondary,"user, accepting the agent's suggestion",2026-12-19,Its ban on parking minimums also removes a local zoning condition on new housing.
+SB436,transportation-03,add,A,secondary,"user, accepting the agent's suggestion",2026-12-19,Makes work-zone camera certificates not prima facie evidence unless worker presence is shown.
+SB741,health-care-10,add,A,main,"user, accepting the agent's suggestion",2026-12-19,Requires the state to provide transitional health coverage to disabled Line of Duty Act beneficiaries and dependents.
+SB794,courts-civil-01,add,A,secondary,"user, accepting the agent's suggestion",2026-12-19,Creates a right of action for equitable relief against law-enforcement officers who conduct unlawful investigations.
+SB811,professions-04,drop,B,main,"user, accepting the agent's suggestion",2026-12-19,only rater 2 placed it; not added
+SB819,technology-privacy-08,add,A,secondary,"user, accepting the agent's suggestion",2026-12-19,Directs Lottery regulations barring targeted advertising using personal data and use of player data for marketing.

@@ -59,12 +59,18 @@ def plain(x):
 
 MEMBER_SQL = ("SELECT m.id, m.body, m.party, m.district, n.name FROM member m "
               "JOIN names n ON n.id = m.id AND n.valid_to IS NULL ")
-BILL_SQL = ("SELECT b.id, n.name AS number, b.title_raw AS title, b.lis_url, a.topic_id, a.end, a.reason, a.basis, a.centrality "
-            "FROM assignment a JOIN bill b ON b.id = a.bill_id JOIN names n ON n.id = b.id AND n.valid_to IS NULL ")
+BILL_SQL = ("SELECT b.id, n.name AS number, b.title_raw AS title, b.lis_url, a.topic_id, a.end, a.reason, a.basis, a.centrality, "
+            "o.outcome, o.chamber AS outcome_chamber, o.place AS outcome_place, o.date_raw AS outcome_date, o.outcome_raw "
+            "FROM assignment a JOIN bill b ON b.id = a.bill_id JOIN names n ON n.id = b.id AND n.valid_to IS NULL "
+            "LEFT JOIN outcome o ON o.bill_id = b.id ")
 
 
 def last_name(m):
     return re.sub(r",? (Jr\.|Sr\.|II|III|IV)$", "", m["name"]).split()[-1].lower()
+
+
+def by_number(n):
+    return bill_sort({"number": n})
 
 
 def bill_sort(b):
@@ -72,9 +78,26 @@ def bill_sort(b):
     return prefix, int(digits)
 
 
+SPLITS = {}  # roll call id -> {party letter: [yeas, nays]}; filled by load_splits
+
+
+DVOTES = None  # direction_votes(), computed once per export
+
+
+def load_splits(con):
+    """How each party voted on every roll call, from the members' own votes (the exact split, no cut-off)."""
+    if not SPLITS:
+        for rc, party, y, n in con.execute("SELECT v.roll_call_id, m.party, SUM(v.vote = 'Y'), SUM(v.vote = 'N') "
+                                           "FROM member_vote v JOIN member m ON m.id = v.member_id GROUP BY 1, 2"):
+            if y or n:
+                SPLITS.setdefault(rc, {})[party or "?"] = [y, n]
+    return SPLITS
+
+
 def tally(r):
-    return {"yeas": r["yeas"], "nays": r["nays"], "contested": contested(r["yeas"], r["nays"]), "date": r["date_raw"],
-            "history_raw": r["history_raw"], "lis_url": r["lis_url"]}
+    return {"yeas": r["yeas"], "nays": r["nays"], "contested": contested(r["yeas"], r["nays"]), "division": r["division"],
+            "by_party": SPLITS.get(r["id"], {}),
+            "date": r["date_raw"], "history_raw": r["history_raw"], "lis_url": r["lis_url"]}
 
 
 def committee_tally(r):
@@ -86,34 +109,117 @@ def committee_tally(r):
     return out
 
 
+def direction_votes(con):
+    """{(member_id, direction_id): {bill number: side}}: the side (1 or 2) of each direction a member's final passage
+    vote moved toward. Counted as the topic pages count: main placements on end A or B, Yes or No. A bill reaches a
+    direction through the tagged topics it was placed on directly; a bill whose tagged topics put it on both sides
+    of one direction is left out of that direction."""
+    side = {}  # (bill, direction) -> sides end A of the bill's topics stands on, after the bill's own end
+    for r in con.execute("SELECT a.bill_id, a.end, d.direction_id, d.end_a_side FROM assignment a "
+                         "JOIN topic_direction d ON d.topic_id = a.topic_id WHERE a.centrality = 'main' AND a.end IN ('A','B')"):
+        s = r["end_a_side"] if r["end"] == "A" else 3 - r["end_a_side"]
+        side.setdefault(r["bill_id"], {}).setdefault(r["direction_id"], set()).add(s)
+    out = {}
+    for r in con.execute("SELECT r.bill_id, n.name AS number, v.member_id, v.vote FROM roll_call r JOIN member_vote v ON v.roll_call_id = r.id "
+                         "JOIN names n ON n.id = r.bill_id AND n.valid_to IS NULL WHERE r.stage = 'final passage' AND v.vote IN ('Y','N')"):
+        for d, sides in side.get(r["bill_id"], {}).items():
+            if len(sides) == 1:
+                s = next(iter(sides))
+                out.setdefault((r["member_id"], d), {})[r["number"]] = s if r["vote"] == "Y" else 3 - s
+    return out
+
+
+def api_directions(con, q):
+    """Every approved direction: its tagged topics, and each chamber's parties' votes toward either side."""
+    dvotes = direction_votes(con)
+    party = {m["id"]: (m["body"], m["party"] or "?") for m in con.execute(MEMBER_SQL)}
+    out = []
+    for d in con.execute("SELECT * FROM direction ORDER BY id"):
+        topics = [dict(t) for t in con.execute("SELECT t.id, t.question, t.end_a, t.end_b, x.end_a_side, x.basis FROM topic_direction x "
+                                               "JOIN topic t ON t.id = x.topic_id WHERE x.direction_id = ? ORDER BY t.question", (d["id"],))]
+        parties = {}
+        for (mid, did), bills in dvotes.items():
+            if did == d["id"]:
+                body, p = party[mid]
+                c = parties.setdefault(body, {}).setdefault(p, {"members": 0, "side_1": 0, "side_2": 0})
+                c["members"] += 1
+                for s in bills.values():
+                    c[f"side_{s}"] += 1
+        out.append(dict(d, topics=topics, parties=parties))
+    return {"directions": out}
+
+
 def api_meta(con, q):
     out = dict(con.execute("SELECT key, value FROM meta").fetchall())
     out["basis"] = [r[0] for r in con.execute("SELECT DISTINCT basis FROM assignment ORDER BY basis")]
     return out
 
 
+SWAP = {"A": "B", "B": "A", "mixed": "mixed"}
+
+
+def descendants(con, topic_id):
+    """The narrower topics under one topic, at any depth: [(child id, flipped toward this topic)]."""
+    kids = {}
+    for r in con.execute("SELECT child_id, parent_id, ends FROM topic_parent"):
+        kids.setdefault(r["parent_id"], []).append((r["child_id"], r["ends"] == "flipped"))
+    out, todo = [], [(topic_id, False)]
+    while todo:
+        t, flip = todo.pop()
+        for c, f in kids.get(t, []):
+            out.append((c, flip ^ f))
+            todo.append((c, flip ^ f))
+    return out
+
+
+def topic_bills(con, topic_id):
+    """A topic's bills: its own, and those of its narrower topics, with ends turned to this topic's ends and
+    "via" naming the narrower topic. A bill on the topic itself keeps that row."""
+    rows = [dict(b, via=None) for b in con.execute(BILL_SQL + "WHERE a.topic_id = ?", (topic_id,))]
+    seen = {b["id"] for b in rows}
+    for c, flip in descendants(con, topic_id):
+        q, = con.execute("SELECT question FROM topic WHERE id = ?", (c,)).fetchone()
+        for b in con.execute(BILL_SQL + "WHERE a.topic_id = ?", (c,)):
+            if b["id"] not in seen:
+                seen.add(b["id"])
+                rows.append(dict(b, end=SWAP[b["end"]] if flip else b["end"], via={"id": c, "question": q}))
+    return rows
+
+
 def api_topics(con, q):
     hot = {r["bill_id"] for r in con.execute("SELECT bill_id, yeas, nays FROM roll_call WHERE stage = 'final passage'") if contested(r["yeas"], r["nays"])}
-    topics = {t["id"]: dict(t, bills={"A": 0, "B": 0, "mixed": 0}, contested={"A": 0, "B": 0, "mixed": 0})
-              for t in con.execute("SELECT id, question, end_a, end_b, status, subject_id FROM topic ORDER BY id")}
-    for a in con.execute("SELECT topic_id, bill_id, end FROM assignment"):
-        t = topics[a["topic_id"]]
-        t["bills"][a["end"]] += 1
-        t["contested"][a["end"]] += a["bill_id"] in hot
-    return {"subjects": [dict(s) for s in con.execute("SELECT id, name FROM subject WHERE id IN (SELECT subject_id FROM topic) ORDER BY name")],
+    tags = {}
+    for r in con.execute("SELECT topic_id, subject_id FROM topic_subject ORDER BY subject_id"):
+        tags.setdefault(r["topic_id"], []).append(r["subject_id"])
+    parent = dict(con.execute("SELECT child_id, parent_id FROM topic_parent").fetchall())
+    topics = {t["id"]: dict(t, subject_ids=tags[t["id"]], parent_id=parent.get(t["id"]),
+                            bills={"A": 0, "B": 0, "mixed": 0}, contested={"A": 0, "B": 0, "mixed": 0})
+              for t in con.execute("SELECT id, question, end_a, end_b, status FROM topic ORDER BY id")}
+    for t in topics.values():  # counts include the narrower topics' bills, as the topic page does
+        for b in topic_bills(con, t["id"]):
+            t["bills"][b["end"]] += 1
+            t["contested"][b["end"]] += b["id"] in hot
+    return {"subjects": [dict(s) for s in con.execute("SELECT id, name FROM subject WHERE id IN (SELECT subject_id FROM topic_subject) ORDER BY name")],
             "topics": list(topics.values())}
 
 
 def api_topic(con, q):
+    load_splits(con)
     topic = con.execute("SELECT id, question, end_a, end_b, status FROM topic WHERE id = ?", (q.get("id", ""),)).fetchone()
     if not topic:
         return None
-    bills = sorted((dict(b, votes={}, committee=[]) for b in con.execute(BILL_SQL + "WHERE a.topic_id = ?", (topic["id"],))), key=bill_sort)
+    bills = sorted((dict(b, votes={}, committee=[]) for b in topic_bills(con, topic["id"])), key=bill_sort)
     by_id = {b["id"]: b for b in bills}
+    up = con.execute("SELECT p.parent_id AS id, t.question FROM topic_parent p JOIN topic t ON t.id = p.parent_id "
+                     "WHERE p.child_id = ?", (topic["id"],)).fetchone()
+    down = con.execute("SELECT p.child_id AS id, t.question FROM topic_parent p JOIN topic t ON t.id = p.child_id "
+                       "WHERE p.parent_id = ? ORDER BY t.question", (topic["id"],)).fetchall()
+    subjects = con.execute("SELECT s.id, s.name FROM topic_subject x JOIN subject s ON s.id = x.subject_id "
+                           "WHERE x.topic_id = ? ORDER BY s.name", (topic["id"],)).fetchall()
     cast, in_committee = {}, {}  # (body, member) -> {bill: vote}; in_committee holds votes already read as votes on the bill
     # Stored order: floor votes, then committee votes in the order of the bill's history.
-    for r in con.execute("SELECT r.* FROM roll_call r JOIN assignment a ON a.bill_id = r.bill_id WHERE a.topic_id = ? "
-                         "ORDER BY r.rowid", (topic["id"],)):
+    marks = ",".join("?" * len(by_id)) or "NULL"  # a topic with no bills matches no roll call
+    for r in con.execute(f"SELECT r.* FROM roll_call r WHERE r.bill_id IN ({marks}) ORDER BY r.rowid", list(by_id)):
         floor = r["stage"] == "final passage"
         if floor:
             by_id[r["bill_id"]]["votes"][r["body"]] = tally(r)
@@ -137,17 +243,21 @@ def api_topic(con, q):
                 for mid in sorted({mid for bd, mid in [*cast, *in_committee] if bd == body})]
         chambers[body] = {"bills": [b["id"] for b in cols], "cbills": [b["id"] for b in ccols],
                           "members": sorted((r for r in rows if any(r["cells"] + r["ccells"])), key=last_name)}
-    return {"topic": dict(topic), "bills": bills, "chambers": chambers}
+    directions = con.execute("SELECT d.id, d.name, d.side_1, d.side_2, x.end_a_side, x.basis FROM topic_direction x "
+                             "JOIN direction d ON d.id = x.direction_id WHERE x.topic_id = ? ORDER BY d.id", (topic["id"],)).fetchall()
+    return {"topic": dict(topic), "subjects": subjects, "parent": up, "children": down, "directions": directions, "bills": bills,
+            "chambers": chambers}
 
 
 def api_member(con, q):
+    load_splits(con)
     member = con.execute(MEMBER_SQL + "WHERE m.id = ?", (q.get("id", ""),)).fetchone()
     if not member:
         return None
     topics = {}
     for r in con.execute(
             "SELECT t.id AS topic_id, t.question, t.end_a, t.end_b, n.name AS number, b.lis_url AS bill_url, a.end, a.centrality, "
-            "a.reason, r.yeas, r.nays, r.date_raw, r.history_raw, r.lis_url, r.stage, r.committee, r.motion, v.vote "
+            "a.reason, r.id, r.yeas, r.nays, r.division, r.date_raw, r.history_raw, r.lis_url, r.stage, r.committee, r.motion, v.vote "
             "FROM member_vote v JOIN roll_call r ON r.id = v.roll_call_id JOIN bill b ON b.id = r.bill_id "
             "JOIN names n ON n.id = b.id AND n.valid_to IS NULL JOIN assignment a ON a.bill_id = b.id "
             "JOIN topic t ON t.id = a.topic_id WHERE v.member_id = ? ORDER BY t.id, r.rowid", (member["id"],)):
@@ -169,7 +279,14 @@ def api_member(con, q):
                 **({"name": r["committee"]} if r["stage"] == "subcommittee" else {}), **({"toward": toward} if toward else {})})
     for t in topics.values():
         t["bills"] = sorted(t["bills"].values(), key=bill_sort)
-    return {"member": dict(member), "topics": list(topics.values())}
+    dvotes = DVOTES if DVOTES is not None else direction_votes(con)
+    directions = []
+    for d in con.execute("SELECT id, name, side_1, side_2 FROM direction ORDER BY id"):
+        bills = dvotes.get((member["id"], d["id"]), {})
+        if bills:
+            directions.append(dict(d, side_1_bills=sorted((b for b, s in bills.items() if s == 1), key=by_number),
+                                   side_2_bills=sorted((b for b, s in bills.items() if s == 2), key=by_number)))
+    return {"member": dict(member), "topics": list(topics.values()), "directions": directions}
 
 
 def api_members(con, q):
@@ -182,11 +299,14 @@ def export():
     (OUT / "topic").mkdir(parents=True)
     (OUT / "member").mkdir()
     write = lambda path, data: (OUT / path).write_text(json.dumps(plain(data), separators=(",", ":")), encoding="utf-8")
+    global DVOTES
+    DVOTES = direction_votes(con)
     index, members = api_topics(con, {}), api_members(con, {})
     topics = index["topics"]
     write("meta.json", api_meta(con, {}))
     write("topics.json", index)
     write("members.json", members)
+    write("directions.json", api_directions(con, {}))
     # For the address lookup: LIS member id to the member's permanent id and current name.
     write("roster.json", {r["lis_id"]: {"id": r["id"], "name": r["name"]}
                           for r in con.execute(MEMBER_SQL.replace("m.id,", "m.id, m.lis_id,", 1))})

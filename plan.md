@@ -171,7 +171,7 @@ Virginia items already known from Phase 0, as seeds:
 How axes are found. The original plan asked for automatic clustering and said no more. Proposed method, tried once on 2026 energy bills (results below the list):
 1. Subjects: group bills by text similarity, seeded by the LIS subject index and Code titles where they exist. (The 2026 subject index has only 110 rows, so it cannot be the only seed.)
 2. Axes: for each subject, a model reads the bills and proposes the questions on which bills pull in opposite directions, with both ends worded.
-3. Keep an axis if real bills sit at both ends, or if bills at one end drew contested votes. An area with bills at one end and no contested votes is a subject, not yet a question.
+3. No keep rule (decided by the user, 2026-12-18): every topic is shown and every member is compared on it, even when all its bills sit at one end and every vote was lopsided. Whether a topic has bills at both ends or contested votes is information for filters on the page, added later if wanted, not a gate on the topic list. (Earlier wording, superseded: keep an axis only if bills sit at both ends or bills at one end drew contested votes.)
 4. Use roll calls as a check, not as the source. If bills on one end of an axis draw unrelated voting coalitions, the axis is probably two axes. Do not derive axes from vote splits alone: that would define topics by party.
 5. A person approves each topic's name and end wording before it is shown. It is an editorial claim.
 6. Each session, assign new bills to existing topics first; cluster what is left over to propose new topics. Splits and merges keep the old IDs in history.
@@ -186,7 +186,7 @@ How many readers and raters. Decided by the user: one by default, and the agent 
 First test, 2026 energy bills (270 bills plus 20 controls; files in `data/axes/energy/`, report in `results_report.txt`):
 - Two independent model readers proposed nearly the same questions; they differed only on how finely to split two of them.
 - Two independent model raters then gave 285 of 290 bills identical topic and end assignments, with no bill placed at opposite ends, and left all 20 controls unassigned. Both raters are the same model, so this shows the wording can be applied consistently, not that the assignments are right. No person has checked them.
-- Only 5 of 27 candidate topics have at least two bills at each end. Most energy bills in a session pull one way; nobody files the opposite bill. Step 3 is therefore changed: keep a topic that has bills at one end if at least two of them drew contested floor votes (17 topics here). The other end stays named but may be empty in a given session.
+- Only 5 of 27 candidate topics have at least two bills at each end. Most energy bills in a session pull one way; nobody files the opposite bill. The other end stays named but may be empty in a given session. (This led to a keep rule, later dropped: see step 3.)
 - Roll calls cannot confirm a topic: any two contested votes in the set already line up strongly (0.73 House, 0.80 Senate). They can flag one. Two topics (costs recovered through rates; transmission line approval) show no alignment between end and vote, on three vote pairs each. Either those are cross-cutting questions or each is more than one question.
 - Not tested: grouping all bills into subjects automatically (the subject was picked by keyword), and labelling from bill text where a summary says only that a figure is "amended".
 - Known faults in the merged list: one catch-all topic (utility planning and reporting duties), and bill groups left without a topic (solar canopies over parking, agrivoltaics, on-bill upgrade programs, landlord utility billing).
@@ -194,7 +194,7 @@ First test, 2026 energy bills (270 bills plus 20 controls; files in `data/axes/e
 Whole session, 2026 (run 2026-12-17/18, one reader and one rater per subject by the user's choice, nothing checked by a person):
 - 2,076 bills beyond energy were sorted into 26 subjects, read and rated. With energy: 460 draft topics in 27 subjects, 1,940 assignments on 1,479 bills.
 - Every assignment now says whether the topic is the bill's main purpose or a side provision. Side provisions (82) are listed and never counted in a member's score.
-- 79 topics have bills at both ends; 259 have a contested floor vote on a counted bill. The plan's keep rule (step 3) has not yet been applied to prune the rest.
+- 79 topics have bills at both ends; 259 have a contested floor vote on a counted bill. No topic is pruned for being one-sided (step 3).
 - Method, prompts, outputs and the weak points are in `data/axes/session2026/method/RUN.md`.
 
 **Subjects, decided by the user (2026-12-18):** a subject has many topics and a topic has exactly one subject. Where the same question was drafted under two subjects, one home subject is chosen and the copies are merged; each merge is the user's ruling.
@@ -229,25 +229,37 @@ The user changed the front door. Earlier text in this plan says the front door i
 
 First slice: the 2026 regular session and the energy topics only. SQLite database built by Python loaders, which also write the page's data as JSON files; a small TypeScript server serves those files and does the address lookup; the page is TypeScript with no framework yet. Floor votes on final passage only; committee votes, money, news and other sessions come later. Topics and assignments are shown as drafts with how they were made (for example "agreed by two raters, not checked by a person").
 
-## Where things stand and next steps (2026-12-18)
+## Where things stand and next steps (2026-12-18, second update)
 
 Built, in `app/` (see `app/README.md` to build and run):
 - Topics for the whole 2026 session: 460 draft topics in 27 subjects, 1,940 assignments on 1,479 bills, each marked main or secondary. One reader and one rater; nothing checked by a person.
+- Second rater (2026-12-19, the user's request): a blind second rater per subject on the one-rater placements. 1,552 of
+  1,605 agreed (96.7%); all 86 differences ruled by the user (10 opposite ends and 51 one-rater-only by accepting the
+  agent's suggestions; 25 main-or-secondary splits by rule: secondary). Now 1,836 placements on 1,487 bills: 1,741
+  agreed by two raters, 78 ruled by the user, 17 energy placements still one rater. Same model for both raters; no
+  person has checked a sample (`data/axes/session2026/second_rater/`, `handcheck.csv`). Note: the database holds only
+  bills with a placement; bills on no topic, and their votes, are not loaded.
 - Votes: 1,527 final passage roll calls and 3,350 committee and subcommittee roll calls.
-- Campaign money: itemised contributions, 2024-01 to 2026-12, for all 148 members; a page per funder.
-- Find-my-legislator by address.
-- Nobody has yet looked at the page in a browser. The look is a placeholder.
+- Bill outcome for every assigned bill, from its history lines: became law 664, died in committee 396, continued then left in committee 262, incorporated 72, vetoed 28, withdrawn by its patron 21, stricken from the docket 17, died in conference 12, defeated on the floor 7. Agrees with Bills.csv's own Approved, Vetoed and Failed flags on all 1,479. Shown under each bill on the topic page, with the line it came from.
+- How divided each roll call was, from members' parties: near-unanimous (the existing 10% rule), party-line (each party at least 90% one way, opposite ways), split across parties. Final passage: 759, 493, 275. Shown beside every tally. The 90% cut-off is the agent's choice, not yet the user's.
+- Campaign money: itemised contributions, 2024-01 to 2026-12, for all 148 members; a page per funder. The Department of Elections bulk site refuses the cloud session (403), so the user fetches and builds on their own computer; rebuilt there on 2026-12-18 from a fresh download with the same totals, and the Schedule G self-check passes on all 129 July 2025 reports. The LIS build takes parties from `data/money/member_party.csv`.
+- Find-my-legislator by address. The topic page was looked at in a headless browser (no errors); the look is still a placeholder.
+
+Done on 2026-12-18, waiting on the user:
+- Directions: 562 tags on 423 topics, one rater by the user's choice (`data/axes/directions/METHOD.md`). Against the votes, D01, D03, D10 and D12 line up across subjects only through party: within each party the correlation is near zero. D02 and D09 point opposite ways in different subjects. The rest have too few votes. Ruling needed: may "votes predict votes" include party? Hand-check: `data/axes/directions/handcheck_60.csv`.
+- Directions, second run (2026-12-19; the user: put them on the site, all 16, two raters on the 411 live topics): 432 tags both raters agreed on, 368 topics (`data/axes/directions/two_raters/README.md`). Same vote-test result. On the site: all 16; the user approved the wording of D01, D03, D10, D12, then of the other 12 (`data/axes/directions/wording_approved.csv`).
+- Keep rule: dropped by the user. All 460 topics stay and all are compared; one-sided or lopsided topics can be filtered on the page later.
+- Questions drafted under two subjects (2026-12-19): the user agreed to merging; two blind raters agreed on 44 merges, which the build applies (460 topics become 416, `data/axes/session2026/review/README.md`). 145 pairs stay apart. 9 disagreements wait for the user in `review/topic_merge_disagreements.csv`.
 
 Next, in order. Items marked (ask) need the user's answer before they start.
-1. Bill outcome (became law, vetoed, died in committee, and so on) and how divided each roll call was (near-unanimous, party-line, cross-party split). Computed from files already held; no labelling. (ask: go-ahead)
-2. Tag the 460 topics with the 16 directions and test each against the votes; ship a hand-check sample. (ask: how many raters)
-3. Prune the topic list: apply the keep rule to the 381 one-sided topics; list the questions drafted under two subjects for the user to rule on.
-4. Funder merges: make the loader act on "same funder" rulings in `data/money/possible_same_funder.csv`. 17 pairs are ruled different; 502 are undecided in the file. (ask: the user's decisions on the rest)
-5. Later: bill size, stages inside the subjects that have them, lobbying data, the redesign (GitHub as inspiration).
+1. Act on the two rulings above once given.
+2. Funder merges: done (2026-12-19). The search starts from every funder; all 2,266 listed pairs are ruled (the user's own rulings, one rater's suggestions the user accepted, and group rulings on the unsure ones); 1,234 ids merge, leaving 16,648 funders (`data/money/METHOD.md`). Same-name people (2026-12-19): two raters judged the 146 still apart by how distinctive the name is; 72 now joined, 74 stay apart (51 agreed different, 23 split). PAC and parent (user, 2026-12-19): when the names are very similar they are one funder, and the funder keeps a list of what was merged into it (`merged_from` on its page data: each name with its own kind and dollars; `funder_merge` in the database). When the names are very different, they stay separate funders.
+3. Use outcome and division in the views: the "contested votes only" view is written up below ("Contested votes only: design"), not built, by the user's choice (2026-12-19). Then the "where bills die" view.
+4. Later: bill size, stages inside the subjects that have them, lobbying data, the redesign (GitHub as inspiration).
 
 For the user, at any time:
 - Look at the app in a browser and say what is broken.
-- Hand-checks: `data/axes/session2026/final/handcheck_60.csv` (the most useful), `data/axes/energy/final/handcheck_40.csv`, `data/money/handcheck_funders.csv`, `data/partB/handcheck_50.csv`.
+- Hand-checks: `data/axes/session2026/final/handcheck_60.csv` (the most useful), `data/axes/directions/handcheck_60.csv`, `data/axes/energy/final/handcheck_40.csv`, `data/money/handcheck_funders.csv`, `data/partB/handcheck_50.csv`.
 - Approve or reword topic names and ends before anything is published.
 - Rule on whether a Yes on "continue to next session" in committee counts as a vote against the bill (it does today).
 
@@ -257,7 +269,7 @@ For the user, at any time:
 |---|---|---|
 | Record gaps view | Planned, important | What the public record does not show, why, which office holds it, and the ask; see the section above |
 | Where bills die | Planned | Most bills die in committee or subcommittee; show where and, if recorded, who |
-| Contested votes only | Planned | Hide near-unanimous votes by default; cut-off not yet chosen |
+| Contested votes only | Designed, not built | See "Contested votes only: design"; cut-off not yet chosen |
 | Committee-donor overlap | Planned, important | Donors from industries regulated by a legislator's committees |
 | Budget amendments | Planned | Which member asked for which money, and what survived |
 | Zombie bills | Planned | Same bill reintroduced across years; see method below |
@@ -280,3 +292,81 @@ Decided by the user after Phase 0:
 ## Reference
 
 Whiteboard with the diagram, the pairs table and the feature list: https://claude.ai/artifact/5yKPJVcDz5fNuytPaMu8Qs
+## Contested votes only: design (written 2026-12-19, not built)
+
+Why: about half of all floor votes are near-unanimous (final passage, 2026: 759 near-unanimous, 493 party-line,
+275 cross-party). A list that shows them all buries the votes where members split, and a member's record looks
+like agreement with everyone.
+
+What the data already has: every roll call carries `division` (near-unanimous, party-line, cross-party) and the
+yea/nay counts; every bill carries its outcome. Nothing new needs to be built in the data.
+
+The view:
+- A switch on the topic page and on a member's voting record: "Contested votes only". When on, near-unanimous roll
+  calls are hidden.
+- Never hide silently: the page says how many were hidden ("41 near-unanimous votes hidden; show them").
+- Bills with no contested vote stay listed with their outcome, folded into a single line ("12 bills passed or
+  failed without a contested vote"). A bill does not disappear from its topic.
+- Committee and subcommittee votes follow the same rule, roll call by roll call.
+- The division label stays beside each tally either way, so "party-line" and "cross-party" are visible.
+
+Definition: near-unanimous means the smaller side is under 10% of yeas plus nays. Abstaining and not voting are
+left out of the count. This is the rule used throughout so far.
+
+Decisions for the user before it is built:
+1. The cut-off: 10% (today's rule), or another number.
+2. On or off by default. The earlier plan said on.
+3. Whether agreement scores between members (and member-to-topic placement) count only contested votes, or all
+   votes with the switch only changing what is listed. Counting near-unanimous votes makes every pair of members
+   look alike; leaving them out changes every score, so it is a ruling on how members are compared.
+   DECIDED (user, 2026-12-19: "count all"): scores and tallies count every vote, near-unanimous ones included; a
+   contested-only switch, if built, changes only what is listed.
+4. Whether the party-line cut-off (each party at least 90% one way) is fine as it is (the agent's choice, not yet
+   the user's).
+   DECIDED (user, 2026-12-19): no cut-off on the page. Each tally shows the exact split by party ("65-32 (Democrats
+   62-0, Republicans 3-32)") in place of the near-unanimous / party-line / cross-party word. The division column stays
+   in the database for analysis (the direction test) and is not shown.
+
+## Reorganisation, 2026-12-19 (agreed by the user: "I agree with all of these. Go do it.")
+
+Why: topics were drafted one subject at a time, so the same question was written twice and cleaned up after. Each
+topic had exactly one subject, so a question that belongs to two subjects (a firearms sales tax) forced a choice.
+There was no way to say one topic is a narrower case of another. And every kind of ruling (funder merges, topic
+merges, directions, hand-checks) had its own file and code.
+
+What changed. The rule that a topic is a neutral question with two named ends is unchanged.
+1. **The ledger** (`data/ledger/rulings.csv`, `scripts/ledger.py`): every identity and relationship ruling for every
+   kind of entity (funder, topic, person, committee) in one dated, append-only table. Relations: same, different,
+   narrower, rename. Each row records who decided (the user, the user accepting one rater, two raters agreeing,
+   the agent) and the decision as written. The latest row about a pair wins; earlier rows stay. Builds read only
+   the ledger. One generic check catches contradictions for every entity: a "different" pair joined by "same"
+   rulings; a topic with two parents, a loop, or a tree deeper than three levels. The review files stay the place
+   to rule: decisions written there are added to the ledger at the next build. Migrated 2026-12-19: 2,278 funder
+   rows (a changed decision is two rows, the earlier first) and 49 topic merges.
+2. **Subjects are tags** (`topic_subject` table): a topic carries every subject it was drafted under, plus those of
+   topics folded into it. Subjects are for browsing; they never decide anything. 48 topics now carry two or more.
+   The 5 pairs both raters called the same but homed in different subjects merged (the kept topic is the one with
+   more bills); with tags, the home no longer matters.
+3. **The topic tree** (ledger relation "narrower", `topic_parent` table): a topic can be a narrower case of one
+   broader topic, at most three levels. A bill sits on the most specific topic that fits and counts toward the
+   broader ones. The broader topic's page lists the narrower topics' bills, with "via", and its matrix counts them.
+   Member pages still list bills under the topic they were placed on. First run: two raters on 124 candidate pairs
+   (`data/axes/session2026/review/tree/`); `scripts/topic_tree.py apply` adds the agreed ones to the ledger.
+4. **The registry** (`data/registry/topics.json`, `scripts/topic_registry.py`): one list of topics for every
+   jurisdiction and session, each with a permanent id, only ever added to. Folded topics stay with status
+   "merged" and merged_into. The build reads topic definitions from it (and checks that it agrees with the
+   ledger) and the session's bill placements from `data/axes/session2026/final/assignments.csv`. Before a new
+   session or state gets new topic ids, `topic_registry.py nearest` lists the nearest existing topics for each
+   proposal, and a rater run decides: same (bills go to the existing topic), narrower or broader (joins the tree),
+   or new (gets an id).
+5. **One rater pipeline** (`scripts/raters.py`): a run is a spec (input, what a rater sees, fields and allowed
+   values, how many raters, an optional blind test of items the user already decided) kept with its results.
+   `prep` gives neutral item ids and one filled prompt per rater; `final` checks every file, writes agreed.csv,
+   disagreements.csv (for the user), blind_test.csv, handcheck.csv (30 agreed items with an empty column for the
+   user) and summary.json. The earlier one-off scripts (`directions.py`, `funder_pairs.py`, `topic_overlaps.py`)
+   stay as the record of their runs; new runs use this tool.
+
+Not done, by design: placing parts of bills (provisions) instead of whole bills waits until the rest proves itself.
+Weak points: candidate pairs for the tree were only those already flagged (the overlap review, and pairs in one
+subject sharing two or more main bills); nested pairs that share no bill were not looked for. Agreement between two
+raters is not an accuracy rate. The hand-check files are what would measure it.

@@ -1,0 +1,123 @@
+{
+ "topics": [
+  {
+   "id": "labor-01",
+   "question": "The state minimum wage and overtime pay: the rate and which workers are covered",
+   "end_a": "Raises the minimum wage or extends minimum wage or overtime requirements to more workers",
+   "end_b": "Lowers the minimum wage or exempts more workers from minimum wage or overtime requirements",
+   "scope": "In: bills changing the hourly rate, its indexing, or which occupations are covered by minimum wage or overtime law. Out: enforcement and remedies for unpaid wages, pay floors for ride-hailing drivers, wage conditions on public contracts."
+  },
+  {
+   "id": "labor-02",
+   "question": "Whether employers must provide paid sick leave",
+   "end_a": "Requires more employers to provide paid sick leave or adds permitted uses of it",
+   "end_b": "Removes or narrows the requirement that employers provide paid sick leave",
+   "scope": "In: bills on employer-provided accrued paid sick leave. Out: the state paid family and medical leave insurance program, military leave, unpaid job protection for absences."
+  },
+  {
+   "id": "labor-03",
+   "question": "Whether the state runs a paid family and medical leave insurance program",
+   "end_a": "Establishes or expands a state insurance program, funded by premiums on employers and employees, that pays benefits during family and medical leave",
+   "end_b": "Removes, shrinks or makes optional a state paid family and medical leave insurance program",
+   "scope": "In: bills creating or changing a state-run paid family and medical leave benefit and its premiums. Out: employer-provided sick leave, leave for one occupation only."
+  },
+  {
+   "id": "labor-04",
+   "question": "Contracts that restrict an employee from leaving for or working in another job",
+   "end_a": "Prohibits or limits enforcement of non-compete, stay-or-pay or similar agreements for more employees or situations",
+   "end_b": "Permits non-compete, stay-or-pay or similar agreements for more employees or situations",
+   "scope": "In: covenants not to compete (by occupation, by pay level, after discharge) and contracts requiring repayment for leaving. Out: non-solicitation of customers alone, trade secrets."
+  },
+  {
+   "id": "labor-05",
+   "question": "Collective bargaining by public employees",
+   "end_a": "Expands which public employees may bargain collectively or requires public employers to bargain",
+   "end_b": "Prohibits or narrows collective bargaining by public employees",
+   "scope": "In: bills on whether state, local or constitutional-officer employees may organize and bargain, and the machinery for it. Out: union membership as a condition of employment (separate topic), private-sector labor relations."
+  },
+  {
+   "id": "labor-06",
+   "question": "Whether union membership may be made a condition of employment",
+   "end_a": "Prohibits agreements that make union membership or payments a condition of employment",
+   "end_b": "Repeals or narrows the prohibition, permitting agreements that make union membership a condition of employment",
+   "scope": "In: the right-to-work provisions of the Code. Out: public-employee bargaining authority, secret-ballot rules."
+  },
+  {
+   "id": "labor-07",
+   "question": "Unemployment benefits: the amount, the duration and who qualifies",
+   "end_a": "Raises the weekly amount, lengthens the duration or widens eligibility for unemployment benefits",
+   "end_b": "Lowers the weekly amount, shortens the duration or narrows eligibility for unemployment benefits",
+   "scope": "In: benefit levels, weeks payable, disqualification rules. Out: employer tax administration, workforce training programs."
+  },
+  {
+   "id": "labor-08",
+   "question": "What workers' compensation covers and pays",
+   "end_a": "Adds conditions, occupations or payments covered by workers' compensation, or raises amounts payable",
+   "end_b": "Removes conditions, occupations or payments covered by workers' compensation, or lowers amounts payable",
+   "scope": "In: presumptions of compensability, compensable conditions, benefit amounts, employer offsets against benefits. Out: administration and funding of the Commission and its funds."
+  },
+  {
+   "id": "labor-09",
+   "question": "Wage and workforce conditions on companies that receive public contracts or state incentives",
+   "end_a": "Adds or raises wage, benefit, training or apprenticeship requirements for public contractors or recipients of state incentives",
+   "end_b": "Removes or lowers wage, benefit, training or apprenticeship requirements for public contractors or recipients of state incentives",
+   "scope": "In: prevailing wage on public works, apprenticeship and safety-training conditions on capital projects, pay conditions on transit contractors, wage thresholds or labor-agreement review for economic development incentives. Out: rules that apply to all employers; retention of a prior contractor's workers alone."
+  },
+  {
+   "id": "labor-10",
+   "question": "Remedies and penalties when an employer does not pay wages owed",
+   "end_a": "Adds or increases damages, penalties or rights to sue for unpaid wages, or widens what counts as wages owed",
+   "end_b": "Removes or reduces damages, penalties or rights to sue for unpaid wages, or narrows what counts as wages owed",
+   "scope": "In: civil actions, damages multipliers, civil and criminal penalties for nonpayment of wages, minimum wage, overtime or misclassification; the definition of wages; coercion to commit wage violations. Out: the wage rate itself."
+  },
+  {
+   "id": "labor-11",
+   "question": "The ban on retaliating against employees who report violations of law",
+   "end_a": "Widens the reports or employees covered by the retaliation ban, lengthens the time to sue or raises damages",
+   "end_b": "Narrows the reports or employees covered by the retaliation ban, shortens the time to sue or lowers damages",
+   "scope": "In: the general whistleblower retaliation statute for employees: what reports are covered, filing period, remedies. Out: retaliation clauses that are only an enforcement detail of another bill (sick leave, warehouse, scheduling)."
+  },
+  {
+   "id": "labor-12",
+   "question": "The reach of employment discrimination law",
+   "end_a": "Adds covered grounds or employers, lengthens the time to file or adds employer duties under employment discrimination law",
+   "end_b": "Removes covered grounds or employers, shortens the time to file or removes employer duties under employment discrimination law",
+   "scope": "In: Virginia Human Rights Act employment provisions: covered characteristics and accommodations, employer size thresholds, sovereign immunity, filing deadlines, required notices. Out: salary-history and pay-range rules (separate topic), housing or public-accommodation-only bills."
+  },
+  {
+   "id": "labor-13",
+   "question": "Salary history questions and pay range disclosure in hiring",
+   "end_a": "Prohibits employers from asking for or using pay history, or requires pay ranges in job postings",
+   "end_b": "Permits employers to ask for or use pay history, or removes a requirement to post pay ranges",
+   "scope": "In: bills on what an employer may ask or must disclose about pay when hiring or promoting. Out: other discrimination grounds, scheduling rules."
+  },
+  {
+   "id": "labor-14",
+   "question": "Workplace safety and working-condition standards employers must meet",
+   "end_a": "Requires employers to meet new safety or working-condition standards (heat, violence prevention, crew size, quotas, scheduling)",
+   "end_b": "Removes or loosens safety or working-condition standards employers must meet",
+   "scope": "In: mandatory standards with penalties on heat illness, workplace violence policies, minimum train crews, warehouse quota disclosure and bathroom access, advance schedule notice. Out: bills that only encourage a practice; workers' compensation after injury; conditions tied only to public contracts."
+  },
+  {
+   "id": "labor-15",
+   "question": "The work that minors may be employed to do",
+   "end_a": "Prohibits or restricts more kinds of employment for minors",
+   "end_b": "Permits minors to be employed in more kinds of work or at younger ages",
+   "scope": "In: exceptions to and limits on employment of children under 18 (apprenticeships, summer camps, hours, hazardous work). Out: career and technical education programs, school curricula."
+  },
+  {
+   "id": "labor-17",
+   "question": "Whether a new contractor must keep the previous contractor's workers",
+   "end_a": "Requires, or lets localities require, a successor employer to retain or offer jobs to the prior employer's workers",
+   "end_b": "Removes or prohibits requirements that a successor employer retain the prior employer's workers",
+   "scope": "In: worker-retention rules when a service contract or transit operation changes hands. Out: pay levels required of contractors (separate topic), carry-over of accrued leave."
+  },
+  {
+   "id": "transportation-09",
+   "question": "What rideshare companies must pay and disclose to their drivers",
+   "end_a": "Requires minimum pay, or requires companies to disclose fares, earnings or deactivation rules",
+   "end_b": "Removes pay minimums or disclosure requirements",
+   "scope": "In: minimum compensation, tips, earnings statements, receipts, deactivation information, company reports on fares and earnings. Out: driver screening and passenger safety (-08)."
+  }
+ ]
+}

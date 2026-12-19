@@ -1,0 +1,93 @@
+row_id,topic_id,end,centrality,reason
+B1217,labor-07,A,main,Makes locked-out employees eligible for unemployment benefits by excluding lockouts from the labor dispute disqualification.
+B1391,,none,,
+B0241,,none,,
+B0862,labor-10,A,main,Prohibits coercion or threats based on immigration status to commit wage violations and adds civil penalties.
+B0385,labor-04,A,main,Bars covenants not to compete with health care professionals.
+B1616,labor-14,A,main,"Requires employers of 100 or more to maintain a workplace violence policy, with civil penalties."
+B0855,,none,,
+B1147,labor-02,A,main,Requires paid sick leave for all private and public employees and adds permitted uses.
+B0467,labor-07,A,main,Raises the weekly unemployment benefit amount by $48.
+B1382,,none,,
+B1388,labor-09,A,main,Requires private transit contractors to pay compensation and benefits equivalent to public employees.
+B1388,labor-17,A,secondary,Requires employees of a private transit contractor to be offered jobs if the locality takes the system in-house.
+B1388,labor-05,A,secondary,Requires a locality taking transit in-house to provide for collective bargaining and recognize the existing representative.
+B0199,labor-09,A,main,Requires safety training and apprenticeship participation by contractors on public capital outlay projects.
+B1264,labor-05,A,main,Repeals the ban on public-employee collective bargaining and requires public employers to bargain.
+B0391,,none,,
+B1425,labor-11,A,main,Sets a two-year period to sue for retaliation and allows treble damages for willful violations.
+B0307,,none,,
+B0178,,none,,
+B0279,,none,,
+B1402,labor-15,B,main,Permits children 14 and older to be employed by certain summer camps.
+B0460,,none,,
+B0297,labor-03,A,main,Establishes a state paid family and medical leave insurance program funded by premiums.
+B1058,labor-09,A,main,Requires localities to impose prevailing wage on public works contracts.
+B0020,labor-09,mixed,main,Raises the wage threshold for Virginia Jobs Investment Program incentives but lets more localities qualify for performance grants at a lower wage threshold.
+B1133,labor-09,A,main,Requires private transit contractors to provide specified compensation and benefits.
+B1133,labor-17,A,main,Requires a successor transit contractor to offer employment to the predecessor company's workers.
+B1295,labor-08,A,main,Extends the workers' compensation cancer presumption to sheriffs and deputies.
+B1148,labor-04,A,main,Bars non-competes with employees who perform key duties or solicit customers or make sales.
+B1385,labor-17,A,main,Lets localities require successor service employers to retain incumbent service employees.
+B1151,labor-08,A,main,Keeps workers' compensation awards in force after a third-party recovery and applies the employer credit pro rata.
+B1746,labor-11,mixed,main,Defines the laws whose reporting is protected broadly but excludes safety-and-health discrimination from the retaliation ban.
+B0142,labor-15,B,main,Permits children 16 and older to work in apprenticeships and work-based learning.
+B0510,,none,,
+B0008,,none,,
+B0527,labor-14,A,main,Requires heat illness prevention standards for workers with a private right of action.
+B1456,labor-04,A,main,Bars covenants not to compete with health care professionals.
+B1672,labor-15,B,main,Extends the apprenticeship exception for children 16 and older beyond barbershops and salons.
+B1097,labor-12,A,main,Requires employers to notify complaining employees of the deadline to file discrimination charges.
+B1448,labor-04,A,main,Prohibits stay-or-pay contracts with employees.
+B1610,,none,,
+B0030,labor-12,A,main,"Adds menopause and perimenopause as a protected basis, including in employment and accommodation."
+B0706,labor-12,A,main,Extends reasonable-accommodation duties under the Human Rights Act to menopause.
+B0110,,none,,
+B0094,,none,,
+B0332,,none,,
+B0454,labor-01,A,main,Raises the minimum wage to $15.00 by 2028 and indexes it to inflation.
+B1624,labor-17,A,main,Lets localities require successor building service employers to retain incumbent employees.
+B1375,labor-04,A,main,Makes non-competes unenforceable against employees discharged without severance.
+B1024,,none,,
+B0607,,none,,
+B0487,,none,,
+B1227,labor-06,B,main,Repeals the right-to-work provisions barring union membership as a condition of employment.
+B0470,labor-10,A,main,Applies wage-payment civil remedies and criminal and civil penalties to minimum wage violations.
+B1071,labor-04,A,main,Bars enforcement of non-competes against involuntarily separated employees.
+B0183,labor-07,A,main,Sets the duration of unemployment benefits at a maximum of 26 weeks for all eligible claimants.
+B0158,labor-01,A,main,Extends overtime pay requirements to domestic workers.
+B0423,labor-13,A,main,Bars employers from seeking salary history and requires pay ranges in job postings.
+B1599,,none,,
+B0424,transportation-09,A,main,"Requires TNCs to report fares and earnings, give weekly earnings summaries and receipts, and disclose deactivation rules."
+B1511,,none,,
+B0300,,none,,
+B1499,,none,,
+B0772,labor-08,A,main,Adds lung cancer and non-Hodgkin lymphoma to the workers' compensation cancer presumption.
+B0989,labor-09,A,main,Adds review of labor peace agreements to due diligence for major economic development incentives.
+B0404,labor-08,A,main,Raises workers' compensation burial expenses and indexes them to inflation.
+B0348,,none,,
+B0822,,none,,
+B0535,labor-11,A,main,Widens the retaliation ban to internal and ordinary-course reports and bars policies that impede disclosure.
+B1228,,none,,
+B1203,labor-09,A,main,"Requires safety training, apprenticeship participation and apprentice ratios on public capital outlay projects."
+B1243,,none,,
+B0851,labor-03,A,main,Establishes a state paid family and medical leave insurance program funded by premiums.
+B1372,labor-10,A,main,"Applies wage-payment civil remedies to minimum wage, overtime and misclassification violations."
+B0138,,none,,
+B0315,labor-12,A,main,Lowers the employer size threshold for domestic workers and waives sovereign immunity under the Human Rights Act.
+B0806,labor-02,A,main,Extends the paid sick leave requirement from home health workers to all employees and adds permitted uses.
+B0388,labor-09,A,main,Sets the federal rate as a floor for the public works prevailing wage and adds penalties for underpayment.
+B0998,labor-14,A,main,Requires large warehouse employers to disclose quotas that account for breaks and bathroom access.
+B1736,,none,,
+B0472,labor-08,A,main,"Makes exacerbation of preexisting PTSD, anxiety or depression compensable for officers and firefighters."
+B1211,labor-13,A,main,Bars employers from seeking salary history and requires pay ranges in postings.
+B1211,labor-12,A,main,Adds name or address used as a proxy for protected traits as a prohibited basis of employment discrimination.
+B1211,labor-14,A,main,"Requires advance schedule notice and pay for schedule changes for large retail, hospitality and food employers."
+B1156,labor-12,A,main,Lengthens the time to file an employment discrimination complaint from 300 days to two years.
+B1523,labor-14,A,main,Requires warehouse performance-standard disclosure and bars adverse action for bathroom use.
+B0341,labor-14,A,main,Requires a minimum crew of two on freight trains.
+B0440,labor-10,A,main,"Defines wages broadly for wage-payment law, including severance and bonuses."
+B1309,labor-08,A,main,Requires employers to pay wage replacement to spouses of officers injured in the line of duty.
+B1057,labor-05,A,main,Permits employees of certain sheriffs to bargain collectively with their locality.
+B0334,labor-01,A,main,Removes the minimum wage exemptions for farm workers and certain temporary foreign workers.
+B1143,transportation-09,A,main,Sets minimum compensation rates for TNC drivers and protects tips.

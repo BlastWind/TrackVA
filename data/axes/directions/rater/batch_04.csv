@@ -1,0 +1,82 @@
+topic_id,direction_id,end_a_side,reason
+ethics-transparency-06,D09,1,End A expands records open to the public and removes exemptions from release.
+ethics-transparency-06,D03,1,End A places a wider duty of release on public bodies.
+ethics-transparency-07,D03,1,End A lowers or caps the fees a public body may charge.
+ethics-transparency-08,D03,1,End A adds penalties on public bodies and officials and eases enforcement against them.
+ethics-transparency-09,D03,1,End A adds open-meeting duties on public bodies.
+ethics-transparency-09,D09,1,"End A requires agendas, livestreams and recordings and narrows closed meetings."
+ethics-transparency-10,D03,1,End A adds prohibitions on public officials and employees.
+ethics-transparency-11,D09,1,End A expands the activity that must be registered and reported.
+family-01,D09,1,End A provides for release of the original birth record to the adoptee on request.
+family-02,D02,1,End A adds penalties and enforcement steps on parents who do not pay support.
+family-03,D02,1,End A adds waiting periods and residency conditions a spouse must meet.
+family-03,D10,2,End A narrows the grounds on which a divorce may be granted.
+family-04,D10,2,End A limits marriage to one man and one woman.
+family-05,D02,1,End A adds restrictions and duties on the person subject to the order.
+family-06,D03,2,"End A lets courts and social services weigh lawful use, where end B bars them from relying on it alone."
+firearms-01,D10,1,End A adds who may petition for an order and where.
+firearms-01,D02,1,End A adds grounds on which a person's firearms may be removed.
+firearms-02,D02,1,End A requires firearm owners to store firearms locked or out of sight.
+firearms-03,D07,1,"End A imposes or raises a tax on firearms, ammunition or suppressors."
+firearms-04,D02,1,End A adds bars on possession and conditions on giving firearms up.
+firearms-04,D10,2,End A adds convictions and orders that bar a person from possessing firearms.
+firearms-05,D02,1,"End A raises the age to buy, possess or transport these firearms."
+firearms-05,D10,2,"End A raises the minimum age, so fewer people may buy or possess."
+firearms-06,D02,1,End A prohibits possessing or making unserialized or undetectable firearms.
+firearms-06,D01,1,End A prohibits making and selling unserialized or undetectable firearms and frames.
+firearms-07,D02,1,End A prohibits or limits possession and public carrying of these firearms and magazines.
+firearms-07,D01,1,End A prohibits or limits the sale of these firearms and magazines.
+firearms-08,D02,1,End A adds places where a person may not carry a firearm.
+firearms-09,D02,1,End A adds requirements a person must meet to carry a concealed handgun.
+firearms-10,D02,1,"End A adds a waiting period, licence, check or quantity limit on buyers."
+firearms-11,D01,1,End A adds conduct and security requirements on firearm businesses and allows suits.
+health-care-01,D01,1,End A adds requirements on how carriers review and decide requests and claims.
+health-care-02,D01,1,End A adds a coverage mandate on health plans.
+health-care-02,D12,2,"End A makes plans cover a further treatment, moving its cost to the insurer."
+health-care-03,D12,2,"End A lowers or caps what patients pay, moving cost to the plan."
+health-care-03,D01,1,End A adds limits on the cost-sharing plans may charge.
+health-care-04,D01,1,End A adds requirements and prohibitions on pharmacy benefits managers.
+health-care-05,D01,1,End A adds projects that need a certificate before they proceed.
+health-care-05,D16,1,End A widens the certificate of need barrier to new facility projects.
+health-care-06,D10,2,End A prohibits or conditions access to life-ending medication.
+health-care-06,D02,1,End A adds prohibitions or conditions on prescribing.
+health-care-07,D10,2,End A prohibits or restricts minors from receiving these procedures.
+health-care-07,D01,1,End A adds prohibitions or restrictions on providers of these procedures.
+health-care-08,D01,1,"End A adds staffing, care and reporting requirements on nursing homes."
+health-care-09,D16,1,End A narrows what non-physician practitioners may do on their own.
+health-care-10,D10,1,End A expands who qualifies for state-funded coverage.
+health-care-10,D06,1,End A expands enrollment in a state-funded program.
+health-care-11,D06,1,End A adds services or payments that Medicaid pays for.
+health-care-12,D01,1,End A sets an upper limit on what providers may charge.
+health-care-13,D09,1,"End A requires estimates, itemized statements or published prices for patients."
+health-care-13,D01,1,End A adds disclosure duties on health care providers.
+health-care-14,D02,1,End A restricts where patients may use or receive medical cannabis.
+health-care-15,D02,1,End A adds a prescription requirement or prohibition on obtaining a drug.
+health-care-15,D01,1,End A adds a prohibition or penalty on selling a drug.
+health-care-16,D01,1,End A adds a required notice or label in restaurants.
+health-care-16,D09,1,End A requires information given to restaurant customers.
+health-care-17,D12,2,"End A raises what injured patients may recover, moving the cost of injury to the provider."
+health-care-18,none,,"The ends restrict or allow or require fluoridation; neither adds or removes rules on one side cleanly, and expert bodies are not named."
+health-care-19,D06,1,End A adds or enlarges state loans-for-service and scholarships.
+health-care-20,D06,1,End A adds or enlarges state-funded premium reductions.
+higher-ed-01,D03,1,End A caps or freezes what public institutions may charge.
+higher-ed-01,D12,2,"End A limits what students pay, leaving the cost with the institution."
+higher-ed-02,D10,2,End A narrows the students eligible for in-state tuition.
+higher-ed-03,D10,2,End A narrows eligibility for existing grants and waivers.
+higher-ed-04,D06,1,End A establishes or enlarges a state scholarship or loan program.
+higher-ed-05,D10,2,End A removes private and out-of-state institutions from eligibility for state aid.
+higher-ed-06,D03,1,"End A requires governing boards to seat voting faculty, staff or students."
+higher-ed-07,D03,1,End A adds limits and confirmation steps on the Governor's appointees.
+higher-ed-08,D03,1,End A requires public schools and colleges to designate teams by biological sex.
+higher-ed-08,D10,2,End A bars students whose biological sex is male from female teams.
+higher-ed-09,D03,1,End A sets a cap on non-Virginia enrollment at public colleges.
+higher-ed-09,D10,2,End A limits how many non-Virginia students may be admitted.
+higher-ed-10,D03,1,End A adds limits on how public institutions may restrict student speech.
+higher-ed-11,D03,1,End A requires public classrooms to display the Ten Commandments.
+higher-ed-12,D03,1,End A requires schools and colleges to offer more credit routes.
+housing-01,D01,1,End A caps or bars landlords' rent increases.
+housing-01,D12,2,"End A limits rent increases, keeping cost off the tenant."
+housing-02,D01,1,"End A adds waiting time, notices and offers a landlord must make first."
+housing-02,D12,2,End A lengthens the time a landlord carries unpaid rent before filing.
+housing-03,D02,1,End A requires tenants to pay into court before being heard.
+housing-03,D12,1,End A requires the tenant to pay money up front to be heard.

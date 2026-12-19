@@ -1,0 +1,411 @@
+topic_id,item,ai,r1_ai,r1_reason,r2_ai,r2_reason
+alcohol-cannabis-gaming-06,i0001,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+higher-ed-01,i0002,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+professions-01,i0003,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+environment-04,i0004,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+higher-ed-06,i0005,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+agriculture-animals-03,i0006,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+courts-civil-06,i0007,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+taxes-21,i0008,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+higher-ed-02,i0009,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+taxes-17,i0010,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+transportation-21,i0011,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+behavioral-social-16,i0012,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+health-care-13,i0013,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+elections-03,i0014,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+taxes-01,i0015,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+local-land-use-09,i0016,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+local-land-use-11,i0017,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+state-government-11,i0018,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+k12-15,i0019,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+labor-05,i0020,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+elections-21,i0021,yes,yes,The topic concerns disclosure or bans of artificially generated or altered media in political ads.,yes,About disclosure or bans of artificially generated or altered media in political ads.
+higher-ed-07,i0022,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+alcohol-cannabis-gaming-13,i0023,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+elections-09,i0024,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+agriculture-animals-04,i0025,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+courts-civil-03,i0026,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+T19,i0027,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+business-consumer-15,i0028,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+reproductive-02,i0029,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+technology-privacy-04,i0030,yes,yes,"The topic concerns rules for automated systems that decide insurance, hiring, credit or housing.",yes,"About automated decision systems used for insurance, hiring, credit or housing."
+courts-civil-11,i0031,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+environment-01,i0032,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+criminal-07,i0033,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+criminal-14,i0034,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+k12-08,i0035,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+transportation-07,i0036,yes,yes,"The topic concerns conditions for self-driving vehicles, which are operated by automated driving systems.",yes,"About conditions on autonomous vehicles, which are driven by automated driving systems."
+technology-privacy-14,i0037,yes,yes,"The topic concerns use of a person's voice or likeness, including AI-generated digital replicas.",yes,About use of voice or likeness including AI-generated digital replicas.
+environment-14,i0038,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+health-care-20,i0039,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+firearms-06,i0040,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+k12-09,i0041,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+labor-11,i0042,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+technology-privacy-05,i0043,yes,yes,The topic concerns prices and rents set by pricing algorithms or from personal data.,yes,About prices and rents set by pricing algorithms or from personal data.
+criminal-02,i0044,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+alcohol-cannabis-gaming-05,i0045,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+k12-07,i0046,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+reproductive-05,i0047,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+higher-ed-08,i0048,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+civil-rights-14,i0049,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+ethics-transparency-01,i0050,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+criminal-08,i0051,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+firearms-08,i0052,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+elections-05,i0053,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+transportation-16,i0055,no,no,The topic does not turn on AI or automated decision systems.,no,About phone and device use while driving; no AI system involved.
+housing-05,i0056,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+veterans-emergency-13,i0057,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+business-consumer-13,i0058,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+criminal-06,i0059,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+reproductive-04,i0060,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+k12-05,i0061,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+T13,i0062,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+state-government-07,i0063,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+courts-civil-16,i0064,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+behavioral-social-05,i0065,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+courts-civil-20,i0066,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+criminal-19,i0067,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+T25,i0068,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+health-care-17,i0069,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+technology-privacy-10,i0070,yes,yes,The topic concerns duties and liability of companies that develop or operate AI systems.,yes,About duties and liability of AI developers and operators.
+transportation-19,i0071,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+local-land-use-06,i0072,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+criminal-10,i0073,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+police-prisons-13,i0074,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+labor-07,i0075,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+local-land-use-08,i0076,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+courts-civil-04,i0077,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+T04,i0078,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+ethics-transparency-03,i0079,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+T01,i0080,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+k12-14,i0081,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+firearms-03,i0082,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+elections-11,i0083,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+housing-12,i0084,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+labor-04,i0085,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+reproductive-06,i0086,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+environment-05,i0087,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+k12-11,i0088,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+health-care-18,i0089,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+transportation-23,i0090,no,no,The topic does not turn on AI or automated decision systems.,no,About release of driver and crash records; data privacy on its own.
+elections-15,i0091,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+courts-civil-07,i0092,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+T20,i0093,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+transportation-15,i0094,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+state-government-10,i0095,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+civil-rights-11,i0096,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+courts-civil-01,i0097,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+state-government-02,i0098,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+state-government-12,i0099,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+taxes-03,i0100,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+behavioral-social-01,i0101,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+T31,i0102,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+taxes-04,i0103,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+family-06,i0104,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+agriculture-animals-10,i0105,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+local-land-use-14,i0106,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+agriculture-animals-01,i0107,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+housing-03,i0108,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+professions-05,i0109,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+technology-privacy-02,i0110,yes,yes,The topic concerns rules for AI companion chatbots.,yes,About rules for AI companion chatbots.
+technology-privacy-09,i0111,no,no,The topic does not turn on AI or automated decision systems.,no,About release of personal information by agencies; data privacy on its own.
+firearms-09,i0112,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+T18,i0113,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+k12-19,i0114,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+T27,i0115,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+behavioral-social-09,i0116,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+local-land-use-03,i0117,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+ethics-transparency-04,i0118,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+professions-10,i0119,no,no,The topic does not turn on AI or automated decision systems.,no,About notary identity checks and records; no AI system involved.
+alcohol-cannabis-gaming-03,i0120,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+taxes-19,i0121,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+T22,i0122,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+health-care-01,i0123,no,no,The topic does not turn on AI or automated decision systems.,no,About insurer prior authorization rules; the topic does not turn on automated systems.
+criminal-11,i0124,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+courts-civil-17,i0125,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+courts-civil-18,i0126,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+taxes-11,i0127,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+firearms-05,i0128,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+transportation-11,i0129,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+local-land-use-10,i0130,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+professions-02,i0131,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+T06,i0132,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+local-land-use-13,i0133,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+civil-rights-03,i0134,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+labor-13,i0135,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+behavioral-social-19,i0136,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+health-care-10,i0137,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+elections-08,i0138,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+taxes-22,i0139,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+alcohol-cannabis-gaming-01,i0140,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+taxes-18,i0141,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+criminal-21,i0142,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+k12-17,i0143,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+criminal-12,i0144,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+environment-16,i0145,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+labor-06,i0146,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+k12-03,i0147,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+transportation-22,i0148,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+state-government-13,i0149,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+behavioral-social-17,i0150,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+civil-rights-01,i0151,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+behavioral-social-08,i0152,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+T12,i0153,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+labor-08,i0154,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+environment-12,i0155,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+police-prisons-06,i0156,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+business-consumer-17,i0157,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+health-care-19,i0158,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+k12-20,i0159,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+elections-02,i0160,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+police-prisons-11,i0161,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+taxes-14,i0162,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+professions-09,i0163,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+agriculture-animals-15,i0164,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+behavioral-social-06,i0165,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+T30,i0166,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+local-land-use-02,i0167,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+behavioral-social-10,i0168,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+veterans-emergency-03,i0169,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+ethics-transparency-11,i0170,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+technology-privacy-03,i0171,yes,yes,The topic concerns whether AI systems may provide services that require a licensed professional.,yes,About whether AI systems may deliver licensed professional services.
+housing-01,i0172,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+criminal-09,i0173,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+state-government-01,i0174,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+civil-rights-09,i0175,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+criminal-20,i0176,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+environment-18,i0177,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+taxes-08,i0178,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+taxes-10,i0179,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+health-care-05,i0180,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+state-government-08,i0181,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+business-consumer-02,i0182,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+courts-civil-08,i0183,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+taxes-16,i0184,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+veterans-emergency-10,i0185,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+police-prisons-15,i0186,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+ethics-transparency-06,i0187,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+behavioral-social-07,i0188,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+k12-02,i0189,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+labor-17,i0190,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+elections-19,i0191,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+alcohol-cannabis-gaming-07,i0192,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+T10,i0193,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+T09,i0194,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+professions-08,i0195,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+transportation-14,i0196,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+police-prisons-10,i0197,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+environment-17,i0198,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+civil-rights-06,i0199,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+business-consumer-12,i0200,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+civil-rights-04,i0201,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+environment-06,i0202,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+T07,i0203,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+firearms-02,i0204,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+professions-07,i0205,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+criminal-04,i0206,no,no,The topic does not turn on AI or automated decision systems.,no,The topic does not concern AI or automated decision systems.
+environment-15,i0207,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+behavioral-social-04,i0208,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+elections-14,i0209,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+technology-privacy-08,i0210,no,no,"Consumer data privacy rules on their own, with no automated decision system at issue.",no,"Personal data collection and sale on its own, with no automated decision system at issue."
+business-consumer-04,i0211,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+agriculture-animals-06,i0212,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+behavioral-social-14,i0213,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+elections-10,i0214,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+technology-privacy-12,i0215,no,no,"Student phone use, not AI.",no,"Student phone use, not AI."
+k12-16,i0216,yes,yes,The ends name student use of AI tools at school.,yes,Ends include limits on or permission for student use of AI tools at school.
+behavioral-social-18,i0217,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+k12-21,i0218,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+agriculture-animals-16,i0219,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+civil-rights-02,i0220,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+firearms-04,i0221,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+health-care-08,i0222,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+behavioral-social-03,i0223,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+state-government-15,i0224,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+environment-09,i0225,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+housing-16,i0226,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+health-care-02,i0227,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+criminal-15,i0228,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+criminal-01,i0229,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+health-care-03,i0230,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+courts-civil-12,i0231,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+higher-ed-04,i0232,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+T28,i0233,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+courts-civil-15,i0234,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+taxes-05,i0235,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+business-consumer-01,i0236,no,no,The topic does not concern AI or automated decision systems.,no,"Right to repair equipment, not AI."
+courts-civil-13,i0237,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+environment-10,i0238,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+housing-04,i0239,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+criminal-05,i0240,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+elections-04,i0241,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+family-05,i0242,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+alcohol-cannabis-gaming-08,i0243,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+housing-10,i0244,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+health-care-06,i0245,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+elections-01,i0246,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+alcohol-cannabis-gaming-09,i0247,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+elections-06,i0248,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+technology-privacy-01,i0249,no,no,"Platform duties for minors (age checks, consent, settings) that do not turn on automated systems.",no,"Platform duties for minors (age checks, consent, settings) do not turn on automated systems."
+taxes-02,i0250,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+T26,i0251,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+courts-civil-05,i0252,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+elections-16,i0253,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+environment-03,i0254,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+transportation-10,i0255,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+professions-03,i0256,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+housing-09,i0257,yes,yes,The topic is landlords' use of algorithmic pricing tools to set rents.,yes,About landlords using algorithmic pricing tools to set rents.
+elections-13,i0258,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+transportation-01,i0259,no,no,"Speed cameras, not AI or algorithmic decision systems.",no,Speed cameras without an AI system.
+civil-rights-17,i0260,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+business-consumer-09,i0261,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+transportation-18,i0262,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+transportation-02,i0263,no,no,"Traffic cameras and sensors, not AI or algorithmic decision systems.",no,Traffic cameras and sensors without an AI system.
+housing-17,i0264,no,no,"Insurer underwriting factors in general, not automated or algorithmic systems.",no,"Insurer rating factors in general, not an algorithmic decision system."
+k12-06,i0265,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+transportation-17,i0266,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+police-prisons-07,i0267,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+alcohol-cannabis-gaming-14,i0268,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+civil-rights-07,i0269,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+business-consumer-10,i0270,no,no,"Price and cancellation disclosures, not pricing algorithms.",no,"Price and fee disclosures, not algorithmic pricing."
+housing-07,i0271,no,no,"Rental screening criteria and notices, not automated screening systems as such.",no,"Rental screening criteria and notices in general, not automated screening."
+family-03,i0272,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+criminal-13,i0273,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+state-government-14,i0274,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+k12-12,i0275,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+T02,i0276,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+police-prisons-04,i0277,yes,yes,The topic is rules on law-enforcement use of artificial intelligence.,yes,About rules on law-enforcement use of artificial intelligence.
+labor-09,i0278,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+labor-01,i0279,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+state-government-03,i0280,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+criminal-24,i0281,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+T23,i0282,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+business-consumer-18,i0283,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+transportation-03,i0284,no,no,"Traffic camera program rules, not AI or algorithmic decision systems.",no,Traffic camera program rules without an AI system.
+reproductive-03,i0285,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+environment-07,i0286,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+civil-rights-13,i0287,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+ethics-transparency-10,i0288,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+k12-25,i0289,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+housing-11,i0290,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+higher-ed-05,i0291,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+agriculture-animals-07,i0292,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+health-care-16,i0293,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+housing-15,i0294,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+agriculture-animals-02,i0295,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+taxes-06,i0296,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+behavioral-social-15,i0297,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+T15,i0298,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+health-care-15,i0299,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+behavioral-social-11,i0300,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+transportation-06,i0301,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+environment-08,i0302,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+veterans-emergency-11,i0303,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+police-prisons-03,i0304,no,no,"Camera-based traffic enforcement, not AI or algorithmic decision systems.",no,Camera-based traffic enforcement without an AI system.
+professions-06,i0305,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+veterans-emergency-01,i0306,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+transportation-13,i0307,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+ethics-transparency-07,i0308,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+local-land-use-07,i0309,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+civil-rights-18,i0310,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+family-02,i0311,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+taxes-12,i0312,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+reproductive-07,i0313,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+ethics-transparency-08,i0314,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+business-consumer-14,i0315,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+T24,i0316,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+alcohol-cannabis-gaming-02,i0317,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+alcohol-cannabis-gaming-10,i0318,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+firearms-11,i0319,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+criminal-03,i0320,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+veterans-emergency-07,i0321,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+housing-14,i0322,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+T08,i0323,no,no,"Data center approval, not AI systems themselves.",no,"Data center approval is land use and energy, not AI systems."
+transportation-09,i0324,no,no,"Rideshare pay and disclosure, not automated decision systems.",no,"Rideshare pay and disclosure rules, not automated decisions."
+criminal-18,i0325,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+behavioral-social-13,i0326,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+veterans-emergency-12,i0327,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+family-01,i0328,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+T16,i0329,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+firearms-10,i0330,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+elections-07,i0331,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+technology-privacy-11,i0332,yes,yes,The topic is use of AI tools in public school instruction.,yes,About use of AI tools in public school instruction.
+T32,i0333,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+civil-rights-12,i0334,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+health-care-04,i0335,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+T29,i0336,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+agriculture-animals-05,i0337,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+police-prisons-09,i0338,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+state-government-05,i0339,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+T14,i0340,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+reproductive-01,i0341,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+T21,i0342,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+agriculture-animals-09,i0343,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+agriculture-animals-12,i0344,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+k12-23,i0345,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+transportation-20,i0346,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+T05,i0347,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+higher-ed-12,i0348,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+transportation-04,i0349,no,no,"Certification of traffic camera violations, not AI.",no,"Certification of camera-recorded violations, not AI."
+state-government-16,i0350,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+police-prisons-08,i0351,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+labor-02,i0352,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+state-government-04,i0353,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+labor-14,i0354,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+veterans-emergency-08,i0355,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+k12-13,i0356,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+veterans-emergency-02,i0357,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+criminal-16,i0358,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+agriculture-animals-13,i0359,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+housing-02,i0360,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+agriculture-animals-11,i0361,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+labor-10,i0362,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+elections-18,i0363,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+higher-ed-03,i0364,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+firearms-07,i0365,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+civil-rights-10,i0366,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+alcohol-cannabis-gaming-11,i0367,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+taxes-15,i0368,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+labor-15,i0369,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+health-care-12,i0370,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+T03,i0371,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+T11,i0372,no,no,"Data center taxation, not AI systems themselves.",no,"Data center taxes, not AI systems."
+taxes-13,i0373,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+alcohol-cannabis-gaming-04,i0374,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+housing-06,i0375,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+courts-civil-10,i0376,yes,yes,The ends cover digital replicas of a person's voice or likeness.,yes,Covers suits over use of a digital replica of a person's voice or likeness.
+housing-13,i0377,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+transportation-08,i0378,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+behavioral-social-02,i0379,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+veterans-emergency-14,i0380,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+ethics-transparency-02,i0381,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+elections-12,i0382,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+transportation-05,i0383,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+higher-ed-10,i0384,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+courts-civil-14,i0385,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+criminal-17,i0386,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+firearms-01,i0387,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+civil-rights-05,i0388,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+veterans-emergency-09,i0389,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+environment-02,i0390,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+alcohol-cannabis-gaming-12,i0391,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+police-prisons-12,i0392,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+labor-12,i0393,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+k12-04,i0394,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+higher-ed-09,i0395,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+veterans-emergency-04,i0396,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+housing-08,i0397,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+ethics-transparency-09,i0398,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+civil-rights-15,i0399,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+business-consumer-19,i0400,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+professions-04,i0401,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+taxes-07,i0402,no,no,"Sales tax on digital products, not AI.",no,"Sales tax on services and digital products, not AI."
+business-consumer-06,i0403,no,no,"Named insurer underwriting factors, not automated or algorithmic decision systems as such.",no,"Named insurer factors such as credit score or aerial imagery, not an automated decision system."
+labor-03,i0404,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+elections-17,i0405,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+k12-10,i0406,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+k12-18,i0407,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+taxes-20,i0408,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+police-prisons-05,i0409,no,no,"Drone use and warrants, not AI.",no,"Government drone use and warrants, not AI."
+environment-11,i0410,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.
+police-prisons-02,i0411,no,no,The topic does not concern AI or automated decision systems.,no,The question and its ends do not concern AI or automated decision systems.

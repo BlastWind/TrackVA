@@ -1,0 +1,17 @@
+direction,name,topics,subjects_side_1,subjects_side_2,House_all_pairs,House_all_median_r,House_D_pairs,House_D_median_r,House_R_pairs,House_R_median_r,Senate_all_pairs,Senate_all_median_r,Senate_D_pairs,Senate_D_median_r,Senate_R_pairs,Senate_R_median_r
+D01,Rules on businesses,131,21,9,91,0.96,21,-0.02,78,0.22,91,0.93,36,0.06,66,0.08
+D02,Rules on individuals,54,11,15,36,-0.88,15,0.05,36,-0.02,28,0.01,9,-0.27,28,0.06
+D03,Rules on government itself,91,20,13,66,0.98,28,-0.08,55,-0.02,66,0.98,28,0.00,55,0.00
+D04,Who decides: state or locality,22,6,7,1,0.37,1,0.95,1,0.45,1,-0.08,1,0.16,1,-0.08
+D05,Who decides: agency or statute,0,0,0,0,,0,,0,,0,,0,,0,
+D06,Public spending,38,16,1,3,0.93,0,,3,0.17,3,0.94,0,,1,0.63
+D07,Taxes,32,8,6,1,0.63,1,0.01,1,0.12,1,-0.05,0,,1,0.50
+D08,Criminal penalty,22,7,4,1,0.99,1,0.93,1,0.62,1,0.95,0,,1,0.82
+D09,Disclosure,34,16,7,10,-0.01,0,,10,-0.11,10,-0.60,1,0.95,6,0.10
+D10,Eligibility for a benefit or right,66,19,12,28,0.95,6,0.04,28,0.13,28,0.93,3,-0.01,21,0.16
+D11,Required or optional,3,2,2,0,,0,,0,,0,,0,,0,
+D12,Who bears a cost,22,4,11,15,0.95,1,-0.06,15,0.16,15,0.92,0,,10,-0.01
+D13,Technology,13,3,4,1,0.97,1,0.91,1,0.75,1,0.83,0,,1,0.69
+D14,Expert authority,0,0,0,0,,0,,0,,0,,0,,0,
+D15,Growth or preservation,15,5,3,6,0.02,3,0.27,6,0.19,6,0.02,6,0.19,6,0.28
+D16,Established players or open field,19,5,9,0,,0,,0,,0,,0,,0,

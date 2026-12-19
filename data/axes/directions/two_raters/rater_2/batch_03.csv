@@ -1,0 +1,135 @@
+topic_id,direction_id,end_a_side,reason
+health-care-02,D12,2,End A makes plans pay for added treatments that patients would otherwise pay for.
+civil-rights-03,D10,1,"End A bars schools from denying or limiting education on immigration status, so more children qualify."
+ethics-transparency-09,D03,1,End A adds open-meeting duties on public bodies.
+ethics-transparency-09,D09,1,"End A adds agendas, livestreams and recordings of meetings."
+veterans-emergency-04,D06,1,End A adds state funding for responders' screening or care.
+veterans-emergency-04,D10,1,End A lengthens the period in which a cancer death qualifies for benefits.
+courts-civil-05,D01,1,End A adds filing requirements on debt collectors suing consumers.
+courts-civil-05,D09,1,"End A adds statements, notices or disclosures the plaintiff must make."
+behavioral-social-09,D01,1,End A adds requirements on care facilities and related businesses.
+behavioral-social-09,D09,1,End A adds reporting and disclosure duties on facilities.
+civil-rights-13,D03,1,End A requires state agencies to consult or obtain consent from tribes.
+ethics-transparency-04,D01,1,End A bars corporations and other business entities from election spending.
+ethics-transparency-04,D10,2,End A narrows which donors may contribute or spend on elections.
+veterans-emergency-10,D03,1,End A adds conditions and approvals on calling up the Guard.
+local-land-use-11,D04,2,End A gives localities and their authorities more power to fund housing.
+civil-rights-18,D10,1,End A expands who may sue over vote suppression or dilution.
+police-prisons-04,D03,1,End A requires policies and training when law enforcement uses AI.
+police-prisons-04,D09,1,End A requires public inventories and disclosure of police AI use.
+behavioral-social-18,D06,1,End A establishes state prevention and mental-health programs.
+behavioral-social-18,D11,1,End A requires programs or training that end B removes or makes optional.
+courts-civil-20,none,,"End B may either permit or require assistance, so no direction runs cleanly between the ends."
+higher-ed-08,D10,2,End A bars students whose biological sex is male from teams designated for females.
+housing-11,D04,1,End A has the state require localities to permit housing by right.
+housing-11,D15,1,End A requires localities to allow more housing types and density.
+civil-rights-02,D03,1,End A adds conditions on government immigration enforcement at named places.
+technology-privacy-11,D13,2,End A prohibits or restricts student use of AI tools.
+firearms-08,D02,1,End A adds places where individuals may not carry a firearm.
+labor-08,D12,2,End A adds covered conditions or raises amounts paid by employers' workers' compensation.
+labor-08,D10,1,End A adds conditions and occupations covered by workers' compensation.
+housing-06,D01,1,End A adds duties on landlords about a unit's condition.
+environment-04,D03,1,End A requires localities to address effects on environmental justice communities.
+environment-04,D01,1,End A requires permit applicants to address effects on environmental justice communities.
+elections-10,D10,2,End A broadens the findings that disqualify a person from voting.
+housing-07,D01,1,End A adds limits on landlords' screening criteria and notices they owe.
+housing-07,D09,1,End A adds notices owed to rental applicants.
+elections-02,D02,1,End A requires more identification from voters.
+k12-08,D06,2,End A limits public funding of private or home education.
+k12-08,D01,1,End A adds conditions on private schools that receive public funds.
+alcohol-cannabis-gaming-13,none,,"The end wording limits charitable organizations' expense share, which no direction covers on its face."
+elections-05,D03,1,End A adds limits and required steps before the state may cancel a registration.
+transportation-04,D03,1,End A limits which public officers may certify camera violations and adds their training.
+courts-civil-03,D10,1,"End A lengthens or removes the time limit, so more people may sue."
+elections-03,D10,2,End A limits who may receive an absentee ballot.
+elections-03,D02,1,End A requires voters to give a reason for an absentee ballot.
+firearms-09,D02,1,End A adds requirements on individuals carrying a concealed handgun.
+k12-19,D16,1,End A raises licensure requirements for entering teaching.
+elections-14,none,,Choosing between national and state popular vote fits none of the directions.
+environment-16,D01,1,End A prohibits pesticides and adds certification requirements on applicators.
+higher-ed-03,D10,2,End A narrows eligibility for existing state aid.
+business-consumer-11,D01,1,End A prohibits or limits sellers' pricing based on personal data.
+labor-02,D01,1,End A requires more employers to provide paid sick leave.
+labor-02,D12,2,End A moves the cost of sick days onto employers.
+housing-10,D01,1,End A limits acquisitions of homes by investment entities.
+environment-12,D08,1,End A raises fines and adds criminal penalties for pollution violations.
+business-consumer-12,D01,1,End A requires retail sellers to accept cash.
+environment-18,D10,2,End A limits who may buy or use nutrient credits.
+transportation-22,D03,2,End A adds powers and exemptions for a state authority.
+transportation-01,D13,1,End A permits speed cameras in more places and times.
+alcohol-cannabis-gaming-11,D01,1,End A adds limits on gambling operators' advertising and payment methods.
+criminal-18,D08,1,End A adds an impersonation offense or raises the penalty.
+ethics-transparency-11,D09,1,End A expands the activity that must be registered and reported.
+firearms-02,D02,1,End A requires individuals to lock up or hide stored firearms.
+firearms-02,D08,1,End A adds a penalty for not storing firearms as required.
+T07,D15,1,End A speeds decisions and limits refusals of new transmission lines.
+taxes-03,D07,1,End A adds a higher tax rate on high incomes.
+labor-01,D01,1,End A raises the minimum wage employers must pay or covers more workers.
+labor-01,D12,2,End A moves more wage cost onto employers.
+ethics-transparency-08,D03,1,End A adds penalties on public bodies and officials that violate the Act.
+veterans-emergency-12,D16,1,End A requires former military health workers to hold the usual credentials.
+criminal-13,D08,1,End A adds offenses or raises penalties for sex offenses involving children.
+courts-civil-07,D06,1,End A raises the number of authorized judgeships.
+T14,D16,2,End A expands what customers or third parties may do outside the incumbent utility.
+veterans-emergency-13,D01,1,End A requires employers to give paid leave or bars them from penalizing absent workers.
+labor-09,D01,1,End A adds wage and training requirements on public contractors and incentive recipients.
+labor-14,D01,1,End A requires employers to meet new safety and working-condition standards.
+T13,D10,1,End A expands customer eligibility for net metering and shared solar.
+T13,D16,2,End A lets more customers produce their own power outside the incumbent utility.
+state-government-08,D16,1,End A adds purchasing preferences for Virginia or local firms.
+business-consumer-18,D01,1,End A adds licensing and conduct requirements on insurance adjusters.
+criminal-05,D08,1,End A adds presumptions against bail and secured-bond requirements.
+courts-civil-08,D02,1,"End A removes exemptions, so more individuals must serve on juries."
+courts-civil-08,D10,1,End A makes more persons eligible to serve on juries.
+k12-23,D03,1,End A adds rights and procedures schools must follow for students with disabilities.
+higher-ed-02,D10,2,End A narrows the groups eligible for in-state tuition.
+environment-02,D01,1,"End A prohibits, caps or adds gear requirements on commercial fishing."
+environment-02,D15,2,End A caps or prohibits commercial harvest in the Bay.
+technology-privacy-10,D01,1,End A adds duties on AI developers and operators.
+technology-privacy-10,D13,2,End A adds registration and verification before AI systems operate.
+local-land-use-07,D03,1,End A sets or shortens deadlines on localities.
+agriculture-animals-02,D01,1,End A prohibits a commercial fishing method or requires added gear devices.
+state-government-04,D10,1,End A adds covered positions and qualifying deaths.
+state-government-04,D06,1,End A adds required benefits paid under the Act.
+professions-01,D16,1,End A requires a Virginia-issued license instead of a compact license.
+police-prisons-07,D03,1,End A requires prisons to allow more visits and limits suspensions.
+taxes-21,D07,1,End A imposes or raises regional taxes and fees.
+environment-11,D01,1,End A adds permit and supervision requirements on sewage system work and hauling.
+environment-11,D02,1,End A adds permit requirements on owners of onsite sewage systems.
+alcohol-cannabis-gaming-08,D01,1,End A raises penalties on alcohol licensees.
+courts-civil-16,D03,1,End A adds duties for the Judicial Inquiry and Review Commission.
+courts-civil-16,D09,1,End A adds public disclosure requirements for the Commission.
+veterans-emergency-14,D06,1,End A creates or enlarges state disaster funds and grants.
+taxes-14,D07,2,End A extends or adds tax credits and exemptions for film production.
+firearms-06,D02,1,End A prohibits individuals from making or possessing unserialized firearms.
+firearms-06,D01,1,End A prohibits selling unserialized or undetectable firearms and frames.
+criminal-10,D08,1,End A adds groups to enhanced penalties or raises them.
+health-care-18,none,,"End B may allow or require fluoride, so no direction runs cleanly between the ends."
+police-prisons-06,D03,2,End A adds grounds on which officers may stop or search a vehicle.
+labor-03,D06,1,End A establishes or expands a state program that pays leave benefits.
+k12-09,D06,1,End A raises state funding owed to school divisions.
+behavioral-social-10,D01,1,End A adds requirements and sanctions on service providers.
+housing-16,D09,1,End A adds required disclosures to home buyers and owners.
+labor-07,D06,1,End A raises the amount or duration of unemployment benefits.
+labor-07,D10,1,End A widens eligibility for unemployment benefits.
+behavioral-social-05,D10,2,End A adds barrier crimes so fewer people can be approved.
+transportation-05,D07,1,End A raises tolls or removes toll exemptions.
+civil-rights-14,D01,1,End A requires more accommodation by businesses.
+civil-rights-14,D03,1,"End A requires more accommodation by public bodies, courts and schools."
+alcohol-cannabis-gaming-01,D16,1,End A prohibits or delays new licensed retail sellers.
+housing-15,D01,1,End A creates a right of first refusal that binds property sellers.
+civil-rights-11,none,,"End B may permit or require programs, so no direction runs cleanly between the ends."
+T03,none,,"End B both removes limits and prohibits retirement, so no direction runs cleanly between the ends."
+firearms-07,D02,1,End A prohibits or limits individuals' possession and carrying of assault firearms.
+firearms-07,D01,1,End A prohibits or limits the sale of assault firearms and large magazines.
+T29,D09,1,"End A requires more reports, public data and bill itemization."
+T29,D01,1,End A adds reporting duties on utilities and plant owners.
+state-government-03,D10,1,End A adds job categories to enhanced retirement plans.
+state-government-03,D06,1,End A increases retirement service credit paid by the state.
+taxes-06,D07,1,End A adds or raises sales tax on groceries and essentials.
+T21,D01,1,End A sets or raises efficiency standards on products and buildings.
+T09,D01,1,End A adds conditions on utilities serving large users.
+health-care-15,D02,1,End A adds a prescription requirement or prohibition on obtaining a drug.
+health-care-15,D13,2,End A holds back drugs that are unapproved or unscheduled.
+reproductive-02,D01,1,End A adds duties and penalties on abortion providers.
+reproductive-02,D09,1,End A adds required disclosures by providers.

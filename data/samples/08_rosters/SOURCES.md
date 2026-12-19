@@ -28,3 +28,30 @@ LIS asks that original CSV files not be redistributed; keep these copies private
 | 2026_csv/Sponsors.csv | https://lis.blob.core.windows.net/lisfiles/20261/Sponsors.csv | PATRON_TYPE is now a running number per bill (1 = chief patron) with the label after it; bill numbers no longer zero-padded |
 
 Comparison with 2024 is in ../06_bill_text/2026_checks_output.txt (scripts/lis_2026_checks.py). The 2026_csv folder is git-ignored.
+
+## Official member lists: district and party (retrieved 2026-12-19)
+
+| File | Source | Notes |
+|---|---|---|
+| raw/house_members.html (git-ignored: phones, emails) | https://house.vga.virginia.gov/members | Members serving now; card links /members/H0nnn (the LIS id) and "District: n" |
+| raw/senate_members.html (git-ignored: phones, emails) | https://apps.senate.virginia.gov/Senator/index.php | Members serving now; memberpage.php?id=S100 is LIS S0100 (accepted only when the last names also match) |
+| official_districts.csv | parsed from the two pages by `scripts/roster_fetch.py parse` | lis_id, body, name on roster, district, party, source, date. 139 members: 99 House, 40 Senate |
+
+Why: LIS's Members.csv has no district, and campaign filings gave wrong or blank ones (H0206 Knight filed under 81,
+McQuinn's district; H0345 Tata and H0348 Williams left it blank). The lists hold only members serving now:
+- H0408 Sonia Vásquez Luna (District 20) is on today's House list but not in the 2026 session's LIS members (seated later).
+- Nine 2026 members are not on today's lists (Sickles, D. Bulova, Knight, Mundon King, Bennett-Parker and Jones as
+  delegates, Maldonado, Ebbin, Hashmi). `app/build_db.py` gives them their filings' district unless a listed member
+  holds it and sat beside them on a roll call; Knight's is then blank, "not found by us" (the House list puts Andrew
+  Rice in 98, and Knight and Rice never appear on the same roll call, but that is not proof Knight held 98).
+In LIS's Vote.csv Knight (H0206) is on House roll calls from 2026-01-20 to 2026-02-09, "not voting" (X) on all of
+them; neither he nor Rice appears from then until the reconvened session of 2026-04-22, where Rice (H0407) votes.
+
+## Member photos (added 2026-12-19, retrieved 2026-12-19)
+
+| File | Source | Notes |
+|---|---|---|
+| photos.csv | https://house.vga.virginia.gov/members and https://apps.senate.virginia.gov/Senator/index.php | One row per photo: LIS member id, file name, size, the photo's own URL, retrieval date. 100 House, 38 Senate |
+| raw/photos/ | the URLs in photos.csv | The image files (git-ignored). `python3 -I scripts/roster_fetch.py photos` re-downloads them |
+
+Only members on today's lists have a photo; a member who left during the session has none. Neither chamber's site states reuse terms for the photos; ask before publishing them.

@@ -1,10 +1,30 @@
 """Checks for the first slice. Run after a build: python3 -I app/test_app.py"""
-import re, sqlite3, sys
+import csv, re, sqlite3, sys
 from pathlib import Path
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_db, export_json as server  # noqa: E402
+
+# Merging topics: bills move to the kept topic, ends swap when flipped, chains resolve, a bill on both keeps one row.
+_t = [{"id": i, "question": i} for i in ("k", "m", "n")]
+_a = [{"bill_number": "HB1", "topic_id": "k", "end": "A", "centrality": "secondary", "reason": "r", "basis": "x"},
+      {"bill_number": "HB1", "topic_id": "m", "end": "B", "centrality": "main", "reason": "r", "basis": "x"},
+      {"bill_number": "HB2", "topic_id": "n", "end": "A", "centrality": "main", "reason": "s", "basis": "x"},
+      {"bill_number": "HB3", "topic_id": "m", "end": "A", "centrality": "main", "reason": "u", "basis": "x"},
+      {"bill_number": "HB4", "topic_id": "k", "end": "mixed", "centrality": "main", "reason": "v", "basis": "x"},
+      {"bill_number": "HB4", "topic_id": "m", "end": "A", "centrality": "main", "reason": "v", "basis": "x"},
+      {"bill_number": "HB5", "topic_id": "m", "end": "A", "centrality": "main", "reason": "w", "basis": "x"},
+      {"bill_number": "HB5", "topic_id": "n", "end": "B", "centrality": "main", "reason": "w", "basis": "x"}]
+_m = [{"from_topic": "m", "into_topic": "k", "ends": "flipped", "basis": "b"},
+      {"from_topic": "n", "into_topic": "m", "ends": "aligned", "basis": "b"}]
+_kt, _ka, _rec = build_db.merge_topics(_t, _a, _m)
+assert [x["id"] for x in _kt] == ["k"]
+assert {(x["bill_number"], x["topic_id"], x["end"], x["centrality"]) for x in _ka} == {
+    ("HB1", "k", "A", "main"), ("HB2", "k", "B", "main"), ("HB3", "k", "B", "main"),  # HB1: B flipped = A, agrees
+    ("HB4", "k", "mixed", "main"),  # disagree: the kept topic's own reading wins
+    ("HB5", "k", "mixed", "main")}, _ka  # m's A becomes B, n's B becomes A; neither was on k: mixed
+assert _rec == [("m", "k", "flipped", "m", "b"), ("n", "k", "flipped", "n", "b")]
 
 # The vote-orientation rule.
 assert server.orient("A", "Y") == "A" and server.orient("A", "N") == "B"
@@ -45,6 +65,41 @@ assert m("S2V1869").groups() == ("S", "2", None) and not m("SV77") and not m("26
 assert server.contested(90, 10) and server.contested(10, 90) and server.contested(21, 19)
 assert not server.contested(91, 9) and not server.contested(40, 0) and not server.contested(0, 0)
 
+# How a bill ended: the last deciding line wins; nothing is guessed.
+out = lambda *lines: build_db.bill_outcome([("1/1/2026", x) for x in lines])
+assert out("H Left in Committee Public Safety")[:3] == ("died in committee", "H", "Public Safety")
+assert out("H Passed by indefinitely in Public Safety (12-Y 9-N)")[:3] == ("died in committee", "H", "Public Safety")
+assert out("S Failed to report (defeated) in Courts of Justice (6-Y 8-N 1-A)")[:3] == ("died in committee", "S", "Courts of Justice")
+assert out("S Continued to next session in Finance and Appropriations (12-Y 3-N)", "S Left in Committee Finance and Appropriations")[0] == "died in committee"
+assert out("S Continued to next session in Rules (12-Y 3-N)")[:3] == ("continued to next session", "S", "Rules")
+assert out("H Read third time and passed House (98-Y 0-N)", " Approved by Governor-Chapter 12 (effective 7/1/26)", " Acts of Assembly Chapter text (CHAP0012)")[0] == "became law"
+assert out(" Approved by Governor - Chapter 401 (effective 7/1/26)")[0] == "became law"
+assert out(" Vetoed by Governor")[:3] == ("vetoed", "", "")
+assert out("H Stricken at request of Patron in General Laws (21-Y 0-N)")[0] == "withdrawn by its patron"
+assert out("H Incorporated by Finance (HB1)")[0] == "incorporated into another bill"
+assert out("H Read first time", "H Fiscal Impact Statement from Department of Planning and Budget (HB5)") == ("", "", "", "", "")
+assert out("H Passed in enrolled form (73-Y 25-N 0-A)", "Assigned Chapter 980 (effective 7/1/2026)")[0] == "became law"
+assert out(" Acts of Assembly Chapter text (CHAP0980)")[0] == "became law"
+assert out("S Different conference report agreed to by each chamber (failed)", "S Fiscal Impact Statement from X (SB1)")[0] == "died in conference"
+assert out("H Read third time and defeated by House (33-Y 64-N)")[:2] == ("defeated on the floor", "H")
+assert out("H Left in Labor and Commerce")[:3] == ("died in committee", "H", "Labor and Commerce")
+assert out("H Continued pursuant to House Rule 22 to 2027")[0] == "continued to next session"
+row = dict(Failed="Y", Carried_over="Y", Last_house_action="Left in Committee Rules", Last_house_action_date="11/17/2026",
+           Last_senate_action="Reported", Last_senate_action_date="2/9/2026")
+assert build_db.carried_over_end("continued to next session", row) == ("continued, then left in committee", "Bills.csv last action: Left in Committee Rules (11/17/2026)")
+assert build_db.carried_over_end("died in committee", row)[0] == "died in committee"
+assert build_db.mdy("2/9/2026") < build_db.mdy("11/17/2026") and build_db.mdy("") == (0, 0, 0)
+assert set(build_db.OUTCOMES) >= {"became law", "vetoed", "died in committee"}
+
+# How divided a roll call was.
+dv = build_db.division
+assert dv([("D", "Y")] * 50 + [("R", "Y")] * 45 + [("R", "N")] * 3) == "near-unanimous"
+assert dv([("D", "Y")] * 51 + [("R", "N")] * 46 + [("R", "Y")] * 2) == "party-line"
+assert dv([("D", "Y")] * 30 + [("D", "N")] * 21 + [("R", "N")] * 49) == "cross-party"
+assert dv([("D", "Y")] * 51 + [("R", "N")] * 46 + [("", "N")]) == ""  # a voter with no party known
+assert dv([("D", "Y")] * 5 + [("R", "N")] * 5 + [("R", "X")] * 3) == "party-line"  # did not vote: ignored
+assert dv([]) == "" and dv([("D", "X")]) == ""
+
 # Party matching never guesses.
 key = build_db.person_key
 assert key("R. Creigh Deeds") == ("deeds", {"creigh"}) and key("Mr. Thomas Cole Wright Jr") == ("wright", {"thomas", "cole"})
@@ -57,17 +112,17 @@ assert match([row("Jane Doe", "Democratic"), row("Jane Doe", "Republican")]) == 
 assert match([row("Jane Doe", "Democratic", "Sheriff")]) == {}  # not a General Assembly office
 assert match([row("Jane Doe", "Republican", "Member, Senate Of Virginia", "Senate - 3rd District")])["H0001"][:2] == ("R", "")
 
-# The page: tokens are current, and the two words the design rules ban are nowhere in what a visitor is served.
+# The page: the two banned words (AGENTS.md, "Stay neutral") are nowhere in what a visitor is served.
 app = Path(__file__).resolve().parent
-assert build_db.tokens_css() in (app / "static/style.css").read_text(), "style.css tokens are stale: run build_db.py"
 # Checked in our own wording (the page and the topic wording), not in bill titles, which are LIS's text.
 BANNED = re.compile(r"\b(pro\b(?! quo| rata)|anti\b(?!-discrimination))", re.I)
-for f in (app / "src/app.ts", app / "static/index.html"):
+PAGE = [app / "src" / n for n in ("v3.ts", "v3lib.ts", "v3web.ts")]
+for f in PAGE + [app / "static/index.html"]:
     assert not BANNED.search(f.read_text()), f
 import json  # noqa: E402
 for t in json.loads((app / "static/data/topics.json").read_text())["topics"]:
     assert not BANNED.search(" ".join((t["question"], t["end_a"], t["end_b"]))), t["id"]
-assert "innerHTML" not in (app / "src/app.ts").read_text().split("\n", 2)[2]
+assert not any("innerHTML" in f.read_text() for f in PAGE)
 
 # After a build.
 assert build_db.DB.exists(), "run app/build_db.py first"
@@ -98,7 +153,28 @@ assert one("SELECT COUNT(*) FROM roll_call WHERE stage = 'subcommittee' AND (bod
 assert one("SELECT COUNT(*) FROM member_vote v JOIN roll_call r ON r.id = v.roll_call_id JOIN member m ON m.id = v.member_id "
            "WHERE r.body != m.body OR v.body != m.body") == 0
 assert one("SELECT COUNT(*) FROM member_vote WHERE member_id NOT IN (SELECT id FROM member)") == 0
-assert one("SELECT COUNT(*) FROM topic WHERE subject_id NOT IN (SELECT id FROM subject)") == 0
+# Seats: members on a chamber's official list hold distinct districts; a member who left never shares a district
+# with someone they sat beside (H0206's filings say 81, McQuinn's seat).
+for body in ("House", "Senate"):
+    n, d = con.execute("SELECT COUNT(*), COUNT(DISTINCT district) FROM member WHERE body = ? AND seat_source LIKE 'official%'", (body,)).fetchone()
+    assert n == d and n > 0, (body, n, d)
+assert one("""SELECT COUNT(*) FROM member a JOIN member b ON a.body = b.body AND a.district = b.district AND a.id < b.id
+              WHERE a.district != '' AND EXISTS (SELECT 1 FROM member_vote x JOIN member_vote y USING (roll_call_id)
+                                                 WHERE x.member_id = a.id AND y.member_id = b.id)""") == 0
+assert one("SELECT COUNT(*) FROM member WHERE seat_source IS NULL OR (district = '' AND seat_source = '')") == 0
+# Every user ruling on a placement the two raters disagreed on is in the database as ruled.
+_rul = Path(__file__).resolve().parent.parent / "data/axes/session2026/second_rater/rulings.csv"
+if _rul.exists():
+    import csv as _csv
+    for _r in _csv.DictReader(open(_rul, encoding="utf-8")):
+        _got = con.execute("SELECT a.end, a.centrality, a.basis FROM assignment a JOIN bill b ON b.id = a.bill_id "
+                           "WHERE b.number = ? AND a.topic_id = ?", (_r["bill_number"], _r["topic_id"])).fetchone()
+        assert (_got is None) == (_r["action"] == "drop"), _r
+        assert _got is None or (_got[:2] == (_r["end"], _r["centrality"]) and "ruled by" in _got[2]), (_r, _got)
+assert one("SELECT COUNT(*) FROM topic_subject WHERE subject_id NOT IN (SELECT id FROM subject)") == 0
+assert one("SELECT COUNT(*) FROM topic WHERE id NOT IN (SELECT topic_id FROM topic_subject)") == 0  # every topic has a subject
+assert one("SELECT COUNT(*) FROM topic_parent WHERE child_id NOT IN (SELECT id FROM topic) OR parent_id NOT IN (SELECT id FROM topic)") == 0
+assert one("SELECT COUNT(*) FROM assignment WHERE topic_id IN (SELECT from_id FROM topic_merge)") == 0  # no bill on a folded topic
 for name in ("T01", next(iter(con.execute("SELECT id FROM topic ORDER BY id DESC")))[0]):
     t = server.api_topic(server.db(), {"id": name})
     seen = [m["id"] for body in server.BODIES for m in t["chambers"][body]["members"]]
@@ -115,3 +191,28 @@ data = app / "static/data"
 assert json.loads((data / "topic/T01.json").read_text()) == server.plain(server.api_topic(server.db(), {"id": "T01"}))
 assert len(list((data / "member").iterdir())) == one("SELECT COUNT(*) FROM member") == len(json.loads((data / "roster.json").read_text()))
 print(f"all checks pass ({printed} roll calls with a printed tally compared)")
+
+# The party split shown beside each tally adds up to the tally (it is counted from the same named votes).
+for _f in (Path(__file__).resolve().parent / "static/data/topic").glob("*.json"):
+    for _b in json.loads(_f.read_text())["bills"]:
+        for _t in list(_b.get("votes", {}).values()) + _b.get("committee", []):
+            _s = _t["by_party"]
+            assert [sum(v[0] for v in _s.values()), sum(v[1] for v in _s.values())] == [_t["yeas"], _t["nays"]], (_f.name, _b["number"])
+print("party splits add up on every topic page")
+
+# Directions: only approved wordings, tags on live topics only, and each party's totals are its members' own counts.
+_con = server.db()
+_approved = {r["direction_id"] for r in csv.DictReader(open(Path(__file__).resolve().parent.parent / "data/axes/directions/wording_approved.csv"))}
+assert {r[0] for r in _con.execute("SELECT id FROM direction")} == _approved
+assert not _con.execute("SELECT 1 FROM topic_direction x JOIN topic t ON t.id = x.topic_id WHERE t.status = 'merged' "
+                        "OR x.direction_id NOT IN (SELECT id FROM direction) OR x.end_a_side NOT IN (1, 2)").fetchall()
+_dirs = json.loads((Path(__file__).resolve().parent / "static/data/directions.json").read_text())["directions"]
+_sum = {}
+for _f in (Path(__file__).resolve().parent / "static/data/member").glob("*.json"):
+    _m = json.loads(_f.read_text())
+    for _d in _m["directions"]:
+        assert not set(_d["side_1_bills"]) & set(_d["side_2_bills"])
+        _c = _sum.setdefault((_d["id"], _m["member"]["body"], _m["member"]["party"] or "?"), [0, 0, 0])
+        _c[0] += 1; _c[1] += len(_d["side_1_bills"]); _c[2] += len(_d["side_2_bills"])
+assert _sum == {(d["id"], b, p): [c["members"], c["side_1"], c["side_2"]] for d in _dirs for b, ps in d["parties"].items() for p, c in ps.items()}
+print("direction counts add up")

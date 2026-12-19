@@ -1,0 +1,179 @@
+{
+ "topics": [
+  {
+   "id": "behavioral-social-07",
+   "question": "Public funding and eligibility for child care and early education assistance",
+   "end_a": "Expands eligibility or adds state funding or programs for child care and early education",
+   "end_b": "Narrows eligibility or removes state funding or programs for child care and early education",
+   "scope": "In: Child Care Subsidy eligibility and phase-out, employer-match and start-up grant programs, Head Start access plans, funding calculations. Out: licensing rules for providers."
+  },
+  {
+   "id": "behavioral-social-13",
+   "question": "What public schools must do about students' mental health",
+   "end_a": "Adds duties for schools or the Department of Education: screening, policies, or receipt of treatment information",
+   "end_b": "Removes such duties or makes them optional",
+   "scope": "In: student mental health screening, guidance on mental health services, sharing of inpatient discharge plans with schools, bullying-related IEP guidelines. Out: special education funding and placement studies."
+  },
+  {
+   "id": "higher-ed-08",
+   "question": "Whether school and college sports teams are designated by biological sex",
+   "end_a": "Requires athletic teams to be designated by biological sex and prohibits students whose biological sex is male from teams designated for females",
+   "end_b": "Removes or prohibits requirements that team participation be determined by biological sex",
+   "scope": "In: team designation rules, sex verification forms and the related causes of action, at public schools and public colleges. Out: other student-athlete matters such as name, image and likeness or biometric data."
+  },
+  {
+   "id": "k12-02",
+   "question": "How public schools respond to a student's gender identity outside sports",
+   "end_a": "Requires schools to notify or get permission from parents about a student's gender-related requests, or requires facilities and accommodations to follow biological sex",
+   "end_b": "Removes such notice or biological-sex requirements, or requires schools to follow a student's gender identity",
+   "scope": "In: parental notice or consent on a student's gender-related requests at school; bathrooms, changing rooms and sleeping quarters. Out: sports teams; opting out of lessons."
+  },
+  {
+   "id": "k12-03",
+   "question": "Parents' notice of, and ability to opt children out of, lessons and materials on sexuality and gender",
+   "end_a": "Adds or expands the lessons and materials for which parents must be notified or may opt their child out",
+   "end_b": "Narrows or removes the lessons and materials covered by parental notice or opt-out",
+   "scope": "In: opt-out and notification rights tied to sexual or gender content in instruction. Out: general course-registration notices; removal of library books; what the curriculum itself must contain."
+  },
+  {
+   "id": "k12-04",
+   "question": "When books may be removed from school libraries",
+   "end_a": "Limits or prohibits the removal of books and library materials from schools",
+   "end_b": "Expands the grounds or the authority for removing books and library materials from schools",
+   "scope": "In: rules on selecting, challenging and removing library materials and books in schools. Out: parental notice about assigned instructional material; print versus digital textbooks."
+  },
+  {
+   "id": "k12-05",
+   "question": "Whether history and social studies must cover the experiences of racial, ethnic and other minority groups",
+   "end_a": "Adds or requires instruction, standards, resources or course credit on the history of racial, ethnic and other minority groups",
+   "end_b": "Removes or limits such instruction, standards, resources or course credit",
+   "scope": "In: required content of history and social science standards, state equity and cultural-competency resources, graduation credit for African American history. Out: advisory boards and website links alone; instruction on other subjects."
+  },
+  {
+   "id": "k12-06",
+   "question": "Religious displays in public school classrooms",
+   "end_a": "Requires or permits religious texts to be displayed in public school classrooms",
+   "end_b": "Prohibits or removes religious displays in public school classrooms",
+   "scope": "In: display of religious texts such as the Ten Commandments in public schools and colleges. Out: volunteer counselling programs; curriculum content."
+  },
+  {
+   "id": "k12-07",
+   "question": "Immigration enforcement at schools and enrolment regardless of immigration status",
+   "end_a": "Limits immigration-enforcement access to school property and school staff's part in it, or prohibits schools from treating students differently by immigration status",
+   "end_b": "Expands immigration-enforcement access to schools or school cooperation with it, or permits schools to consider immigration status",
+   "scope": "In: entry of immigration agents onto school or campus property, warrants, notice to parents, school staff assistance, denial of schooling by immigration status. Out: language access for parents; funding for English learners."
+  },
+  {
+   "id": "k12-08",
+   "question": "Public money for private school and home education costs",
+   "end_a": "Limits public funding of private or home education, or adds conditions on private schools that receive it",
+   "end_b": "Expands public funding of private or home education, or removes conditions on it",
+   "scope": "In: tax credits, appropriations or per-pupil amounts that pay for nonpublic schooling, and testing or non-discrimination conditions on schools that take such funds. Out: rules on home instruction that involve no public money; lab schools; open enrolment between public schools."
+  },
+  {
+   "id": "k12-09",
+   "question": "How much the state pays toward the cost of public schools",
+   "end_a": "Raises state funding owed to school divisions, including added per-pupil amounts for at-risk, special education or English learner students and formula changes that raise the state share",
+   "end_b": "Lowers state funding owed to school divisions or raises the local share",
+   "scope": "In: Standards of Quality funding add-ons, the At-Risk Program, changes to the composite index of local ability-to-pay. Out: teacher pay programs; school construction money; reports on spending only; what a locality must appropriate."
+  },
+  {
+   "id": "k12-10",
+   "question": "State-funded pay and financial incentives for teachers and school staff",
+   "end_a": "Raises or adds state-funded pay, supplements, incentive awards or retirement credit for teachers and school staff",
+   "end_b": "Lowers or removes such pay, supplements, awards or credit",
+   "scope": "In: salary targets, supplemental pay, certification incentive awards, extra retirement service credit, scholarships for student teachers. Out: caps on superintendent or board member pay; licensure rules; job-protection procedures."
+  },
+  {
+   "id": "k12-11",
+   "question": "How localities may raise money to build and renovate schools",
+   "end_a": "Expands the taxes, bonds or grant uses available to localities for school construction",
+   "end_b": "Limits the taxes, bonds or grant uses available to localities for school construction",
+   "scope": "In: local sales tax for school capital projects, school bonds, eligibility and permitted uses of School Construction Program grants. Out: the commission that studies construction needs; operating funds."
+  },
+  {
+   "id": "k12-12",
+   "question": "School meals at no cost to students",
+   "end_a": "Expands the meals schools must provide free of charge or the meal costs that schools or the state must cover",
+   "end_b": "Limits free meals or shifts meal costs to students and families",
+   "scope": "In: free breakfast or lunch requirements, state meal reimbursement, payment of unpaid meal debt. Out: reports on meal debt only; what foods and drinks may be sold; farm-to-school task forces."
+  },
+  {
+   "id": "k12-13",
+   "question": "How much Standards of Learning test results count toward grades, promotion and graduation",
+   "end_a": "Adds or raises the consequences of state test results for a student's course grade, promotion or diploma",
+   "end_b": "Removes or lowers the consequences of state test results for a student's course grade, promotion or diploma",
+   "scope": "In: test scores as a share of course grades, promotion tied to test or screener results, diploma routes that do not need a passing SOL score. Out: how schools are rated; which test format the state uses; non-test graduation requirements."
+  },
+  {
+   "id": "k12-14",
+   "question": "What students must complete, apart from tests, to graduate from high school",
+   "end_a": "Adds a course, training or task that students must complete to graduate",
+   "end_b": "Removes a graduation requirement or permits a substitute or waiver for one",
+   "scope": "In: added graduation requirements (for example financial aid forms, bleeding-control training), course substitutions and waivers. Out: the weight of SOL tests; diploma seals; delaying when changes take effect."
+  },
+  {
+   "id": "k12-15",
+   "question": "Subjects the state requires public schools to teach",
+   "end_a": "Adds a topic or amount of instruction that public schools must provide",
+   "end_b": "Removes a required topic or amount of instruction",
+   "scope": "In: state mandates to teach a named topic or to provide a minimum amount of an activity (for example health-care literacy, water safety, device use, fetal development, physical activity time). Out: optional courses a school board may offer; graduation requirements; history content on minority groups."
+  },
+  {
+   "id": "k12-16",
+   "question": "Student use of phones, screens and artificial intelligence at school",
+   "end_a": "Limits or prohibits student use of phones, screens, digital materials or AI tools at school",
+   "end_b": "Expands or permits student use of phones, screens, digital materials or AI tools at school",
+   "scope": "In: cell phone rules, limits on instructional screen time, print versus digital textbooks, AI chatbots in instruction. Out: lessons about internet safety; social media company duties; student data privacy."
+  },
+  {
+   "id": "k12-17",
+   "question": "Consequences for student misconduct, including bullying",
+   "end_a": "Adds or raises penalties and required discipline for student misconduct",
+   "end_b": "Limits when students may be suspended, expelled or otherwise punished",
+   "scope": "In: suspension and expulsion rules, required disciplinary steps for bullying, criminal penalties for bullying. Out: tip lines, definitions and awareness programs with no change in consequences; police staffing; seclusion and restraint rules."
+  },
+  {
+   "id": "k12-18",
+   "question": "Law-enforcement officers stationed in schools",
+   "end_a": "Requires or adds police or school resource officers in schools",
+   "end_b": "Removes or limits police or school resource officers in schools",
+   "scope": "In: requirements to employ school resource officers, authority to create school police. Out: training content for security officers; panic alarms; threat assessment teams; immigration enforcement."
+  },
+  {
+   "id": "k12-19",
+   "question": "Qualifications required to teach in public schools",
+   "end_a": "Adds or raises the licensure requirements for teaching",
+   "end_b": "Adds alternative routes to teach or lowers licensure requirements",
+   "scope": "In: new license types, locally awarded credentials, where required coursework may be taken, recognising out-of-state licences. Out: studies of licensure; criminal-record screening; pay credit for work experience; who may evaluate home instruction."
+  },
+  {
+   "id": "k12-20",
+   "question": "Screening of school employees for past crimes and misconduct",
+   "end_a": "Adds disqualifying offences, required checks or automatic licence revocation for school employees",
+   "end_b": "Removes disqualifications or checks, or adds exceptions to them",
+   "scope": "In: barrier crimes for school hiring, employment-history review for abuse or misconduct, licence revocation on conviction. Out: licensure qualifications; grievance and dismissal procedure."
+  },
+  {
+   "id": "k12-21",
+   "question": "Steps a school board must take before suspending, disciplining or not renewing an employee",
+   "end_a": "Adds notice, hearing, pay or other procedural requirements before a school board acts against an employee",
+   "end_b": "Removes or shortens such procedural requirements",
+   "scope": "In: notice of non-renewal of a teacher contract, grievance timing, hearings and pay during suspension. Out: licence revocation for crimes; salary levels; leave for employee association officers."
+  },
+  {
+   "id": "k12-23",
+   "question": "State requirements on schools for students with disabilities",
+   "end_a": "Adds state-law rights, procedures or limits that schools must follow for students with disabilities",
+   "end_b": "Removes or loosens state-law rights, procedures or limits for students with disabilities",
+   "scope": "In: special education rights written into state law, dispute resolution, placement rules, required reporting of denied or unmet services. Out: per-pupil special education funding; exemptions from test rules; feasibility studies and model documents."
+  },
+  {
+   "id": "k12-25",
+   "question": "Career training and college-credit courses offered in high school",
+   "end_a": "Adds or requires career-training, work-based learning or college-credit programs and staff in high schools",
+   "end_b": "Removes or limits such programs and staff",
+   "scope": "In: programs leading to job certifications, work-based learning coordinators and career coaches, associate degrees and concurrent enrolment during high school. Out: reviews and return-on-investment reports; teacher licences for these courses; child labour rules outside school."
+  }
+ ]
+}

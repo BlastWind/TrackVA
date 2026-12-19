@@ -1,0 +1,79 @@
+topic_id,direction_id,end_a_side,reason
+agriculture-animals-01,D01,1,"End A caps, closes or adds monitoring to a commercial fishery."
+agriculture-animals-01,D15,2,End A limits extraction of menhaden from the Bay.
+agriculture-animals-02,D01,1,End A bans a commercial fishing method or requires added gear devices.
+agriculture-animals-03,D02,1,"End A adds permits, permission rules and closed periods on hunters using dogs."
+agriculture-animals-04,D08,1,End A adds offenses and raises penalties for acts toward companion animals.
+agriculture-animals-04,D02,1,End A adds criminal prohibitions on how individuals treat companion animals.
+agriculture-animals-05,D01,1,End A prohibits or restricts what pet shops may sell.
+agriculture-animals-06,D01,1,End A requires inspection or permits for more food sellers.
+agriculture-animals-07,D03,1,End A requires or expands a purchasing preference that public bodies must apply.
+agriculture-animals-08,D01,1,End A bans a pesticide or requires certification for more applicators.
+agriculture-animals-09,D01,1,End A widens which plants sellers and installers are restricted from handling or raises the penalty.
+agriculture-animals-10,D01,1,End A applies more building or fire code requirements to agritourism structures.
+agriculture-animals-11,D06,1,"End A creates or reserves programs, offices and funding for small farms."
+agriculture-animals-12,D01,1,End A removes exemptions so employers must pay farm workers the minimum wage.
+agriculture-animals-12,D10,1,End A brings farm and temporary foreign workers under minimum wage coverage.
+agriculture-animals-13,D10,2,End A widens who is barred from holding an interest in farm land.
+agriculture-animals-14,D01,1,"End A requires manufacturers to make parts, tools and documentation available."
+agriculture-animals-14,D16,2,End A gives owners and independent shops access to repair work.
+agriculture-animals-15,D01,1,End A requires qualifying label terms or bans sale of such products labelled as meat.
+agriculture-animals-16,D01,1,End A prohibits PFAS sludge or adds testing and notice duties on those distributing it.
+agriculture-animals-16,D09,1,End A adds notice requirements about PFAS in sludge.
+alcohol-cannabis-gaming-01,D01,1,"End A prohibits, delays or narrows licensed retail marijuana sales."
+alcohol-cannabis-gaming-02,D08,1,End A raises penalties for marijuana and underage possession violations.
+alcohol-cannabis-gaming-03,D03,2,End A widens the grounds on which police may stop or search.
+alcohol-cannabis-gaming-04,D02,1,End A limits where and how patients may receive or use medical cannabis.
+alcohol-cannabis-gaming-05,D01,1,End A narrows where and at which events businesses may sell or serve alcohol.
+alcohol-cannabis-gaming-05,D10,2,"End A removes or narrows licence types, so fewer businesses qualify for a licence."
+alcohol-cannabis-gaming-06,D01,1,End A raises the food-sales share licensees must meet or applies it to more licensees.
+alcohol-cannabis-gaming-07,D01,1,End A limits or prohibits what manufacturers and wholesalers may give retailers.
+alcohol-cannabis-gaming-08,D01,1,End A raises penalties on licensees and speeds suspension or revocation.
+alcohol-cannabis-gaming-09,D01,1,End A prohibits or narrows a form of gambling businesses may offer.
+alcohol-cannabis-gaming-10,none,,End A only moves oversight among agencies; no direction applies on its face.
+alcohol-cannabis-gaming-11,D01,1,End A adds limits on how operators advertise and take payment.
+alcohol-cannabis-gaming-12,D10,2,End A narrows which organizations may conduct charitable gaming.
+alcohol-cannabis-gaming-13,none,,"End A tightens a spending limit on charitable organizations, which fit none of the directions as worded."
+alcohol-cannabis-gaming-14,D01,1,End A adds permits or certification requirements on sellers or moves deadlines earlier.
+alcohol-cannabis-gaming-14,D07,1,End A adds taxes on tobacco and vapor products.
+behavioral-social-01,D02,1,End A widens the parental conduct that makes a child legally abused or neglected.
+behavioral-social-02,D02,1,End A adds people who must report suspected abuse.
+behavioral-social-02,D08,1,End A raises the penalty for failing to report.
+behavioral-social-03,D04,1,End A moves duties from local departments to the state department.
+behavioral-social-04,D03,1,End A adds procedural requirements on child protective services investigations.
+behavioral-social-05,D10,2,End A adds barrier crimes or removes waivers so fewer people can be approved.
+behavioral-social-06,D06,1,End A adds or raises benefits and allowances the state provides.
+behavioral-social-07,D06,1,End A adds state funding or programs for child care.
+behavioral-social-07,D10,1,End A expands eligibility for child care assistance.
+behavioral-social-08,D01,1,End A requires more home-based child care providers to hold a license.
+behavioral-social-09,D01,1,"End A adds reporting, registration, notice and resident-rights duties on facilities."
+behavioral-social-09,D09,1,End A adds reporting and disclosure requirements for facilities.
+behavioral-social-10,D01,1,"End A adds requirements, prohibitions or sanctions on service providers."
+behavioral-social-11,D03,1,"End A narrows who may hold or transport a person and when, limiting the detention process."
+behavioral-social-12,D08,1,"End A limits defenses, deferred dispositions and dismissals for these defendants."
+behavioral-social-12,D10,2,End A narrows which defendants may claim a defense or deferred disposition.
+behavioral-social-13,D03,1,End A adds mental health duties on schools and the Department of Education.
+behavioral-social-14,D10,2,End A narrows the right to appeal benefit decisions.
+behavioral-social-15,D06,1,End A adds covered services and billable providers to Medicaid.
+behavioral-social-15,D10,1,End A adds people eligible for Medicaid.
+behavioral-social-16,D02,1,End A requires applicants to give more proof of eligibility.
+behavioral-social-16,D09,1,End A allows wider release of applicant and recipient records.
+behavioral-social-17,D10,1,End A expands who can receive disability programs and aid.
+behavioral-social-17,D06,1,End A widens state disability programs and aid.
+behavioral-social-18,D06,1,End A establishes suicide-prevention and mental-health programs.
+behavioral-social-19,D06,1,End A establishes or adds state addiction treatment programs.
+business-consumer-01,D01,1,"End A requires manufacturers to supply parts, tools and documentation."
+business-consumer-01,D16,2,End A lets owners and independent repairers do repair work.
+business-consumer-02,D01,1,End A bans kratom sales or adds limits on what sellers may offer.
+business-consumer-02,D13,2,End A prohibits or restricts a substance rather than allowing it by default.
+business-consumer-03,D01,1,End A adds requirements on chatbot operators or bans certain chatbots.
+business-consumer-03,D13,2,End A holds back certain chatbots and features rather than allowing them by default.
+business-consumer-04,D01,1,"End A requires a license, transaction limits and charge caps for kiosk operators."
+business-consumer-05,D01,1,End A adds prohibitions and requirements on pharmacy benefits managers.
+business-consumer-06,D01,1,End A limits which factors insurers may use.
+business-consumer-07,D01,1,End A widens the money creditors are barred from taking.
+business-consumer-07,D12,2,"End A shields more of the debtor's money, leaving more unpaid-debt loss with the creditor."
+business-consumer-08,D01,1,End A adds statements and notices creditors must provide.
+business-consumer-08,D09,1,End A requires more information to be given to the consumer.
+business-consumer-09,D01,1,End A extends rate limits and charge limits to more lenders.
+business-consumer-09,D12,2,End A limits charges the borrower pays the lender.

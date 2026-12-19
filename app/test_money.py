@@ -8,6 +8,40 @@ sys.path.insert(0, str(W / "scripts"))
 sys.path.insert(0, str(W / "app"))
 import money_load as L, build_money as B  # noqa: E402
 
+# Merging funders the user ruled the same: the group keeps the id with the most dollars; contradictions fail.
+plan = B.merge_plan([("a", "b", "same (user)"), ("b", "c", "same (user)"), ("x", "gone", "same (user)")], [],
+                    {"a": 5.0, "b": 50.0, "c": 1.0, "x": 9.0})
+assert plan == {"a": ("b", "same (user)"), "c": ("b", "same (user)")}, plan  # "gone" is not in this build: skipped
+assert B.merge_plan([("a", "b", "same")], [], {"a": 3.0, "b": 3.0}) == {"b": ("a", "same")}  # tie: smaller id kept
+try:
+    B.merge_plan([("a", "b", "same"), ("b", "c", "same")], [("a", "c", "different")], {"a": 1.0, "b": 1.0, "c": 1.0})
+    raise SystemExit("a 'different' ruling inside a merged group must fail")
+except AssertionError:
+    pass
+
+# The duplicate finder: every funder is a starting point; abbreviations spelled out; people's names word by word.
+def _f(i, kind, norm, total):
+    return {"id": i, "key": (kind, norm, i), "norm": norm, "name": norm, "kind": kind, "total": total}
+_fs = {f["id"]: f for f in [_f("o1", "o", "virginia beer wholesalers association", 9.0),
+                             _f("o2", "o", "va beer wholesalers assoc", 500.0),
+                             _f("o3", "o", "tiny shop", 1.0), _f("o4", "o", "tiny shops", 2.0),
+                             _f("i1", "i", "william murray", 9.0), _f("i2", "i", "william ray", 9.0),
+                             _f("i3", "i", "william murdy", 9.0), _f("i4", "i", "sarah oneill", 9.0),
+                             _f("i5", "i", "sarah oneil", 1.0), _f("i6", "i", "ben davenport jr", 1.0),
+                             _f("i7", "i", "ben davenport", 2.0)]}
+_got = {(r[0], r[4]): r[8] for r in B.near_matches(_fs)}
+assert _got == {("o2", "o1"): "same name once abbreviations are spelled out",  # A is the one with more dollars
+                ("o4", "o3"): "similar spelling (0.95)",  # small funders are searched too
+                ("i4", "i5"): "similar spelling (each word close)"}, _got
+import tempfile
+with tempfile.TemporaryDirectory() as _d:
+    _p = Path(_d) / "pairs.csv"
+    _p.write_text("funder_a_id,funder_b_id,answer\nb,a,same (user)\n")
+    assert B.keep_answers(_p, ["funder_a_id", "funder_b_id", "answer"], [["a", "b", ""]], ["funder_a_id", "funder_b_id"],
+                          unordered=True) == [["a", "b", "same (user)"]]  # an answer follows a pair listed the other way round
+from collections import Counter  # noqa: E402
+assert B.by_count(Counter({"b": 2, "a": 2, "c": 5})) == [("c", 5), ("a", 2), ("b", 2)]  # ties never follow file order
+
 # Name normalisation.
 org = L.norm_org
 assert org("The Dominion Energy, Inc. PAC") == org("DOMINION ENERGY INC") == "dominion energy"
@@ -103,6 +137,10 @@ for p in (B.PAGE / "funder").glob("*.json"):
     t, = con.execute("SELECT ROUND(SUM(amount), 2) FROM contribution WHERE funder_id = ?", (p.stem,)).fetchone()
     assert B.SAFE_ID.fullmatch(p.stem) and abs(d["total_given"] - t) < 0.005, p
     assert sorted(d["spellings"]) == sorted(n for n, in con.execute("SELECT name FROM names WHERE id = ? AND kind = 'funder'", (p.stem,)))
+    # merged_from: the funder itself plus every id merged into it, and their dollars add up to the funder's
+    parts = {x["id"] for x in d["merged_from"]}
+    assert parts == {p.stem} | {i for i, in con.execute("SELECT from_id FROM funder_merge WHERE into_id = ?", (p.stem,))}, p
+    assert abs(sum(x["total"] for x in d["merged_from"]) - t) < 0.01 * len(parts), p
 
 # The tables agree with each other.
 assert con.execute("SELECT COUNT(*) FROM contribution WHERE funder_id NOT IN (SELECT id FROM funder)").fetchone()[0] == 0
