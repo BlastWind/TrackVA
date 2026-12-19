@@ -1,0 +1,125 @@
+item,relation,ends,reason
+i0001,2 inside 1,aligned,Unserialized and undetectable firearm bans are one kind of restriction on possessing or transferring firearms.
+i0002,"related, neither inside",,"Pregnancy care payment includes grants outside Medicaid, and Medicaid covers far more than pregnancy."
+i0003,"related, neither inside",,"Military credential bills reach beyond practice agreements, and practice agreement bills reach civilian nurses."
+i0004,1 inside 2,aligned,"Filing time, employer size and deadline notice are parts of the reach of employment discrimination law."
+i0005,"related, neither inside",,"Military family in-state tuition is not an existing aid program, and general aid reaches non-military students."
+i0006,2 inside 1,aligned,Reproductive and fertility coverage mandates are a subset of required health plan coverage.
+i0007,1 inside 2,aligned,Collection period and payment timing are one part of how court fines and costs are collected.
+i0008,"related, neither inside",,"Local authority powers include leasing and local action, while state funding and tax relief are not local powers."
+i0009,1 inside 2,aligned,Veteran state park entry discounts are one of the fee exemptions the broader topic covers.
+i0010,2 inside 1,aligned,Student phone rules during the school day are one part of student device and AI use at school.
+i0011,"related, neither inside",,"Worker retention can apply to private successor employers, and contractor wage rules cover more than retention."
+i0012,"related, neither inside",,Teacher pay and enhanced retirement plans overlap only on retirement credit for school staff.
+i0013,"related, neither inside",,"Automated decision rules are not about protected characteristics, though both touch fair treatment in hiring and housing."
+i0014,1 inside 2,aligned,Teacher licensure requirements and alternative routes are a case of entry requirements for a licensed occupation.
+i0015,1 inside 2,aligned,Parental notice on gender requests is one of the school responses to gender identity the broader topic covers.
+i0016,1 inside 2,aligned,School use of immigration status in enrolment is one part of the broader school immigration topic.
+i0017,different,,Felony restoration and mental incapacity findings are separate grounds for losing the vote.
+i0018,2 inside 1,aligned,Freight train crew minimums are one of the working-condition standards the broader topic lists.
+i0019,"related, neither inside",,"Tidal gear rules reach waters beyond the Bay, and Bay limits include catch caps beyond gear."
+i0020,"related, neither inside",,"Line of Duty Act covers firefighters and others, while officer pay covers more than death benefits."
+i0021,different,,Affordable unit requirements and impact fees are separate local development charges.
+i0022,2 inside 1,aligned,Home insurer underwriting factors are a subset of the factors any insurer may use.
+i0023,"related, neither inside",,"Adult care homes are not nursing homes, and nursing home staffing rules go beyond the adult care topic."
+i0024,"related, neither inside",,"Courthouse civil arrests are not only immigration arrests, and enforcement topic covers other places."
+i0025,"related, neither inside",,Teacher licensure and interstate compacts meet only on a teacher compact bill.
+i0026,"related, neither inside",,"Substance use bills also reach custody, and the abuse definition covers far more conduct."
+i0027,"related, neither inside",,Non-speed camera enforcement is inside camera enforcement but the broader topic also takes speed cameras and conditions.
+i0028,1 inside 2,aligned,Labelling of manufactured protein as meat is one required qualifying term on food labels.
+i0029,different,,Taxing services and regional transportation charges are separate tax questions.
+i0030,different,,Court record sealing and agency release of personal data are separate access questions.
+i0031,"related, neither inside",,"Both concern immigration status at schools, but one is about enforcement access and the other enrolment."
+i0032,different,,The standard deduction and the earned income credit are separate tax provisions.
+i0033,different,,Clean energy subsidies and labor rules on energy construction are separate questions.
+i0034,1 inside 2,aligned,Menhaden reduction limits in the Bay are one case of limits on Bay commercial fishing.
+i0035,different,,General personal injury liability and landlord repair duties are separate questions.
+i0036,2 inside 1,aligned,First-time homebuyer tax benefits are one form of public help for home buyers.
+i0037,"related, neither inside",,"Both concern college board membership, but one is constituent seats and the other appointment power."
+i0038,"related, neither inside",,"Assumability notice is a disclosure, but requiring assumption provisions is not a disclosure."
+i0039,1 inside 2,aligned,Algorithmic rent pricing is one case of prices or rents set by algorithms.
+i0040,"related, neither inside",,"Trafficking vacatur is a kind of record relief, but immunity from prosecution is not expungement."
+i0041,different,,Foster care benefits and student tuition aid meet only where a bill gives foster youth tuition help.
+i0042,"related, neither inside",,Post-conviction consequences for companion animals and offenses against all animals overlap only in part.
+i0043,"related, neither inside",,Notary rules include identity checks and records beyond training subjects.
+i0044,"related, neither inside",,"Military family tuition waivers go beyond in-state status, and in-state rules reach non-military students."
+i0045,"related, neither inside",,"Health workforce incentives include tax credits, and college scholarships reach non-health fields."
+i0046,"related, neither inside",,"Kratom sale rules are commercial limits, while drug penalties cover many substances."
+i0047,"related, neither inside",,Medicaid coverage and private plan mandates share services but cover different payers.
+i0048,"related, neither inside",,Adjuster bills add conduct and record rules beyond whether a license is required.
+i0049,"related, neither inside",,Continuing education for holders and entry requirements for applicants overlap only in part.
+i0050,2 inside 1,flipped,Requiring localities to allow manufactured homes is a case of state-required by-right housing types.
+i0051,"related, neither inside",,"Veteran toll exemptions are one toll question, while veteran fee topic also covers parks and registration."
+i0052,"related, neither inside",,Carbon trading participation and plant building or retirement rules are linked but separate.
+i0053,different,,Suing officials for rights violations and employment discrimination reach are separate questions.
+i0054,"related, neither inside",,Demand flexibility duties on large users overlap with demand response programs in part.
+i0055,"related, neither inside",,"One adds school facilities, the other adds college teams, so neither fully contains the other."
+i0056,"related, neither inside",,"Transit contract terms include rehiring, and contractor wage rules reach many other contracts."
+i0057,2 inside 1,aligned,Release of driver and crash records is one case of agencies releasing personal information.
+i0058,"related, neither inside",,"Protective order firearm bars overlap, but each topic covers other relief or other prohibitions."
+i0059,2 inside 1,flipped,Limiting local parking minimums is one way the state limits local zoning conditions.
+i0060,"related, neither inside",,"Voting capacity findings arise in guardianship, but each topic covers other rights or findings."
+i0061,1 inside 2,aligned,Dual enrolment and early associate degree routes are one of the college-credit programs in high school.
+i0062,2 inside 1,aligned,Geriatric conditional release eligibility is one case of who may be considered for conditional release.
+i0063,1 inside 2,flipped,Registration fees for veterans are one of the veteran fee exemptions the broader topic covers.
+i0064,1 inside 2,aligned,Virginia-grown food preferences are one case of preferences for Virginia products in public purchasing.
+i0065,"related, neither inside",,"Automated claim decisions overlap with prior authorization rules, but each covers other ground."
+i0066,2 inside 1,flipped,Who may certify camera violations is one part of personnel and conditions for camera enforcement.
+i0067,"related, neither inside",,Renewable procurement mandates and carbon trading are separate climate policy tools.
+i0068,2 inside 1,aligned,The school construction sales tax referendum is one of the local funding tools for schools.
+i0069,"related, neither inside",,"A minority history course could be a graduation requirement, but each topic covers other content."
+i0070,"related, neither inside",,"Reproductive data rules reach government records, and business data rules cover far more data."
+i0071,"related, neither inside",,"Transit contract rules include pay terms, while successor retention reaches other employers."
+i0072,1 inside 2,aligned,Synthetic media in political ads is one of the voice and likeness uses the broader topic names.
+i0073,different,,Immigration enforcement at polls and general polling-place conduct are separate questions.
+i0074,different,,Parental opt-out of lessons and library book removal are separate school questions.
+i0075,2 inside 1,aligned,Safe storage requirements are one kind of restriction on storing firearms.
+i0076,1 inside 2,aligned,Farm worker coverage is one case of which workers the minimum wage covers.
+i0077,2 inside 1,aligned,Speed camera locations are one case of where cameras may enforce traffic laws.
+i0078,"related, neither inside",,"Cancer screening funding goes beyond line-of-duty benefits, and the Act covers more than cancer."
+i0079,different,,Expungement and treatment of defendants with disabilities are separate questions.
+i0080,"related, neither inside",,"Tenant appeal bonds overlap with civil appeal bonds, but rent escrow is not an appeal bond."
+i0081,2 inside 1,aligned,Veteran suicide-prevention programs are one case of state suicide-prevention programs.
+i0082,"related, neither inside",,"Marijuana penalties overlap with drug penalties, but underage alcohol and enforcement powers do not."
+i0083,"related, neither inside",,"Local authority to ban firearms differs from state-set prohibited places, though they meet."
+i0084,"related, neither inside",,Mandatory minimums and enhanced assault penalties overlap only where an enhancement sets a minimum.
+i0085,"related, neither inside",,Renewable procurement and fossil plant retirement are linked but separate questions.
+i0086,"related, neither inside",,Portfolio eligible sources and buying power outside the utility overlap only in part.
+i0087,1 inside 2,aligned,PFAS sludge land application is one case of contaminant limits on sludge and wastewater.
+i0088,different,,Officer pay and retiree return-to-work rules are separate questions.
+i0089,1 inside 2,aligned,Individual pricing from personal data is one case of pricing from personal data or algorithms.
+i0090,2 inside 1,aligned,Concealed carry requirements are one kind of rule on carrying firearms.
+i0091,2 inside 1,aligned,Student AI use in instruction is one part of student device and AI use at school.
+i0092,"related, neither inside",,"Gender treatment bills may define abuse, but each topic covers ground the other does not."
+i0093,"related, neither inside",,"Both fund fire and EMS services, one by revenue source and the other by grant spending."
+i0094,"related, neither inside",,"Disability jury service is one accommodation, but jury exemptions cover many other groups."
+i0095,"related, neither inside",,"Both touch school facilities by biological sex, but one adds sports and the other parental notice."
+i0096,"related, neither inside",,"Some camera program requirements limit ticket validity, but data handling and penalty money do not."
+i0097,2 inside 1,aligned,Restaurant allergen and nutrition notices are one case of required food and menu labels.
+i0098,"related, neither inside",,"School enforcement overlaps, but one adds other places and the other adds enrolment."
+i0099,1 inside 2,aligned,A right to sue over likeness use is one form of liability for using a person's likeness.
+i0100,"related, neither inside",,"Mental health training for license holders overlaps, but each topic covers other ground."
+i0101,different,,The standard deduction and high-income tax rates are separate tax provisions.
+i0102,"related, neither inside",,"Pay history bans touch hiring discrimination, but are not a covered characteristic."
+i0103,"related, neither inside",,"Marijuana stop grounds overlap with vehicle stop grounds, but each covers other cases."
+i0104,"related, neither inside",,"Reproductive cost-sharing overlaps cost-sharing limits, but coverage mandates are separate."
+i0105,"related, neither inside",,"Substantial risk orders bar firearms, but petitioner and court rules are not prohibited-person rules."
+i0106,"related, neither inside",,Drug penalties and prescription access overlap only where a penalty is on obtaining a drug.
+i0107,different,,Enhanced assault penalties and mental illness defenses are separate questions.
+i0108,"related, neither inside",,"Driver instructor hiring bars are criminal history rules, but disclosure and discipline are not."
+i0109,2 inside 1,aligned,Prohibited-person rules are one kind of restriction on possessing firearms.
+i0110,"related, neither inside",,"Special education rights are one accommodation, but each topic covers other ground."
+i0111,"related, neither inside",,"Insurer factor limits overlap with discrimination law covering insurance, but each covers other ground."
+i0112,"related, neither inside",,"Release of benefit records overlaps, but proof-of-eligibility rules are separate."
+i0113,2 inside 1,aligned,A state premium tax credit is one form of state-funded premium reduction.
+i0114,2 inside 1,aligned,Local decision deadlines are one of the approval-time limits in the by-right housing topic.
+i0115,2 inside 1,aligned,Who qualifies for Medicaid is the eligibility part of what Medicaid pays for and who qualifies.
+i0116,"related, neither inside",,"License suspension for child support overlaps, but each topic covers other ground."
+i0117,"related, neither inside",,"Employment law reach adds filing time and duties, while covered characteristics reach housing and credit."
+i0118,different,,Polling place conduct and firearm-free places meet only on guns at polls.
+i0119,"related, neither inside",,"Environmental justice in comprehensive plans overlaps, but each topic covers other ground."
+i0120,2 inside 1,aligned,Tax relief for below-market rental owners is one form of public money for lower-cost housing.
+i0121,"related, neither inside",,PBM rules and patient cost-sharing overlap only in part.
+i0122,"related, neither inside",,Military credential rules overlap scope of practice only in part.
+i0123,1 inside 2,aligned,A state right to sue officials for rights violations is one case of government civil liability.
+i0124,"related, neither inside",,State employee health benefits and private plan mandates overlap only on required coverage.

@@ -29,3 +29,13 @@ suggestions, read all 198 pairs (`method/overlap_two_raters_prompt.md`, outputs 
   homed in different subjects; 4 are pairs only one calls the same.
 Not checked by a person. The raters' agreement is not an accuracy rate. Direction tags
 (`data/axes/directions/tags.csv`) on the 44 retired topics are not carried over; the kept topics keep their own.
+
+## 2026-12-19: the topic tree
+Run with the generic tool (`scripts/raters.py`, spec and prompt in `tree/method/`). Two raters read 124 candidate
+pairs (`tree/candidates.csv`, from `scripts/topic_tree.py candidates`). They agreed on 108: 39 pairs where one topic
+is a narrower case of the other (35 with aligned ends, 4 flipped), 53 related but neither inside the other, and 16
+different. `scripts/topic_tree.py apply` added the 39 to the ledger, and all fit the tree. The result is 29 broader
+topics with narrower ones under them; the biggest is criminal-11, with 4. Of the 16 disagreements, 11 differ only on
+"related" vs "different", which both mean no link; they are marked so in `tree/disagreements.csv`. 5 are for the
+user: one rater says one topic is inside the other, the other rater says not. Hand-check sample:
+`tree/handcheck.csv`.
