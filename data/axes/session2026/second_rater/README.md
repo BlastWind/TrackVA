@@ -33,3 +33,4 @@ The comparison reads rater 1 from `final/assignments.csv` carried through the me
   describing the same bill, not copying (see the blindness check above).
 
 2026-12-19, the user's rule for the 25 main-or-secondary splits: secondary (listed on the topic, not counted).
+2026-12-19, the 18 placements only rater 1 made (user accepting the agent's suggestions): all kept as rater 1 made them, except HB1421 (dropped: the summary does not say which way) and SB85 (made secondary).

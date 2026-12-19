@@ -34,3 +34,21 @@ SB411,civil-rights-06,keep,A,secondary,"user, by rule: secondary when the raters
 SB491,civil-rights-02,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
 SB702,taxes-02,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: secondary / main
 SB731,labor-17,keep,A,secondary,"user, by rule: secondary when the raters split on main or secondary",2026-12-19,raters: main / secondary
+HB1233,criminal-13,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB124,criminal-01,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB1298,criminal-08,keep,B,main,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB1421,police-prisons-11,drop,A,main,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB1438,civil-rights-12,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB216,health-care-01,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB469,behavioral-social-10,keep,B,main,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB871,firearms-11,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB873,k12-17,keep,B,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+HB95,housing-05,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+SB144,criminal-01,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+SB264,k12-23,keep,A,main,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+SB329,criminal-13,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+SB348,firearms-11,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+SB411,civil-rights-12,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+SB748,criminal-08,keep,B,main,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+SB796,technology-privacy-10,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
+SB85,technology-privacy-10,keep,A,secondary,"user, accepting the agent's suggestion",2026-12-19,only rater 1 placed it
