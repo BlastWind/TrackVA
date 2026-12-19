@@ -367,6 +367,16 @@ def build():
     parents = [(c, p, "flipped" if f else "aligned", LG.current(rulings, "topic").get((c, p), {}).get("decided_by", "")
                 ) for c, (p, f) in sorted(tree.items())]
     print(f"topic tree: {len(parents)} narrower topics under {len({p for _, p, *_ in parents})} parents")
+    # The user's rulings on placements the two raters differed on; an accepted rater-2 placement is added here,
+    # before the bill list is made, so a bill it brings in gets its title and votes like any other.
+    ruled = {}
+    if RULINGS.exists():
+        with open(RULINGS, encoding="utf-8", newline="") as f:
+            ruled = {(r["bill_number"], r["topic_id"]): r for r in csv.DictReader(f)}
+    for k, r in ruled.items():  # a placement only rater 2 made, accepted by the user
+        if r["action"] == "add":
+            assigns.append({"bill_number": k[0], "topic_id": k[1], "end": r["end"], "centrality": r["centrality"],
+                            "reason": r["note"] or "placed by the second rater", "basis": "one rater"})
     numbers = sorted({norm(a["bill_number"]) for a in assigns})
     missing = [b for b in numbers if b not in titles]
     assert not missing, f"assigned bills not in Bills.csv: {missing}"
@@ -434,14 +444,6 @@ def build():
     if SECOND.exists():
         with open(SECOND, encoding="utf-8", newline="") as f:
             second = {(r["bill_number"], r["topic_id"]): r["verdict"] for r in csv.DictReader(f)}
-    ruled = {}
-    if RULINGS.exists():
-        with open(RULINGS, encoding="utf-8", newline="") as f:
-            ruled = {(r["bill_number"], r["topic_id"]): r for r in csv.DictReader(f)}
-    for k, r in ruled.items():  # a placement only rater 2 made, accepted by the user
-        if r["action"] == "add":
-            assigns.append({"bill_number": k[0], "topic_id": k[1], "end": r["end"], "centrality": r["centrality"],
-                            "reason": "placed by the second rater", "basis": "one rater"})
     kept = []
     for a in assigns:
         k = (norm(a["bill_number"]), a["topic_id"])
