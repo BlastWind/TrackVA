@@ -257,7 +257,7 @@ pair's number are in `pair_rater/unsure_221.csv`; group letters are in each deci
   safe default.
 - Agent's call on two pairs in no group: Plumbers and Steamfitters Local 10 vs the name without a local: different.
   Virginia Beach Fire & EMS L2923 vs L2924: same, read as a typo.
-Eight earlier "different" rulings were then changed to "same", because other rulings joined them and the build
+Twelve earlier "different" rulings were then changed to "same", because other rulings joined them and the build
 stops on such a contradiction:
 - the six family pairs in group A;
 - AGC of Virginia vs AGC (group F); State Farm PAC vs State Farm Agents PAC, and Mortgage Lenders vs Bankers
