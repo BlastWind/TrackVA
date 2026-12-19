@@ -1,0 +1,4 @@
+# Not part of the deployed site.
+.gitignore
+# Whole-member files: read by the data build only, never by the page.
+data/member/
