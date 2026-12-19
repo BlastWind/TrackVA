@@ -5,23 +5,23 @@
  "distinct_raw_names_organisations": 5023,
  "dollars_dropped_from_members_own_committee": 1896857.55,
  "dollars_loaded": 96668975.64,
- "funder_files": 1234,
- "funder_groups": 16648,
- "funder_groups_after_merges": 16648,
- "funder_groups_with_more_than_one_spelling": 1595,
+ "funder_files": 1232,
+ "funder_groups": 16579,
+ "funder_groups_after_merges": 16579,
+ "funder_groups_with_more_than_one_spelling": 1601,
  "funders_by_kind": {
   "business or organisation": 1500,
-  "individual": 13042,
+  "individual": 12973,
   "political committee: PAC": 537,
   "political committee: candidate": 209,
   "political committee: party": 57
  },
- "funders_merged_by_user_ruling": 1234,
- "individual_groups": 14345,
+ "funders_merged_by_user_ruling": 1303,
+ "individual_groups": 14276,
  "individual_groups_with_no_zip_kept_inside_one_committee": 3,
  "individuals_under_100_folded_into_aggregate": 1303,
  "kind_basis": {
-  "IsIndividual flag in Schedule A": 14345,
+  "IsIndividual flag in Schedule A": 14276,
   "name equals a committee registered with the Department of Elections": 339,
   "not flagged as an individual; no committee name or committee words": 1500,
   "words in the donor name": 464
@@ -60,12 +60,12 @@
  "merged_funders_including_a_political_committee_and_an_organisation": 119,
  "months_loaded": 36,
  "organisation_groups": 2303,
- "possible_same_funder_pairs": 501,
+ "possible_same_funder_pairs": 428,
  "possible_same_funder_pairs_by_reason": {
   "one name begins with the other": 25,
-  "same name, different ZIP code": 373,
+  "same name, different ZIP code": 301,
   "similar spelling": 26,
-  "similar spelling (each word close)": 77
+  "similar spelling (each word close)": 76
  },
  "raw_spellings": 20521,
  "report_rows_unparseable": 14,
