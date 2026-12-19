@@ -1,15 +1,16 @@
-// The money web: a few funders in the middle, the members they gave to on either side (Democrats left,
-// Republicans right), one line per pair, thicker for more money. A match of money and seats, never a cause.
+// The money web: every donor in one scrollable list at the centre, every member on rings around it (House outside,
+// Senate inside), and a line for each gift from the donors in view. Lines follow the list as it scrolls.
+// A match of money and seats, never a cause.
 import { h, s, flat, db, get, usd, usdK, pct, plural, cap, num, share, shares, face, mark, partyBar, partyChip, bar, track, fold, link, memberHref, funderHref,
-  title, sourceMoney, sourceVotes, kindsBar, ROLE, type Kid, type Member, type Body, type FunderPage, type View, type Dir } from './v3lib.js';
+  title, sourceMoney, sourceVotes, kindsBar, ROLE, type Kid, type Member, type FunderRow, type FunderPage, type View, type Dir } from './v3lib.js';
 
 interface Gift { m: Member; total: number; gifts: number; first: string; last: string }
 interface FNode { id: string; name: string; kind: string; spellings: number; total: number; toD: number; to: Gift[] }
-interface Edge { f: FNode; m: Member; amt: number }
-const STEPS = [0, 1000, 5000, 10000, 25000, 50000, 100000, 250000];
-const MOST = 10; // funders drawn at once; more than this and the lines stop being readable
-const fresh = () => ({ shown: [] as string[], focus: '', picked: '', parties: new Set(['D', 'R']), bodies: new Set<Body>(['House', 'Senate']), min: 0 });
-let state = fresh();
+interface Gifts { members: string[]; gifts: Record<string, [number, number][]> }
+interface Pair { f: FunderRow; m: Member; amt: number }
+const ROW = 40, HEAD = 48; // heights of a donor row and of the list's search bar, as the stylesheet sets them
+const state = { focus: '', picked: '', last: 'funder' as 'funder' | 'member' };
+let byF: Map<string, Pair[]> | null = null, byM = new Map<string, Pair[]>();
 
 async function node(id: string): Promise<FNode> {
   const f = await get<FunderPage>('funder/' + id);
@@ -17,133 +18,165 @@ async function node(id: string): Promise<FNode> {
     .filter((g): g is Gift => !!g.m).sort((a, b) => b.total - a.total);
   return { id: f.id, name: f.name, kind: f.kind, spellings: f.spellings.length, to, total: to.reduce((a, g) => a + g.total, 0), toD: to.filter(g => g.m.party === 'D').reduce((a, g) => a + g.total, 0) };
 }
-/** A point on the curve from a funder to a member: leaves and arrives level, so lines fan out without crossing the faces. */
-function curve(x1: number, y1: number, x2: number, y2: number): { d: string; at: (t: number) => [number, number] } {
-  const c = (x1 + x2) / 2, b = (t: number, p0: number, p1: number, p2: number, p3: number): number => (1 - t) ** 3 * p0 + 3 * (1 - t) ** 2 * t * p1 + 3 * (1 - t) * t * t * p2 + t ** 3 * p3;
-  return { d: `M${x1} ${y1}C${c} ${y1} ${c} ${y2} ${x2} ${y2}`, at: t => [b(t, x1, c, c, x2), b(t, y1, y1, y2, y2)] };
+/** n points evenly spaced along an ellipse of half-axes a and b, from the top and down the left side first. */
+function ring(n: number, a: number, b: number): [number, number][] {
+  const S = 720, pts: [number, number][] = [], cum = [0];
+  for (let k = 0; k <= S; k++) {
+    const t = -Math.PI / 2 - 2 * Math.PI * k / S;
+    pts.push([a * Math.cos(t), b * Math.sin(t)]);
+    if (k) cum.push(cum[k - 1] + Math.hypot(pts[k][0] - pts[k - 1][0], pts[k][1] - pts[k - 1][1]));
+  }
+  const out: [number, number][] = [];
+  for (let i = 0, k = 0; i < n; i++) {
+    const want = (i + 0.5) * cum[S] / n;
+    while (cum[k + 1] < want) k++;
+    const u = (want - cum[k]) / (cum[k + 1] - cum[k]);
+    out.push([pts[k][0] + u * (pts[k + 1][0] - pts[k][0]), pts[k][1] + u * (pts[k + 1][1] - pts[k][1])]);
+  }
+  return out;
 }
-{ const [x, y] = curve(50, 20, 20, 80).at(0.5); console.assert(Math.abs(x - 35) < 1e-9 && Math.abs(y - 50) < 1e-9, 'curve midpoint'); }
+{ const r = ring(40, 300, 150), gaps = r.map((p, i) => Math.hypot(p[0] - r[(i + 1) % 40][0], p[1] - r[(i + 1) % 40][1]));
+  console.assert(r.length === 40 && r[0][0] < 0 && r[0][1] < -140 && Math.max(...gaps) / Math.min(...gaps) < 1.1, 'ring spacing'); }
+const clamp = (v: number, lo: number, hi: number): number => Math.max(lo, Math.min(hi, v));
+const PARTY_ORDER = (p: string): number => p === 'D' ? 0 : p === 'R' ? 2 : 1; // any other party sits between the two, at the bottom of the ring
 
 export async function web(focusId: string): Promise<View> {
-  if (!state.shown.length) state.shown = db.site.funders.slice(0, 7).map(f => f[0]);
-  if (focusId) {
-    if (!state.shown.includes(focusId)) state.shown = [focusId, ...state.shown].slice(0, MOST);
-    state.focus = focusId; state.picked = '';
-  }
-  const nodes = new Map<string, FNode>();
-  const fetchAll = async (): Promise<void> => { for (const n of await Promise.all(state.shown.filter(id => !nodes.has(id)).map(node))) nodes.set(n.id, n); };
-  await fetchAll();
-  if (!nodes.has(state.focus)) state.focus = state.shown[0];
-
-  const edgesEl = s('svg', { class: 'edges', viewBox: '0 0 100 100', preserveAspectRatio: 'none', 'aria-hidden': 'true' });
-  const pills = h('div', { class: 'pills', 'aria-hidden': 'true' }), empty = h('p', { class: 'empty', hidden: true }, 'No gift from these donors passes the filters. Lower the minimum or add a donor.');
-  const canvas = h('div', { class: 'canvas' }, edgesEl, pills, empty), caption = h('p', { class: 'caption' }), panel = h('aside', { class: 'panel', 'aria-live': 'polite' }), donorList = h('ul', { class: 'donors' });
-  const made = new Map<string, HTMLElement>();
-  let lines = new Map<string, SVGElement[]>();
-  const hot = (key: string, on: boolean): void => { canvas.classList.toggle('hovering', on); for (const l of lines.get(key) || []) l.classList.toggle('hot', on); };
-  const place = (key: string, build: () => HTMLElement, x: number, y: number, cls: string): HTMLElement => {
-    let el = made.get(key);
-    if (!el) { el = build(); el.addEventListener('mouseenter', () => hot(key, true)); el.addEventListener('mouseleave', () => hot(key, false)); made.set(key, el); canvas.append(el); }
-    el.className = cls; el.style.cssText = `left:${x.toFixed(2)}%;top:${y.toFixed(2)}%`; el.dataset.live = '1';
-    return el;
-  };
-  const focusOn = (id: string): void => { state.focus = id; state.picked = ''; history.replaceState(null, '', funderHref(id)); draw(); };
-
-  function draw(): void {
-    const fs = state.shown.map(id => nodes.get(id)).filter((f): f is FNode => !!f), focus = nodes.get(state.focus) || fs[0], min = STEPS[state.min];
-    const all: Edge[] = fs.flatMap(f => f.to.filter(g => state.parties.has(g.m.party) && state.bodies.has(g.m.body) && g.total >= min).map(g => ({ f, m: g.m, amt: g.total })));
-    const sum = new Map<Member, number>(), lead = new Map<Member, number>();
-    for (const e of all) { sum.set(e.m, (sum.get(e.m) || 0) + e.amt); if (e.f === focus) lead.set(e.m, e.amt); }
-    // The focused funder's largest recipients first, then whoever got the most from the rest.
-    const ranked = [...sum.keys()].sort((a, b) => (lead.get(b) || 0) - (lead.get(a) || 0) || sum.get(b)! - sum.get(a)!);
-    const narrow = matchMedia('(max-width: 760px)').matches, per = narrow ? 6 : 9, sides = [ranked.filter(m => m.party === 'D'), ranked.filter(m => m.party !== 'D')];
-    const W = canvas.clientWidth || 820, H = canvas.clientHeight || 700, chip = narrow ? 30 : 100; // chip: half the width of a donor in the middle
-    const at = new Map<Member | FNode, [number, number]>(), size = new Map<Member, number>();
-    for (const el of made.values()) delete el.dataset.live;
-    // Every member the focused donor gave to is drawn. A few get an arc with full labels; more get one labelled
-    // column; more than fit that get packed columns of small faces, largest gifts nearest the donors.
-    const shownOn = sides.map(list => list.slice(0, Math.max(per, list.filter(m => lead.has(m)).length)));
-    shownOn.forEach((top, side) => {
-      const n = top.length, sign = side ? 1 : -1;
-      let spot: (i: number) => [number, number], cls = '', d = 44;
-      if (n <= per) spot = i => { const t = n > 1 ? 2 * i / (n - 1) - 1 : 0, x = narrow ? 12 : 29 - 4 * (1 - t * t); return [side ? 100 - x : x, 50 + 41 * t]; };
-      else if (!narrow && n <= Math.floor(H * 0.9 / 38)) { cls = ' md'; d = 34; spot = i => [side ? 73 : 27, 50 + (i - (n - 1) / 2) * 90 / n]; }
-      else {
-        let p = 32, rows = 1, cols = 1;
-        for (p of [32, 26, 22]) { rows = Math.max(1, Math.floor(H * 0.92 / p)); cols = Math.ceil(n / rows); if (W / 2 - (chip + 40 + (cols - 1) * p) >= p / 2 + 4) break; }
-        rows = Math.ceil(n / cols); cls = ' sm'; d = p - 8;
-        spot = i => [50 + sign * (chip + 40 + Math.floor(i / rows) * p) / W * 100, 50 + (i % rows - (rows - 1) / 2) * p / H * 100];
-      }
-      top.forEach((m, i) => {
-        const xy = spot(i), sub = m.party + ' · ' + (m.body === 'House' ? 'HD ' : 'SD ') + m.district + ' · ' + usdK(sum.get(m)!);
-        at.set(m, xy); size.set(m, cls === ' sm' ? 0 : d);
-        const el = place('m:' + m.id, () => h('button', { type: 'button', onclick: () => { state.picked = state.picked === m.id ? '' : m.id; draw(); } },
-          face(m, { link: false }), h('span', { class: 'nl' }, h('b', null, m.name), h('small', null))), xy[0], xy[1], 'node m s' + side + cls + (state.picked === m.id ? ' on' : ''));
-        el.style.setProperty('--d', d + 'px');
-        el.querySelector('small')!.textContent = sub; el.title = cls === ' sm' ? m.name + ' (' + sub + ')' : '';
-        el.setAttribute('aria-pressed', String(state.picked === m.id));
-      });
-    });
-    fs.forEach((f, j) => {
-      const step = Math.min(13, 74 / Math.max(1, fs.length - 1)), xy: [number, number] = [50, 50 + (j - (fs.length - 1) / 2) * step];
-      at.set(f, xy);
-      place('f:' + f.id, () => h('button', { type: 'button', onclick: () => focusOn(f.id) }, mark(f.name), h('span', { class: 'nl' }, h('b', null, f.name), h('small', null, usdK(f.total)))),
-        xy[0], xy[1], 'node f' + (f === focus && !state.picked ? ' on' : '')).setAttribute('aria-pressed', String(f === focus));
-    });
-    for (const [key, el] of made) if (!el.dataset.live) { el.remove(); made.delete(key); }
-
-    const drawn = all.filter(e => at.has(e.m)), max = Math.max(1, ...drawn.map(e => e.amt)), picked = db.member.get(state.picked);
-    const lit = (e: Edge): boolean => picked && at.has(picked) ? e.m === picked : e.f === focus;
-    lines = new Map();
-    const paths: SVGElement[] = [], tags: HTMLElement[] = [];
-    for (const e of [...drawn].sort((a, b) => Number(lit(a)) - Number(lit(b)))) { // lit lines last, so they sit on top
-      const [x1, y1] = at.get(e.f)!, [x2, y2] = at.get(e.m)!, c = curve(x1, y1, x2, y2);
-      const p = s('path', { d: c.d, class: 'edge' + (lit(e) ? ' on p' + e.m.party : ''), 'vector-effect': 'non-scaling-stroke', style: 'stroke-width:' + (1 + 6 * Math.sqrt(e.amt / max)).toFixed(1) + 'px' });
-      paths.push(p);
-      for (const key of ['m:' + e.m.id, 'f:' + e.f.id]) lines.set(key, [...(lines.get(key) || []), p]);
-      if (lit(e) && (picked || size.get(e.m))) { const inward = x2 < 50 ? 1 : -1; tags.push(h('span', { class: 'pill p' + e.m.party, style: picked ? `left:calc(50% - ${inward * (narrow ? 52 : 122)}px);top:${y1.toFixed(2)}%` : `left:calc(${x2.toFixed(2)}% + ${inward * (size.get(e.m)! / 2 + 30)}px);top:${y2.toFixed(2)}%` }, usdK(e.amt))); }
+  if (!byF) {
+    const g = await get<Gifts>('v3-gifts'), members = g.members.map(id => db.member.get(id));
+    byF = new Map(); byM = new Map();
+    for (const f of db.site.funders) {
+      const pairs = (g.gifts[f[0]] || []).map(([i, amt]) => ({ f, m: members[i], amt })).filter((p): p is Pair => !!p.m);
+      byF.set(f[0], pairs);
+      for (const p of pairs) byM.set(p.m.id, [...(byM.get(p.m.id) || []), p]);
     }
-    edgesEl.replaceChildren(...paths); pills.replaceChildren(...tags);
-    empty.hidden = drawn.length > 0;
-    const got = shownOn.map(top => top.filter(m => lead.has(m)).length), extra = shownOn[0].length + shownOn[1].length - got[0] - got[1];
-    canvas.classList.toggle('many', got[0] + got[1] > 40);
-    caption.textContent = drawn.length ? `Every member ${focus.name} gave to is shown: ${plural(got[0], 'Democrat')} and ${plural(got[1], 'Republican')}`
-      + (state.min || state.parties.size < 2 || state.bodies.size < 2 ? ', within the filters' : '') + (extra ? `. The other ${extra} received the most from the other donors shown.` : '.') : '';
-    donorList.replaceChildren(...fs.map(f => h('li', { class: f === focus ? 'on' : null },
-      h('button', { type: 'button', class: 'pick', onclick: () => focusOn(f.id) }, mark(f.name), h('span', null, f.name), h('span', { class: 'mono' }, usdK(f.total))),
-      fs.length > 1 ? h('button', { type: 'button', class: 'x', 'aria-label': 'Remove ' + f.name, onclick: () => { state.shown = state.shown.filter(id => id !== f.id); if (state.focus === f.id) state.focus = state.shown[0]; draw(); } }, '×') : null)));
-    panel.replaceChildren(...flat(picked && at.has(picked) ? memberPanel(picked, drawn.filter(e => e.m === picked), focusOn, () => { state.picked = ''; draw(); }) : funderPanel(focus)));
+    for (const list of byM.values()) list.sort((a, b) => b.amt - a.amt);
+  }
+  const gifts = byF;
+  if (focusId && gifts.has(focusId)) { state.focus = focusId; state.picked = ''; state.last = 'funder'; }
+  if (!gifts.has(state.focus)) state.focus = db.site.funders[0][0];
+
+  const edgesEl = s('svg', { class: 'edges', 'aria-hidden': 'true' }), search = h('input', { type: 'search', 'aria-label': 'Search donors' }) as HTMLInputElement;
+  const clear = h('button', { type: 'button', class: 'x', 'aria-label': 'Back to all donors', hidden: true }, '×'), ul = h('ul', { class: 'drows' }), none = h('p', { class: 'none', hidden: true }, 'No donor matches.');
+  const list = h('div', { class: 'dlist', role: 'group', 'aria-label': 'Donors, largest first' }, h('div', { class: 'dhead' }, search, clear), ul, none);
+  const status = h('p', { class: 'wstatus', role: 'status' }), panel = h('aside', { class: 'panel' });
+  const canvas = h('div', { class: 'canvas' }, edgesEl, list);
+  let W = 1000, H = 700, wl = 320, hl = 448, live: { f: FunderRow; amt: number; li: HTMLElement }[] = [], rows: typeof live = [], lines = new Map<string, SVGElement[]>(), queued = false;
+  const at = new Map<Member, [number, number]>(), nodes = new Map<Member, HTMLElement>();
+  const hot = (key: string, on: boolean): void => { canvas.classList.toggle('hovering', on); for (const l of lines.get(key) || []) l.classList.toggle('hot', on); };
+  const hover = (el: HTMLElement, key: string): HTMLElement => { el.addEventListener('mouseenter', () => hot(key, true)); el.addEventListener('mouseleave', () => hot(key, false)); return el; };
+  const tip = (m: Member): string => title(m) + ' · ' + m.party + ' · ' + (m.body === 'House' ? 'HD ' : 'SD ') + m.district;
+
+  for (const m of db.site.members) {
+    const el = hover(h('button', { type: 'button', class: 'node p' + m.party, 'aria-label': tip(m), onclick: () => pick(state.picked === m.id && state.last === 'member' ? '' : m.id) }, face(m, { link: false })), 'm:' + m.id);
+    nodes.set(m, el); canvas.append(el);
   }
 
-  const toggle = <T extends string>(set: Set<T>, v: T, text: string, cls = ''): HTMLElement => h('button', { type: 'button', class: 'tog', 'aria-pressed': String(set.has(v)), onclick: (e: Event) => {
-    if (set.has(v) && set.size > 1) set.delete(v); else set.add(v); // never empty: the last one stays on
-    (e.currentTarget as HTMLElement).setAttribute('aria-pressed', String(set.has(v)));
-    draw();
-  } }, cls ? h('i', { class: 'key ' + cls }) : null, text);
-  const minOut = h('output', null, 'any amount');
-  const add = h('input', { type: 'search', list: 'all-funders', placeholder: 'Add a donor by name', 'aria-label': 'Add a donor by name', onchange: async (e: Event) => {
-    const input = e.target as HTMLInputElement, row = db.site.funders.find(f => f[1].toLowerCase() === input.value.trim().toLowerCase());
-    if (!row) return;
-    input.value = '';
-    state.shown = [row[0], ...state.shown.filter(id => id !== row[0])].slice(0, MOST);
-    await fetchAll(); focusOn(row[0]);
-  } });
-  const rail = h('aside', { class: 'rail' },
-    h('h1', { tabindex: -1 }, 'Money web'),
-    h('p', { class: 'lede' }, 'Each line is money a donor gave a member since ' + db.site.period.from.slice(0, 4) + '. Thicker means more.'),
-    h('h2', null, 'Party'), h('div', { class: 'togs' }, toggle(state.parties, 'D', 'Democrats', 'pD'), toggle(state.parties, 'R', 'Republicans', 'pR')),
-    h('h2', null, 'Chamber'), h('div', { class: 'togs' }, toggle<Body>(state.bodies, 'House', 'House'), toggle<Body>(state.bodies, 'Senate', 'Senate')),
-    h('h2', null, 'Smallest gift shown'), h('label', { class: 'range' }, h('span', { class: 'hide' }, 'Smallest gift shown'),
-      h('input', { type: 'range', min: 0, max: STEPS.length - 1, step: 1, value: state.min, oninput: (e: Event) => { state.min = Number((e.target as HTMLInputElement).value); minOut.textContent = state.min ? usdK(STEPS[state.min]) + ' or more' : 'any amount'; draw(); } }), minOut),
-    h('h2', null, 'Donors shown'), donorList, add, h('datalist', { id: 'all-funders' }, db.site.funders.map(f => h('option', { value: f[1] }))),
-    h('p', { class: 'acts' }, h('button', { type: 'button', class: 'btn', onclick: () => { state = fresh(); history.replaceState(null, '', '#/'); dispatchEvent(new HashChangeEvent('hashchange')); } }, 'Reset'),
-      link('#/funders', 'All ' + num(db.site.funders.length) + ' funders')));
-  minOut.textContent = state.min ? usdK(STEPS[state.min]) + ' or more' : 'any amount';
-  draw();
+  /** Place the rings and size the list for the room there is. Runs again whenever the canvas changes size. */
+  function layout(): void {
+    W = canvas.clientWidth || W; H = canvas.clientHeight || H;
+    const perim = (a: number, b: number): number => Math.PI * (3 * (a + b) - Math.sqrt((3 * a + b) * (a + 3 * b)));
+    const house = db.site.members.filter(m => m.body === 'House'), senate = db.site.members.filter(m => m.body !== 'House');
+    const order = (a: Member, b: Member): number => PARTY_ORDER(a.party) - PARTY_ORDER(b.party) || Number(a.district) - Number(b.district);
+    const aO = W / 2 - 36, bO = H / 2 - 34, dH = clamp(2 * perim(aO, bO) / Math.max(1, house.length) - 12, 10, 26), gap = dH + 8; // the House ring is two deep, staggered
+    const aS = aO - gap - dH / 2 - 26, bS = bO - gap - dH / 2 - 22, dS = clamp(perim(aS, bS) / Math.max(1, senate.length) - 12, 12, 34);
+    const put = (m: Member, x: number, y: number, d: number): void => {
+      at.set(m, [W / 2 + x, H / 2 + y]);
+      nodes.get(m)!.style.cssText = `left:${(W / 2 + x).toFixed(1)}px;top:${(H / 2 + y).toFixed(1)}px;--d:${d.toFixed(0)}px`;
+    };
+    const outer = ring(house.length, aO, bO), inner = ring(house.length, aO - gap, bO - gap);
+    house.sort(order).forEach((m, i) => put(m, ...(i % 2 ? inner : outer)[i], dH));
+    ring(senate.length, aS, bS).forEach((p, i) => put(senate.sort(order)[i], ...p, dS));
+    wl = clamp(2 * (aS - dS / 2 - 64), 180, 340);
+    hl = HEAD + ROW * clamp(Math.floor((2 * (bS - dS / 2 - 18) - HEAD) / ROW), 4, 12);
+    list.style.cssText = `width:${wl}px;height:${hl}px`;
+    edgesEl.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    drawEdges();
+  }
+
+  /** The list's rows: every donor, or with a member picked, that member's donors by what each gave them. */
+  function fill(): void {
+    const m = db.member.get(state.picked);
+    rows = (m ? (byM.get(m.id) || []).map(p => ({ f: p.f, amt: p.amt })) : db.site.funders.map(f => ({ f, amt: f[3] }))).map(r => ({ ...r,
+      li: hover(h('li', { 'data-id': r.f[0] }, h('button', { type: 'button', onclick: () => focusOn(r.f[0]) }, mark(r.f[1]), h('span', null, r.f[1]), h('span', { class: 'mono' }, usdK(r.amt)))), 'f:' + r.f[0]) }));
+    ul.replaceChildren(...rows.map(r => r.li));
+    search.value = ''; search.placeholder = m ? 'Search ' + plural(rows.length, 'donor') + ' to ' + m.name : 'Search all ' + num(rows.length) + ' donors';
+    clear.hidden = !m;
+    filter();
+  }
+  function filter(): void {
+    const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    for (const r of rows) r.li.hidden = !words.every(w => r.f[1].toLowerCase().includes(w));
+    live = rows.filter(r => !r.li.hidden);
+    none.hidden = live.length > 0;
+    ul.scrollTop = 0;
+    show();
+  }
+  /** Mark the focused row, optionally bring it into view, and redraw the lines. */
+  function show(reveal = false): void {
+    for (const r of rows) r.li.classList.toggle('on', r.f[0] === state.focus && state.last === 'funder');
+    const i = live.findIndex(r => r.f[0] === state.focus);
+    if (reveal && i >= 0) ul.scrollTop = i * ROW - (hl - HEAD - ROW) / 2;
+    drawEdges();
+  }
+
+  /** One line per gift from the donors now in view. Lit: the focused donor's gifts, or every gift to the picked member. */
+  function drawEdges(): void {
+    queued = false;
+    const top = ul.scrollTop, view = hl - HEAD, y0 = H / 2 - hl / 2 + HEAD, x0 = W / 2 - wl / 2;
+    const first = Math.max(0, Math.floor(top / ROW)), last = Math.min(live.length - 1, Math.ceil((top + view) / ROW) - 1), picked = state.last === 'member' ? db.member.get(state.picked) : undefined;
+    const inView = live.slice(first, last + 1).map((r, k) => ({ f: r.f, y: (first + k) * ROW + ROW / 2 - top }));
+    const fi = live.findIndex(r => r.f[0] === state.focus);
+    if (!picked && fi >= 0 && (fi < first || fi > last)) inView.push({ f: live[fi].f, y: fi * ROW + ROW / 2 - top }); // scrolled away: its lines leave from the list's edge
+    const pairs = inView.flatMap(r => (gifts.get(r.f[0]) || []).map(p => ({ ...p, y: y0 + clamp(r.y, 5, view - 5), lit: picked ? p.m === picked : p.f[0] === state.focus })));
+    const max = Math.max(1, ...pairs.filter(p => p.lit).map(p => p.amt)), got = new Map<Member, number>();
+    lines = new Map();
+    const paths: SVGElement[] = [];
+    for (const p of pairs.sort((a, b) => Number(a.lit) - Number(b.lit))) { // lit lines last, so they sit on top
+      const [x2, y2] = at.get(p.m)!, dir = x2 < W / 2 ? -1 : 1, x1 = dir < 0 ? x0 : x0 + wl, reach = Math.min(90, Math.abs(x2 - x1) * 0.5 + 24);
+      // Leaves the row level, arrives pointing at the centre, so lines fan out around the ring.
+      const el = s('path', { d: `M${x1} ${p.y.toFixed(1)}C${x1 + dir * reach} ${p.y.toFixed(1)} ${(x2 + (W / 2 - x2) * 0.3).toFixed(1)} ${(y2 + (H / 2 - y2) * 0.3).toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}`,
+        class: 'edge' + (p.lit ? ' on p' + p.m.party : ''), style: p.lit ? 'stroke-width:' + (1.5 + 5 * Math.sqrt(p.amt / max)).toFixed(1) + 'px' : null });
+      paths.push(el);
+      for (const key of ['m:' + p.m.id, 'f:' + p.f[0]]) lines.set(key, [...(lines.get(key) || []), el]);
+      if (p.lit && !picked) got.set(p.m, p.amt);
+    }
+    edgesEl.replaceChildren(...paths);
+    for (const [m, el] of nodes) {
+      const amt = got.get(m), on = m.id === state.picked;
+      el.className = 'node p' + m.party + (amt != null || m === picked ? ' got' : '') + (on ? ' on' : '');
+      el.style.setProperty('--s', (amt != null ? 1 + 0.45 * Math.sqrt(amt / max) : m === picked ? 1.45 : 1).toFixed(2));
+      el.dataset.tip = tip(m) + (amt != null ? ' · ' + usdK(amt) : '');
+      el.setAttribute('aria-pressed', String(on));
+    }
+  }
+  const later = (): void => { if (!queued) { queued = true; requestAnimationFrame(drawEdges); } };
+
+  let turn = 0;
+  async function showPanel(): Promise<void> {
+    const mine = ++turn, m = db.member.get(state.picked), f = db.site.funders.find(x => x[0] === state.focus)!;
+    if (state.last === 'member' && m) {
+      status.textContent = plural((byM.get(m.id) || []).length, 'donor') + ' gave to ' + m.name + '. The list shows them, largest first.';
+      panel.replaceChildren(...flat(memberPanel(m, byM.get(m.id) || [], focusOn, () => pick(''))));
+      return;
+    }
+    status.textContent = f[1] + ' gave to ' + plural(f[4], 'member') + '.';
+    const full = await node(f[0]);
+    if (mine === turn) panel.replaceChildren(...flat(funderPanel(full)));
+  }
+  function focusOn(id: string): void { state.focus = id; state.last = 'funder'; history.replaceState(null, '', funderHref(id)); show(); showPanel(); }
+  function pick(id: string): void { state.picked = id; state.last = id ? 'member' : 'funder'; fill(); if (!id) show(true); showPanel(); }
+
+  search.addEventListener('input', filter);
+  clear.addEventListener('click', () => pick(''));
+  ul.addEventListener('scroll', later, { passive: true });
   let seen = '';
-  new ResizeObserver(() => { const now = canvas.clientWidth + 'x' + canvas.clientHeight; if (now !== seen && canvas.clientWidth) { seen = now; draw(); } }).observe(canvas); // the packed columns are laid out in pixels
-  return { title: 'Money web', wide: true, body: h('div', { class: 'web' }, rail,
-    h('section', { class: 'stage', 'aria-label': 'The web of donors and members' }, h('div', { class: 'sides' }, h('span', { class: 'pD' }, 'Democrats'), h('span', null, 'Donors'), h('span', { class: 'pR' }, 'Republicans')), canvas, caption), panel) };
+  new ResizeObserver(() => { const now = canvas.clientWidth + 'x' + canvas.clientHeight; if (now !== seen && canvas.clientWidth) { seen = now; layout(); show(!state.picked); } }).observe(canvas);
+  layout(); fill(); show(true); showPanel();
+  return { title: 'Money web', wide: true, body: h('div', { class: 'web' },
+    h('section', { class: 'stage', 'aria-label': 'Donors and the members they gave to' },
+      h('header', { class: 'whead' }, h('h1', { tabindex: -1 }, 'Money web')), canvas,
+      h('div', { class: 'wkey' }, status, h('span', null, h('i', { class: 'key pD' }), 'Democrat'), h('span', null, h('i', { class: 'key pR' }), 'Republican'), h('span', null, 'Outer ring House, inner ring Senate'),
+        h('span', null, 'A line is money given since ' + db.site.period.from.slice(0, 4) + '; thicker is more'), link('#/funders', 'Donors as a table'))), panel) };
 }
 
 function funderPanel(f: FNode): Kid {
@@ -169,19 +202,17 @@ function funderPanel(f: FNode): Kid {
     sourceMoney(), gaps.length ? sourceVotes() : null];
 }
 
-function memberPanel(m: Member, edges: Edge[], focusOn: (id: string) => void, close: () => void): Kid {
-  const max = Math.max(1, ...edges.map(e => e.amt)), given = edges.reduce((a, e) => a + e.amt, 0);
+function memberPanel(m: Member, gave: Pair[], focusOn: (id: string) => void, close: () => void): Kid {
+  const max = gave[0]?.amt || 1, found = gave.reduce((a, p) => a + p.amt, 0);
+  const rows = gave.map(p => h('li', null, mark(p.f[1]), h('span', { class: 'grow' },
+    h('span', { class: 'line' }, h('button', { type: 'button', class: 'as-link', onclick: () => focusOn(p.f[0]) }, p.f[1]), h('span', { class: 'mono' }, usd(p.amt))), bar(p.amt, max), h('small', null, p.f[2]))));
   return [
     h('header', { class: 'phead' }, face(m, { link: false }), h('div', null, h('h2', null, m.name), h('p', null, ROLE[m.body] + ' · ', partyChip(m))),
-      h('button', { type: 'button', class: 'x', 'aria-label': 'Back to the donor', onclick: close }, '×')),
-    h('p', { class: 'big mono' }, usd(given)),
-    h('p', { class: 'sub' }, 'from the donors shown' + (m.raised ? ', of ' + usd(m.raised) + ' raised since ' + db.site.period.from.slice(0, 4) + ' (' + pct(given / m.raised) + ')' : '')),
-    h('h3', null, 'From the donors shown'),
-    h('ol', { class: 'recips' }, [...edges].sort((a, b) => b.amt - a.amt).map(e => h('li', null, mark(e.f.name), h('span', { class: 'grow' },
-      h('span', { class: 'line' }, h('button', { type: 'button', class: 'as-link', onclick: () => focusOn(e.f.id) }, e.f.name), h('span', { class: 'mono' }, usd(e.amt))), bar(e.amt, max))))),
-    m.kinds && m.raised ? [h('h3', null, 'Where all their money came from'),
-      kindsBar(m.kinds, m.raised)] : null,
-    m.top.length ? [h('h3', null, 'Largest funders overall'), h('ol', { class: 'plain' }, m.top.map(([id, name, total]) => h('li', { class: 'line' }, link(funderHref(id), name), h('span', { class: 'mono' }, usd(total)))))] : null,
+      h('button', { type: 'button', class: 'x', 'aria-label': 'Back to all donors', onclick: close }, '×')),
+    h('p', { class: 'big mono' }, m.raised == null ? usd(found) : usd(m.raised)),
+    h('p', { class: 'sub' }, m.raised == null ? 'from the donors we matched; no campaign committee total found' : 'raised since ' + db.site.period.from.slice(0, 4) + '; ' + plural(gave.length, 'donor') + ' listed here'),
+    m.kinds && m.raised ? kindsBar(m.kinds, m.raised) : null,
+    gave.length ? [h('h3', null, 'Donors ', h('span', { class: 'count' }, gave.length)), h('ol', { class: 'recips' }, fold(rows, 8, 'donors'))] : h('p', { class: 'sub' }, 'No donor matched to this member.'),
     h('p', null, h('a', { class: 'btn primary', href: memberHref(m) }, 'Open ' + m.name.split(' ')[0] + '\'s record')),
     sourceMoney()];
 }

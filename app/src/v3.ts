@@ -152,7 +152,7 @@ async function member(id: string, tab: string): Promise<View> {
     return [
       box(h('b', null, 'Votes cast, day by day'), calendar(days), h('p', { class: 'sub' }, 'Every recorded vote: subcommittee, committee and floor.')),
       leanings.length ? box(h('b', null, 'Which way they lean'), h('p', { class: 'sub' }, 'Each line gathers votes from many topics that push the same way. The dot is ' + m.name.split(' ')[0] + '. The ticks are the median ',
-        h('i', { class: 'key pD' }), 'Democrat and ', h('i', { class: 'key pR' }), 'Republican in the ' + m.body + '.'), h('ul', { class: 'leanings two' }, leanings)) : null,
+        h('i', { class: 'key tick pD' }), 'Democrat and ', h('i', { class: 'key tick pR' }), 'Republican in the ' + m.body + '.'), h('ul', { class: 'leanings two' }, leanings)) : null,
       topicRows.length ? box([h('b', null, 'Topics voted on ', h('span', { class: 'count' }, topicRows.length)), filterBox('Find a topic', () => topicRows)], h('ul', { class: 'list tight' }, fold(topicRows, 8, 'topics'))) : null,
       sourceVotes(), sourceTopics()];
   };

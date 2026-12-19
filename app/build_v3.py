@@ -4,9 +4,10 @@ Writes, under static/data/:
   v3-bills.json         one row per bill: number, title, outcome, chief patron, topics, final tallies
   v3/bill/<HB1>.json    one bill: summary, chief patron, every history line, every roll call with each member's vote
   v3-days.json          per member, per day: votes cast and votes missed (every stage)
+  v3-gifts.json         every donor-to-member total, for the money web (summed from static/data/funder/*.json)
 Not here: co-patrons (Sponsors.csv has not been downloaded) and bill text.
 Run: python3 -I app/build_v3.py   (after build_db.py; the site also reads what build_v2.py writes)"""
-import csv, html, json, os, re, sqlite3, sys
+import csv, glob, html, json, os, re, sqlite3, sys
 from collections import defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I leaves the script's folder off the path
@@ -92,6 +93,18 @@ def build():
     return bills, index, {m: sorted([d, c, x] for d, (c, x) in ds.items() if d) for m, ds in days.items()}
 
 
+def gifts():
+    """{members: [member id], gifts: {funder id: [[index into members, dollars], ...] largest first}} for members of this session."""
+    members = [m['id'] for m in json.load(open(os.path.join(D, 'members.json'), encoding='utf-8'))]
+    index, out = {m: i for i, m in enumerate(members)}, {}
+    for path in glob.glob(os.path.join(D, 'funder', '*.json')):
+        f = json.load(open(path, encoding='utf-8'))
+        to = sorted(([index[g['member_id']], round(g['total'])] for g in f['gave_to'] if g['member_id'] in index), key=lambda e: -e[1])
+        if to:
+            out[f['id']] = to
+    return {'members': members, 'gifts': out}
+
+
 if __name__ == '__main__':
     assert iso('2/3/2026') == '2026-02-03' and iso('') == '' and key('HB0019') == key('HB 19') == 'HB19'
     assert plain("<p class=sumtext><b>Minimum&nbsp;wage.</b>  Raises it.</p>") == 'Minimum wage. Raises it.'
@@ -103,8 +116,11 @@ if __name__ == '__main__':
     os.makedirs(os.path.join(D, 'v3', 'bill'), exist_ok=True)
     for k, b in bills.items():
         json.dump({f: v for f, v in b.items() if f != 'id'}, open(os.path.join(D, 'v3', 'bill', k + '.json'), 'w', encoding='utf-8'), separators=(',', ':'))
-    for name, data in (('v3-bills.json', index), ('v3-days.json', days)):
+    web = gifts()
+    assert all(t > 0 for to in web['gifts'].values() for _, t in to[:1])
+    for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web)):
         json.dump(data, open(os.path.join(D, name), 'w', encoding='utf-8'), separators=(',', ':'))
         print(name, os.path.getsize(os.path.join(D, name)), 'bytes')
     print(len(bills), 'bills;', sum(1 for b in bills.values() if b['patron'] and b['patron']['id']), 'with a chief patron matched;',
-          sum(1 for b in bills.values() if b['summary']), 'with a summary;', sum(len(b['rolls']) for b in bills.values()), 'roll calls')
+          sum(1 for b in bills.values() if b['summary']), 'with a summary;', sum(len(b['rolls']) for b in bills.values()), 'roll calls;',
+          len(web['gifts']), 'donors,', sum(len(to) for to in web['gifts'].values()), 'donor-member pairs')
