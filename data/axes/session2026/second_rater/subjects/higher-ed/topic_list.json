@@ -1,0 +1,88 @@
+{
+ "topics": [
+  {
+   "id": "higher-ed-01",
+   "question": "How much public colleges may raise tuition and mandatory fees for Virginia students",
+   "end_a": "Caps, freezes or fixes the tuition or mandatory fees a public institution may charge Virginia students",
+   "end_b": "Removes or loosens limits on the tuition or mandatory fees a public institution may charge Virginia students",
+   "scope": "In: freezes, percentage caps on fee increases, and guaranteed fixed rates for a student's years of enrollment. Out: who qualifies for the in-state rate, and scholarships or waivers for particular students."
+  },
+  {
+   "id": "higher-ed-02",
+   "question": "Who qualifies for in-state tuition at public colleges",
+   "end_a": "Narrows the groups of students eligible for in-state tuition or adds conditions to qualify",
+   "end_b": "Adds groups of students eligible for in-state tuition or removes conditions to qualify",
+   "scope": "In: changes to who is charged the in-state rate (for example children of service members, citizens of federally recognized tribes). Out: the level of tuition itself, and tuition waivers or grants."
+  },
+  {
+   "id": "higher-ed-03",
+   "question": "Which students qualify for existing state tuition aid, grants and waivers",
+   "end_a": "Narrows eligibility or adds conditions a student must meet to receive an existing state grant, scholarship or tuition waiver",
+   "end_b": "Extends eligibility or removes conditions a student must meet to receive an existing state grant, scholarship or tuition waiver",
+   "scope": "In: changes to the student-side eligibility rules of programs that already exist (Selective Service registration, military survivors and dependents, foster care and adoption grants, students with intellectual disabilities). Out: creating a new program, and which institutions take part."
+  },
+  {
+   "id": "higher-ed-04",
+   "question": "Whether the state creates new scholarship and loan-forgiveness programs for college students",
+   "end_a": "Establishes a new state scholarship, grant or loan-for-service program, or enlarges the money set aside for one",
+   "end_b": "Ends, phases out or shrinks a state scholarship, grant or loan-for-service program",
+   "scope": "In: bills that set up or close a program or fund paying students' college costs, including scholarships paid from the prepaid tuition plan surplus. Out: eligibility adjustments inside an existing program, and consolidation that only moves a program from regulation into the Code."
+  },
+  {
+   "id": "higher-ed-05",
+   "question": "Whether state higher-education money may go to private and out-of-state institutions",
+   "end_a": "Limits state grants and student aid to Virginia public institutions or removes other institutions from eligibility",
+   "end_b": "Adds private or out-of-state institutions to those that may receive state grants or at which state student aid may be used",
+   "scope": "In: which institutions are eligible for Tuition Assistance Grants, workforce credential grants, facility grants and scholarship use outside the Commonwealth. Out: which students qualify, and aid at public institutions."
+  },
+  {
+   "id": "higher-ed-06",
+   "question": "Whether faculty, staff and students hold voting seats on public college governing boards",
+   "end_a": "Requires governing boards to include faculty, staff or student members with a vote",
+   "end_b": "Removes voting faculty, staff or student seats or limits such representatives to a nonvoting, advisory role",
+   "scope": "In: voting or nonvoting status and selection of faculty, staff and student board members. Out: the Governor's appointments and their confirmation, and the boards of regional centers or a single institution."
+  },
+  {
+   "id": "higher-ed-07",
+   "question": "How much the General Assembly, as against the Governor, controls who sits on public college governing boards",
+   "end_a": "Adds limits on the Governor's board appointees: makes a legislative committee's rejection final, ends sitting members' terms, or adds confirmation or nomination steps",
+   "end_b": "Removes limits on the Governor's board appointees or reduces the General Assembly's role in confirming them",
+   "scope": "In: appointment, nomination, confirmation and removal rules for gubernatorial appointees to governing boards and to the State Council, and who directs an institution's legal counsel. Out: faculty, staff and student seats; board size changes at regional centers."
+  },
+  {
+   "id": "higher-ed-08",
+   "question": "Whether school and college sports teams are designated by biological sex",
+   "end_a": "Requires athletic teams to be designated by biological sex and prohibits students whose biological sex is male from teams designated for females",
+   "end_b": "Removes or prohibits requirements that team participation be determined by biological sex",
+   "scope": "In: team designation rules, sex verification forms and the related causes of action, at public schools and public colleges. Out: other student-athlete matters such as name, image and likeness or biometric data."
+  },
+  {
+   "id": "higher-ed-09",
+   "question": "Whether public colleges must limit the share of out-of-state students they admit",
+   "end_a": "Sets or lowers a cap on the percentage of non-Virginia students in an entering class",
+   "end_b": "Removes or raises a cap on the percentage of non-Virginia students in an entering class",
+   "scope": "In: enrollment caps or quotas by residency. Out: reporting of enrollment data by residency without a cap, and tuition rules."
+  },
+  {
+   "id": "higher-ed-10",
+   "question": "How far a public college may restrict when, where and how students speak on campus",
+   "end_a": "Adds limits on the time, place and manner restrictions a public institution may place on student speech, or requires it to justify them",
+   "end_b": "Removes such limits or adds authority for a public institution to restrict the time, place and manner of student speech",
+   "scope": "In: rules on campus speech and assembly restrictions and reports justifying them. Out: religious accommodation and classroom displays."
+  },
+  {
+   "id": "higher-ed-12",
+   "question": "How much college credit public high school students can earn before they graduate",
+   "end_a": "Requires schools and colleges to offer more routes for high school students to earn college credit or an associate degree",
+   "end_b": "Removes or narrows the routes by which high school students may earn college credit or an associate degree",
+   "scope": "In: dual enrollment, concurrent enrollment and associate-degree-in-high-school programs. Out: financial aid applications and transition services for students with disabilities."
+  },
+  {
+   "id": "k12-06",
+   "question": "Religious displays in public school classrooms",
+   "end_a": "Requires or permits religious texts to be displayed in public school classrooms",
+   "end_b": "Prohibits or removes religious displays in public school classrooms",
+   "scope": "In: display of religious texts such as the Ten Commandments in public schools and colleges. Out: volunteer counselling programs; curriculum content."
+  }
+ ]
+}

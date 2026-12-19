@@ -1,0 +1,102 @@
+{
+ "topics": [
+  {
+   "id": "alcohol-cannabis-gaming-01",
+   "question": "Whether marijuana may be sold at retail to adults",
+   "end_a": "Prohibits, delays or narrows licensed retail sales of marijuana",
+   "end_b": "Authorizes licensed retail sales of marijuana or moves the start date earlier",
+   "scope": "In: bills that create, block, delay or speed up a licensed adult retail marijuana market, including its licences and taxes. Out: medical cannabis, hemp, and penalties for unlicensed sales."
+  },
+  {
+   "id": "alcohol-cannabis-gaming-02",
+   "question": "Penalties for marijuana violations and for underage possession of alcohol or marijuana",
+   "end_a": "Raises penalties or adds enforcement powers for these violations",
+   "end_b": "Lowers penalties or removes enforcement powers for these violations",
+   "scope": "In: size and kind of penalty for illegal marijuana sales or for underage possession or use of alcohol or marijuana, and agency powers to act against unlicensed sellers. Out: police stop, search and evidence rules; penalties on gambling or alcohol licensees."
+  },
+  {
+   "id": "alcohol-cannabis-gaming-03",
+   "question": "When suspected marijuana use or possession allows a police stop, a search, or field-test evidence",
+   "end_a": "Expands the grounds for a stop or search, or the use of field-test evidence, in marijuana cases",
+   "end_b": "Limits the grounds for a stop or search, or the use of field-test evidence, in marijuana cases",
+   "scope": "In: odor of marijuana as a basis for a stop or search, whether visible possession is probable cause, officer testimony on field tests. Out: the size of the penalty itself."
+  },
+  {
+   "id": "alcohol-cannabis-gaming-04",
+   "question": "Where and how patients may receive or use medical cannabis",
+   "end_a": "Limits the places or ways patients may receive or use medical cannabis",
+   "end_b": "Expands the places or ways patients may receive or use medical cannabis",
+   "scope": "In: use in medical care facilities, delivery and dispensing locations, administration to terminally ill patients. Out: adult retail sales; label content alone."
+  },
+  {
+   "id": "alcohol-cannabis-gaming-05",
+   "question": "Which businesses, places and events may be licensed to sell or serve alcohol",
+   "end_a": "Removes or narrows licence types, locations or events at which alcohol may be sold or served",
+   "end_b": "Adds or widens licence types, locations or events at which alcohol may be sold or served",
+   "scope": "In: new or widened licences and privileges (outdoor refreshment areas, golf courses, winery and distillery sales at events and markets, special event and caterer licences, tastings at state stores). Out: food-sales ratios, supplier sponsorship rules, taxes, penalties on licensees."
+  },
+  {
+   "id": "alcohol-cannabis-gaming-06",
+   "question": "How much food a restaurant must sell to hold a liquor licence",
+   "end_a": "Raises the required share of food sales, or adds licensees subject to it",
+   "end_b": "Lowers the required share of food sales, or exempts licensees from it",
+   "scope": "In: the food-to-beverage ratio and monthly food-sales minimums for mixed beverage and other retail licensees. Out: which venues can get a licence at all."
+  },
+  {
+   "id": "alcohol-cannabis-gaming-07",
+   "question": "What alcohol manufacturers and wholesalers may give to retailers and event hosts",
+   "end_a": "Limits or prohibits sponsorships, gifts or support from manufacturers and wholesalers",
+   "end_b": "Allows more sponsorships, gifts or support from manufacturers and wholesalers",
+   "scope": "In: sponsorship, donations, equipment, staff or items of value passing from a manufacturer, bottler, importer or wholesaler to a retailer, nonprofit or event licensee. Out: who may hold a licence or where alcohol may be sold."
+  },
+  {
+   "id": "alcohol-cannabis-gaming-08",
+   "question": "Penalties and licence loss for alcohol licensees that break the rules or pay taxes late",
+   "end_a": "Raises penalties, or shortens the time before a licence is suspended or revoked",
+   "end_b": "Lowers or caps penalties, lengthens grace periods, or requires reinstatement of a licence",
+   "scope": "In: civil penalties, suspension, revocation and reinstatement of alcohol licences. Out: penalties on individuals (underage possession, open containers); gambling permits."
+  },
+  {
+   "id": "alcohol-cannabis-gaming-09",
+   "question": "Which forms of gambling are legal and where",
+   "end_a": "Prohibits or narrows a form of gambling, or the places where it may be offered",
+   "end_b": "Authorizes a new form of gambling, or adds places where it may be offered",
+   "scope": "In: skill game machines, internet casino gaming, online sweepstakes games, bets on in-state college sports, fantasy contests, localities eligible for a casino. Out: charitable gaming; rules on advertising, payment or age within a form that is already legal."
+  },
+  {
+   "id": "alcohol-cannabis-gaming-10",
+   "question": "Whether one state agency regulates all gambling",
+   "end_a": "Consolidates regulation of legal gambling under a single commission",
+   "end_b": "Keeps or divides regulation of gambling among separate agencies",
+   "scope": "In: creating or abolishing a gaming commission and moving oversight of gambling between agencies. Out: adding members to advisory committees; technical wording changes."
+  },
+  {
+   "id": "alcohol-cannabis-gaming-11",
+   "question": "Limits on how gambling is advertised, paid for, and who may play",
+   "end_a": "Adds limits on gambling advertising, payment methods or minimum age",
+   "end_b": "Removes limits on gambling advertising, payment methods or minimum age",
+   "scope": "In: restrictions on operators aimed at players: advertising and marketing, credit-card funding, age verification and minimum age. Out: whether a form of gambling is legal at all; taxes; winner privacy."
+  },
+  {
+   "id": "alcohol-cannabis-gaming-12",
+   "question": "Which organizations may run charitable games and which games they may run",
+   "end_a": "Narrows who may conduct charitable gaming, or the games, locations or play allowed",
+   "end_b": "Adds organizations that may conduct charitable gaming, or games, locations or play allowed",
+   "scope": "In: eligibility to hold charitable gaming (bingo, raffles and drawings, poker), and limits on where and how such games are played. Out: how receipts must be spent; commercial gambling."
+  },
+  {
+   "id": "alcohol-cannabis-gaming-13",
+   "question": "How much of its charitable gaming receipts an organization may keep for its own expenses",
+   "end_a": "Lowers the share of receipts an organization may use for its own expenses, or removes permitted uses",
+   "end_b": "Raises the share of receipts an organization may use for its own expenses, or adds permitted uses",
+   "scope": "In: the predetermined percentage of charitable or electronic gaming receipts and the purposes it may be spent on. Out: who may hold a permit or which games are allowed."
+  },
+  {
+   "id": "alcohol-cannabis-gaming-14",
+   "question": "Requirements and taxes placed on sellers of tobacco and nicotine vapor products",
+   "end_a": "Adds taxes, permits or certification requirements for selling these products, or moves deadlines earlier",
+   "end_b": "Removes taxes, permits or certification requirements for selling these products, or moves deadlines later",
+   "scope": "In: local or state taxes on nicotine vapor products, retailer permitting, manufacturer certification deadlines. Out: where a civil penalty is deposited; kratom; hemp."
+  }
+ ]
+}

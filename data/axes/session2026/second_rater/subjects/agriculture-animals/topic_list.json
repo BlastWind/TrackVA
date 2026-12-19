@@ -1,0 +1,116 @@
+{
+ "topics": [
+  {
+   "id": "agriculture-animals-01",
+   "question": "How much menhaden the reduction fishery may take from the Chesapeake Bay",
+   "end_a": "Prohibits, caps, spreads out or adds monitoring to menhaden reduction fishing in the Bay",
+   "end_b": "Removes or raises limits on menhaden reduction fishing in the Bay, or removes monitoring",
+   "scope": "In: harvest limits, closures, quota periods and observer requirements for the menhaden reduction fishery in the Bay. Out: research funds and studies, and membership in the interstate fisheries compact."
+  },
+  {
+   "id": "agriculture-animals-02",
+   "question": "What gear and methods commercial fishers may use in tidal waters",
+   "end_a": "Prohibits a fishing method or requires added devices on commercial gear",
+   "end_b": "Allows a fishing method or removes a device requirement on commercial gear",
+   "scope": "In: bans on a commercial method (such as electrofishing) and required gear changes (such as bycatch reduction devices on crab pots). Out: menhaden harvest limits, tag and marking paperwork, marketing programs."
+  },
+  {
+   "id": "agriculture-animals-03",
+   "question": "When and where hunters may use dogs",
+   "end_a": "Adds permits, landowner-permission rules, closed periods or penalties for hunting with dogs",
+   "end_b": "Removes permits, permission rules, closed periods or penalties for hunting with dogs",
+   "scope": "In: rules on releasing or hunting with dogs, including where they may be released and when. Out: hunting rules that do not concern dogs, and dangerous-dog or pet rules."
+  },
+  {
+   "id": "agriculture-animals-04",
+   "question": "Which acts toward dogs and cats are crimes and what follows a conviction",
+   "end_a": "Adds offenses, raises penalties or adds consequences after conviction for acts toward companion animals",
+   "end_b": "Removes offenses, lowers penalties or removes consequences after conviction for acts toward companion animals",
+   "scope": "In: new or changed crimes against companion animals (killing, devocalization) and post-conviction measures such as a public list. Out: pet shop sales, dangerous-dog procedure, captive wildlife, sterilization funding."
+  },
+  {
+   "id": "agriculture-animals-05",
+   "question": "Which dogs and other animals pet shops may sell",
+   "end_a": "Prohibits or restricts pet shop sales, or lets localities restrict them",
+   "end_b": "Removes restrictions on pet shop sales, or bars localities from restricting them",
+   "scope": "In: state bans on selling certain animals in pet shops and local authority to regulate pet shop sales. Out: cruelty offenses and shelter or sterilization programs."
+  },
+  {
+   "id": "agriculture-animals-06",
+   "question": "Which home- or farm-made foods may be sold without state inspection",
+   "end_a": "Requires inspection or permits for more home- or farm-made food sales",
+   "end_b": "Exempts more home- or farm-made food sales from inspection or permits",
+   "scope": "In: inspection and permit exemptions for food made in a private home or on a farm, including where and how it may be sold and sales caps. Out: caterers, restaurants, food labelling of manufactured products."
+  },
+  {
+   "id": "agriculture-animals-07",
+   "question": "How much preference Virginia-grown food gets in government purchasing",
+   "end_a": "Requires or expands a purchasing preference or target for Virginia-grown food",
+   "end_b": "Removes or narrows a purchasing preference or target for Virginia-grown food",
+   "scope": "In: procurement preferences, price-match rights and purchase targets for local farm products bought by state agencies, public bodies and school nutrition programs. Out: task forces and studies on farm-to-school programs."
+  },
+  {
+   "id": "agriculture-animals-09",
+   "question": "How strictly the sale and planting of invasive plants and noxious weeds is regulated",
+   "end_a": "Widens which plants can be designated or raises the penalty for violations",
+   "end_b": "Narrows which plants can be designated or lowers the penalty for violations",
+   "scope": "In: the definition of noxious weed, and notice duties and penalties for selling or installing listed invasive plants. Out: who may apply herbicides to control such plants."
+  },
+  {
+   "id": "agriculture-animals-10",
+   "question": "Which building and fire code rules apply to agritourism structures",
+   "end_a": "Applies more building or fire code requirements to structures used for agritourism",
+   "end_b": "Exempts structures used for agritourism from building or fire code requirements, or lengthens how long temporary ones may stay",
+   "scope": "In: building code and fire code treatment of barns, tents and other structures used for agritourism events. Out: food sales and zoning."
+  },
+  {
+   "id": "agriculture-animals-11",
+   "question": "How much state farm support is set aside for small farms",
+   "end_a": "Creates or reserves programs, offices or shares of funding for small farms",
+   "end_b": "Removes or reduces programs, offices or shares of funding reserved for small farms",
+   "scope": "In: funding shares, offices and funds that by law go to small farms. Out: programs open to farms of any size, recognition programs, planning reports."
+  },
+  {
+   "id": "agriculture-animals-12",
+   "question": "Whether farm workers are covered by the state minimum wage",
+   "end_a": "Removes exemptions so that farm workers and temporary foreign workers are covered by the minimum wage",
+   "end_b": "Adds or keeps exemptions so that farm workers and temporary foreign workers are not covered by the minimum wage",
+   "scope": "In: minimum wage exemptions for farm laborers and temporary foreign agricultural workers. Out: other farm workforce programs."
+  },
+  {
+   "id": "agriculture-animals-13",
+   "question": "Who is barred from holding an interest in agricultural land as a foreign adversary",
+   "end_a": "Widens the entities or the kinds of interest covered by the prohibition",
+   "end_b": "Narrows the entities or the kinds of interest covered by the prohibition",
+   "scope": "In: the definition of foreign adversary and of an interest in agricultural land for the ownership prohibition. Out: agricultural and forestal district rules."
+  },
+  {
+   "id": "agriculture-animals-15",
+   "question": "How food containing manufactured protein must be labelled when sold as meat",
+   "end_a": "Requires qualifying terms on labels or prohibits sale of such products labelled as meat",
+   "end_b": "Removes labelling requirements or sale prohibitions for such products",
+   "scope": "In: labelling and sale rules for manufactured-protein products identified as meat or poultry. Out: origin certification labels for seafood."
+  },
+  {
+   "id": "agriculture-animals-16",
+   "question": "Whether sewage sludge containing PFAS may be distributed or applied to land",
+   "end_a": "Prohibits or adds testing and notice requirements for sludge containing PFAS",
+   "end_b": "Allows or exempts distribution or land application of sludge containing PFAS",
+   "scope": "In: PFAS limits, written statements and penalties for sewage sludge that is distributed or land applied, and exemptions from them. Out: other fertilizer rules."
+  },
+  {
+   "id": "business-consumer-01",
+   "question": "What manufacturers must supply so that owners and independent shops can repair equipment",
+   "end_a": "Requires manufacturers to make parts, tools, documentation and lock-reset means available to owners and independent repairers",
+   "end_b": "Removes or narrows a requirement that manufacturers make parts, tools and documentation available",
+   "scope": "In: repair-access duties on makers of farm, digital or other equipment. Out: warranties and service contracts."
+  },
+  {
+   "id": "environment-16",
+   "question": "Restrictions on the sale and use of pesticides",
+   "end_a": "Prohibits pesticides or adds certification requirements for those who apply them",
+   "end_b": "Lifts pesticide prohibitions or exempts more applicators from certification",
+   "scope": "In: bans on named pesticides, who must be certified to apply pesticides. Out: geoengineering, invasive plant duties that do not change pesticide rules."
+  }
+ ]
+}

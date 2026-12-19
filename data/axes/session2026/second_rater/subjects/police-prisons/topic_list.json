@@ -1,0 +1,109 @@
+{
+ "topics": [
+  {
+   "id": "civil-rights-01",
+   "question": "How far state and local agencies may assist federal immigration enforcement",
+   "end_a": "Prohibits or limits state and local agencies and officers from assisting federal immigration enforcement, entering enforcement agreements, asking about immigration status, or notifying federal authorities of a release from custody",
+   "end_b": "Permits or requires state and local agencies and officers to assist federal immigration enforcement, enter enforcement agreements, or notify federal authorities",
+   "scope": "In: agreements with federal immigration authorities, officer assistance, status inquiries, release notifications, data collection on such activity. Out: rules about specific places such as schools or courthouses (next topic)."
+  },
+  {
+   "id": "k12-18",
+   "question": "Law-enforcement officers stationed in schools",
+   "end_a": "Requires or adds police or school resource officers in schools",
+   "end_b": "Removes or limits police or school resource officers in schools",
+   "scope": "In: requirements to employ school resource officers, authority to create school police. Out: training content for security officers; panic alarms; threat assessment teams; immigration enforcement."
+  },
+  {
+   "id": "police-prisons-02",
+   "question": "Whether law-enforcement officers may cover their faces or must show identification on duty",
+   "end_a": "Prohibits officers from wearing facial coverings or requires them to display identification, with penalties",
+   "end_b": "Permits officers to wear facial coverings or removes identification requirements",
+   "scope": "In: bans on facial coverings and visible-identification rules for officers. Out: uniform or equipment rules of other kinds."
+  },
+  {
+   "id": "police-prisons-03",
+   "question": "Where and how cameras may be used to enforce traffic laws",
+   "end_a": "Adds locations, violation types or personnel for camera-based traffic enforcement",
+   "end_b": "Removes locations or adds conditions that limit when a camera-based ticket is valid",
+   "scope": "In: photo speed, stop-sign, pedestrian-crossing and signal cameras: where allowed, who may certify violations, operating conditions. Out: officers enforcing federal traffic rules in person."
+  },
+  {
+   "id": "police-prisons-04",
+   "question": "Rules on law-enforcement use of artificial intelligence",
+   "end_a": "Requires policies, training, public inventories or disclosure when law enforcement uses artificial intelligence",
+   "end_b": "Removes or narrows such requirements on law-enforcement use of artificial intelligence",
+   "scope": "In: model policies, inventories, disclosure in police reports, enforcement suits about police AI. Out: AI rules for other public bodies; the forensic-laboratory parts of the same bills."
+  },
+  {
+   "id": "police-prisons-05",
+   "question": "When government may fly drones without a search warrant",
+   "end_a": "Requires a search warrant in more situations before a public body uses an unmanned aircraft",
+   "end_b": "Adds exceptions that allow a public body to use an unmanned aircraft without a search warrant",
+   "scope": "In: the warrant requirement for unmanned aircraft and its exceptions, for police or other agencies. Out: private drone use."
+  },
+  {
+   "id": "police-prisons-06",
+   "question": "Grounds on which an officer may stop or search a vehicle",
+   "end_a": "Adds offenses or observations for which an officer may stop or search a vehicle",
+   "end_b": "Removes offenses or observations for which an officer may stop or search a vehicle",
+   "scope": "In: stops for equipment, registration or inspection violations; odor of marijuana as grounds for a stop or search; exclusion of evidence from such stops. Out: camera enforcement."
+  },
+  {
+   "id": "police-prisons-07",
+   "question": "Visiting rights in state prisons",
+   "end_a": "Requires prisons to allow longer or more visits, or limits when visits may be suspended",
+   "end_b": "Allows prisons to shorten, reduce or suspend visits in more circumstances",
+   "scope": "In: visit length, extra visits for certain visitors, suspension and appeal rules in state correctional facilities. Out: attorney visits (separate topic)."
+  },
+  {
+   "id": "police-prisons-08",
+   "question": "Access to lawyers for people held in jails",
+   "end_a": "Requires jails to meet added standards for confidential visits and communication between inmates and attorneys",
+   "end_b": "Removes or lowers such standards for attorney access in jails",
+   "scope": "In: standards for attorney visits and attorney communication in local, regional and community facilities. Out: family visitation; courthouse security screening."
+  },
+  {
+   "id": "police-prisons-09",
+   "question": "Use of isolated confinement in prisons and juvenile facilities",
+   "end_a": "Prohibits or limits holding a person alone in a cell or room, or adds reviews before and during it",
+   "end_b": "Allows isolated confinement in more circumstances or removes reviews",
+   "scope": "In: isolated confinement and restorative housing for adults; room or cell confinement of committed juveniles. Out: other conditions of confinement."
+  },
+  {
+   "id": "police-prisons-10",
+   "question": "Education and work programs required in prisons and detention homes",
+   "end_a": "Requires more education, training or program hours for people in custody, or more teachers",
+   "end_b": "Reduces or removes requirements for education, training or program hours in custody",
+   "scope": "In: required education or vocational completion, program placement deadlines and hours, literacy instruction, teacher staffing in detention homes. Out: substance-use treatment grants; task forces alone."
+  },
+  {
+   "id": "police-prisons-11",
+   "question": "Outside reporting on and oversight of prisons and jails",
+   "end_a": "Adds reporting duties, outside investigation or penalties for not reporting by prisons and jails",
+   "end_b": "Removes reporting duties or outside oversight of prisons and jails",
+   "scope": "In: required reports on deaths and on pregnant inmates, funding penalties for not reporting, who investigates deaths, who supervises the jail board. Out: study work groups; police oversight."
+  },
+  {
+   "id": "police-prisons-12",
+   "question": "Job protections for officers and police chiefs facing discipline or removal",
+   "end_a": "Adds hearings, review or cause requirements before an officer or chief may be disciplined or removed",
+   "end_b": "Removes such requirements, allowing discipline or removal with fewer steps",
+   "scope": "In: review of impeachment-evidence designations with a bar on discipline based on them; just-cause removal of police chiefs. Out: civilian oversight bodies; pay and benefits."
+  },
+  {
+   "id": "police-prisons-13",
+   "question": "Pay and benefits for law-enforcement officers and deputies",
+   "end_a": "Raises pay or extends retirement, disability or death benefits to more officers or their families",
+   "end_b": "Lowers pay or narrows eligibility for such benefits",
+   "scope": "In: salary, Line of Duty Act eligibility, retirement-system membership, return to work with pension, spousal wage replacement. Out: service-weapon purchase, toll exemptions."
+  },
+  {
+   "id": "police-prisons-15",
+   "question": "Which older prisoners may ask for conditional release",
+   "end_a": "Adds offenses that bar a prisoner from petitioning for geriatric conditional release",
+   "end_b": "Removes offenses from that bar or lowers the age or time-served conditions",
+   "scope": "In: eligibility for geriatric conditional release by the Parole Board. Out: earned sentence credits and other release mechanisms."
+  }
+ ]
+}

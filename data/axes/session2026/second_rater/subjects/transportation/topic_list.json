@@ -1,0 +1,165 @@
+{
+ "topics": [
+  {
+   "id": "taxes-21",
+   "question": "Regional taxes and fees to fund transportation and transit",
+   "end_a": "Imposes or raises regional sales taxes, delivery fees or other regional charges dedicated to transportation",
+   "end_b": "Removes or lowers regional sales taxes, delivery fees or other regional charges dedicated to transportation",
+   "scope": "In: taxes and fees levied in a named region (Northern Virginia, Potomac-Rappahannock, Planning District 16) with proceeds for roads or transit. Out: statewide rate changes, local school sales taxes."
+  },
+  {
+   "id": "transportation-01",
+   "question": "Where speed cameras may be used",
+   "end_a": "Adds places or times where speed cameras may be operated",
+   "end_b": "Removes places or times where speed cameras may be operated, or repeals their use",
+   "scope": "In: bills changing where, when or by whom photo speed monitoring devices may be placed (new zone types, wider school-zone definitions or hours, work zones only when workers are present, repeal). Out: procedure for running a camera program (see -03), who certifies violations (-04), cameras for other violations (-02)."
+  },
+  {
+   "id": "transportation-02",
+   "question": "Use of cameras and sensors to enforce traffic rules other than speed",
+   "end_a": "Adds violations or places that may be enforced by automated monitoring systems",
+   "end_b": "Removes violations or places that may be enforced by automated monitoring systems",
+   "scope": "In: red-light, stop-sign, pedestrian-crossing, bus-lane, parking and exhaust-noise monitoring systems. Out: speed cameras (-01); school-bus camera certificates (-04)."
+  },
+  {
+   "id": "transportation-03",
+   "question": "Requirements on agencies and vendors that run traffic camera programs",
+   "end_a": "Adds requirements for notice, signage, calibration, data handling, reporting or use of penalty money, or voids summonses when they are not met",
+   "end_b": "Removes such requirements",
+   "scope": "In: rules a camera program must follow and what a mailed summons must say. Out: where cameras may be placed (-01, -02) and who may certify violations (-04)."
+  },
+  {
+   "id": "transportation-04",
+   "question": "Who may certify a violation recorded by a traffic camera",
+   "end_a": "Limits certification to sworn law-enforcement officers, or adds training they must complete",
+   "end_b": "Adds categories of people other than sworn law-enforcement officers who may certify violations",
+   "scope": "In: bills on who swears to or affirms the certificate for speed, red-light or school-bus camera violations (retired officers, special conservators of the peace, locality technicians). Out: everything else about cameras."
+  },
+  {
+   "id": "transportation-05",
+   "question": "How much drivers pay in tolls and who is exempt",
+   "end_a": "Raises tolls, lengthens the period of approved toll increases, or removes toll exemptions",
+   "end_b": "Caps toll charges or adds groups that may use toll facilities without paying",
+   "scope": "In: toll caps, toll-rate approval, free passage for named groups. Out: taxes and fees that are not tolls (-12)."
+  },
+  {
+   "id": "transportation-06",
+   "question": "Vehicle registration and plate fees for disabled veterans and military families",
+   "end_a": "Requires these fees from more veterans or family members",
+   "end_b": "Exempts more veterans or family members from these fees",
+   "scope": "In: registration-fee and special-plate-fee exemptions tied to military service or disability. Out: toll exemptions (-05); new special plate designs."
+  },
+  {
+   "id": "transportation-07",
+   "question": "Conditions for operating autonomous vehicles on public roads",
+   "end_a": "Adds licences, human-operator requirements or other conditions before an autonomous vehicle may operate",
+   "end_b": "Removes such conditions or allows operation without them",
+   "scope": "In: licensing, human-operator and federal-compliance requirements for self-driving vehicles, including whether localities may ban them. Out: pilot programs for highway work-zone equipment."
+  },
+  {
+   "id": "transportation-08",
+   "question": "Screening and safety requirements for rideshare drivers and companies",
+   "end_a": "Adds background-check, identity, disqualification or safety-equipment requirements",
+   "end_b": "Removes such requirements",
+   "scope": "In: who may drive for a transportation network company and safety duties of the company. Out: driver pay and disclosures to drivers (-09); taxes on rides (-12)."
+  },
+  {
+   "id": "transportation-09",
+   "question": "What rideshare companies must pay and disclose to their drivers",
+   "end_a": "Requires minimum pay, or requires companies to disclose fares, earnings or deactivation rules",
+   "end_b": "Removes pay minimums or disclosure requirements",
+   "scope": "In: minimum compensation, tips, earnings statements, receipts, deactivation information, company reports on fares and earnings. Out: driver screening and passenger safety (-08)."
+  },
+  {
+   "id": "transportation-10",
+   "question": "Pay and job terms private transit contractors must give their employees",
+   "end_a": "Requires localities to hold transit contractors to set pay, benefit and rehiring terms",
+   "end_b": "Removes such requirements on transit contracts",
+   "scope": "In: compensation, benefits, successor-employment and bargaining terms for employees of private companies running public transit under contract. Out: transit funding."
+  },
+  {
+   "id": "transportation-11",
+   "question": "Minimum crew size on freight trains",
+   "end_a": "Requires a minimum number of crew members on freight trains",
+   "end_b": "Removes or lowers a minimum crew requirement",
+   "scope": "In: crew-size requirements for trains moving freight. Out: passenger rail authority powers (-22)."
+  },
+  {
+   "id": "transportation-13",
+   "question": "Loss of a driver's licence or vehicle registration for unpaid debts or non-driving conduct",
+   "end_a": "Adds or requires suspension or refusal of a licence or registration for unpaid amounts or non-driving conduct",
+   "end_b": "Removes such suspensions, narrows them, or makes them discretionary",
+   "scope": "In: suspension or withholding of licences and registrations for child support, judgments, unpaid taxes, fees, tickets or camera penalties, or truancy. Out: suspensions for driving offences such as DWI."
+  },
+  {
+   "id": "transportation-14",
+   "question": "Driver privilege cards and limited-duration licences",
+   "end_a": "Discontinues these documents or shortens how long they are valid",
+   "end_b": "Lengthens how long these documents are valid or adds people eligible for them",
+   "scope": "In: issuance and validity periods of driver privilege cards, identification privilege cards and limited-duration licences. Out: standard licence renewal rules; proof-of-address rules."
+  },
+  {
+   "id": "transportation-15",
+   "question": "Inspection, plate and decal requirements for registered vehicles",
+   "end_a": "Adds inspection, plate or decal requirements, or makes inspections more frequent",
+   "end_b": "Removes inspection, plate or decal requirements, or makes inspections less frequent",
+   "scope": "In: how often vehicles must pass safety inspection, front plates, registration decals. Out: fees (-06), temporary use of plates on loaner vehicles, equipment rules such as windshield film."
+  },
+  {
+   "id": "transportation-16",
+   "question": "Use of phones and electronic devices while driving",
+   "end_a": "Adds prohibited uses of devices while driving or raises penalties",
+   "end_b": "Removes prohibited uses or lowers penalties, including alternatives to conviction",
+   "scope": "In: handheld phone, texting and live-streaming rules and their penalties. Out: collecting phone records after a crash; alcohol offences."
+  },
+  {
+   "id": "transportation-17",
+   "question": "Exceptions to traffic rules for bicycle riders, motorcyclists and pedestrians",
+   "end_a": "Removes or narrows exceptions that let these road users depart from general traffic rules",
+   "end_b": "Adds exceptions, such as treating stop signs as yield signs or passing stopped traffic within a lane",
+   "scope": "In: stop-as-yield for bicycles, motorcycle lane filtering, which side of the road pedestrians walk on. Out: all-terrain vehicles on named counties' highways; new vehicle classes."
+  },
+  {
+   "id": "transportation-18",
+   "question": "Requirements on driver training schools and instructors",
+   "end_a": "Adds hiring bars, identification, discipline or disclosure requirements for schools and instructors",
+   "end_b": "Removes such requirements",
+   "scope": "In: who may be an instructor, discipline and its publication, instructor identification. Out: what students must be taught or complete (-19)."
+  },
+  {
+   "id": "transportation-19",
+   "question": "What new drivers must be taught or complete before getting a licence",
+   "end_a": "Adds required instruction, or lengthens the time a learner's permit must be held",
+   "end_b": "Removes required instruction, or shortens the time a learner's permit must be held",
+   "scope": "In: permit holding periods, required courses and required content of driver education. Out: rules on schools and instructors (-18); training of police and EMS staff."
+  },
+  {
+   "id": "transportation-20",
+   "question": "Exemptions from traffic and safety-belt rules for emergency and law-enforcement personnel",
+   "end_a": "Removes or narrows exemptions",
+   "end_b": "Adds exemptions or adds vehicles and personnel covered by them",
+   "scope": "In: when police, military-affairs and EMS vehicles or crews may disregard speed, parking, warning-light or safety-belt rules. Out: free toll use by officers (-05)."
+  },
+  {
+   "id": "transportation-21",
+   "question": "Special licence plates for Sons of Confederate Veterans and Robert E. Lee",
+   "end_a": "Repeals authorization to issue these plates",
+   "end_b": "Authorizes or keeps issuing these plates",
+   "scope": "In: bills on issuing or repealing these named plates. Out: all other special plate designs and their fees."
+  },
+  {
+   "id": "transportation-22",
+   "question": "Powers of the Virginia Passenger Rail Authority",
+   "end_a": "Adds powers or exemptions for the Authority, including eminent domain",
+   "end_b": "Removes powers or exemptions from the Authority",
+   "scope": "In: eminent domain authority and exemptions from state procurement and other requirements for the Authority. Out: freight rail safety (-11); transit funding."
+  },
+  {
+   "id": "transportation-23",
+   "question": "Who may obtain driver, vehicle-owner and crash-report information",
+   "end_a": "Limits release of this information or adds consent requirements",
+   "end_b": "Adds recipients or purposes for which this information may be released",
+   "scope": "In: release of DMV records and crash reports to colleges, towing operators, title databases and lienholders. Out: phone-record preservation in civil suits; camera data retention (-03)."
+  }
+ ]
+}

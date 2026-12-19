@@ -1,0 +1,81 @@
+{
+ "topics": [
+  {
+   "id": "firearms-01",
+   "question": "Who may ask a court for a substantial risk order and which courts may issue one",
+   "end_a": "Adds eligible petitioners, courts or grounds for a substantial risk order",
+   "end_b": "Removes eligible petitioners, courts or grounds for a substantial risk order",
+   "scope": "In: bills changing who may petition, which courts hear petitions, or what a judge weighs in issuing an order that removes firearms from a person found to pose a risk. Out: bills that only set up training on, or reporting of, such orders."
+  },
+  {
+   "id": "firearms-02",
+   "question": "Whether firearms must be locked up when stored in a home or left in a vehicle",
+   "end_a": "Requires locked or out-of-sight storage of firearms, or adds a penalty for not doing so",
+   "end_b": "Removes a firearm storage requirement or its penalty",
+   "scope": "In: storage rules for firearms in residences and unattended vehicles, with their penalties. Out: bills that only require schools to notify parents about storage; security rules for dealers' premises (see dealers and manufacturers)."
+  },
+  {
+   "id": "firearms-03",
+   "question": "Taxes on sales of firearms, ammunition and suppressors",
+   "end_a": "Imposes or raises a tax specific to firearms, ammunition or suppressors",
+   "end_b": "Lowers or removes a tax specific to firearms, ammunition or suppressors",
+   "scope": "In: taxes that apply to firearms, ammunition or firearm accessories as such, whether collected from dealers or manufacturers. Out: general sales tax changes; permit fees."
+  },
+  {
+   "id": "firearms-04",
+   "question": "Which convictions and court orders bar a person from having a firearm",
+   "end_a": "Adds convictions, relationships or orders that prohibit a person from possessing firearms, or adds conditions on how a prohibited person gives them up",
+   "end_b": "Removes convictions, relationships or orders that prohibit a person from possessing firearms, or removes such conditions",
+   "scope": "In: bills changing the list of offences or protective orders that bar possession, and the rules for a barred person transferring firearms. Out: age limits; substantial risk orders; sentences for crimes committed with a firearm."
+  },
+  {
+   "id": "firearms-05",
+   "question": "Minimum age to buy or possess handguns and assault firearms",
+   "end_a": "Raises the minimum age to purchase, possess or transport a handgun or assault firearm",
+   "end_b": "Lowers the minimum age to purchase, possess or transport a handgun or assault firearm",
+   "scope": "In: bills whose main change is the age at which a person may buy, possess or transport these firearms. Out: bills where an age limit is one part of a wider sales ban or licence scheme."
+  },
+  {
+   "id": "firearms-06",
+   "question": "Whether firearms and frames without serial numbers, or not detectable by security screening, are allowed",
+   "end_a": "Prohibits making, selling or possessing unserialized or undetectable firearms and unfinished frames or receivers",
+   "end_b": "Removes prohibitions on making, selling or possessing unserialized or undetectable firearms and unfinished frames or receivers",
+   "scope": "In: serial-number and detectability requirements for firearms, frames and receivers. Out: restrictions defined by a firearm's type or magazine size."
+  },
+  {
+   "id": "firearms-07",
+   "question": "Restrictions on assault firearms and large-capacity magazines",
+   "end_a": "Prohibits or limits the sale, possession or public carrying of assault firearms or large-capacity magazines",
+   "end_b": "Removes or narrows limits on the sale, possession or public carrying of assault firearms or large-capacity magazines",
+   "scope": "In: bills restricting firearms by type (assault firearms as the bill defines them) or magazines by capacity, including carrying them in public places. Out: bans on carrying any firearm in a named kind of place."
+  },
+  {
+   "id": "firearms-08",
+   "question": "Places where carrying a firearm is prohibited",
+   "end_a": "Adds places where carrying a firearm is prohibited, or narrows an exemption from such a prohibition",
+   "end_b": "Removes places where carrying a firearm is prohibited, or adds an exemption from such a prohibition",
+   "scope": "In: bills about named kinds of places (hospitals, polling places, state buildings, rest areas, campuses, local parks) and who is exempt there, including whether localities may ban firearms in their parks. Out: public-carry limits defined by type of firearm; concealed carry permit rules."
+  },
+  {
+   "id": "firearms-09",
+   "question": "What is required to carry a concealed handgun",
+   "end_a": "Adds requirements for carrying a concealed handgun, or narrows which permits Virginia recognizes",
+   "end_b": "Removes or eases requirements for carrying a concealed handgun, including fees, application steps and the permit itself",
+   "scope": "In: whether a permit is needed, what it costs, how to apply and qualify, how fast it must be issued, and recognition of other states' permits. Out: where firearms may be carried once a person may lawfully carry."
+  },
+  {
+   "id": "firearms-10",
+   "question": "Steps a buyer must complete before purchasing a firearm",
+   "end_a": "Adds a waiting period, licence, check or quantity limit on firearm purchases",
+   "end_b": "Removes a waiting period, licence, check or quantity limit on firearm purchases",
+   "scope": "In: conditions on the act of buying: waiting periods, purchaser licences, background verification, limits on how many may be bought in a period. Out: who is barred from possessing; bans on a type of firearm; taxes."
+  },
+  {
+   "id": "firearms-11",
+   "question": "Legal duties and civil liability of firearm dealers and manufacturers",
+   "end_a": "Adds conduct or security requirements for firearm businesses, or allows them to be sued for violations",
+   "end_b": "Removes conduct or security requirements for firearm businesses, or limits suits against them",
+   "scope": "In: standards of conduct, premises security rules and civil causes of action aimed at dealers, manufacturers and other firearm businesses. Out: taxes on them; rules aimed at buyers."
+  }
+ ]
+}

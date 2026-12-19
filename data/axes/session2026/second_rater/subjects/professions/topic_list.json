@@ -1,0 +1,88 @@
+{
+ "topics": [
+  {
+   "id": "professions-01",
+   "question": "Whether Virginia accepts licenses issued by other states through interstate licensure compacts",
+   "end_a": "Requires a Virginia-issued license: withdraws from a compact, declines one, or narrows who qualifies under it",
+   "end_b": "Joins an interstate licensure compact, or widens who qualifies under one, so that a license from another member state allows practice in Virginia",
+   "scope": "In: bills that join, leave or change the entry terms of an interstate licensure compact for any occupation (health, teaching, cosmetology). Out: recognition of out-of-state or foreign credentials outside a compact, and procedural steps to carry out a compact already joined."
+  },
+  {
+   "id": "professions-02",
+   "question": "How much prior licensure or Virginia-specific qualification a person licensed or trained in another state or country needs to be licensed in Virginia (outside compacts)",
+   "end_a": "Lengthens the time a license must have been held elsewhere, or adds examinations or conditions for applicants licensed or trained in another state or country",
+   "end_b": "Shortens the time a license must have been held elsewhere, or removes examinations or conditions for applicants licensed or trained in another state or country",
+   "scope": "In: licensure by endorsement or recognition for out-of-state and foreign-trained applicants, including temporary licenses for foreign graduates. Out: interstate compacts; pathways for applicants trained in Virginia."
+  },
+  {
+   "id": "professions-03",
+   "question": "Which acts health practitioners other than physicians may perform",
+   "end_a": "Removes acts from, or narrows, what a non-physician health practitioner may do",
+   "end_b": "Adds acts to what a non-physician health practitioner may do (for example dispensing, prescribing, initiating treatment, or performing a procedure)",
+   "scope": "In: changes to the scope of practice of pharmacists, optometrists, nurses, athletic trainers, dental assistants, military-trained medical personnel and similar. Out: whether a practice agreement with a physician is required (separate topic); who needs a license at all."
+  },
+  {
+   "id": "professions-04",
+   "question": "Whether advanced practice nurses and physician assistants must have a practice agreement with a physician",
+   "end_a": "Requires a practice agreement, or lengthens the experience needed before practicing without one",
+   "end_b": "Removes the practice agreement requirement, or shortens or widens the ways to qualify to practice without one",
+   "scope": "In: practice agreements, collaboration and consultation requirements for advanced practice registered nurses, clinical nurse specialists and physician assistants. Out: which specific acts a practitioner may perform; studies of licensure pathways."
+  },
+  {
+   "id": "professions-05",
+   "question": "Which subjects license holders must be trained in to get or keep a license",
+   "end_a": "Adds a required training course or continuing education requirement on a named subject",
+   "end_b": "Removes a required training course or continuing education requirement, or makes it optional",
+   "scope": "In: mandated courses and continuing education for licensed or commissioned occupations (suicide assessment, bias, fraud recognition, annual hours). Out: the basic degree, examination or experience needed for entry (separate topic)."
+  },
+  {
+   "id": "professions-06",
+   "question": "Criminal history checks and disqualifying convictions for people seeking an occupational license or permit",
+   "end_a": "Adds or widens a criminal history check, disclosure requirement or disqualifying conviction for applicants or license holders",
+   "end_b": "Removes or narrows a criminal history check, disclosure requirement or disqualifying conviction for applicants or license holders",
+   "scope": "In: fingerprinting, background checks, self-certification of criminal history, and convictions that bar a license or employment in a licensed occupation. Out: discipline for conduct on the job."
+  },
+  {
+   "id": "professions-07",
+   "question": "Which occupations and workers must hold a state license or certification to do the work",
+   "end_a": "Requires a license or certification for an occupation or group of workers not required to hold one now, or removes an exemption",
+   "end_b": "Exempts an occupation or group of workers from a license requirement, or widens an exemption",
+   "scope": "In: creating a new licensed or certified occupation, and adding or removing exemptions from an existing license requirement. Out: the qualifications needed to obtain an existing license; moving an occupation from one board to another."
+  },
+  {
+   "id": "professions-08",
+   "question": "What examination, education or supervised experience an applicant must complete to enter a licensed occupation",
+   "end_a": "Adds an examination, education or experience requirement for entry, or removes a waiver of one",
+   "end_b": "Removes or waives an examination, education or experience requirement for entry, or adds an alternative route (such as on-the-job training or a different credential) to the same license",
+   "scope": "In: entry requirements and alternative pathways for applicants, including exam waivers, trainee routes, short-term licenses and the languages exams are offered in. Out: applicants relying on a license or training from another state or country; continuing education after licensure."
+  },
+  {
+   "id": "professions-09",
+   "question": "Limits on the fees and costs licensing bodies may charge license holders",
+   "end_a": "Sets or lowers a cap on fees or costs charged to license holders, or requires excess fee revenue to be returned",
+   "end_b": "Removes or raises a cap on fees or costs charged to license holders, or ends a requirement to return excess fee revenue",
+   "scope": "In: fee caps, required fee reductions or refunds, and charging disciplined license holders the cost of their cases. Out: fees for one named service; board budgets generally."
+  },
+  {
+   "id": "professions-10",
+   "question": "What a notary must do to verify identity and keep records when notarizing a document",
+   "end_a": "Adds identity verification, training, recordkeeping or document requirements for notaries",
+   "end_b": "Removes identity verification, training, recordkeeping or document requirements for notaries",
+   "scope": "In: how a notary establishes a signer's identity, required training for a commission, journals of notarial acts, and rules on altered certificates and names. Out: court clerks' land-record systems; electronic notarization technology standards."
+  },
+  {
+   "id": "reproductive-06",
+   "question": "Regulation of pregnancy clinics that are not licensed medical facilities",
+   "end_a": "Adds medical supervision, disclosure or penalty requirements for unlicensed pregnancy clinics",
+   "end_b": "Removes medical supervision, disclosure or penalty requirements for unlicensed pregnancy clinics",
+   "scope": "In: requirements on facilities that offer pregnancy-related services without a medical facility licence, and on licensed professionals' statements about care there. Out: requirements on providers who perform abortions (reproductive-02)."
+  },
+  {
+   "id": "technology-privacy-03",
+   "question": "Whether AI systems may deliver services that otherwise require a licensed professional",
+   "end_a": "Prohibits or adds liability for AI systems that provide therapy, medical, legal or other licensed services without a licensed person",
+   "end_b": "Permits AI systems to provide such services without a licensed person",
+   "scope": "In: AI or chatbots doing the work of licensed professionals (therapy, medicine, law, and similar). Out: companion chatbots (topic 02), insurers' claim decisions (topic 04)."
+  }
+ ]
+}
