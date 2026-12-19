@@ -35,3 +35,7 @@ The comparison reads rater 1 from `final/assignments.csv` carried through the me
 2026-12-19, the user's rule for the 25 main-or-secondary splits: secondary (listed on the topic, not counted).
 2026-12-19, the 18 placements only rater 1 made (user accepting the agent's suggestions): all kept as rater 1 made them, except HB1421 (dropped: the summary does not say which way) and SB85 (made secondary).
 2026-12-19, the 33 placements only rater 2 made (user accepting the agent's suggestions): 26 added (12 secondary, 14 main); 7 not added (HB1519, SB811, HB1284: summary too thin; HB43, HB682, HB131: rater 2 itself doubted them; HB985: not housing-specific). All 103 differences are now ruled.
+2026-12-19, hand check: the user asked the agent to rule instead of checking by hand. The agent (the same model as
+both raters, so not an independent check) read the 40 agreed placements in `handcheck.csv` and found all 40 right;
+weakest: SB309 (a required information item counted as added instruction), HB962 on working conditions (schedule
+notice). No person has checked a sample, so the labels stay "not checked by a person".
