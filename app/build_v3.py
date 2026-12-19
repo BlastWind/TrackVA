@@ -1,4 +1,4 @@
-"""Page data for the redesigned site (static/v3.html). Adds no new judgment: it only reshapes the public record
+"""Page data for the site (static/index.html). Adds no new judgment: it only reshapes the public record
 that app/build_db.py already loaded (app/trackva.db) and three LIS files (Bills.csv, History.csv, Summaries.csv).
 Writes, under static/data/:
   v3-bills.json         one row per bill: number, title, outcome, chief patron, topics, final tallies

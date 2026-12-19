@@ -3,26 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TrackVA: how the Virginia General Assembly voted, by topic</title>
-<link rel="stylesheet" href="/style.css">
+<title>TrackVA: how Virginia's legislators voted and who funded them</title>
+<link rel="stylesheet" href="/v3.css">
 </head>
 <body>
-<header class="stack">
-  <a class="site-name" href="#/">TrackVA</a>
-  <nav aria-label="Main"><a href="#/">Topics</a><a href="#/members">Members</a><a href="#/directions">Directions</a></nav>
-  <form id="find">
-    <div>
-      <label for="address">Find my legislator: Virginia street address, city and ZIP code</label>
-      <input type="text" id="address" name="address" maxlength="200" autocomplete="street-address" required>
-    </div>
-    <button class="primary" type="submit">Find</button>
+<a class="skip" href="#app">Skip to the page</a>
+<header class="top">
+  <a class="brand" href="#/">TrackVA</a>
+  <nav id="nav" aria-label="Main"><a href="#/">Money web</a><a href="#/bills">Bills</a><a href="#/members">Members</a><a href="#/topics">Topics</a><a href="#/funders">Funders</a></nav>
+  <form id="search" role="search">
+    <label class="hide" for="q">Search members, bills, topics, donors or your address</label>
+    <input id="q" type="search" autocomplete="off" placeholder="Search a member, bill, donor or your address" maxlength="200">
+    <kbd aria-hidden="true">/</kbd>
+    <ul id="results" hidden></ul>
   </form>
-  <p class="small">The address is sent to the U.S. Census geocoder and its coordinates to Virginia's Who's My Legislator service. It is not saved.</p>
-  <p id="pin" role="status"></p>
-  <p id="draft" class="draft"></p>
+  <span class="session">2026 session · Virginia</span>
 </header>
-<main id="app" class="sections"></main>
-<footer id="footer"></footer>
-<script src="/app.js"></script>
+<p id="said" role="status"></p>
+<main id="app"></main>
+<footer>
+  <p>TrackVA shows what the public record shows: what was voted on and what was given. It does not say why. Topic wording is a draft.</p>
+</footer>
+<script type="module" src="/v3.js"></script>
 </body>
 </html>

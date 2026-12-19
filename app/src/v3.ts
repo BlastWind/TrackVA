@@ -1,4 +1,4 @@
-// The redesigned site (static/v3.html): a money web, bills laid out like pull requests, members like profiles.
+// The site (static/index.html): a money web, bills laid out like pull requests, members like profiles.
 // Data: what app/build_v2.py and app/build_v3.py write, plus the topic, money and funder files of the first site.
 // Wording stays neutral: what was voted, what was given, never why.
 import { h, flat, db, get, load, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, share, shares, ROLE, kindsBar,

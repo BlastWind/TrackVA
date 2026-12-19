@@ -57,16 +57,33 @@ export async function web(focusId: string): Promise<View> {
     // The focused funder's largest recipients first, then whoever got the most from the rest.
     const ranked = [...sum.keys()].sort((a, b) => (lead.get(b) || 0) - (lead.get(a) || 0) || sum.get(b)! - sum.get(a)!);
     const narrow = matchMedia('(max-width: 760px)').matches, per = narrow ? 6 : 9, sides = [ranked.filter(m => m.party === 'D'), ranked.filter(m => m.party !== 'D')];
-    const at = new Map<Member | FNode, [number, number]>();
+    const W = canvas.clientWidth || 820, H = canvas.clientHeight || 700, chip = narrow ? 30 : 100; // chip: half the width of a donor in the middle
+    const at = new Map<Member | FNode, [number, number]>(), size = new Map<Member, number>();
     for (const el of made.values()) delete el.dataset.live;
-    sides.forEach((list, side) => list.slice(0, per).forEach((m, i, top) => {
-      const t = top.length > 1 ? 2 * i / (top.length - 1) - 1 : 0, x = narrow ? 12 : 29 - 4 * (1 - t * t), xy: [number, number] = [side ? 100 - x : x, 50 + 41 * t];
-      at.set(m, xy);
-      const el = place('m:' + m.id, () => h('button', { type: 'button', onclick: () => { state.picked = state.picked === m.id ? '' : m.id; draw(); } },
-        face(m, { link: false }), h('span', { class: 'nl' }, h('b', null, m.name), h('small', null))), xy[0], xy[1], 'node m s' + side + (state.picked === m.id ? ' on' : ''));
-      el.querySelector('small')!.textContent = m.party + ' · ' + (m.body === 'House' ? 'HD ' : 'SD ') + m.district + ' · ' + usdK(sum.get(m)!);
-      el.setAttribute('aria-pressed', String(state.picked === m.id));
-    }));
+    // Every member the focused donor gave to is drawn. A few get an arc with full labels; more get one labelled
+    // column; more than fit that get packed columns of small faces, largest gifts nearest the donors.
+    const shownOn = sides.map(list => list.slice(0, Math.max(per, list.filter(m => lead.has(m)).length)));
+    shownOn.forEach((top, side) => {
+      const n = top.length, sign = side ? 1 : -1;
+      let spot: (i: number) => [number, number], cls = '', d = 44;
+      if (n <= per) spot = i => { const t = n > 1 ? 2 * i / (n - 1) - 1 : 0, x = narrow ? 12 : 29 - 4 * (1 - t * t); return [side ? 100 - x : x, 50 + 41 * t]; };
+      else if (!narrow && n <= Math.floor(H * 0.9 / 38)) { cls = ' md'; d = 34; spot = i => [side ? 73 : 27, 50 + (i - (n - 1) / 2) * 90 / n]; }
+      else {
+        let p = 32, rows = 1, cols = 1;
+        for (p of [32, 26, 22]) { rows = Math.max(1, Math.floor(H * 0.92 / p)); cols = Math.ceil(n / rows); if (W / 2 - (chip + 40 + (cols - 1) * p) >= p / 2 + 4) break; }
+        rows = Math.ceil(n / cols); cls = ' sm'; d = p - 8;
+        spot = i => [50 + sign * (chip + 40 + Math.floor(i / rows) * p) / W * 100, 50 + (i % rows - (rows - 1) / 2) * p / H * 100];
+      }
+      top.forEach((m, i) => {
+        const xy = spot(i), sub = m.party + ' · ' + (m.body === 'House' ? 'HD ' : 'SD ') + m.district + ' · ' + usdK(sum.get(m)!);
+        at.set(m, xy); size.set(m, cls === ' sm' ? 0 : d);
+        const el = place('m:' + m.id, () => h('button', { type: 'button', onclick: () => { state.picked = state.picked === m.id ? '' : m.id; draw(); } },
+          face(m, { link: false }), h('span', { class: 'nl' }, h('b', null, m.name), h('small', null))), xy[0], xy[1], 'node m s' + side + cls + (state.picked === m.id ? ' on' : ''));
+        el.style.setProperty('--d', d + 'px');
+        el.querySelector('small')!.textContent = sub; el.title = cls === ' sm' ? m.name + ' (' + sub + ')' : '';
+        el.setAttribute('aria-pressed', String(state.picked === m.id));
+      });
+    });
     fs.forEach((f, j) => {
       const step = Math.min(13, 74 / Math.max(1, fs.length - 1)), xy: [number, number] = [50, 50 + (j - (fs.length - 1) / 2) * step];
       at.set(f, xy);
@@ -84,11 +101,14 @@ export async function web(focusId: string): Promise<View> {
       const p = s('path', { d: c.d, class: 'edge' + (lit(e) ? ' on p' + e.m.party : ''), 'vector-effect': 'non-scaling-stroke', style: 'stroke-width:' + (1 + 6 * Math.sqrt(e.amt / max)).toFixed(1) + 'px' });
       paths.push(p);
       for (const key of ['m:' + e.m.id, 'f:' + e.f.id]) lines.set(key, [...(lines.get(key) || []), p]);
-      if (lit(e)) { const inward = x2 < 50 ? 1 : -1; tags.push(h('span', { class: 'pill p' + e.m.party, style: picked ? `left:calc(50% - ${inward * (narrow ? 52 : 122)}px);top:${y1.toFixed(2)}%` : `left:calc(${x2.toFixed(2)}% + ${inward * 52}px);top:${y2.toFixed(2)}%` }, usdK(e.amt))); }
+      if (lit(e) && (picked || size.get(e.m))) { const inward = x2 < 50 ? 1 : -1; tags.push(h('span', { class: 'pill p' + e.m.party, style: picked ? `left:calc(50% - ${inward * (narrow ? 52 : 122)}px);top:${y1.toFixed(2)}%` : `left:calc(${x2.toFixed(2)}% + ${inward * (size.get(e.m)! / 2 + 30)}px);top:${y2.toFixed(2)}%` }, usdK(e.amt))); }
     }
     edgesEl.replaceChildren(...paths); pills.replaceChildren(...tags);
     empty.hidden = drawn.length > 0;
-    caption.textContent = drawn.length ? `Showing ${Math.min(per, sides[0].length)} of ${plural(sides[0].length, 'Democrat')} and ${Math.min(per, sides[1].length)} of ${plural(sides[1].length, 'Republican')} who received money from the donors shown, largest first.` : '';
+    const got = shownOn.map(top => top.filter(m => lead.has(m)).length), extra = shownOn[0].length + shownOn[1].length - got[0] - got[1];
+    canvas.classList.toggle('many', got[0] + got[1] > 40);
+    caption.textContent = drawn.length ? `Every member ${focus.name} gave to is shown: ${plural(got[0], 'Democrat')} and ${plural(got[1], 'Republican')}`
+      + (state.min || state.parties.size < 2 || state.bodies.size < 2 ? ', within the filters' : '') + (extra ? `. The other ${extra} received the most from the other donors shown.` : '.') : '';
     donorList.replaceChildren(...fs.map(f => h('li', { class: f === focus ? 'on' : null },
       h('button', { type: 'button', class: 'pick', onclick: () => focusOn(f.id) }, mark(f.name), h('span', null, f.name), h('span', { class: 'mono' }, usdK(f.total))),
       fs.length > 1 ? h('button', { type: 'button', class: 'x', 'aria-label': 'Remove ' + f.name, onclick: () => { state.shown = state.shown.filter(id => id !== f.id); if (state.focus === f.id) state.focus = state.shown[0]; draw(); } }, '×') : null)));
@@ -120,6 +140,8 @@ export async function web(focusId: string): Promise<View> {
       link('#/funders', 'All ' + num(db.site.funders.length) + ' funders')));
   minOut.textContent = state.min ? usdK(STEPS[state.min]) + ' or more' : 'any amount';
   draw();
+  let seen = '';
+  new ResizeObserver(() => { const now = canvas.clientWidth + 'x' + canvas.clientHeight; if (now !== seen && canvas.clientWidth) { seen = now; draw(); } }).observe(canvas); // the packed columns are laid out in pixels
   return { title: 'Money web', wide: true, body: h('div', { class: 'web' }, rail,
     h('section', { class: 'stage', 'aria-label': 'The web of donors and members' }, h('div', { class: 'sides' }, h('span', { class: 'pD' }, 'Democrats'), h('span', null, 'Donors'), h('span', { class: 'pR' }, 'Republicans')), canvas, caption), panel) };
 }

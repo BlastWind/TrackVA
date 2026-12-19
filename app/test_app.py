@@ -112,17 +112,17 @@ assert match([row("Jane Doe", "Democratic"), row("Jane Doe", "Republican")]) == 
 assert match([row("Jane Doe", "Democratic", "Sheriff")]) == {}  # not a General Assembly office
 assert match([row("Jane Doe", "Republican", "Member, Senate Of Virginia", "Senate - 3rd District")])["H0001"][:2] == ("R", "")
 
-# The page: tokens are current, and the two words the design rules ban are nowhere in what a visitor is served.
+# The page: the two banned words (AGENTS.md, "Stay neutral") are nowhere in what a visitor is served.
 app = Path(__file__).resolve().parent
-assert build_db.tokens_css() in (app / "static/style.css").read_text(), "style.css tokens are stale: run build_db.py"
 # Checked in our own wording (the page and the topic wording), not in bill titles, which are LIS's text.
 BANNED = re.compile(r"\b(pro\b(?! quo| rata)|anti\b(?!-discrimination))", re.I)
-for f in (app / "src/app.ts", app / "static/index.html"):
+PAGE = [app / "src" / n for n in ("v3.ts", "v3lib.ts", "v3web.ts")]
+for f in PAGE + [app / "static/index.html"]:
     assert not BANNED.search(f.read_text()), f
 import json  # noqa: E402
 for t in json.loads((app / "static/data/topics.json").read_text())["topics"]:
     assert not BANNED.search(" ".join((t["question"], t["end_a"], t["end_b"]))), t["id"]
-assert "innerHTML" not in (app / "src/app.ts").read_text().split("\n", 2)[2]
+assert not any("innerHTML" in f.read_text() for f in PAGE)
 
 # After a build.
 assert build_db.DB.exists(), "run app/build_db.py first"

@@ -1,4 +1,4 @@
-// Shared pieces of the redesigned site (static/v3.html): DOM helpers, the data it reads, and the small
+// Shared pieces of the site (static/index.html): DOM helpers, the data it reads, and the small
 // components every page uses. No side effects on import. Wording stays neutral: what was voted, what was given.
 
 // ---- DOM: every string reaches the page as a text node, never as markup (same helpers as src/dom.ts) ----
