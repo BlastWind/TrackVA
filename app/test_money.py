@@ -135,6 +135,10 @@ for p in (B.PAGE / "funder").glob("*.json"):
     t, = con.execute("SELECT ROUND(SUM(amount), 2) FROM contribution WHERE funder_id = ?", (p.stem,)).fetchone()
     assert B.SAFE_ID.fullmatch(p.stem) and abs(d["total_given"] - t) < 0.005, p
     assert sorted(d["spellings"]) == sorted(n for n, in con.execute("SELECT name FROM names WHERE id = ? AND kind = 'funder'", (p.stem,)))
+    # merged_from: the funder itself plus every id merged into it, and their dollars add up to the funder's
+    parts = {x["id"] for x in d["merged_from"]}
+    assert parts == {p.stem} | {i for i, in con.execute("SELECT from_id FROM funder_merge WHERE into_id = ?", (p.stem,))}, p
+    assert abs(sum(x["total"] for x in d["merged_from"]) - t) < 0.01 * len(parts), p
 
 # The tables agree with each other.
 assert con.execute("SELECT COUNT(*) FROM contribution WHERE funder_id NOT IN (SELECT id FROM funder)").fetchone()[0] == 0

@@ -246,8 +246,8 @@ Done on 2026-12-18, waiting on the user:
 
 Next, in order. Items marked (ask) need the user's answer before they start.
 1. Act on the two rulings above once given.
-2. Funder merges: done (2026-12-19). The search starts from every funder; all 2,266 listed pairs are ruled (the user's own rulings, one rater's suggestions the user accepted, and group rulings on the unsure ones); 1,234 ids merge, leaving 16,648 funders (`data/money/METHOD.md`). Left open: 149 same-name people kept apart by default, and PAC-to-parent links (Amazon, McGuireWoods, SEIU/32BJ).
-3. Use outcome and division in the views: hide near-unanimous votes by default (the "contested votes only" feature) and the "where bills die" view.
+2. Funder merges: done (2026-12-19). The search starts from every funder; all 2,266 listed pairs are ruled (the user's own rulings, one rater's suggestions the user accepted, and group rulings on the unsure ones); 1,234 ids merge, leaving 16,648 funders (`data/money/METHOD.md`). Left open: 149 same-name people kept apart by default. PAC and parent (user, 2026-12-19): when the names are very similar they are one funder, and the funder keeps a list of what was merged into it (`merged_from` on its page data: each name with its own kind and dollars; `funder_merge` in the database). When the names are very different, they stay separate funders.
+3. Use outcome and division in the views: the "contested votes only" view is written up below ("Contested votes only: design"), not built, by the user's choice (2026-12-19). Then the "where bills die" view.
 4. Later: bill size, stages inside the subjects that have them, lobbying data, the redesign (GitHub as inspiration).
 
 For the user, at any time:
@@ -262,7 +262,7 @@ For the user, at any time:
 |---|---|---|
 | Record gaps view | Planned, important | What the public record does not show, why, which office holds it, and the ask; see the section above |
 | Where bills die | Planned | Most bills die in committee or subcommittee; show where and, if recorded, who |
-| Contested votes only | Planned | Hide near-unanimous votes by default; cut-off not yet chosen |
+| Contested votes only | Designed, not built | See "Contested votes only: design"; cut-off not yet chosen |
 | Committee-donor overlap | Planned, important | Donors from industries regulated by a legislator's committees |
 | Budget amendments | Planned | Which member asked for which money, and what survived |
 | Zombie bills | Planned | Same bill reintroduced across years; see method below |
@@ -285,3 +285,32 @@ Decided by the user after Phase 0:
 ## Reference
 
 Whiteboard with the diagram, the pairs table and the feature list: https://claude.ai/artifact/5yKPJVcDz5fNuytPaMu8Qs
+## Contested votes only: design (written 2026-12-19, not built)
+
+Why: about half of all floor votes are near-unanimous (final passage, 2026: 759 near-unanimous, 493 party-line,
+275 cross-party). A list that shows them all buries the votes where members split, and a member's record looks
+like agreement with everyone.
+
+What the data already has: every roll call carries `division` (near-unanimous, party-line, cross-party) and the
+yea/nay counts; every bill carries its outcome. Nothing new needs to be built in the data.
+
+The view:
+- A switch on the topic page and on a member's voting record: "Contested votes only". When on, near-unanimous roll
+  calls are hidden.
+- Never hide silently: the page says how many were hidden ("41 near-unanimous votes hidden; show them").
+- Bills with no contested vote stay listed with their outcome, folded into a single line ("12 bills passed or
+  failed without a contested vote"). A bill does not disappear from its topic.
+- Committee and subcommittee votes follow the same rule, roll call by roll call.
+- The division label stays beside each tally either way, so "party-line" and "cross-party" are visible.
+
+Definition: near-unanimous means the smaller side is under 10% of yeas plus nays. Abstaining and not voting are
+left out of the count. This is the rule used throughout so far.
+
+Decisions for the user before it is built:
+1. The cut-off: 10% (today's rule), or another number.
+2. On or off by default. The earlier plan said on.
+3. Whether agreement scores between members (and member-to-topic placement) count only contested votes, or all
+   votes with the switch only changing what is listed. Counting near-unanimous votes makes every pair of members
+   look alike; leaving them out changes every score, so it is a ruling on how members are compared.
+4. Whether the party-line cut-off (each party at least 90% one way) is fine as it is (the agent's choice, not yet
+   the user's).

@@ -34,7 +34,10 @@ CONTACT = re.compile(r"\S+@\S+\.\w+|\(?\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b")  # an 
 SCHEMA = """
 CREATE TABLE funder (id TEXT PRIMARY KEY, kind TEXT, detail TEXT, kind_basis TEXT, status TEXT);
 -- A funder id merged into another by the user's "same funder" ruling: the old id points to the one kept.
-CREATE TABLE funder_merge (from_id TEXT PRIMARY KEY, into_id TEXT, ruling TEXT);
+-- from_name/kind/detail/total: what the merged id was on its own, so a parent organisation's page can list the
+-- names folded into it (its PAC, other spellings) with their own kind and dollars (user, 2026-12-19).
+CREATE TABLE funder_merge (from_id TEXT PRIMARY KEY, into_id TEXT, ruling TEXT, from_name TEXT, from_kind TEXT,
+                           from_detail TEXT, from_total REAL);
 CREATE TABLE campaign_committee (id TEXT PRIMARY KEY, member_id TEXT, jurisdiction TEXT, code TEXT, name_raw TEXT,
                                  evidence TEXT, status TEXT);
 CREATE TABLE contribution (funder_id TEXT, committee_id TEXT, member_id TEXT, jurisdiction TEXT, body TEXT,
@@ -388,6 +391,9 @@ def build():
         funders[ids[key]] = {"id": ids[key], "key": key, "norm": key[1], "kind": kind, "detail": detail, "basis": basis,
                              "spellings": spell, "name": spell.most_common(1)[0][0], "rows": rows,
                              "total": sum(a["amount"] for a in rows), "small": False}
+    for f in funders.values():  # each funder as it stood before any merge
+        f["parts"] = [{"id": f["id"], "name": f["name"], "kind": f["kind"], "detail": f["detail"],
+                       "total": round(f["total"], 2)}]
     # the user's "same funder" rulings: fold each merged funder into the one kept
     merged = merge_plan(*rulings(OUT / "possible_same_funder.csv"), {i: f["total"] for i, f in funders.items()})
     for old, (keep, _) in merged.items():
@@ -395,6 +401,7 @@ def build():
         g["rows"] += f["rows"]
         g["spellings"] += f["spellings"]
         g["total"] += f["total"]
+        g["parts"] += f["parts"]
     for f in funders.values():
         f["name"] = f["spellings"].most_common(1)[0][0]
     m["funders_merged_by_user_ruling"] = len(merged)
@@ -441,7 +448,13 @@ def build():
         con.execute("INSERT INTO campaign_committee VALUES (?,?,?,?,?,?,?)",
                     (f"{JUR}-cf-{x['committee_code']}", mid(x["lis_id"]), JUR, x["committee_code"], x["committee_name"],
                      x["evidence"], STATUS))
-    con.executemany("INSERT INTO funder_merge VALUES (?,?,?)", [(old, keep, ans) for old, (keep, ans) in sorted(merged.items())])
+    part = {x["id"]: x for f in funders.values() for x in f["parts"]}
+    con.executemany("INSERT INTO funder_merge VALUES (?,?,?,?,?,?,?)",
+                    [(old, keep, ans, part[old]["name"], part[old]["kind"], part[old]["detail"], part[old]["total"])
+                     for old, (keep, ans) in sorted(merged.items())])
+    m["merged_funders_including_a_political_committee_and_an_organisation"] = sum(
+        len({x["kind"] for x in f["parts"]} & {"political committee", "business or organisation"}) == 2
+        for f in funders.values())
     con.execute("INSERT INTO funder VALUES (?,?,?,?,?)", (SMALL, "individual", "", "IsIndividual flag in Schedule A",
                                                          "aggregate of individuals whose gifts total under $100"))
     con.execute("INSERT INTO names VALUES (?,?,?,?,NULL,?,?)", (SMALL, "funder", SMALL_NAME, PERIOD_FROM, JUR, "app/build_money.py"))
@@ -507,6 +520,8 @@ def build():
         (PAGE / "funder" / f"{fid}.json").write_text(json.dumps({
             "id": fid, "name": f["name"], "kind": f["kind"], "detail": f["detail"], "kind_basis": f["basis"],
             "status": STATUS, "spellings": [s for s, _ in f["spellings"].most_common()], "period": period,
+            # the funders merged into this one by the user's rulings (one entry, itself, if none), largest first
+            "merged_from": sorted(f["parts"], key=lambda x: (-x["total"], x["id"])),
             "total_given": round(sum(r["total"] for r in gave), 2), "gave_to": gave, "source": SOURCE}, indent=1))
     m["member_files"], m["funder_files"] = len(by_member), len(in_top)
     m["members_matched_with_no_contribution_in_period"] = sum(mid(i) not in per_member for i in by_member)
