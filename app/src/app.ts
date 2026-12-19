@@ -10,9 +10,9 @@ interface Topic { id: string; question: string; end_a: string; end_b: string }
 interface TopicCard extends Topic { subject_ids: string[]; parent_id: string | null; bills: Record<End, number>; contested: Record<End, number> }
 interface TopicLink { id: string; question: string }
 type Division = 'near-unanimous' | 'party-line' | 'cross-party' | ''; // '' = cannot be said (a voter's party unknown)
-interface Tally { yeas: number; nays: number; contested: boolean; division: Division; date: string; history_raw: string; lis_url: string }
+interface Tally { yeas: number; nays: number; contested: boolean; division: Division; by_party: Record<string, [number, number]>; date: string; history_raw: string; lis_url: string }
 interface Member { id: string; body: BodyName; party: string; district: string; name: string }
-interface CommitteeVote { body: BodyName; stage: string; name: string; motion: Motion; failed?: boolean; yeas: number; nays: number; contested: boolean; division: Division; date: string; history_raw: string }
+interface CommitteeVote { body: BodyName; stage: string; name: string; motion: Motion; failed?: boolean; yeas: number; nays: number; contested: boolean; division: Division; by_party: Record<string, [number, number]>; date: string; history_raw: string }
 // via: the narrower topic the bill was placed on, when it reaches this topic through the topic tree (end already turned to this topic's ends).
 interface Bill { id: string; number: string; title: string; lis_url: string; end: End; centrality: 'main' | 'secondary'; reason: string; via: TopicLink | null; votes: Partial<Record<BodyName, Tally>>; committee: CommitteeVote[];
   outcome: string | null; outcome_chamber: string | null; outcome_place: string | null; outcome_date: string | null; outcome_raw: string | null }
@@ -108,14 +108,17 @@ function endsLegend(topic: Topic): HTMLElement {
 function tallyLink(t: Tally | undefined): Kid {
   if (!t) return h('span', { class: 'small' }, 'no final passage vote');
   return [h('a', { class: 'data', href: t.lis_url, title: t.history_raw + ' (' + t.date + ')' }, t.yeas + '-' + t.nays),
-    divisionNote(t.division)];
+    partySplit(t.by_party)];
 }
 
-const DIVISION_SAYS: Record<string, string> = { 'near-unanimous': 'near-unanimous', 'party-line': 'party-line', 'cross-party': 'split across parties' };
-const DIVISION_TITLE = 'Near-unanimous: the smaller side is under 10% of Yes plus No. Party-line: in each party at least 90% voted one way, the two parties opposite. Split across parties: any other vote.';
+// How each party voted, Yes-No, from the members' own votes: the exact split, no cut-off (user, 2026-12-19).
+const PARTY_SAYS: Record<string, string> = { D: 'Democrats', R: 'Republicans', I: 'Independents', '?': 'party not found' };
 
-function divisionNote(d: Division): Kid {
-  return d ? h('span', { class: 'small', title: DIVISION_TITLE }, ' ' + DIVISION_SAYS[d]) : null;
+function partySplit(p: Record<string, [number, number]> | undefined): Kid {
+  const keys = Object.keys(p || {}).sort((a, b) => 'DRI?'.indexOf(a) - 'DRI?'.indexOf(b));
+  if (!p || !keys.length) return null;
+  return h('span', { class: 'small', title: 'Yes-No by party, counted from the named votes' },
+    ' (' + keys.map(k => PARTY_SAYS[k] + ' ' + p[k][0] + '-' + p[k][1]).join(', ') + ')');
 }
 
 const CHAMBER: Record<string, string> = { H: 'House', S: 'Senate' };
@@ -130,7 +133,7 @@ function outcomeLine(b: Bill): Kid {
 function committeeVotes(b: Bill): Kid {
   if (!b.committee.length) return h('span', { class: 'small' }, 'no committee vote with names');
   return b.committee.map(c => h('div', { title: c.history_raw + ' (' + c.date + ')' },
-    c.name + ': ', h('span', { class: 'data' }, c.yeas + '-' + c.nays), ', ' + c.motion + (c.failed ? ' (failed)' : ''), divisionNote(c.division)));
+    c.name + ': ', h('span', { class: 'data' }, c.yeas + '-' + c.nays), ', ' + c.motion + (c.failed ? ' (failed)' : ''), partySplit(c.by_party)));
 }
 
 function summary(topic: Topic, a: number, n: number): string {

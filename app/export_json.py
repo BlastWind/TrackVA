@@ -74,8 +74,22 @@ def bill_sort(b):
     return prefix, int(digits)
 
 
+SPLITS = {}  # roll call id -> {party letter: [yeas, nays]}; filled by load_splits
+
+
+def load_splits(con):
+    """How each party voted on every roll call, from the members' own votes (the exact split, no cut-off)."""
+    if not SPLITS:
+        for rc, party, y, n in con.execute("SELECT v.roll_call_id, m.party, SUM(v.vote = 'Y'), SUM(v.vote = 'N') "
+                                           "FROM member_vote v JOIN member m ON m.id = v.member_id GROUP BY 1, 2"):
+            if y or n:
+                SPLITS.setdefault(rc, {})[party or "?"] = [y, n]
+    return SPLITS
+
+
 def tally(r):
     return {"yeas": r["yeas"], "nays": r["nays"], "contested": contested(r["yeas"], r["nays"]), "division": r["division"],
+            "by_party": SPLITS.get(r["id"], {}),
             "date": r["date_raw"], "history_raw": r["history_raw"], "lis_url": r["lis_url"]}
 
 
@@ -143,6 +157,7 @@ def api_topics(con, q):
 
 
 def api_topic(con, q):
+    load_splits(con)
     topic = con.execute("SELECT id, question, end_a, end_b, status FROM topic WHERE id = ?", (q.get("id", ""),)).fetchone()
     if not topic:
         return None
@@ -185,13 +200,14 @@ def api_topic(con, q):
 
 
 def api_member(con, q):
+    load_splits(con)
     member = con.execute(MEMBER_SQL + "WHERE m.id = ?", (q.get("id", ""),)).fetchone()
     if not member:
         return None
     topics = {}
     for r in con.execute(
             "SELECT t.id AS topic_id, t.question, t.end_a, t.end_b, n.name AS number, b.lis_url AS bill_url, a.end, a.centrality, "
-            "a.reason, r.yeas, r.nays, r.division, r.date_raw, r.history_raw, r.lis_url, r.stage, r.committee, r.motion, v.vote "
+            "a.reason, r.id, r.yeas, r.nays, r.division, r.date_raw, r.history_raw, r.lis_url, r.stage, r.committee, r.motion, v.vote "
             "FROM member_vote v JOIN roll_call r ON r.id = v.roll_call_id JOIN bill b ON b.id = r.bill_id "
             "JOIN names n ON n.id = b.id AND n.valid_to IS NULL JOIN assignment a ON a.bill_id = b.id "
             "JOIN topic t ON t.id = a.topic_id WHERE v.member_id = ? ORDER BY t.id, r.rowid", (member["id"],)):

@@ -322,6 +322,9 @@ Decisions for the user before it is built:
    contested-only switch, if built, changes only what is listed.
 4. Whether the party-line cut-off (each party at least 90% one way) is fine as it is (the agent's choice, not yet
    the user's).
+   DECIDED (user, 2026-12-19): no cut-off on the page. Each tally shows the exact split by party ("65-32 (Democrats
+   62-0, Republicans 3-32)") in place of the near-unanimous / party-line / cross-party word. The division column stays
+   in the database for analysis (the direction test) and is not shown.
 
 ## Reorganisation, 2026-12-19 (agreed by the user: "I agree with all of these. Go do it.")
 

@@ -191,3 +191,11 @@ data = app / "static/data"
 assert json.loads((data / "topic/T01.json").read_text()) == server.plain(server.api_topic(server.db(), {"id": "T01"}))
 assert len(list((data / "member").iterdir())) == one("SELECT COUNT(*) FROM member") == len(json.loads((data / "roster.json").read_text()))
 print(f"all checks pass ({printed} roll calls with a printed tally compared)")
+
+# The party split shown beside each tally adds up to the tally (it is counted from the same named votes).
+for _f in (Path(__file__).resolve().parent / "static/data/topic").glob("*.json"):
+    for _b in json.loads(_f.read_text())["bills"]:
+        for _t in list(_b.get("votes", {}).values()) + _b.get("committee", []):
+            _s = _t["by_party"]
+            assert [sum(v[0] for v in _s.values()), sum(v[1] for v in _s.values())] == [_t["yeas"], _t["nays"]], (_f.name, _b["number"])
+print("party splits add up on every topic page")
