@@ -24,3 +24,6 @@ app/node_modules/
 data/axes/session2026/blind/
 data/axes/session2026/subjects/*/bills.csv
 __pycache__/
+# Cloudflare's local tool state, and the data bundle while npm run publish-data uploads it.
+app/.wrangler/
+app/data.tar.gz
