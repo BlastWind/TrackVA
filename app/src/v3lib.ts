@@ -1,7 +1,7 @@
 // Shared pieces of the site (static/index.html): DOM helpers, the data it reads, and the small
 // components every page uses. No side effects on import. Wording stays neutral: what was voted, what was given.
 
-// ---- DOM: every string reaches the page as a text node, never as markup (same helpers as src/dom.ts) ----
+// ---- DOM: every string reaches the page as a text node, never as markup ----
 export type Kid = Node | string | number | null | false | undefined | Kid[];
 export type Attrs = Record<string, unknown> | null;
 export const flat = (k: Kid): (Node | string)[] => Array.isArray(k) ? k.flatMap(flat) : k == null || k === false ? [] : [typeof k === 'number' ? String(k) : k];

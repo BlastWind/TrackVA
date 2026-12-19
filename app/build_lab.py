@@ -1,4 +1,5 @@
-"""Summarise the page data for the design lab (static/lab.html): one small file, static/data/lab.json.
+"""Summarise the page data (members with photos, money and direction counts; the largest funders): static/data/lab.json.
+The design lab page that first used it is gone; app/build_v2.py builds on this summary for the site.
 Reads only what app/export_json.py and app/build_money.py already wrote; adds no new judgment.
 Run: python3 -I app/build_lab.py"""
 import glob, json, os, shutil

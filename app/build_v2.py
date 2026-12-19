@@ -1,4 +1,4 @@
-"""Page data for the people-first site (static/v2.html). Adds no new judgment: every figure is a count over
+"""Page data for the site (static/index.html); first written for the people-first page, since replaced. Adds no new judgment: every figure is a count over
 what app/export_json.py, app/build_money.py and app/build_lab.py already wrote.
 Writes static/data/v2.json (members, funders, directions), static/data/v2-bills.json (search index of bills)
 and static/data/v2/member/<id>.json (where each member voted against most of their own party, and their topics).

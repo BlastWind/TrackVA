@@ -1,4 +1,4 @@
-"""Build app/trackva.db, the token block of app/static/style.css and the page data in app/static/data/.
+"""Build app/trackva.dband the page data in app/static/data/.
 
 Run: python3 -I app/build_db.py
 Reads the LIS 2026 bulk CSVs, the topic files in data/axes/energy/final/ and two months of campaign
