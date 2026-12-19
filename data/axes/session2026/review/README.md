@@ -46,4 +46,4 @@ The user asked for an "Artificial intelligence" subject tag (topics keep their o
 topics (question and ends only) with the prompt in `ai_tag/method/rater_prompt.md`, run through `scripts/raters.py`.
 Both said yes on 13, both no on 397, split on 1 (`ai_tag/disagreements.csv`: business-consumer-11, pricing from personal
 data, which names no automated system). The 13 were tagged with `scripts/topic_registry.py tag`; the reason is kept in
-the registry's `tag_basis`. One rater per topic was not checked by a person: `ai_tag/handcheck.csv` has an empty column.
+the registry's `tag_basis`. No person has checked the tags yet: `ai_tag/handcheck.csv` has an empty column for that.
