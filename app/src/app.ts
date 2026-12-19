@@ -377,6 +377,7 @@ async function directionsView(): Promise<View> {
       BODIES.map(body => x.parties[body] ? h('div', null, h('h3', null, body === 'House' ? 'House of Delegates' : 'Senate of Virginia'),
         h('ul', null, partyLine(x.parties[body], x))) : null),
       h('h3', null, count(x.topics.length, 'topic')),
+      x.topics.length ? null : h('p', null, 'No topic was given this direction by both raters.'),
       h('ul', null, x.topics.map(t => h('li', null, h('a', { href: topicHref(t.id) }, t.question), ' End A: ' + (t.end_a_side === 1 ? x.side_1 : x.side_2) + '.'))))),
   ]];
 }

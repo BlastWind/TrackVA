@@ -20,13 +20,13 @@ gave and the other did not (39 rater 1 only, 52 rater 2 only); the two never put
 direction: D01 111, D03 62, D10 42, D02 39, D06 29, D09 25, D07 23, D08 22, D16 18, D04 17, D13 15, D12 14, D15 12,
 D11 2, D05 1, D14 0.
 
-Vote test (contested final passage, as before): D01, D03, D10 and D12 line up across subjects in both chambers, and
-within each party the agreement disappears: it is the party split. D02 points opposite ways in the House. The others
-have too few subject pairs to say anything.
+Vote test (contested final passage, as before): D01, D03, D10 and D12 line up across subjects, and within each party
+the agreement disappears: it is the party split. D02 points opposite ways in the House, D15 in both chambers (3 subject
+pairs only). D09 says little. The rest have too few subject pairs to say anything.
 
 ## On the site
 Only directions whose name and two sides the user approved are loaded (`../wording_approved.csv`): D01, D03, D10, D12
-(2026-12-19). The other 12 have agreed tags here but are not shown until their wording is approved. Shown: the tags on
+(2026-12-19), then the other 12 ("Approve all 12", same day), so all 16. D14 has no agreed tag and shows none. Shown: the tags on
 each topic page, a Directions page (topics, each party's share, the vote-test sentence) and, on each member page, the
 share of the member's counted votes toward each side, beside each party's share in that chamber. Counted as on the
 topic pages: final passage, Yes or No, main placements on end A or B, every vote (the user: "count all").

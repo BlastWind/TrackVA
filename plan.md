@@ -247,7 +247,7 @@ Built, in `app/` (see `app/README.md` to build and run):
 
 Done on 2026-12-18, waiting on the user:
 - Directions: 562 tags on 423 topics, one rater by the user's choice (`data/axes/directions/METHOD.md`). Against the votes, D01, D03, D10 and D12 line up across subjects only through party: within each party the correlation is near zero. D02 and D09 point opposite ways in different subjects. The rest have too few votes. Ruling needed: may "votes predict votes" include party? Hand-check: `data/axes/directions/handcheck_60.csv`.
-- Directions, second run (2026-12-19; the user: put them on the site, all 16, two raters on the 411 live topics): 432 tags both raters agreed on, 368 topics (`data/axes/directions/two_raters/README.md`). Same vote-test result. On the site: D01, D03, D10, D12, whose wording the user approved; the other 12 wait for wording approval (`data/axes/directions/wording_approved.csv`).
+- Directions, second run (2026-12-19; the user: put them on the site, all 16, two raters on the 411 live topics): 432 tags both raters agreed on, 368 topics (`data/axes/directions/two_raters/README.md`). Same vote-test result. On the site: all 16; the user approved the wording of D01, D03, D10, D12, then of the other 12 (`data/axes/directions/wording_approved.csv`).
 - Keep rule: dropped by the user. All 460 topics stay and all are compared; one-sided or lopsided topics can be filtered on the page later.
 - Questions drafted under two subjects (2026-12-19): the user agreed to merging; two blind raters agreed on 44 merges, which the build applies (460 topics become 416, `data/axes/session2026/review/README.md`). 145 pairs stay apart. 9 disagreements wait for the user in `review/topic_merge_disagreements.csv`.
 
