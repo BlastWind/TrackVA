@@ -1,0 +1,147 @@
+pair,funder_a_id,funder_b_id,name_a,total_a,name_b,total_b
+p001,funder-ff3ca94eb4-1,funder-ff3ca94eb4-2,Warren Williams,22950.0,Warren Lee Williams,1000.0
+p002,funder-a4efb1954b-1,funder-a4efb1954b-2,Rick Singh,20000.0,Rick Singh,1500.0
+p003,funder-721e22fbfc-1,funder-721e22fbfc-2,Angela Chiang,16250.0,Angela Chiang,8000.0
+p004,funder-06dc382b04-1,funder-06dc382b04-2,Joseph Massie,15750.0,Joseph Massie,7120.0
+p005,funder-b4bd15df66-2,funder-b4bd15df66-3,EMILY MCCOY,14950.0,EMILY MCCOY,500.0
+p006,funder-36189a4e8b-1,funder-36189a4e8b-2,John Matney,14000.0,John K. Matney,4500.0
+p007,funder-653a93a481-1,funder-653a93a481-2,Robert Hatten,13000.0,Robert Hatten,5500.0
+p008,funder-70c45b0e61-2,funder-70c45b0e61-1,Barbara J. Fried,11000.0,Barbara Fried,5125.0
+p009,funder-be0ce26421-1,funder-be0ce26421-2,William Fralin,10000.0,William Fralin,5000.0
+p010,funder-df049fe30a-1,funder-df049fe30a-2,Margaret Gupta,10000.0,Margaret Gupta,5000.0
+p011,funder-d3921bb030-2,funder-d3921bb030-1,Jason Hoyle,9000.0,Jason Hoyle,7500.0
+p012,funder-13419fb24d-1,funder-13419fb24d-2,Henry Ding,8000.0,Henry Ding,1000.0
+p013,funder-1b1c3216f6-1,funder-1b1c3216f6-2,Megan Hull,7500.0,Megan Hull,6250.0
+p014,funder-1b1c3216f6-1,funder-1b1c3216f6-3,Megan Hull,7500.0,Megan Hull,5250.0
+p015,funder-1b1c3216f6-2,funder-1b1c3216f6-3,Megan Hull,6250.0,Megan Hull,5250.0
+p016,funder-b9394f3cc3-1,funder-b9394f3cc3-2,Rene Ding,5947.5,Rene Z. Ding,1000.0
+p017,funder-b0f2d415aa-1,funder-b0f2d415aa-2,Scott Barstow,5500.0,Scott Barstow,500.0
+p018,funder-e0067dc3a1-1,funder-e0067dc3a1-2,Dustin Wade,5450.0,Dustin Wade,2100.0
+p019,funder-920c3bbcf4-1,funder-920c3bbcf4-2,FRED MCCOY,5125.0,Fred McCoy,143.0
+p020,funder-f609de8ce8-1,funder-f609de8ce8-2,Scott Crabtree,5000.0,Scott Crabtree,5000.0
+p021,funder-43d3d5e50e-1,funder-43d3d5e50e-2,William Croom,4400.0,William Croom,3000.0
+p022,funder-44fe302103-1,funder-44fe302103-2,Christopher Peace,4100.0,Christopher Peace,1250.0
+p023,funder-2e5ff56893-2,funder-2e5ff56893-1,Alan J. Joseph,3500.0,Alan Joseph,2500.0
+p024,funder-52b994808e-1,funder-52b994808e-2,Shane Riddle,3500.0,Shane Riddle,1500.0
+p025,funder-06fcab8a99-2,funder-06fcab8a99-1,Lucas Lawson Thornton,3500.0,Lucas Thornton,1000.0
+p026,funder-735f6374b9-2,funder-735f6374b9-1,Dianna B Richardson,3350.0,Dianna Richardson,350.0
+p027,funder-a4282d5ab0-1,funder-a4282d5ab0-2,James Bierman,2900.0,James Bierman,250.0
+p028,funder-a4282d5ab0-1,funder-a4282d5ab0-3,James Bierman,2900.0,James Bierman,250.0
+p029,funder-a6c17c426a-1,funder-a6c17c426a-2,Peter Appel,2786.0,Peter H. Appel,500.0
+p030,funder-a1b7c4222f-1,funder-a1b7c4222f-2,Elijah Brown,2650.0,Elijah Brown,560.0
+p031,funder-3acd7b643c-1,funder-3acd7b643c-2,Thomas H Vaughan III,2500.0,Thomas Vaughan III,1500.0
+p032,funder-615b27e675-2,funder-615b27e675-1,Alan H. Gottlieb,2500.0,Alan Gottlieb,1500.0
+p033,funder-4d23a6c858-1,funder-4d23a6c858-2,Rick Joyce,2035.25,Rick Joyce,100.0
+p034,funder-10c32c0d03-1,funder-10c32c0d03-2,William J. Ackerman,2025.0,William J. Ackerman,450.0
+p035,funder-7e98346ce6-2,funder-7e98346ce6-1,Carlton Bennett,2000.0,Carlton F. Bennett,1850.0
+p036,funder-2c2ff9220f-1,funder-2c2ff9220f-2,Jason Boles,2000.0,Jason Boles,240.0
+p037,funder-5078992675-2,funder-5078992675-1,Margaret Meyers,1905.0,Margaret Meyers,350.0
+p038,funder-88b9c069e7-3,funder-88b9c069e7-5,Patrice Lewis,1850.0,Patrice Lewis,500.0
+p039,funder-88b9c069e7-3,funder-88b9c069e7-2,Patrice Lewis,1850.0,Patrice L. Lewis,250.0
+p040,funder-05129725b6-1,funder-05129725b6-2,Wendy Klein,1750.0,Wendy Simons Klein,1000.0
+p041,funder-90428e496c-2,funder-90428e496c-1,Travis Gunn,1750.0,Travis Cory Gunn,1000.0
+p042,funder-58f959798a-2,funder-58f959798a-1,Karl Becker,1750.0,Karl Becker,850.0
+p043,funder-5e1c6c5f32-2,funder-5e1c6c5f32-1,William Robins,1750.0,William Robins,750.0
+p044,funder-982ea4a431-1,funder-982ea4a431-2,Nancy Wein,1715.0,Nancy Wein,370.0
+p045,funder-037e9cd634-2,funder-037e9cd634-1,Cecilia Barbosa,1600.0,Cecilia Barbosa,250.0
+p046,funder-009958feab-1,funder-009958feab-2,Joseph Hollins,1600.0,Joseph Hollins,150.0
+p047,funder-0f82c13ab2-2,funder-0f82c13ab2-1,Kenneth Alexander,1500.0,Kenneth C Alexander,1000.0
+p048,funder-fa8d8d5c56-1,funder-fa8d8d5c56-2,Cedric Green,1500.0,Cedric Green,500.0
+p049,funder-8a68c06ee5-2,funder-8a68c06ee5-1,John Lichtenstein,1500.0,John E. Lichtenstein,300.0
+p050,funder-8ef6745691-2,funder-8ef6745691-1,Linda Noland,1300.0,Linda Noland,350.0
+p051,funder-e846cc756f-2,funder-e846cc756f-1,John McAuliff,1270.0,John McAuliff,128.63
+p052,funder-8f16d1206b-1,funder-8f16d1206b-2,Greg Garrett,1260.73,Greg Garrett,500.0
+p053,funder-73d3a9d4c2-1,funder-73d3a9d4c2-2,Jeremy McGee,1250.0,Jeremy David McGee,1250.0
+p054,funder-c7539b3b51-1,funder-c7539b3b51-2,James Ludwig,1250.0,James Ludwig,500.0
+p055,funder-cf755ce19d-2,funder-cf755ce19d-1,Carlos Hopkins,1250.0,Carlos Hopkins,104.1
+p056,funder-01d2cd89b2-2,funder-01d2cd89b2-1,Myra Levy,1200.0,Myra Levy,500.0
+p057,funder-6aadc43701-1,funder-6aadc43701-2,Bryan Slaughter,1125.0,Bryan Slaughter,125.0
+p058,funder-d9a7a32f95-2,funder-d9a7a32f95-1,Zachery Taylor,1104.1,Zachery Taylor,280.25
+p059,funder-88b9c069e7-4,funder-88b9c069e7-1,Patrice L. Lewis,1050.0,Patrice Lewis,500.0
+p060,funder-88b9c069e7-4,funder-88b9c069e7-5,Patrice L. Lewis,1050.0,Patrice Lewis,500.0
+p061,funder-88b9c069e7-4,funder-88b9c069e7-2,Patrice L. Lewis,1050.0,Patrice L. Lewis,250.0
+p062,funder-f90206ea77-1,funder-f90206ea77-2,James Shoemaker,1041.98,James Shoemaker,1041.98
+p063,funder-63e4d7ea5c-1,funder-63e4d7ea5c-2,Thomas Minnick,1000.0,Thomas Minnick,1000.0
+p064,funder-722f4e96ea-1,funder-722f4e96ea-2,Robin D Ray,1000.0,Robin Ray,1000.0
+p065,funder-d8a97c0cf3-2,funder-d8a97c0cf3-1,David W. Kyger,1000.0,David Kyger,825.0
+p066,funder-1e006f72d7-2,funder-1e006f72d7-1,Michael Geller,1000.0,Michael Geller,800.0
+p067,funder-aa46460224-2,funder-aa46460224-1,Harry Khanna,1000.0,Harry Khanna,750.0
+p068,funder-243b50e63f-2,funder-243b50e63f-1,Martin Crim,1000.0,Martin Crim,548.0
+p069,funder-50271303fc-1,funder-50271303fc-2,Joyce Major,1000.0,Joyce Major,500.0
+p070,funder-6e470d1281-2,funder-6e470d1281-1,Keith Windle,1000.0,Keith Windle,500.0
+p071,funder-ad83bd6b65-1,funder-ad83bd6b65-2,Michael W. Pugh,1000.0,Michael W. Pugh,500.0
+p072,funder-83da4e9776-2,funder-83da4e9776-1,William C. Love Jr,1000.0,William C Love Jr.,375.0
+p073,funder-6c7a2abc90-1,funder-6c7a2abc90-2,Chris Whyte,1000.0,Chris Whyte,281.42
+p074,funder-ddc2380a00-1,funder-ddc2380a00-2,Julie McConnell,950.0,Julie Ellen McConnell,200.0
+p075,funder-3ba4d3516e-1,funder-3ba4d3516e-2,Larry Pendleton,850.0,Larry Pendleton,750.0
+p076,funder-0338814f67-1,funder-0338814f67-3,Anthony Fung,850.0,Anthony Fung,587.5
+p077,funder-e40a5b5eec-1,funder-e40a5b5eec-2,June S. Henderson,850.0,June Henderson,500.0
+p078,funder-0338814f67-1,funder-0338814f67-2,Anthony Fung,850.0,Anthony Fung,250.0
+p079,funder-bd060fd30c-1,funder-bd060fd30c-2,Emily Spence,850.0,Emily Erin Thomas Spence,200.0
+p080,funder-7b50c17e7c-2,funder-7b50c17e7c-1,Natalie Burdick,801.0,Natalie Burdick,750.0
+p081,funder-fa8cd19d99-2,funder-fa8cd19d99-1,Chris Tandy,800.0,Chris Tandy,125.0
+p082,funder-1d4c490715-1,funder-1d4c490715-2,Arnold Goldsmith,800.0,Arnold Goldsmith,100.0
+p083,funder-8c7843f111-1,funder-8c7843f111-2,Kyung Jun,800.0,Kyung S Jun,100.0
+p084,funder-f3862a7444-1,funder-f3862a7444-2,John Morrill,750.0,John Morrill,750.0
+p085,funder-6d5d8b82a8-3,funder-6d5d8b82a8-2,Daniel M Siegel,750.0,Daniel M Siegel,500.0
+p086,funder-5e2557d286-1,funder-5e2557d286-2,Suja Mathew,750.0,Suja Mathew,250.0
+p087,funder-9d699966bb-2,funder-9d699966bb-1,Gavin Miller,750.0,Gavin Miller,250.0
+p088,funder-c77a46567b-2,funder-c77a46567b-1,Peter Winch,700.0,Peter Winch,650.0
+p089,funder-7ea0652c5c-1,funder-7ea0652c5c-2,Gene Rossi,700.0,Gene Rossi,250.0
+p090,funder-33f66056ee-1,funder-33f66056ee-2,Troy W Morgan,700.0,Troy W Morgan,200.0
+p091,funder-e262e630cb-1,funder-e262e630cb-2,Rose Chu,655.0,Rose C. Chu,150.0
+p092,funder-78d2f337f9-3,funder-78d2f337f9-2,Toby Latham,652.0,Toby Latham,275.0
+p093,funder-78d2f337f9-3,funder-78d2f337f9-1,Toby Latham,652.0,Toby Latham,225.0
+p094,funder-e467b98025-1,funder-e467b98025-2,Sandra Brandt,650.0,Sandra Brandt,597.41
+p095,funder-193b822b3e-1,funder-193b822b3e-2,John Meredith Morse,650.0,John Morse,500.0
+p096,funder-6d906aa551-1,funder-6d906aa551-2,Nancy Spangler,600.0,Nancy Spangler,300.0
+p097,funder-2444b47e3f-2,funder-2444b47e3f-1,Michael Castaneda,600.0,Michael Castaneda,275.0
+p098,funder-19b311f62f-2,funder-19b311f62f-1,Randolph W. Butler,600.0,Randolph Butler,250.0
+p099,funder-85eb1d311c-1,funder-85eb1d311c-2,Kelvin Turner,600.0,Kelvin Turner,250.0
+p100,funder-91bd028a10-1,funder-91bd028a10-2,Carl Edmonds,600.0,Carl Edmonds,250.0
+p101,funder-0338814f67-3,funder-0338814f67-2,Anthony Fung,587.5,Anthony Fung,250.0
+p102,funder-3fca72bf78-1,funder-3fca72bf78-2,Erin E. Jewell,500.0,Erin Jewell,500.0
+p103,funder-79f6246a2e-1,funder-79f6246a2e-2,Martin Thomas Jr.,500.0,Martin A. Thomas Jr,500.0
+p104,funder-88b9c069e7-1,funder-88b9c069e7-5,Patrice Lewis,500.0,Patrice Lewis,500.0
+p105,funder-b4551dab4e-1,funder-b4551dab4e-2,Scott Brannan,500.0,Scott Brannan,500.0
+p106,funder-cd025f52a9-1,funder-cd025f52a9-2,Joel L. Hensley,500.0,Joel L. Hensley,500.0
+p107,funder-d353ec0e1f-1,funder-d353ec0e1f-2,Brian D. Coyne,500.0,Brian Coyne,500.0
+p108,funder-d4653d2c34-1,funder-d4653d2c34-2,Jonathan Maltz,500.0,Jonathan Maltz,500.0
+p109,funder-eda91ce791-1,funder-eda91ce791-2,Tom Barbour,500.0,Tom Barbour,500.0
+p110,funder-f1689c01e0-1,funder-f1689c01e0-2,Douglas Stroup,500.0,Douglas Stroup,400.0
+p111,funder-5e0628445b-2,funder-5e0628445b-1,Robert Spitzer,500.0,Robert Spitzer,250.0
+p112,funder-752432b3dc-1,funder-752432b3dc-2,Jonathan B Comer,500.0,Jonathan B. Comer,250.0
+p113,funder-88b9c069e7-1,funder-88b9c069e7-2,Patrice Lewis,500.0,Patrice L. Lewis,250.0
+p114,funder-88b9c069e7-5,funder-88b9c069e7-2,Patrice Lewis,500.0,Patrice L. Lewis,250.0
+p115,funder-a35c12017a-2,funder-a35c12017a-1,Kee Jun,500.0,Kee Jun,250.0
+p116,funder-a90999d098-2,funder-a90999d098-1,Anna Lucca,500.0,Anna Lucca,250.0
+p117,funder-db73f2efec-1,funder-db73f2efec-2,Maurice E. Royster,500.0,Maurice Royster,250.0
+p118,funder-df428d2707-2,funder-df428d2707-1,James Dyke,500.0,James Dyke,250.0
+p119,funder-f4de439d13-2,funder-f4de439d13-1,David Skiles,500.0,David Skiles,250.0
+p120,funder-0cb1fd78d7-1,funder-0cb1fd78d7-2,Mary Knox,500.0,Mary Hughes Knox,150.0
+p121,funder-f05eb9747a-1,funder-f05eb9747a-2,Mary O. Gauthier,500.0,Mary Gauthier,100.0
+p122,funder-167fec71de-2,funder-167fec71de-1,Derek Aguirre,450.0,Derek Aguirre,250.0
+p123,funder-98a5c6ec9f-1,funder-98a5c6ec9f-2,Floyd Miller II,375.0,Floyd Miller II,125.0
+p124,funder-c453180c98-2,funder-c453180c98-1,Susan Rowland,350.0,Susan Rowland,300.0
+p125,funder-e4a6c64e53-1,funder-e4a6c64e53-2,Shahid Rahman,350.0,Shahid Rahman,300.0
+p126,funder-fb228aa03d-1,funder-fb228aa03d-2,Michael Henke,312.5,Michael Henke,200.0
+p127,funder-f37b8f9859-2,funder-f37b8f9859-1,Robert Rigby,304.54,Robert Rigby,209.0
+p128,funder-f37b8f9859-2,funder-f37b8f9859-3,Robert Rigby,304.54,Robert Rigby,130.0
+p129,funder-31a61aeb68-2,funder-31a61aeb68-1,Michael L Gaylord,300.0,Michael L Gaylord,250.0
+p130,funder-78d2f337f9-2,funder-78d2f337f9-1,Toby Latham,275.0,Toby Latham,225.0
+p131,funder-8e25ce8b08-2,funder-8e25ce8b08-1,James K. Beazley,260.25,James Beazley,250.0
+p132,funder-08a8260329-1,funder-08a8260329-2,Christopher Seaman,250.0,Christopher Seaman,250.0
+p133,funder-0ea162ad18-1,funder-0ea162ad18-2,William Elwood,250.0,William P Elwood,250.0
+p134,funder-a4282d5ab0-2,funder-a4282d5ab0-3,James Bierman,250.0,James Bierman,250.0
+p135,funder-a494951912-1,funder-a494951912-2,Catherine Vick,250.0,Catherine Vick,250.0
+p136,funder-f08b0d62cc-1,funder-f08b0d62cc-2,Preston Bryant,250.0,Preston Bryant,250.0
+p137,funder-4d3cfe7632-1,funder-4d3cfe7632-2,Danielle Dooley,250.0,Danielle Dooley,200.0
+p138,funder-c4e309be1c-2,funder-c4e309be1c-1,Ann O'Hanlon,250.0,Ann O'Hanlon,200.0
+p139,funder-a60460fc6f-1,funder-a60460fc6f-2,Nikki Thacker,250.0,Nikki Thacker,125.0
+p140,funder-8ce6c7a9f2-1,funder-8ce6c7a9f2-2,Lessie Smith,210.0,Lessie Smith,150.0
+p141,funder-f37b8f9859-1,funder-f37b8f9859-3,Robert Rigby,209.0,Robert Rigby,130.0
+p142,funder-efe83f7343-1,funder-efe83f7343-2,Nicole Zambrano,200.0,Nicole Zambrano,200.0
+p143,funder-7fc15db2e2-2,funder-7fc15db2e2-1,Hiram Williams,200.0,Hiram Williams,150.0
+p144,funder-40d60e88aa-2,funder-40d60e88aa-1,Dena Dickinson,140.0,Dena Dickinson,134.37
+p145,funder-dbe1a752cb-1,funder-dbe1a752cb-2,James Alsup,125.0,James Alsup,125.0
+p146,funder-c5575f8485-2,funder-c5575f8485-1,Katherine Hoffmann,7880.0,Katherine Hoffmann,250.0

@@ -318,6 +318,8 @@ Decisions for the user before it is built:
 3. Whether agreement scores between members (and member-to-topic placement) count only contested votes, or all
    votes with the switch only changing what is listed. Counting near-unanimous votes makes every pair of members
    look alike; leaving them out changes every score, so it is a ruling on how members are compared.
+   DECIDED (user, 2026-12-19: "count all"): scores and tallies count every vote, near-unanimous ones included; a
+   contested-only switch, if built, changes only what is listed.
 4. Whether the party-line cut-off (each party at least 90% one way) is fine as it is (the agent's choice, not yet
    the user's).
 
