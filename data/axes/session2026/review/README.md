@@ -39,3 +39,11 @@ topics with narrower ones under them; the biggest is criminal-11, with 4. Of the
 "related" vs "different", which both mean no link; they are marked so in `tree/disagreements.csv`. 5 are for the
 user: one rater says one topic is inside the other, the other rater says not. Hand-check sample:
 `tree/handcheck.csv`.
+
+## AI tag (2026-12-19)
+
+The user asked for an "Artificial intelligence" subject tag (topics keep their other subjects). Two raters read all 411 live
+topics (question and ends only) with the prompt in `ai_tag/method/rater_prompt.md`, run through `scripts/raters.py`.
+Both said yes on 13, both no on 397, split on 1 (`ai_tag/disagreements.csv`: business-consumer-11, pricing from personal
+data, which names no automated system). The 13 were tagged with `scripts/topic_registry.py tag`; the reason is kept in
+the registry's `tag_basis`. One rater per topic was not checked by a person: `ai_tag/handcheck.csv` has an empty column.

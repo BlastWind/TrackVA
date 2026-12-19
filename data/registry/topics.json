@@ -107,6 +107,10 @@
   {
    "slug": "veterans-emergency",
    "name": "Veterans, military and emergency management"
+  },
+  {
+   "slug": "artificial-intelligence",
+   "name": "Artificial intelligence"
   }
  ],
  "topics": [
@@ -1743,7 +1747,8 @@
    "end_a": "Expands the uses of a person's name, voice, likeness or digital replica for which that person can sue, or lengthens the time to sue",
    "end_b": "Narrows the uses of a person's name, voice, likeness or digital replica for which that person can sue, or shortens the time to sue",
    "subjects": [
-    "courts-civil"
+    "courts-civil",
+    "artificial-intelligence"
    ],
    "status": "draft",
    "seen_in": [
@@ -1752,7 +1757,10 @@
      "session": "2026"
     }
    ],
-   "source": "data/axes/session2026/final/topics.json"
+   "source": "data/axes/session2026/final/topics.json",
+   "tag_basis": {
+    "artificial-intelligence": "two raters agreed, 2026-12-19 (data/axes/session2026/review/ai_tag)"
+   }
   },
   {
    "id": "courts-civil-11",
@@ -2682,7 +2690,8 @@
    "end_a": "Requires disclosure of, or prohibits, artificially generated or altered media in political advertisements",
    "end_b": "Removes disclosure requirements or prohibitions on such media in political advertisements",
    "subjects": [
-    "elections"
+    "elections",
+    "artificial-intelligence"
    ],
    "status": "draft",
    "seen_in": [
@@ -2691,7 +2700,10 @@
      "session": "2026"
     }
    ],
-   "source": "data/axes/session2026/final/topics.json"
+   "source": "data/axes/session2026/final/topics.json",
+   "tag_basis": {
+    "artificial-intelligence": "two raters agreed, 2026-12-19 (data/axes/session2026/review/ai_tag)"
+   }
   },
   {
    "id": "environment-01",
@@ -4169,7 +4181,8 @@
    "end_a": "Prohibits, or requires disclosure of, landlords' use of algorithmic pricing tools",
    "end_b": "Allows landlords to use algorithmic pricing tools without disclosure or limits",
    "subjects": [
-    "housing"
+    "housing",
+    "artificial-intelligence"
    ],
    "status": "draft",
    "seen_in": [
@@ -4178,7 +4191,10 @@
      "session": "2026"
     }
    ],
-   "source": "data/axes/session2026/final/topics.json"
+   "source": "data/axes/session2026/final/topics.json",
+   "tag_basis": {
+    "artificial-intelligence": "two raters agreed, 2026-12-19 (data/axes/session2026/review/ai_tag)"
+   }
   },
   {
    "id": "housing-10",
@@ -4578,7 +4594,8 @@
    "end_a": "Limits or prohibits student use of phones, screens, digital materials or AI tools at school",
    "end_b": "Expands or permits student use of phones, screens, digital materials or AI tools at school",
    "subjects": [
-    "k12"
+    "k12",
+    "artificial-intelligence"
    ],
    "status": "draft",
    "seen_in": [
@@ -4587,7 +4604,10 @@
      "session": "2026"
     }
    ],
-   "source": "data/axes/session2026/final/topics.json"
+   "source": "data/axes/session2026/final/topics.json",
+   "tag_basis": {
+    "artificial-intelligence": "two raters agreed, 2026-12-19 (data/axes/session2026/review/ai_tag)"
+   }
   },
   {
    "id": "k12-17",
@@ -5352,7 +5372,8 @@
    "end_a": "Requires policies, training, public inventories or disclosure when law enforcement uses artificial intelligence",
    "end_b": "Removes or narrows such requirements on law-enforcement use of artificial intelligence",
    "subjects": [
-    "police-prisons"
+    "police-prisons",
+    "artificial-intelligence"
    ],
    "status": "draft",
    "seen_in": [
@@ -5361,7 +5382,10 @@
      "session": "2026"
     }
    ],
-   "source": "data/axes/session2026/final/topics.json"
+   "source": "data/axes/session2026/final/topics.json",
+   "tag_basis": {
+    "artificial-intelligence": "two raters agreed, 2026-12-19 (data/axes/session2026/review/ai_tag)"
+   }
   },
   {
    "id": "police-prisons-05",
@@ -6566,7 +6590,8 @@
    "end_a": "Adds restrictions on companion chatbots (bars minors' access, requires age verification, not-a-human notices or self-harm protocols)",
    "end_b": "Removes or narrows restrictions on companion chatbots",
    "subjects": [
-    "technology-privacy"
+    "technology-privacy",
+    "artificial-intelligence"
    ],
    "status": "draft",
    "seen_in": [
@@ -6575,7 +6600,10 @@
      "session": "2026"
     }
    ],
-   "source": "data/axes/session2026/final/topics.json"
+   "source": "data/axes/session2026/final/topics.json",
+   "tag_basis": {
+    "artificial-intelligence": "two raters agreed, 2026-12-19 (data/axes/session2026/review/ai_tag)"
+   }
   },
   {
    "id": "technology-privacy-03",
@@ -6583,7 +6611,8 @@
    "end_a": "Prohibits or adds liability for AI systems that provide therapy, medical, legal or other licensed services without a licensed person",
    "end_b": "Permits AI systems to provide such services without a licensed person",
    "subjects": [
-    "technology-privacy"
+    "technology-privacy",
+    "artificial-intelligence"
    ],
    "status": "draft",
    "seen_in": [
@@ -6592,7 +6621,10 @@
      "session": "2026"
     }
    ],
-   "source": "data/axes/session2026/final/topics.json"
+   "source": "data/axes/session2026/final/topics.json",
+   "tag_basis": {
+    "artificial-intelligence": "two raters agreed, 2026-12-19 (data/axes/session2026/review/ai_tag)"
+   }
   },
   {
    "id": "technology-privacy-04",
@@ -6600,7 +6632,8 @@
    "end_a": "Adds requirements when automated systems are used for such decisions (disclosure, human review, bias testing, or a ban on fully automated decisions)",
    "end_b": "Removes or narrows such requirements",
    "subjects": [
-    "technology-privacy"
+    "technology-privacy",
+    "artificial-intelligence"
    ],
    "status": "draft",
    "seen_in": [
@@ -6609,7 +6642,10 @@
      "session": "2026"
     }
    ],
-   "source": "data/axes/session2026/final/topics.json"
+   "source": "data/axes/session2026/final/topics.json",
+   "tag_basis": {
+    "artificial-intelligence": "two raters agreed, 2026-12-19 (data/axes/session2026/review/ai_tag)"
+   }
   },
   {
    "id": "technology-privacy-05",
@@ -6617,7 +6653,8 @@
    "end_a": "Prohibits or adds disclosure requirements for prices or rents set from personal data or by pricing algorithms",
    "end_b": "Removes or narrows limits on prices or rents set from personal data or by pricing algorithms",
    "subjects": [
-    "technology-privacy"
+    "technology-privacy",
+    "artificial-intelligence"
    ],
    "status": "draft",
    "seen_in": [
@@ -6626,7 +6663,10 @@
      "session": "2026"
     }
    ],
-   "source": "data/axes/session2026/final/topics.json"
+   "source": "data/axes/session2026/final/topics.json",
+   "tag_basis": {
+    "artificial-intelligence": "two raters agreed, 2026-12-19 (data/axes/session2026/review/ai_tag)"
+   }
   },
   {
    "id": "technology-privacy-06",
@@ -6704,7 +6744,8 @@
    "end_a": "Adds duties on AI developers or operators (disclosures, registration, duty of care, licensed verification) or limits their legal defenses",
    "end_b": "Provides safe harbors for AI developers or operators, or bars state or local regulation of them",
    "subjects": [
-    "technology-privacy"
+    "technology-privacy",
+    "artificial-intelligence"
    ],
    "status": "draft",
    "seen_in": [
@@ -6713,7 +6754,10 @@
      "session": "2026"
     }
    ],
-   "source": "data/axes/session2026/final/topics.json"
+   "source": "data/axes/session2026/final/topics.json",
+   "tag_basis": {
+    "artificial-intelligence": "two raters agreed, 2026-12-19 (data/axes/session2026/review/ai_tag)"
+   }
   },
   {
    "id": "technology-privacy-11",
@@ -6721,7 +6765,8 @@
    "end_a": "Prohibits or restricts student use of AI tools for instruction or assignments",
    "end_b": "Permits or funds use of AI tools for instruction",
    "subjects": [
-    "technology-privacy"
+    "technology-privacy",
+    "artificial-intelligence"
    ],
    "status": "draft",
    "seen_in": [
@@ -6730,7 +6775,10 @@
      "session": "2026"
     }
    ],
-   "source": "data/axes/session2026/final/topics.json"
+   "source": "data/axes/session2026/final/topics.json",
+   "tag_basis": {
+    "artificial-intelligence": "two raters agreed, 2026-12-19 (data/axes/session2026/review/ai_tag)"
+   }
   },
   {
    "id": "technology-privacy-12",
@@ -6773,7 +6821,8 @@
    "end_a": "Adds liability, consent or labelling requirements for using or imitating a person's voice or likeness (digital replicas, synthetic media in campaign ads)",
    "end_b": "Removes or narrows liability, consent or labelling requirements for such uses",
    "subjects": [
-    "technology-privacy"
+    "technology-privacy",
+    "artificial-intelligence"
    ],
    "status": "draft",
    "seen_in": [
@@ -6782,7 +6831,10 @@
      "session": "2026"
     }
    ],
-   "source": "data/axes/session2026/final/topics.json"
+   "source": "data/axes/session2026/final/topics.json",
+   "tag_basis": {
+    "artificial-intelligence": "two raters agreed, 2026-12-19 (data/axes/session2026/review/ai_tag)"
+   }
   },
   {
    "id": "technology-privacy-15",
@@ -6928,7 +6980,8 @@
    "end_a": "Adds licences, human-operator requirements or other conditions before an autonomous vehicle may operate",
    "end_b": "Removes such conditions or allows operation without them",
    "subjects": [
-    "transportation"
+    "transportation",
+    "artificial-intelligence"
    ],
    "status": "draft",
    "seen_in": [
@@ -6937,7 +6990,10 @@
      "session": "2026"
     }
    ],
-   "source": "data/axes/session2026/final/topics.json"
+   "source": "data/axes/session2026/final/topics.json",
+   "tag_basis": {
+    "artificial-intelligence": "two raters agreed, 2026-12-19 (data/axes/session2026/review/ai_tag)"
+   }
   },
   {
    "id": "transportation-08",
