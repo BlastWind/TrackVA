@@ -18,6 +18,9 @@ LIS = W / "data/samples/06_bill_text/2026_csv"
 ROSTERS = W / "data/samples/08_rosters/2026_csv"
 ROSTER = ROSTERS / "Members.csv"
 AXES = W / "data/axes/session2026/final"  # the 2026 bill placements (assignments.csv), every subject
+SECOND = W / "data/axes/session2026/second_rater/verdicts.csv"  # optional: a second blind rater's verdict per placement
+SECOND_BASIS = {"agreed": "agreed by two raters, not checked by a person"}  # any other verdict: the raters differ
+
 REGISTRY = W / "data/registry/topics.json"  # every topic, every jurisdiction and session (scripts/topic_registry.py)
 OFFICIAL = W / "data/samples/08_rosters/official_districts.csv"  # district and party from the chambers' own member lists
 MONEY_PARTY = W / "data/money/member_party.csv"  # optional: party and district found from more months of filings
@@ -412,7 +415,16 @@ def build():
                     (bill_id[b], JUR, BODY[b[0]], SESSION_NAME, b, titles[b],
                      f"https://lis.virginia.gov/bill-details/{SESSION_CODE}/{b}"))
         name(bill_id[b], "bill", f"{prefix} {digits}", LIS_FILES + "BILLS.CSV")
+    # A second rater's verdict (scripts/second_rater_2026.py) changes only the basis of a one-rater placement:
+    # agreed, or the two raters differ (kept as rater 1 made it until the user rules). Its new placements are not added.
+    second = {}
+    if SECOND.exists():
+        with open(SECOND, encoding="utf-8", newline="") as f:
+            second = {(r["bill_number"], r["topic_id"]): r["verdict"] for r in csv.DictReader(f)}
     for a in assigns:
+        v = second.get((norm(a["bill_number"]), a["topic_id"]))
+        if v and a["basis"].startswith("one rater"):
+            a = dict(a, basis=SECOND_BASIS.get(v, f"two raters differ ({v.replace('_', ' ')}), awaiting the user"))
         b = bill_id[norm(a["bill_number"])]
         con.execute("INSERT INTO assignment VALUES (?,?,?,?,?,?,?,?)",
                     (b, a["topic_id"], JUR, BODY[b.split("-")[-1][0]], a["end"].strip(), a["reason"], a["basis"], a["centrality"]))

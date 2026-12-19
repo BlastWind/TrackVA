@@ -1,0 +1,14 @@
+{
+ "rater_1_placements": 1622,
+ "rater_2_placements": 1620,
+ "verdicts": {
+  "agreed": 1552,
+  "centrality": 25,
+  "end": 10,
+  "only_rater_1": 35,
+  "only_rater_2": 33
+ },
+ "rater_1_placements_agreed_share": 0.957,
+ "rater_2_placements_on_control_bills_dropped": 2,
+ "bills_in_scope": 2076
+}
