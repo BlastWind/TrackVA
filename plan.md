@@ -233,6 +233,12 @@ First slice: the 2026 regular session and the energy topics only. SQLite databas
 
 Built, in `app/` (see `app/README.md` to build and run):
 - Topics for the whole 2026 session: 460 draft topics in 27 subjects, 1,940 assignments on 1,479 bills, each marked main or secondary. One reader and one rater; nothing checked by a person.
+- Second rater (2026-12-19, the user's request): a blind second rater per subject on the one-rater placements. 1,552 of
+  1,605 agreed (96.7%); all 86 differences ruled by the user (10 opposite ends and 51 one-rater-only by accepting the
+  agent's suggestions; 25 main-or-secondary splits by rule: secondary). Now 1,836 placements on 1,487 bills: 1,741
+  agreed by two raters, 78 ruled by the user, 17 energy placements still one rater. Same model for both raters; no
+  person has checked a sample (`data/axes/session2026/second_rater/`, `handcheck.csv`). Note: the database holds only
+  bills with a placement; bills on no topic, and their votes, are not loaded.
 - Votes: 1,527 final passage roll calls and 3,350 committee and subcommittee roll calls.
 - Bill outcome for every assigned bill, from its history lines: became law 664, died in committee 396, continued then left in committee 262, incorporated 72, vetoed 28, withdrawn by its patron 21, stricken from the docket 17, died in conference 12, defeated on the floor 7. Agrees with Bills.csv's own Approved, Vetoed and Failed flags on all 1,479. Shown under each bill on the topic page, with the line it came from.
 - How divided each roll call was, from members' parties: near-unanimous (the existing 10% rule), party-line (each party at least 90% one way, opposite ways), split across parties. Final passage: 759, 493, 275. Shown beside every tally. The 90% cut-off is the agent's choice, not yet the user's.
