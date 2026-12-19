@@ -1,0 +1,185 @@
+// Shared pieces of the redesigned site (static/v3.html): DOM helpers, the data it reads, and the small
+// components every page uses. No side effects on import. Wording stays neutral: what was voted, what was given.
+
+// ---- DOM: every string reaches the page as a text node, never as markup (same helpers as src/dom.ts) ----
+export type Kid = Node | string | number | null | false | undefined | Kid[];
+export type Attrs = Record<string, unknown> | null;
+export const flat = (k: Kid): (Node | string)[] => Array.isArray(k) ? k.flatMap(flat) : k == null || k === false ? [] : [typeof k === 'number' ? String(k) : k];
+function make<E extends Element>(node: E, attrs: Attrs, kids: Kid[]): E {
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k === 'style') (node as unknown as ElementCSSInlineStyle).style.cssText = String(v); // the server's CSP drops style attributes; the CSSOM is allowed
+    else if (typeof v === 'function') node.addEventListener(k.slice(2), v as EventListener);
+    else node.setAttribute(k, v === true ? '' : String(v));
+  }
+  node.append(...flat(kids));
+  return node;
+}
+export const h = (tag: string, attrs: Attrs, ...kids: Kid[]): HTMLElement => make(document.createElement(tag), attrs, kids);
+export const s = (tag: string, attrs: Attrs, ...kids: Kid[]): SVGElement => make(document.createElementNS('http://www.w3.org/2000/svg', tag), attrs, kids);
+
+// ---- the record ----
+export type Body = 'House' | 'Senate';
+export type Split = Record<string, [number, number]>;
+export interface Dir { id: string; name: string; side_1: string; side_2: string }
+export interface Member { id: string; body: Body; party: string; district: string; name: string; photo: string | null; dirs: [number, number][];
+  raised: number | null; kinds: [number, number, number] | null; top: [string, string, number][]; compared: number; breaks: number }
+export type FunderRow = [id: string, name: string, kind: string, total: number, members: number, toD: number];
+export interface Site { directions: Dir[]; members: Member[]; funders: FunderRow[]; period: { from: string; to: string } }
+export interface TopicCard { id: string; question: string; end_a: string; end_b: string; subject_ids: string[]; parent_id: string | null; bills: Record<string, number>; contested: Record<string, number> }
+export interface Topics { subjects: { id: string; name: string }[]; topics: TopicCard[] }
+export interface Meta { session: string; retrieved: string; source_name: string; source_url: string }
+export type BillRow = [key: string, number: string, title: string, outcome: string | null, patronId: string | null, patronName: string | null,
+  topics: string[], house: [number, number] | null, senate: [number, number] | null, introduced: string];
+export interface Roll { body: Body; stage: string; date: string; yeas: number; nays: number; url: string; committee: string; votes: Record<'Y' | 'N' | 'O', string[]>; by_party: Split }
+export interface BillPage { number: string; title: string; lis_url: string; summary: string; summary_kind: string; introduced: string; patron: { id: string | null; name: string } | null;
+  outcome: { outcome: string; chamber: string; place: string; date: string; line: string } | null; topics: { id: string; end: string; reason: string; basis: string }[];
+  history: [date: string, chamber: string, text: string, roll: string][]; rolls: Record<string, Roll> }
+export interface FunderPage { id: string; name: string; kind: string; status: string; spellings: string[]; gave_to: { member_id: string; total: number; gifts: number; first_date: string; last_date: string }[] }
+export type View = { title: string; body: Kid; wide?: boolean };
+
+export const db = { site: null as unknown as Site, topics: null as unknown as Topics, meta: null as unknown as Meta, bills: [] as BillRow[],
+  member: new Map<string, Member>(), topic: new Map<string, TopicCard>(), bill: new Map<string, BillRow>(), usable: [] as boolean[] };
+const cache = new Map<string, Promise<unknown>>();
+export function get<X>(path: string): Promise<X> {
+  if (!cache.has(path)) cache.set(path, fetch('/data/' + path + '.json').then(r => { if (!r.ok) throw new Error(path); return r.json(); }));
+  return cache.get(path) as Promise<X>;
+}
+const ENOUGH = 10; // a direction is shown only when the median member has this many counted votes on it
+export async function load(): Promise<void> {
+  const [site, topics, meta, bills] = await Promise.all([get<Site>('v2'), get<Topics>('topics'), get<Meta>('meta'), get<BillRow[]>('v3-bills')]);
+  Object.assign(db, { site, topics, meta, bills });
+  db.member = new Map(site.members.map(m => [m.id, m])); db.topic = new Map(topics.topics.map(t => [t.id, t])); db.bill = new Map(bills.map(b => [b[0], b]));
+  db.usable = site.directions.map((_, d) => median(site.members.map(m => m.dirs[d][0] + m.dirs[d][1])) >= ENOUGH);
+}
+
+// ---- words and numbers ----
+export const usd = (n: number): string => '$' + Math.round(n).toLocaleString('en-US');
+export const usdK = (n: number): string => n >= 1e6 ? '$' + (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + 'M' : n >= 1e3 ? '$' + Math.round(n / 1e3) + 'k' : '$' + Math.round(n);
+export const pct = (x: number): string => Math.round(100 * x) + '%';
+export const num = (n: number): string => n.toLocaleString('en-US');
+export const times = (n: number): string => n === 1 ? 'once' : n === 2 ? 'twice' : num(n) + ' times';
+export const plural = (n: number, one: string, many = one + 's'): string => num(n) + ' ' + (n === 1 ? one : many);
+export const cap = (t: string): string => t.charAt(0).toUpperCase() + t.slice(1);
+export const median = (v: number[]): number => { const a = [...v].sort((x, y) => x - y); return a.length ? (a[(a.length - 1) >> 1] + a[a.length >> 1]) / 2 : 0; };
+export const partyWord = (p: string): string => ({ D: 'Democrat', R: 'Republican', I: 'Independent' } as Record<string, string>)[p] || p;
+export const ROLE: Record<Body, string> = { House: 'Delegate', Senate: 'Senator' };
+export const KIND_WORDS = ['people', 'businesses and groups', 'political committees'];
+/** '2026-02-03' as 'Feb 3' (or 'Feb 3, 2026' with the year). Blank stays blank. */
+export const day = (iso: string, year = false): string => iso ? new Date(iso + 'T12:00:00').toLocaleDateString('en-US', year ? { month: 'short', day: 'numeric', year: 'numeric' } : { month: 'short', day: 'numeric' }) : '';
+/** 'HB19' as 'HB 19'. */
+export const billName = (key: string): string => key.replace(/^([A-Z]+)(\d+)$/, '$1 $2');
+console.assert(billName('HB19') === 'HB 19' && day('2026-02-03') === 'Feb 3' && usdK(275000) === '$275k', 'formats');
+export const share = (m: Member, d: number): number | null => { const [a, b] = m.dirs[d]; return a + b ? a / (a + b) : null; };
+export const shares = (d: number, keep: (m: Member) => boolean): number[] => db.site.members.filter(keep).map(m => share(m, d)).filter((v): v is number => v != null);
+
+// ---- addresses ----
+export const memberHref = (m: { id: string }): string => '#/member/' + encodeURIComponent(m.id);
+export const topicHref = (id: string): string => '#/topic/' + encodeURIComponent(id);
+export const funderHref = (id: string): string => '#/funder/' + encodeURIComponent(id);
+export const billHref = (key: string): string => '#/bill/' + encodeURIComponent(key.replace(/\s/g, ''));
+export const link = (href: string, ...kids: Kid[]): HTMLElement => h('a', { href }, kids);
+export const out = (href: string, ...kids: Kid[]): HTMLElement => h('a', { href, class: 'out', rel: 'noopener' }, kids);
+
+// ---- icons: one colour, drawn here ----
+const ICONS: Record<string, string> = {
+  done: 'M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.9 10.7 4.4 8.2l1-1 1.5 1.5 3.7-3.7 1 1-4.7 4.7Z',
+  fail: 'M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13Zm2.5 8L9.5 10.5 8 9l-1.5 1.5-1-1L7 8 5.5 6.5l1-1L8 7l1.5-1.5 1 1L9 8l1.5 1.5Z',
+  muted: 'M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM4.8 7.3h6.4v1.4H4.8V7.3Z',
+  vote: 'M3 2.5h10a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1Zm3.9 7.9 4.5-4.5-1-1-3.5 3.5-1.5-1.5-1 1 2.5 2.5Z',
+  dot: 'M8 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z',
+  ext: 'M9 2.5h4.5V7h-1.4V4.9L7.7 9.3l-1-1 4.4-4.4H9V2.5ZM3.5 4h3v1.4H4.9v5.7h5.7V9.5H12v3H3.5V4Z',
+  search: 'M7 2.5a4.5 4.5 0 0 1 3.6 7.2l3 3-1 1-3-3A4.5 4.5 0 1 1 7 2.5Zm0 1.4a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2Z',
+};
+export const icon = (name: string): SVGElement => s('svg', { class: 'ic', viewBox: '0 0 16 16', 'aria-hidden': 'true' }, s('path', { d: ICONS[name], 'fill-rule': 'evenodd' }));
+
+// ---- members ----
+export const title = (m: Member): string => (m.body === 'House' ? 'Del. ' : 'Sen. ') + m.name;
+const initials = (name: string): string => name.replace(/"[^"]*"/g, '').split(/[\s-]+/).filter(w => /^[A-Z]/.test(w) && w.length > 2).map(w => w[0]).slice(0, 2).join('');
+/** A member's face in a ring of their party's colour. The party letter is always in the text beside or under it. */
+export function face(m: Member, opts: { link?: boolean; note?: string } = {}): HTMLElement {
+  const label = title(m) + ' (' + m.party + ')' + (opts.note ? ', ' + opts.note : '');
+  const inner = m.photo ? h('img', { src: '/data/photos/' + m.photo, alt: '', loading: 'lazy' }) : h('span', { 'aria-hidden': 'true' }, initials(m.name));
+  return opts.link === false ? h('span', { class: 'face p' + m.party, role: 'img', 'aria-label': label }, inner)
+    : h('a', { class: 'face p' + m.party, href: memberHref(m), title: label, 'aria-label': label }, inner);
+}
+export const partyChip = (m: Member): HTMLElement => h('span', { class: 'pchip p' + m.party, title: partyWord(m.party) }, m.party + ' · ' + (m.body === 'House' ? 'HD ' : 'SD ') + m.district);
+export const who = (m: Member): HTMLElement => h('a', { class: 'who', href: memberHref(m) }, face(m, { link: false }),
+  h('span', null, h('b', null, m.name), h('small', null, partyWord(m.party) + ' · ' + m.body + ' ' + m.district)));
+/** A funder's mark: its initials in a square. Never a party colour. */
+export const mark = (name: string): HTMLElement => h('span', { class: 'mark', 'aria-hidden': 'true' }, initials(name) || name.slice(0, 1).toUpperCase());
+
+// ---- bars ----
+/** Money split by party as one bar: Democrats from the left, Republicans from the right. */
+export function partyBar(toD: number, total: number): HTMLElement {
+  const d = total ? toD / total : 0;
+  return h('span', { class: 'pbar', role: 'img', 'aria-label': pct(d) + ' to Democrats, ' + pct(1 - d) + ' to Republicans' },
+    h('i', { class: 'pD', style: 'flex:' + Math.max(d, 0.001) }), h('i', { class: 'pR', style: 'flex:' + Math.max(1 - d, 0.001) }));
+}
+/** A roll call as one bar: yes votes solid from the left, no votes striped on the right, each coloured by party. */
+export function tallyBar(t: { yeas: number; nays: number; by_party: Split }): HTMLElement {
+  const parts = Object.entries(t.by_party).sort();
+  return h('span', { class: 'tbar', role: 'img', 'aria-label': parts.map(([p, [y, n]]) => partyWord(p) + 's ' + y + ' yes, ' + n + ' no').join('; ') || t.yeas + ' yes, ' + t.nays + ' no' },
+    parts.map(([p, [y]]) => y ? h('i', { class: 'yes p' + p, style: 'flex:' + y }) : null), h('i', { class: 'gap' }),
+    parts.map(([p, [, n]]) => n ? h('i', { class: 'no p' + p, style: 'flex:' + n }) : null));
+}
+export const bar = (value: number, max: number, cls = ''): HTMLElement => h('span', { class: 'bar ' + cls }, h('i', { style: 'width:' + (100 * value / (max || 1)).toFixed(1) + '%' }));
+/** Money by kind of giver as one bar with its key underneath. */
+export function kindsBar(kinds: number[], total: number): Kid {
+  return [h('span', { class: 'kbar', role: 'img', 'aria-label': kinds.map((k, i) => pct(k / total) + ' from ' + KIND_WORDS[i]).join(', ') }, kinds.map((k, i) => h('i', { class: 'k' + i, style: 'flex:' + Math.max(k, total * 0.005) }))),
+    h('ul', { class: 'klegend' }, kinds.map((k, i) => h('li', null, h('i', { class: 'key k' + i }), KIND_WORDS[i] + ' ', h('b', { class: 'mono' }, pct(k / total)))))];
+}
+/** A direction as a track: side 2 on the left, side 1 on the right, with marks placed on it. */
+export function track(label: string, marks: [cls: string, at: number][], d: Dir): Kid {
+  return [h('span', { class: 'track', role: 'img', 'aria-label': label }, marks.map(([cls, at]) => h('i', { class: cls, style: 'left:' + (100 * at).toFixed(1) + '%' }))),
+    h('span', { class: 'poles' }, h('small', null, d.side_2), h('small', null, d.side_1))];
+}
+
+// ---- bills ----
+const TONE: Record<string, string> = { 'became law': 'done', vetoed: 'fail', 'defeated on the floor': 'fail', 'died in committee': 'fail', 'died in conference': 'fail' };
+export const tone = (outcome: string | null): string => outcome ? TONE[outcome] || 'muted' : 'muted';
+export const statePill = (outcome: string | null): HTMLElement => h('span', { class: 'state ' + tone(outcome) }, icon(tone(outcome)), cap(outcome || 'no outcome found'));
+export const label = (text: Kid, href?: string, cls = ''): HTMLElement => h(href ? 'a' : 'span', { class: 'label ' + cls, href }, text);
+/** One bill as a row of a list, in the manner of an issue list. */
+export function billRow(b: BillRow): HTMLElement {
+  const patron = b[4] ? db.member.get(b[4]) : null, topics = b[6].map(id => db.topic.get(id)).filter((t): t is TopicCard => !!t);
+  return h('li', { class: 'brow', 'data-text': b[0] + ' ' + billName(b[0]) + ' ' + b[2] + ' ' + (b[5] || '') },
+    h('span', { class: 'st ' + tone(b[3]), title: cap(b[3] || '') }, icon(tone(b[3]))),
+    h('div', null,
+      h('a', { class: 'btitle', href: billHref(b[0]) }, b[2]),
+      h('p', null, h('span', { class: 'mono' }, billName(b[0])), ' · ', cap(b[3] || 'no outcome found'), b[9] ? ' · introduced ' + day(b[9]) : '',
+        patron ? [' by ', link(memberHref(patron), title(patron))] : b[5] ? ' by ' + b[5] : ''),
+      topics.length ? h('p', { class: 'labels' }, topics.slice(0, 2).map(t => label(t.question, topicHref(t.id))), topics.length > 2 ? h('small', null, '+' + (topics.length - 2)) : null) : null),
+    h('span', { class: 'bvotes mono' }, b[7] ? h('span', null, 'House ' + b[7][0] + '–' + b[7][1]) : null, b[8] ? h('span', null, 'Senate ' + b[8][0] + '–' + b[8][1]) : null));
+}
+
+// ---- page furniture ----
+export function tabs(base: string, current: string, names: [id: string, text: string, count?: number][]): HTMLElement {
+  return h('nav', { class: 'tabs', 'aria-label': 'Views' }, names.map(([id, text, count]) =>
+    h('a', { href: base + (id ? '/' + id : ''), 'aria-current': id === current ? 'page' : null }, text, count == null ? null : h('span', { class: 'count' }, num(count)))));
+}
+/** A text box that hides the rows that do not contain what was typed. */
+export function filterBox(placeholder: string, rows: () => HTMLElement[], after?: () => void): HTMLElement {
+  return h('label', { class: 'filter' }, icon('search'), h('span', { class: 'hide' }, placeholder), h('input', { type: 'search', placeholder, oninput: (e: Event) => {
+    const q = (e.target as HTMLInputElement).value.trim().toLowerCase().split(/\s+/);
+    for (const r of rows()) r.hidden = !q.every(w => (r.dataset.text || r.textContent || '').toLowerCase().includes(w));
+    after?.();
+  } }));
+}
+/** The first few of a list, with one button to show the rest. */
+export function fold(items: HTMLElement[], first: number, noun: string): Kid {
+  if (items.length <= first) return items;
+  items.slice(first).forEach(i => { i.hidden = true; });
+  const more = h('button', { type: 'button', class: 'btn more', onclick: () => { items.forEach(i => { i.hidden = false; }); more.remove(); } }, 'Show all ' + num(items.length) + ' ' + noun);
+  return [items, more];
+}
+/** A group of buttons of which one is pressed. */
+export function seg<T extends string>(name: string, options: [T, string][], current: T, pick: (v: T) => void): HTMLElement {
+  return h('div', { class: 'seg', role: 'group', 'aria-label': name }, options.map(([v, text]) =>
+    h('button', { type: 'button', 'aria-pressed': String(v === current), onclick: () => pick(v) }, text)));
+}
+export const box = (heading: Kid, ...kids: Kid[]): HTMLElement => h('section', { class: 'box' }, heading ? h('header', null, heading) : null, kids);
+export const sourceVotes = (): HTMLElement => h('p', { class: 'source' }, 'Votes: roll calls of the ' + db.meta.session + ', from the ', out(db.meta.source_url, db.meta.source_name), ', retrieved ' + db.meta.retrieved + '.');
+export const sourceMoney = (): HTMLElement => h('p', { class: 'source' }, 'Money: itemised contributions reported to the ', out('https://apps.elections.virginia.gov/SBE_CSV/CF/', 'Virginia Department of Elections'),
+  ', ' + db.site.period.from + ' to ' + db.site.period.to + '. Donor names were matched by rule and have not been checked by a person.');
+export const sourceTopics = (): HTMLElement => h('p', { class: 'source' }, 'Topic wording, which end a bill moves toward, and the tags behind each direction were agreed by two AI raters and have not been checked by a person.');

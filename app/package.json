@@ -2,7 +2,7 @@
   "name": "trackva-app",
   "private": true,
   "scripts": {
-    "build": "tsc -p tsconfig.json && tsc -p tsconfig.page.json",
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.page.json && tsc -p tsconfig.v3.json",
     "test": "npm run build && node dist/test.js",
     "start": "npm run build && node dist/server.js"
   },
