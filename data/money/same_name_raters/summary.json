@@ -1,0 +1,11 @@
+{
+ "name": "same-name people: one donor or two",
+ "items": 146,
+ "agreed": 123,
+ "disagreed": 23,
+ "agreed_by_value": {
+  "same": 72,
+  "different": 51
+ },
+ "blind_test": {}
+}

@@ -266,3 +266,14 @@ stops on such a contradiction:
   their other entries already joined them.
 Each changed decision keeps the old one in brackets. Result, checked before the rebuild: 1,684 same and 581
 different rulings; 1,234 ids merge into 642 funders; no contradiction; nothing left undecided.
+
+## Same-name people, second pass (2026-12-19)
+
+The user asked for two raters on the same-name people kept apart by default ("The main thing being checking for
+uniqueness of name"). 146 pairs were still apart (the other 3 of the 149 had been joined by other rulings). Two
+blind raters (`scripts/raters.py`, `same_name_raters/method/`) saw only the two names and dollar totals, no ZIP
+codes or ids, and judged how distinctive the name is (the user's rule of 2026-12-18). Both said same on 72, both
+different on 51, and they split on 23. The 72 are now "same" in `possible_same_funder.csv` and the ledger; the 51
+and the 23 splits stay apart (when in doubt, different). Weak points: a name's rarity was judged by a model from the
+name alone, without addresses or employers; two raters of the same model; a raters' note shows two calls leaned on
+identical dollar totals. `same_name_raters/handcheck.csv` holds 30 agreed pairs for a person to check.
