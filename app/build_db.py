@@ -342,7 +342,7 @@ def build():
     n_topics, drafted = len(topics), {t["id"]: t["subjects"] for t in topics}
     topics, assigns, merged_topics = merge_topics(topics, assigns, merges)
     print(f"topics merged by ruling: {len(merged_topics)} ({n_topics} -> {len(topics)})")
-    tags = {(t["id"], s): "drafted under" for t in topics for s in t["subjects"]}
+    tags = {(t["id"], s): t.get("tag_basis", {}).get(s, "drafted under") for t in topics for s in t["subjects"]}
     for frm, into, *_ in merged_topics:
         for s in drafted[frm]:
             tags.setdefault((into, s), f"from {frm}")

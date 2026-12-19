@@ -12,7 +12,12 @@ subjects of topics folded into it (from the ledger).
            rater run (scripts/raters.py) that decides same / narrower / broader / new. A proposal gets an id only
            as "new"; otherwise its bills go to the existing topic, or it joins the tree.
 
+  tag      add a subject tag to topics, from a rater run's agreed.csv: every row whose field has the value gets the
+           tag (and the subject is added to the registry's list if new). The reason is kept per topic in
+           tag_basis. Only adds; a tag is never removed here.
+
 Usage: python3 -I scripts/topic_registry.py build <repo root>
+       python3 -I scripts/topic_registry.py tag <repo root> <slug> <name> <agreed.csv> <field> <value> <basis>
        python3 -I scripts/topic_registry.py nearest <repo root> <proposals.json> <out.csv> [k]
 """
 import csv, json, sys
@@ -64,6 +69,22 @@ def nearest(registry, proposals, k=5):
     return out
 
 
+def tag(reg, slug, name, ids, basis):
+    """Add the subject tag slug to the given live topic ids. Returns how many topics newly got it."""
+    if slug not in {x["slug"] for x in reg["subjects"]}:
+        reg["subjects"].append({"slug": slug, "name": name})
+    by = {t["id"]: t for t in reg["topics"]}
+    n = 0
+    for i in ids:
+        t = by[i]
+        assert t["status"] != "merged", f"{i} is merged; tag the topic it went into"
+        if slug not in t["subjects"]:
+            t["subjects"].append(slug)
+            t.setdefault("tag_basis", {})[slug] = basis
+            n += 1
+    return n
+
+
 def _self_check():
     reg = {"topics": [
         {"id": "t1", "question": "Limits on rent increases", "end_a": "Caps rent increases", "end_b": "Removes caps", "status": "draft"},
@@ -72,6 +93,9 @@ def _self_check():
     got = nearest(reg, [{"id": "p", "question": "How much a landlord may raise rent", "end_a": "Caps rent increases",
                          "end_b": "Removes caps on rent increases"}], k=2)
     assert got[0][:2] == ("p", "t1") and all(i != "t3" for _, i, _ in got), got  # merged topics never offered
+    reg["subjects"], reg["topics"][0]["subjects"] = [], ["housing"]
+    assert tag(reg, "ai", "AI", ["t1"], "b") == 1 and tag(reg, "ai", "AI", ["t1"], "b") == 0  # added once
+    assert reg["topics"][0]["subjects"] == ["housing", "ai"] and reg["subjects"] == [{"slug": "ai", "name": "AI"}]
 
 
 _self_check()
@@ -80,6 +104,14 @@ if __name__ == "__main__":
     root = Path(sys.argv[2]).resolve()
     if sys.argv[1] == "build":
         build(root)
+    elif sys.argv[1] == "tag":
+        slug, name, agreed, field, value, basis = sys.argv[3:9]
+        reg = load(root)
+        with open(agreed, encoding="utf-8", newline="") as f:
+            ids = [r["topic_id"] for r in csv.DictReader(f) if r[field] == value]
+        n = tag(reg, slug, name, ids, basis)
+        path(root).write_text(json.dumps(reg, indent=1))
+        print(f"tag {slug}: {n} topics newly tagged ({len(ids)} listed)")
     else:
         reg, props = load(root), json.loads(Path(sys.argv[3]).read_text())["topics"]
         rows = nearest(reg, props, int(sys.argv[5]) if len(sys.argv) > 5 else 5)
