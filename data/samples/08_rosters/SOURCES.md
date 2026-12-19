@@ -46,3 +46,12 @@ McQuinn's district; H0345 Tata and H0348 Williams left it blank). The lists hold
   Rice in 98, and Knight and Rice never appear on the same roll call, but that is not proof Knight held 98).
 In LIS's Vote.csv Knight (H0206) is on House roll calls from 2026-01-20 to 2026-02-09, "not voting" (X) on all of
 them; neither he nor Rice appears from then until the reconvened session of 2026-04-22, where Rice (H0407) votes.
+
+## Member photos (added 2026-12-19, retrieved 2026-12-19)
+
+| File | Source | Notes |
+|---|---|---|
+| photos.csv | https://house.vga.virginia.gov/members and https://apps.senate.virginia.gov/Senator/index.php | One row per photo: LIS member id, file name, size, the photo's own URL, retrieval date. 100 House, 38 Senate |
+| raw/photos/ | the URLs in photos.csv | The image files (git-ignored). `python3 -I scripts/roster_fetch.py photos` re-downloads them |
+
+Only members on today's lists have a photo; a member who left during the session has none. Neither chamber's site states reuse terms for the photos; ask before publishing them.

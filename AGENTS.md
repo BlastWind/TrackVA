@@ -5,7 +5,6 @@ TrackVA lets a curious voter see how their legislators vote, who funds them, and
 Read these before doing anything:
 - `plan.md`: the design, the rules, and the decisions made so far.
 - `FINDINGS.md`: what Virginia's public data can and cannot support (Phase 0).
-- `design-system/project/README.md`: how anything a user sees should look and read.
 
 Status: Phase 0 (data feasibility) is done. A first slice exists in `app/` (2026 session, energy topics, floor votes on final passage); see `app/README.md` to build and run it. Do not extend the product beyond what the user has asked for.
 

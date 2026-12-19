@@ -24,3 +24,6 @@ app/node_modules/
 data/axes/session2026/blind/
 data/axes/session2026/subjects/*/bills.csv
 __pycache__/
+app/static/lab.js
+app/static/v2.js
+app/static/dom.js

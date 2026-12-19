@@ -112,9 +112,8 @@ assert match([row("Jane Doe", "Democratic"), row("Jane Doe", "Republican")]) == 
 assert match([row("Jane Doe", "Democratic", "Sheriff")]) == {}  # not a General Assembly office
 assert match([row("Jane Doe", "Republican", "Member, Senate Of Virginia", "Senate - 3rd District")])["H0001"][:2] == ("R", "")
 
-# The page: tokens are current, and the two words the design rules ban are nowhere in what a visitor is served.
+# The page: the two banned words (AGENTS.md, "Stay neutral") are nowhere in what a visitor is served.
 app = Path(__file__).resolve().parent
-assert build_db.tokens_css() in (app / "static/style.css").read_text(), "style.css tokens are stale: run build_db.py"
 # Checked in our own wording (the page and the topic wording), not in bill titles, which are LIS's text.
 BANNED = re.compile(r"\b(pro\b(?! quo| rata)|anti\b(?!-discrimination))", re.I)
 for f in (app / "src/app.ts", app / "static/index.html"):

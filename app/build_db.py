@@ -30,8 +30,6 @@ REGISTRY = W / "data/registry/topics.json"  # every topic, every jurisdiction an
 OFFICIAL = W / "data/samples/08_rosters/official_districts.csv"  # district and party from the chambers' own member lists
 MONEY_PARTY = W / "data/money/member_party.csv"  # optional: party and district found from more months of filings
 REPORTS = [W / "data/samples/01_contributions/raw" / m / "Report.csv" for m in ("2025_07", "2025_10")]
-TOKENS = W / "design-system/project/tokens.json"
-CSS = W / "app/static/style.css"
 DB = W / "app/trackva.db"
 
 JUR = "va"
@@ -306,33 +304,6 @@ def committee_calls(numbers):
     return out
 
 
-def tokens_css(path=TOKENS):
-    """The design tokens as CSS variables, light theme first, dark under prefers-color-scheme."""
-    t = json.loads(path.read_text())
-    colors = t["color"]["tokens"]
-    fam = t["type"]["families"]
-    rest = [f"--font-{k}: {v};" for k, v in fam.items()]
-    for g in t["type"]["groups"]:
-        for s in g["styles"]:
-            rest.append(f"--type-{s['name']}: {s['fontWeight']} {s['fontSize']}/{s['lineHeight']} {fam[g['family']]};")
-            if "letterSpacing" in s:
-                rest.append(f"--type-{s['name']}-spacing: {s['letterSpacing']};")
-    rest += [f"--{x['name']}: {x['value']};" for x in t["spacing"]["tokens"] + t["radius"]["tokens"]]
-    light = [f"--{c['name']}: {c['value']['light']};" for c in colors]
-    dark = [f"--{c['name']}: {c['value']['dark']};" for c in colors]
-    return (":root {\n  color-scheme: light dark;\n  " + "\n  ".join(light + rest) + "\n}\n"
-            "@media (prefers-color-scheme: dark) {\n  :root {\n    " + "\n    ".join(dark) + "\n  }\n}\n")
-
-
-CSS_BLOCK = re.compile(r"(/\* tokens:start[^\n]*\*/\n).*?(/\* tokens:end \*/)", re.S)
-
-
-def write_tokens_css():
-    css, n = CSS_BLOCK.subn(lambda m: m.group(1) + tokens_css() + m.group(2), CSS.read_text())
-    assert n == 1, "style.css must hold one tokens:start ... tokens:end block"
-    CSS.write_text(css)
-
-
 def load_directions(con, live):
     """The approved directions and the tags on live topics that two raters agreed on (scripts/directions_v2.py)."""
     approved = {r["direction_id"]: f"wording approved by the {r['decided_by']} ({r['date']})" for r in read_csv(WORDING_APPROVED)}
@@ -584,7 +555,6 @@ def build():
 
 
 if __name__ == "__main__":
-    write_tokens_css()
     build()
     sys.path.insert(0, str(W / "app"))  # -I leaves the script's folder off the path
     import export_json

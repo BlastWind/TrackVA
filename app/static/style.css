@@ -1,4 +1,4 @@
-/* tokens:start (written by app/build_db.py from design-system/project/tokens.json; do not edit by hand) */
+/* Colours, type and spacing used by the pages. Edit here. */
 :root {
   color-scheme: light dark;
   --ground: #f4f6f5;
@@ -52,7 +52,6 @@
     --end-b-text: #f0a640;
   }
 }
-/* tokens:end */
 
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--ground); color: var(--ink); font: var(--type-body); }
