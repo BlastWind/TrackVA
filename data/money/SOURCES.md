@@ -63,3 +63,8 @@ answered 200, `fetch_log.csv`) and rebuilt. Every count and dollar total came ou
 Schedule G self-check ran for the first time: on all 129 kept July 2025 reports, the sum of the Schedule A lines we
 kept equals the report's own Schedule A total. The line counts match on 92 of the 129; the other 37 match in dollars
 but not in number of lines, which was not looked into.
+
+2026-12-19 rebuild with every pair ruled (user's computer): 1,234 ids merged by ruling, 16,648 funder groups
+(17,438 before). Contributions and dollars unchanged (62,259; $96,668,975.64). The Schedule G check still passes
+on all 129 reports. The search listed one new pair (Virginia Pharmacists Association vs Virginia Spirits
+Association), which the agent marked different.
