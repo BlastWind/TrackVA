@@ -10,7 +10,7 @@ const both = { delegate: { member_key: 'H0212' }, senator: { member_key: 'S114' 
 
 (async () => {
   // Static files: only plain names with a known type, never outside app/static.
-  assert.ok(staticFile('/')?.endsWith('index.html') && staticFile('/data/topic/T01.json') && staticFile('/app.js'));
+  assert.ok(staticFile('/')?.endsWith('index.html') && staticFile('/data/topic/T01.json') && staticFile('/v3.js'));
   for (const p of ['/../package.json', '/data/../../package.json', '/.env', '/data/.x.json', '//etc/passwd', '/a%2e%2e/b.json', '/trackva.db', '', '/data/'])
     assert.equal(staticFile(p), null, p);
 
