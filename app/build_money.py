@@ -48,6 +48,11 @@ CREATE INDEX contribution_funder ON contribution (funder_id);
 """
 
 
+
+def by_count(counter):
+    """Spellings, most used first; a tie goes to alphabetical order, so the shown name never depends on file order."""
+    return sorted(counter.items(), key=lambda kv: (-kv[1], kv[0]))
+
 def iso(mdy):
     """'06/11/2025' -> '2025-06-11'; '' if it is not a date."""
     try:
@@ -396,7 +401,7 @@ def build():
         spell = Counter(a["raw"] for a in rows)
         kind, detail, basis = L.kind_of(key[0] == "i", list(spell), registered)
         funders[ids[key]] = {"id": ids[key], "key": key, "norm": key[1], "kind": kind, "detail": detail, "basis": basis,
-                             "spellings": spell, "name": spell.most_common(1)[0][0], "rows": rows,
+                             "spellings": spell, "name": by_count(spell)[0][0], "rows": rows,
                              "total": sum(a["amount"] for a in rows), "small": False}
     for f in funders.values():  # each funder as it stood before any merge
         f["parts"] = [{"id": f["id"], "name": f["name"], "kind": f["kind"], "detail": f["detail"],
@@ -410,7 +415,7 @@ def build():
         g["total"] += f["total"]
         g["parts"] += f["parts"]
     for f in funders.values():
-        f["name"] = f["spellings"].most_common(1)[0][0]
+        f["name"] = by_count(f["spellings"])[0][0]
     m["funders_merged_by_user_ruling"] = len(merged)
     m["funder_groups_after_merges"] = len(funders)
     for f in funders.values():
@@ -441,7 +446,7 @@ def build():
     m["possible_same_funder_pairs_by_reason"] = dict(Counter(re.sub(r" \(\d\.\d\d\)", "", r[8]) for r in near))
     show = lambda f: [f["id"], f["kind"], f["detail"], round(f["total"], 2), len(f["rows"]),
                       len({a["rep"]["CommitteeCode"] for a in f["rows"]}),
-                      " | ".join(f"{s} ({n})" for s, n in f["spellings"].most_common())]
+                      " | ".join(f"{s} ({n})" for s, n in by_count(f["spellings"]))]
     cols = ["funder_id", "kind", "detail", "total", "gifts", "committees_given_to", "spellings_with_line_counts"]
     multi = sorted(i for i, f in named.items() if len(f["spellings"]) > 1)
     inspect_ids = random.Random(20261218).sample(multi, min(50, len(multi)))
@@ -529,7 +534,7 @@ def build():
         gave = sorted(per_funder[fid], key=lambda r: (-r["total"], r["member_id"]))
         (PAGE / "funder" / f"{fid}.json").write_text(json.dumps({
             "id": fid, "name": f["name"], "kind": f["kind"], "detail": f["detail"], "kind_basis": f["basis"],
-            "status": STATUS, "spellings": [s for s, _ in f["spellings"].most_common()], "period": period,
+            "status": STATUS, "spellings": [s for s, _ in by_count(f["spellings"])], "period": period,
             # the funders merged into this one by the user's rulings (one entry, itself, if none), largest first
             "merged_from": sorted(f["parts"], key=lambda x: (-x["total"], x["id"])),
             "total_given": round(sum(r["total"] for r in gave), 2), "gave_to": gave, "source": SOURCE}, indent=1))

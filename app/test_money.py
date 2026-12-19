@@ -39,6 +39,8 @@ with tempfile.TemporaryDirectory() as _d:
     _p.write_text("funder_a_id,funder_b_id,answer\nb,a,same (user)\n")
     assert B.keep_answers(_p, ["funder_a_id", "funder_b_id", "answer"], [["a", "b", ""]], ["funder_a_id", "funder_b_id"],
                           unordered=True) == [["a", "b", "same (user)"]]  # an answer follows a pair listed the other way round
+from collections import Counter  # noqa: E402
+assert B.by_count(Counter({"b": 2, "a": 2, "c": 5})) == [("c", 5), ("a", 2), ("b", 2)]  # ties never follow file order
 
 # Name normalisation.
 org = L.norm_org
