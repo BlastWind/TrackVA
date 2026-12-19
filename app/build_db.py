@@ -17,6 +17,7 @@ LIS = W / "data/samples/06_bill_text/2026_csv"
 ROSTERS = W / "data/samples/08_rosters/2026_csv"
 ROSTER = ROSTERS / "Members.csv"
 AXES = W / "data/axes/session2026/final"  # every subject, energy included
+TOPIC_MERGES = W / "data/axes/session2026/review/topic_merges.csv"  # the user's rulings: one topic folded into another
 MONEY_PARTY = W / "data/money/member_party.csv"  # optional: party and district found from more months of filings
 REPORTS = [W / "data/samples/01_contributions/raw" / m / "Report.csv" for m in ("2025_07", "2025_10")]
 TOKENS = W / "design-system/project/tokens.json"
@@ -60,9 +61,61 @@ CREATE TABLE roll_call (id TEXT, bill_id TEXT, jurisdiction TEXT, body TEXT, sta
 -- line names it; outcome_raw is the history line that decided it.
 CREATE TABLE outcome (bill_id TEXT PRIMARY KEY, jurisdiction TEXT, outcome TEXT, chamber TEXT, place TEXT,
                       date_raw TEXT, outcome_raw TEXT);
+-- A topic folded into another because both asked one question (rulings in TOPIC_MERGES). Its bills now sit on
+-- into_id; ends 'flipped' means its end A was the kept topic's end B, so its bills' ends were swapped.
+CREATE TABLE topic_merge (from_id TEXT PRIMARY KEY, into_id TEXT, ends TEXT, from_question TEXT, basis TEXT);
 CREATE TABLE member_vote (roll_call_id TEXT, member_id TEXT, jurisdiction TEXT, body TEXT, vote TEXT,
                           PRIMARY KEY (roll_call_id, member_id));
 """
+
+
+SWAP = {"A": "B", "B": "A", "mixed": "mixed"}
+
+
+def merge_topics(topics, assigns, merges):
+    """Fold each merged topic into the one kept. merges: [{from_topic, into_topic, ends, basis}]. A chain (a into b,
+    b into c) resolves to c, with flips composed. A bill on both topics keeps one row: the shared end if they agree;
+    if not, the kept topic's own reading (it was judged against the wording that survives), or 'mixed' if neither
+    row was on the kept topic; 'main' if either row is main. Returns (topics, assignments, [(from, into, ends,
+    question, basis)])."""
+    by_id = {t["id"]: t for t in topics}
+    step = {}
+    for m in merges:
+        assert m["ends"] in ("aligned", "flipped"), m
+        assert m["from_topic"] in by_id and m["into_topic"] in by_id, f"merge names an unknown topic: {m}"
+        assert m["from_topic"] not in step, f"topic merged twice: {m['from_topic']}"
+        step[m["from_topic"]] = (m["into_topic"], m["ends"] == "flipped", m["basis"])
+    def final(t):
+        flip, seen = False, set()
+        while t in step:
+            assert t not in seen, f"merge loop at {t}"
+            seen.add(t)
+            t, f, _ = step[t]
+            flip ^= f
+        return t, flip
+    out, where = [], {}
+    for a in assigns:
+        t, flip = final(a["topic_id"])
+        native = a["topic_id"] == t  # this row was judged against the kept topic itself
+        a = dict(a, topic_id=t, end=SWAP[a["end"]] if flip else a["end"], _native=native)
+        k = (a["bill_number"], t)
+        if k not in where:
+            where[k] = len(out)
+            out.append(a)
+            continue
+        b = out[where[k]]
+        agreed = b["end"] if b["end"] == a["end"] else b["end"] if b["_native"] else a["end"] if a["_native"] else "mixed"
+        out[where[k]] = dict(b, end=agreed, _native=a["_native"] or b["_native"],
+                             centrality="main" if "main" in (a["centrality"], b["centrality"]) else "secondary",
+                             reason=b["reason"] if b["reason"] == a["reason"] else b["reason"] + " / " + a["reason"],
+                             basis=b["basis"] + "; topics merged")
+    record = []
+    for f, (_, _, basis) in sorted(step.items()):
+        t, flip = final(f)
+        record.append((f, t, "flipped" if flip else "aligned", by_id[f]["question"], basis))
+    for a in out:
+        del a["_native"]
+    return [t for t in topics if t["id"] not in step], out, record
 
 
 def person_key(name):
@@ -272,6 +325,13 @@ def build():
         with open(p, encoding="cp1252", newline="") as f:
             reports += list(csv.DictReader(f))
 
+    merges = []
+    if TOPIC_MERGES.exists():
+        with open(TOPIC_MERGES, encoding="utf-8", newline="") as f:
+            merges = list(csv.DictReader(f))
+    n_topics = len(topics)
+    topics, assigns, merged_topics = merge_topics(topics, assigns, merges)
+    print(f"topics merged by ruling: {len(merged_topics)} ({n_topics} -> {len(topics)})")
     numbers = sorted({norm(a["bill_number"]) for a in assigns})
     missing = [b for b in numbers if b not in titles]
     assert not missing, f"assigned bills not in Bills.csv: {missing}"
@@ -311,6 +371,7 @@ def build():
         con.execute("INSERT INTO topic VALUES (?,?,?,?,?,?,?,?)",
                     (t["id"], JUR, "", t["question"], t["end_a"], t["end_b"], t["status"], t["subject"]))
         name(t["id"], "topic", t["question"], "data/axes/session2026/final/topics.json")
+    con.executemany("INSERT INTO topic_merge VALUES (?,?,?,?,?)", merged_topics)
 
     bill_id = {b: f"{JUR}-{SESSION_CODE}-{b}" for b in numbers}
     for b in numbers:

@@ -6,6 +6,26 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_db, export_json as server  # noqa: E402
 
+# Merging topics: bills move to the kept topic, ends swap when flipped, chains resolve, a bill on both keeps one row.
+_t = [{"id": i, "question": i} for i in ("k", "m", "n")]
+_a = [{"bill_number": "HB1", "topic_id": "k", "end": "A", "centrality": "secondary", "reason": "r", "basis": "x"},
+      {"bill_number": "HB1", "topic_id": "m", "end": "B", "centrality": "main", "reason": "r", "basis": "x"},
+      {"bill_number": "HB2", "topic_id": "n", "end": "A", "centrality": "main", "reason": "s", "basis": "x"},
+      {"bill_number": "HB3", "topic_id": "m", "end": "A", "centrality": "main", "reason": "u", "basis": "x"},
+      {"bill_number": "HB4", "topic_id": "k", "end": "mixed", "centrality": "main", "reason": "v", "basis": "x"},
+      {"bill_number": "HB4", "topic_id": "m", "end": "A", "centrality": "main", "reason": "v", "basis": "x"},
+      {"bill_number": "HB5", "topic_id": "m", "end": "A", "centrality": "main", "reason": "w", "basis": "x"},
+      {"bill_number": "HB5", "topic_id": "n", "end": "B", "centrality": "main", "reason": "w", "basis": "x"}]
+_m = [{"from_topic": "m", "into_topic": "k", "ends": "flipped", "basis": "b"},
+      {"from_topic": "n", "into_topic": "m", "ends": "aligned", "basis": "b"}]
+_kt, _ka, _rec = build_db.merge_topics(_t, _a, _m)
+assert [x["id"] for x in _kt] == ["k"]
+assert {(x["bill_number"], x["topic_id"], x["end"], x["centrality"]) for x in _ka} == {
+    ("HB1", "k", "A", "main"), ("HB2", "k", "B", "main"), ("HB3", "k", "B", "main"),  # HB1: B flipped = A, agrees
+    ("HB4", "k", "mixed", "main"),  # disagree: the kept topic's own reading wins
+    ("HB5", "k", "mixed", "main")}, _ka  # m's A becomes B, n's B becomes A; neither was on k: mixed
+assert _rec == [("m", "k", "flipped", "m", "b"), ("n", "k", "flipped", "n", "b")]
+
 # The vote-orientation rule.
 assert server.orient("A", "Y") == "A" and server.orient("A", "N") == "B"
 assert server.orient("B", "Y") == "B" and server.orient("B", "N") == "A"

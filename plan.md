@@ -242,7 +242,7 @@ Built, in `app/` (see `app/README.md` to build and run):
 Done on 2026-12-18, waiting on the user:
 - Directions: 562 tags on 423 topics, one rater by the user's choice (`data/axes/directions/METHOD.md`). Against the votes, D01, D03, D10 and D12 line up across subjects only through party: within each party the correlation is near zero. D02 and D09 point opposite ways in different subjects. The rest have too few votes. Ruling needed: may "votes predict votes" include party? Hand-check: `data/axes/directions/handcheck_60.csv`.
 - Keep rule: dropped by the user. All 460 topics stay and all are compared; one-sided or lopsided topics can be filtered on the page later.
-- Questions drafted under two subjects: 198 candidate pairs with one model's suggestion (54 same, 95 overlap, 49 different) in `data/axes/session2026/review/overlap_review.csv`. Ruling needed per pair.
+- Questions drafted under two subjects (2026-12-19): the user agreed to merging; two blind raters agreed on 44 merges, which the build applies (460 topics become 416, `data/axes/session2026/review/README.md`). 145 pairs stay apart. 9 disagreements wait for the user in `review/topic_merge_disagreements.csv`.
 
 Next, in order. Items marked (ask) need the user's answer before they start.
 1. Act on the two rulings above once given.
